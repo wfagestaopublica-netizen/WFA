@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T23:02:00.402Z",
+  "atualizadoEm": "2026-12-15T23:07:02.576Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -157,6 +157,30 @@
     "main-header.b3": {
       "v": "Gestão Pública<br>Desde 2012, conhecimento e responsabilidade a serviço da gestão pública",
       "o": "Gestão Pública"
+    },
+    "city-crest.b3": {
+      "v": "Tapira",
+      "o": "Contagem"
+    },
+    "city-crest.b4": {
+      "v": "Alto Paranaíba",
+      "o": "Região Metropolitana"
+    },
+    "city-crest.b5": {
+      "v": "Arapuá",
+      "o": "Juiz de Fora"
+    },
+    "city-crest.b6": {
+      "v": "Alto Paranaiba",
+      "o": "Zona da Mata"
+    },
+    "city-crest.b7": {
+      "v": "Ibiá",
+      "o": "Montes Claros"
+    },
+    "city-crest.b8": {
+      "v": "Alto Paranaiba",
+      "o": "Norte de Minas"
     }
   },
   "areas": {
@@ -260,7 +284,10 @@
     }
   },
   "imagens": {
-    "empresa.img1": "conteudo/img/empresa.img1-1797375117580.jpg"
+    "empresa.img1": "conteudo/img/empresa.img1-1797375117580.jpg",
+    "city-crest.img2": "conteudo/img/city-crest.img2-1797376022586.jpg",
+    "city-crest.img3": "conteudo/img/city-crest.img3-1797376024877.jpg",
+    "city-crest.img4": "conteudo/img/city-crest.img4-1797376026915.jpg"
   },
   "cores": {
     "--red-mg": "#ff000d"
