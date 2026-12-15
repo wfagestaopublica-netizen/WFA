@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T22:25:06.940Z",
+  "atualizadoEm": "2026-12-15T22:25:20.891Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -25,6 +25,102 @@
     "servicos.b3": {
       "v": "Atuação integrada do planejamento à prestação de contas, promovendo segurança jurídica e contábil, responsabilidade fiscal, transparência e eficiência na tomada de decisões.",
       "o": "Atuação integrada do planejamento à prestação de contas, com foco em conformidade, clareza e apoio à tomada de decisão."
+    },
+    "empresa.b5": {
+      "v": "Welder de Fátima Almeida",
+      "o": "Nome do <em>profissional.</em>"
+    },
+    "empresa.b4": {
+      "v": "LIDERANÇA E RESPONSABILIDADE TÉCNICA",
+      "o": "Quem está à frente"
+    },
+    "empresa.b6": {
+      "v": "CONTADOR | FUNDADOR DA WFA GESTÃO PÚBLICA",
+      "o": "Cargo ou função na WFA Gestão Pública"
+    },
+    "empresa.b7": {
+      "v": "Profissional com atuação especializada em contabilidade pública, planejamento governamental, gestão orçamentária, responsabilidade fiscal e controladoria. Sua atuação é pautada pela excelência técnica, ética profissional, segurança jurídica e contábil, com foco no fortalecimento da gestão pública municipal e na correta aplicação dos recursos públicos.",
+      "o": "Este espaço será destinado a uma apresentação sobre o perfil profissional, a experiência em gestão pública e a forma de atuação junto aos municípios."
+    },
+    "profile-item.b3": {
+      "v": "Compromisso com a ética, o rigor técnico, a responsabilidade fiscal e a qualidade das informações que fundamentam as decisões dos gestores públicos.",
+      "o": "Inclua uma breve apresentação, os valores profissionais e a visão de trabalho."
+    },
+    "profile-item.b9": {
+      "v": "Experiência no assessoramento técnico a administrações municipais, com atuação junto aos Poderes Executivo e Legislativo e atendimento às demandas dos órgãos de controle.",
+      "o": "Conte as principais experiências, funções exercidas e trabalhos desenvolvidos."
+    },
+    "profile-item.b6": {
+      "v": "Formação em Ciências Contábeis, registro profissional, especializações e qualificações voltadas à administração pública.",
+      "o": "Informe graduação, especializações, certificações e outras qualificações relevantes."
+    },
+    "profile-item.b12": {
+      "v": "Contabilidade pública, planejamento orçamentário, gestão fiscal, prestação de contas, controladoria, controle interno e consultoria estratégica",
+      "o": "Destaque conhecimentos técnicos e frentes de trabalho ligadas à gestão pública."
+    },
+    "empresa.b3": {
+      "v": "Excelência técnica para municípios mineiros.",
+      "o": "Nome do profissional"
+    },
+    "empresa.b2": {
+      "v": "W F A G E S T Ã O P Ú B L I C A",
+      "o": "WFA Gestão Pública"
+    },
+    "municipios.b2": {
+      "v": "Conhecimento regional. <span class=\"cor-ouro\">Excelência na gestão municipal.</span>",
+      "o": "Um estado, muitas realidades."
+    },
+    "municipios.b3": {
+      "v": "Conhecemos as particularidades da administração pública mineira e desenvolvemos soluções técnicas adequadas à realidade de cada município, respeitando suas características, necessidades e desafios institucionais.",
+      "o": "Do Norte de Minas à Zona da Mata, municípios têm estruturas e desafios distintos. Nossa assessoria parte da realidade local para construir respostas consistentes."
+    },
+    "municipios.b4": {
+      "v": "Raízes mineiras. Excelência na gestão pública",
+      "o": "Assessoria preparada para os 853 municípios de Minas Gerais."
+    },
+    "municipios.b5": {
+      "v": "Excelência técnica para municípios mineiros.",
+      "o": "Brasões apresentados como referência territorial do estado."
+    },
+    "metodo.b2": {
+      "v": "Planejamento estratégico,atuação preventiva e contínuo.",
+      "o": "Processo claro. Acompanhamento <em>constante.</em>"
+    },
+    "metodo.b3": {
+      "v": "Nossa metodologia integra conhecimento técnico, planejamento e monitoramento permanente, promovendo segurança jurídica e contábil, prevenção de riscos e eficiência na gestão dos recursos públicos.",
+      "o": "Cada projeto começa com leitura técnica, avança com prioridades definidas e se sustenta em uma rotina próxima de acompanhamento."
+    },
+    "step.b2": {
+      "v": "Diagnóstico técnico e institucional",
+      "o": "Diagnóstico da gestão"
+    },
+    "step.b3": {
+      "v": "Análise da realidade contábil, orçamentária, financeira e fiscal, identificando riscos, necessidades e oportunidades de melhoria.",
+      "o": "Mapeamento de rotinas, dados, pendências, prazos e pontos críticos da estrutura municipal."
+    },
+    "step.b5": {
+      "v": "Planejamento e plano de ação",
+      "o": "Plano técnico de ação"
+    },
+    "step.b6": {
+      "v": "Definição de estratégias, prioridades, procedimentos e cronogramas, alinhados à legislação e às necessidades da administração pública.",
+      "o": "Organização de prioridades, responsáveis e entregas em um calendário objetivo."
+    },
+    "step.b8": {
+      "v": "Assessoria e monitoramento preventivo",
+      "o": "Acompanhamento e orientação"
+    },
+    "step.b9": {
+      "v": "Acompanhamento permanente dos procedimentos administrativos, indicadores fiscais, obrigações legais e orientação técnica às equipes.",
+      "o": "Monitoramento dos resultados, apoio à equipe e atualização contínua sobre as exigências do setor."
+    },
+    "metodo.b5": {
+      "v": "Avaliação e melhoria contínua",
+      "o": "etapas para<br>avançar com segurança"
+    },
+    "metodo.b4": {
+      "v": "4",
+      "o": "3"
     }
   },
   "areas": {
@@ -127,7 +223,9 @@
       ]
     }
   },
-  "imagens": {},
+  "imagens": {
+    "empresa.img1": "conteudo/img/empresa.img1-1797373520899.jpg"
+  },
   "cores": {
     "--red-mg": "#ff000d"
   },
