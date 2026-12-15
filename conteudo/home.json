@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T23:07:32.275Z",
+  "atualizadoEm": "2026-12-15T23:11:31.108Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -181,6 +181,18 @@
     "city-crest.b8": {
       "v": "Alto Paranaiba",
       "o": "Norte de Minas"
+    },
+    "contato.b2": {
+      "v": "Vamos construir uma gestão pública mais segura e eficiente.",
+      "o": "Vamos fortalecer a sua gestão."
+    },
+    "contato.b3": {
+      "v": "Conheça nossas soluções especializadas e descubra como a WFA pode contribuir para o fortalecimento da sua administração, com excelência técnica, segurança jurídica e contábil e responsabilidade fiscal.",
+      "o": "Conte o momento do seu município e fale com uma equipe preparada para orientar o próximo passo."
+    },
+    "contato.b5": {
+      "v": "Desde 2012 a serviço da gestão pública",
+      "o": "Atendimento especializado em Minas Gerais"
     }
   },
   "areas": {
