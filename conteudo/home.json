@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T22:39:04.813Z",
+  "atualizadoEm": "2026-12-15T22:49:52.269Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -133,6 +133,18 @@
     "inicio.b10": {
       "v": "SEGURANÇA JURÍDICA E CONTÁBIL",
       "o": "Presença técnica<br>e atendimento próximo"
+    },
+    "inicio.b12": {
+      "v": "Raízes mineiras. Compromisso com a gestão pública.",
+      "o": "Compromisso com Minas Gerais."
+    },
+    "inicio.b13": {
+      "v": "Excelência técnica, proximidade regional e responsabilidade em cada entrega.",
+      "o": "Técnica nacional, proximidade regional e responsabilidade em cada entrega."
+    },
+    "inicio.b11": {
+      "v": "MG",
+      "o": "31"
     }
   },
   "areas": {
