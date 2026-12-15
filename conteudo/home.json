@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T22:26:55.922Z",
+  "atualizadoEm": "2026-12-15T22:39:04.813Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -121,6 +121,18 @@
     "metodo.b4": {
       "v": "4",
       "o": "3"
+    },
+    "inicio.b7": {
+      "v": "VISÃO INTEGRADA DA GESTÃO PÚBLICA",
+      "o": "Visão integrada<br>da gestão"
+    },
+    "inicio.b9": {
+      "v": "ESPECIALIZAÇÃO EM MUNICÍPIOS MINEIROS",
+      "o": "Conhecimento da<br>realidade mineira"
+    },
+    "inicio.b10": {
+      "v": "SEGURANÇA JURÍDICA E CONTÁBIL",
+      "o": "Presença técnica<br>e atendimento próximo"
     }
   },
   "areas": {
@@ -223,9 +235,7 @@
       ]
     }
   },
-  "imagens": {
-    "empresa.img1": "conteudo/img/empresa.img1-1797373520899.jpg"
-  },
+  "imagens": {},
   "cores": {
     "--red-mg": "#ff000d"
   },
