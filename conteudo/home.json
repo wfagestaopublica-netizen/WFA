@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T23:21:25.871Z",
+  "atualizadoEm": "2026-12-15T23:26:46.176Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -205,6 +205,14 @@
     "contato.b8": {
       "v": "Atendimento técnico personalizado",
       "o": "Diagnóstico inicial da necessidade apresentada"
+    },
+    "footer.b15": {
+      "v": "<br>",
+      "o": "© 2026 WFA Gestão Pública"
+    },
+    "footer.b4": {
+      "v": "Informações institucionais CNPJ: 17.151.105.0001-44<br>Responsável técnico: Welder de Fátima de Almeida<br>CRC-MG nº092614/O <br>(34) 99925-8103 contato@wfagestaopublica.com.br",
+      "o": "Assessoria contábil, orçamentária e fiscal para uma gestão pública mais clara, segura e responsável."
     }
   },
   "areas": {
