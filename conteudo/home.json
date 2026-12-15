@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T23:14:30.350Z",
+  "atualizadoEm": "2026-12-15T23:18:37.454Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -193,6 +193,18 @@
     "contato.b5": {
       "v": "Desde 2012 a serviço da gestão pública",
       "o": "Atendimento especializado em Minas Gerais"
+    },
+    "contato.b4": {
+      "v": "2012",
+      "o": "MG"
+    },
+    "contato.b7": {
+      "v": "Atendimento especializado em municípios mineiros",
+      "o": "Retorno comercial organizado pela equipe WFA"
+    },
+    "contato.b8": {
+      "v": "Atendimento técnico personalizado",
+      "o": "Diagnóstico inicial da necessidade apresentada"
     }
   },
   "areas": {
