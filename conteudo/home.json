@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T22:54:49.735Z",
+  "atualizadoEm": "2026-12-15T22:59:47.368Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -47,7 +47,7 @@
       "o": "Inclua uma breve apresentação, os valores profissionais e a visão de trabalho."
     },
     "profile-item.b9": {
-      "v": "Experiência no assessoramento técnico a administrações municipais, com atuação junto aos Poderes Executivo e Legislativo e atendimento às demandas dos órgãos de controle.",
+      "v": "Desde 2012, a WFA Gestão Pública atua no assessoramento técnico às administrações municipais, junto aos Poderes Executivo e Legislativo, oferecendo soluções especializadas em gestão contábil, orçamentária, fiscal e controladoria, com foco na segurança jurídica e contábil.",
       "o": "Conte as principais experiências, funções exercidas e trabalhos desenvolvidos."
     },
     "profile-item.b6": {
@@ -145,6 +145,18 @@
     "inicio.b11": {
       "v": "MG",
       "o": "31"
+    },
+    "profile-item.b7": {
+      "v": "EXPERIÊNCIA E TRADIÇÃO",
+      "o": "Experiência"
+    },
+    "profile-item.b8": {
+      "v": "Uma trajetória consolidada desde 2012",
+      "o": "Trajetória profissional"
+    },
+    "main-header.b3": {
+      "v": "Gestão Pública<br>Desde 2012, conhecimento e responsabilidade a serviço da gestão pública",
+      "o": "Gestão Pública"
     }
   },
   "areas": {
