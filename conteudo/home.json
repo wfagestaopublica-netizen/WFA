@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "atualizadoEm": "2026-12-15T22:24:38.534Z",
+  "atualizadoEm": "2026-12-15T22:25:06.940Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -9,9 +9,124 @@
     "profile-item.b2": {
       "v": "<span class=\"cor-vermelho\"><span class=\"cor-navy\">Perfil profissional</span></span>",
       "o": "Perfil profissional"
+    },
+    "inicio.b1": {
+      "v": "Excelência técnica a serviço dos municípios mineiros",
+      "o": "Excelência técnica para municípios mineiros"
+    },
+    "inicio.b3": {
+      "v": "Assessoria especializada em contabilidade pública, planejamento orçamentário, gestão fiscal e controladoria, promovendo segurança jurídica e contábil, eficiência administrativa, responsabilidade fiscal e transparência na gestão pública.",
+      "o": "Assessoria contábil, orçamentária e fiscal para administrações que precisam decidir com segurança, cumprir prazos e gerar confiança."
+    },
+    "servicos.b2": {
+      "v": "Excelência técnica para uma gestão pública  segura e eficiente<em>.</em>",
+      "o": "Estrutura completa para uma gestão <em>mais segura.</em>"
+    },
+    "servicos.b3": {
+      "v": "Atuação integrada do planejamento à prestação de contas, promovendo segurança jurídica e contábil, responsabilidade fiscal, transparência e eficiência na tomada de decisões.",
+      "o": "Atuação integrada do planejamento à prestação de contas, com foco em conformidade, clareza e apoio à tomada de decisão."
     }
   },
-  "areas": {},
+  "areas": {
+    "servicos": {
+      "colunas": 3,
+      "cartoes": [
+        {
+          "id": "srv-1",
+          "largura": 1,
+          "numero": "01",
+          "sigla": "CT",
+          "titulo": "Contabilidade aplicada ao Setor Público",
+          "texto": "Assessoria contábil especializada, assegurando a qualidade das informações, a conformidade normativa e a segurança dos registros contábeis.",
+          "itens": [
+            "Escrituração e conciliações contábeis",
+            "<span style=\"color: rgb(92, 108, 119);\">Demonstrações contábeis – DCASP</span>",
+            "<span style=\"color: rgb(92, 108, 119);\">Acompanhamento do MCASP e PCASP</span>",
+            "<span style=\"color: rgb(92, 108, 119);\">Encerramento do exercício financeiro</span>",
+            "Gestão das fontes de recursos"
+          ]
+        },
+        {
+          "id": "srv-2",
+          "largura": 1,
+          "numero": "02",
+          "sigla": "OR",
+          "titulo": "Planejamento Orçamentário",
+          "texto": "Elaboração e acompanhamento dos instrumentos de planejamento governamental, integrando prioridades, metas fiscais e execução orçamentária.Elaboração e acompanhamento dos instrumentos de planejamento governamental, integrando prioridades, metas fiscais e execução orçamentária.",
+          "itens": [
+            "Elaboração de PPA, LDO e LOA",
+            "Créditos adicionais e alterações orçamentárias",
+            "Metas e cenários fiscais",
+            "Impactos orçamentários e financeiros",
+            "Acompanhamento da execução orçamentária",
+            "Avaliação das metas fiscais"
+          ]
+        },
+        {
+          "id": "srv-3",
+          "largura": 1,
+          "numero": "03",
+          "sigla": "PC",
+          "titulo": "<strong>Prestação de Contas e Órgãos de controle</strong>",
+          "texto": "Assessoria técnica no cumprimento das obrigações legais e na preparação das informações destinadas aos órgãos de fiscalização e controle externo.",
+          "itens": [
+            "SICOM e obrigações periódicas",
+            "Validação e consistência das informações",
+            "Atendimento às diligências do TCEMG",
+            "Subsídios técnicos para defesas e esclarecimentos",
+            "<br>",
+            "Novo item"
+          ]
+        },
+        {
+          "id": "srv-4",
+          "largura": 1,
+          "numero": "04",
+          "sigla": "GRF",
+          "titulo": "<strong>Gestão e Responsabilidade Fiscal</strong>",
+          "texto": "Monitoramento preventivo dos indicadores fiscais, visando ao equilíbrio das contas públicas e ao cumprimento dos limites legais e constitucionais.",
+          "itens": [
+            "Relatórios de Gestão Fiscal – RGF",
+            "Relatórios de Execução Orçamentária – RREO",
+            "Limites de despesas com pessoal",
+            "Limites constitucionais de saúde e educação",
+            "Equilíbrio fiscal e financeiro"
+          ]
+        },
+        {
+          "id": "srv-5",
+          "largura": 1,
+          "numero": "05",
+          "sigla": "ATL",
+          "titulo": "<strong>Assessoria Técnica ao Poder Legislativo</strong>",
+          "texto": "Soluções especializadas para Câmaras Municipais, respeitando as particularidades contábeis, orçamentárias, financeiras e institucionais do Poder Legislativo.",
+          "itens": [
+            "Planejamento e gestão orçamentária do Legislativo",
+            "Acompanhamento dos limites constitucionais",
+            "Gestão dos repasses de duodécimos",
+            "Estudos de impacto orçamentário e financeiro",
+            "Prestação de contas e controle interno",
+            "Assessoria técnica às Mesas Diretoras"
+          ]
+        },
+        {
+          "id": "srv-6",
+          "largura": 1,
+          "numero": "06",
+          "sigla": "CCT",
+          "titulo": "<strong>Controladoria, Controle Interno e Transparência</strong>",
+          "texto": "Fortalecimento dos mecanismos de governança, controle preventivo, gestão de riscos e transparência na administração pública",
+          "itens": [
+            "Planos anuais de controle interno e auditoria",
+            "Relatórios e pareceres técnicos",
+            "Avaliação de riscos e conformidade",
+            "Transparência pública e ouvidoria",
+            "Monitoramento dos procedimentos administrativos"
+          ]
+        }
+      ]
+    }
+  },
   "imagens": {},
   "cores": {
     "--red-mg": "#ff000d"
