@@ -251,8 +251,7 @@
         var coresMudadas = Object.keys(coresAtuais()).filter(function (k) { return String(coresAtuais()[k]).toLowerCase() !== String(coresNoAr[k] || '').toLowerCase(); }).length;
         Object.keys(coresNoAr).forEach(function (k) { if (!(k in coresAtuais())) coresMudadas += 1; });
         var total = Object.keys(alteracoes).length + Object.keys(imagensPendentes).length + coresMudadas;
-        var areaPublicada = JSON.stringify((publicado && publicado.areas && publicado.areas[AREA]) || null);
-        if (areaModelo && JSON.stringify(areaModelo) !== areaPublicada) total += 1;
+        if (areaMudou()) total += 1;
         var construcaoPublicada = publicado && typeof publicado.emConstrucao === 'boolean' ? publicado.emConstrucao : true;
         if (construcaoAtual() !== construcaoPublicada) total += 1;
         total += mudancasDeLayout();
@@ -297,7 +296,7 @@
           var campo = mapa.blocos[chave];
           if (campo) blocos[chave] = { v:alteracoes[chave], o:campo.orig };
         });
-        var areasSalvas = areaModelo ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : null;
+        var areasSalvas = areaMudou() ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : null;
         try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ blocos:blocos, areas:areasSalvas, cores:coresAtuais(), emConstrucao:construcaoAtual(), estilos:layout.estilos, listas:layout.listas, secoes:layout.secoes, fontes:layout.fontes, noticias:layout.noticias, imagens:imagensCopiadas })); }
         catch (error) { /* sem espaço */ }
         atualizarBotoes();
@@ -403,6 +402,17 @@
       function textoDe(el) { return el ? sanitizar(el.innerHTML) : ''; }
 
       // lê a seção como ela está na tela e transforma no modelo
+      // só os textos dos cartões, para comparar modelos sem ligar para ids e larguras
+      function textosDaArea(m) {
+        if (!m || !Array.isArray(m.cartoes)) return 'null';
+        return JSON.stringify(m.cartoes.map(function (c) {
+          var limpo = function (t) { return String(t == null ? '' : t).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim(); };
+          return [limpo(c.sigla), limpo(c.titulo), limpo(c.texto), (Array.isArray(c.itens) ? c.itens : []).map(limpo).filter(Boolean)];
+        }));
+      }
+      function areaPublicadaJson() { return JSON.stringify((publicado && publicado.areas && publicado.areas[AREA]) || null); }
+      function areaMudou() { return Boolean(areaModelo) && JSON.stringify(areaModelo) !== areaPublicadaJson(); }
+      var textosOriginaisDaArea = null;   // os cartões como vêm no arquivo, lidos antes do conteúdo publicado
       function modeloDaTela() {
         var grade = areaGrade();
         if (!grade) return null;
@@ -2423,6 +2433,7 @@
           if (n._tipo === 'secao-topo') { top = r.top + 140; left = r.right - n.offsetWidth - 16; }
           // seção baixa (faixa de normas): o selo vai para a direita, longe do texto
           if (n._tipo === 'secao' && r.height < 220) left = r.right - n.offsetWidth - 10;
+          if (n._tipo === 'secao' && r.height < 110) top = r.top - n.offsetHeight - 6;
           if (n._tipo === 'lista') { top = r.top - n.offsetHeight - 4; left = r.left; }
           if (n._tipo === 'lista-abaixo') { top = r.bottom + 4; left = r.left; }
           if (n._tipo === 'tela-altura') { n.hidden = telaEmpilhada(n._alvo); top = r.bottom - 8; left = r.left + r.width / 2; }
@@ -4594,7 +4605,7 @@
           atualizadoEm: new Date().toISOString(),
           // trechos de itens e seções que foram apagados não vão mais ao ar
           blocos: soVivas(Object.assign({}, (publicado && publicado.blocos) || {}, blocos)),
-          areas: Object.assign({}, (publicado && publicado.areas) || {}, areaModelo ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : {}),
+          areas: Object.assign({}, (publicado && publicado.areas) || {}, areaMudou() ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : {}),
           imagens: soVivas(Object.assign({}, (publicado && publicado.imagens) || {}, imagensCopiadas)),
           cores: coresAtuais(),
           emConstrucao: construcaoAtual(),
@@ -4740,6 +4751,9 @@
       }
       function cabemNaFaixa(grid, cfg) {
         var largura = grid.getBoundingClientRect().width;
+        // seção ainda escondida (atrás do sistema ou do aviso de construção): estima pela tela;
+        // quando ela aparecer, o observador de tamanho mede de novo
+        if (largura < 40) largura = Math.max(0, (document.documentElement.clientWidth || window.innerWidth || 0) - 300);
         var cabem = Math.max(1, Math.floor(largura / TEMAS_NOTICIAS[temaNoticias(cfg)].min));
         return Math.min(cabem, cfg.n || 6);
       }
@@ -4843,16 +4857,26 @@
         }, 220);
       }
       document.addEventListener('touchstart', function (evento) { if (evento.target.closest && evento.target.closest('.news')) noticiasToque = Date.now(); }, { passive:true });
+      // a largura da faixa muda com a janela e também quando a seção aparece (ao sair do
+      // sistema, entrar na edição, abrir a pré-visualização): em todos os casos, mede de novo
       var noticiasRedimensiona = null;
-      window.addEventListener('resize', function () {
+      function remedirFaixa() {
         clearTimeout(noticiasRedimensiona);
         noticiasRedimensiona = setTimeout(function () {
           var sec = secaoNoticias(), grid = sec && sec.querySelector('.news-grid');
           var cfg = layout.noticias || {};
           if (!grid || !noticiasDados || formatoNoticias(cfg) !== 'faixa') return;
+          if (grid.getBoundingClientRect().width < 40) return;
           if (cabemNaFaixa(grid, cfg) !== noticiasPorPagina) desenharNoticias();
-        }, 160);
-      });
+        }, 120);
+      }
+      window.addEventListener('resize', remedirFaixa);
+      if (window.ResizeObserver) {
+        var gradeObservada = secaoNoticias() && secaoNoticias().querySelector('.news-grid');
+        if (gradeObservada) new ResizeObserver(remedirFaixa).observe(gradeObservada);
+      }
+      // o site aparece ou some trocando classes do <body> (sistema, construção, prévia, edição)
+      if (window.MutationObserver) new MutationObserver(remedirFaixa).observe(document.body, { attributes:true, attributeFilter:['class'] });
       document.addEventListener('click', function (evento) {
         var t = evento.target && evento.target.closest ? evento.target : null;
         if (!t) return;
@@ -5076,6 +5100,7 @@
         capturarListas();
         ordemPadrao = ordemAtualDasSecoes();
         mapa = mapear();
+        textosOriginaisDaArea = textosDaArea(modeloDaTela());
         fetch('/' + CMS_PATH + '?v=' + Date.now(), { cache:'no-store' })
           .then(function (res) { return res.ok ? res.json() : null; })
           .catch(function () { return null; })
@@ -5090,6 +5115,13 @@
                 var u = rascunho.imagens[k];
                 if (chaveSegura(k) && typeof u === 'string' && /^(conteudo|assets)\/[\w.\/-]+$/.test(u)) imagensCopiadas[k] = u;
               });
+            }
+            // um rascunho velho pode trazer os cartões de Soluções do jeito que vêm no arquivo
+            // (guardados antes de o conteúdo publicado chegar): isso não é uma edição e não pode
+            // apagar os textos que já estão no ar
+            if (rascunho && rascunho.areas && rascunho.areas[AREA] && publicado && publicado.areas && publicado.areas[AREA] &&
+                textosDaArea(rascunho.areas[AREA]) === textosOriginaisDaArea && textosDaArea(publicado.areas[AREA]) !== textosOriginaisDaArea) {
+              delete rascunho.areas;
             }
             if (rascunho) aplicarConteudo(rascunho);
             if (rascunho && rascunho.cores) aplicarCores(rascunho.cores);
