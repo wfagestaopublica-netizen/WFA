@@ -11,6 +11,9 @@
   var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(window.location.hostname);
   var estado = { busca:'', tema:'', fonte:'', mostrando:POR_VEZ };
   var dados = null, itens = [], fontes = [], fontesOcultas = [];
+  // cursos e eventos ficam à parte: uma aba própria e, na página principal, só um bloco curto ao lado
+  var agenda = [];
+  var AGENDA = 'agenda', AGENDA_NO_INICIO = 3;
   var $ = function (id) { return document.getElementById(id); };
 
   function esc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -84,9 +87,10 @@
 
   function filtradas() {
     var termos = semAcento(estado.busca).split(/\s+/).filter(Boolean);
-    return itens.filter(function (n) {
-      if (estado.tema && n.tema !== estado.tema) return false;
-      if (estado.fonte && n.fonteId !== estado.fonte) return false;
+    var naAgenda = estado.tema === AGENDA;
+    return (naAgenda ? agenda : itens).filter(function (n) {
+      if (!naAgenda && estado.tema && n.tema !== estado.tema) return false;
+      if (!naAgenda && estado.fonte && n.fonteId !== estado.fonte) return false;
       if (!termos.length) return true;
       var texto = semAcento([n.titulo, n.resumo, n.linha, n.fonte, n.tema].join(' '));
       return termos.every(function (t) { return texto.indexOf(t) !== -1; });
@@ -144,12 +148,15 @@
 
   function desenharLeitura() {
     var pedido = (new URLSearchParams(window.location.search).get('n') || '').slice(0, 90);
-    var n = itens.find(function (x) { return slug(x.titulo) === pedido; });
+    var n = itens.find(function (x) { return slug(x.titulo) === pedido; }) || agenda.find(function (x) { return slug(x.titulo) === pedido; });
+    var daAgenda = Boolean(n) && agenda.indexOf(n) !== -1;
+    if (daAgenda) $('prVoltar').innerHTML = '<span aria-hidden="true">←</span> Cursos e eventos';
+    if (daAgenda) $('prVoltar').href = '/noticias/?assunto=' + AGENDA;
     var artigo = $('prArtigo');
     // voltar leva à lista do jeito que estava (com os mesmos filtros)
     try {
       var ref = document.referrer ? new URL(document.referrer) : null;
-      if (ref && ref.origin === window.location.origin && /^\/noticias\/?$/.test(ref.pathname)) $('prVoltar').href = ref.pathname + ref.search;
+      if (ref && ref.origin === window.location.origin && /^\/noticias\/?$/.test(ref.pathname) && !daAgenda) $('prVoltar').href = ref.pathname + ref.search;
     } catch (erro) { /* ignora */ }
     if (!n) {
       artigo.innerHTML = '<div class="pr-vazio"><p>Esta notícia não está mais na lista. As mais antigas saem com o tempo.</p><a href="/noticias/">Ver todas as notícias</a></div>';
@@ -177,7 +184,7 @@
         '<p class="pr-artigo-credito">' + (trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
       '</div>';
     // anterior e próxima seguem a ordem da lista (a mais recente primeiro)
-    var lidas = itens.filter(temLeitura), k = lidas.indexOf(n);
+    var lidas = (daAgenda ? agenda : itens).filter(temLeitura), k = lidas.indexOf(n);
     var antes = k > 0 ? lidas[k - 1] : null, depois = k >= 0 && k < lidas.length - 1 ? lidas[k + 1] : null;
     $('prNavegar').innerHTML =
       (antes ? '<a class="pr-anterior" rel="prev" href="' + esc(enderecoDe(antes)) + '"><span>← Anterior</span><b>' + esc(antes.titulo) + '</b></a>' : '') +
@@ -202,11 +209,15 @@
     var conta = {};
     itens.forEach(function (n) { if (n.tema) conta[n.tema] = (conta[n.tema] || 0) + 1; });
     var temas = Object.keys(conta).sort(function (a, b) { return conta[b] - conta[a]; });
+    if (agenda.length) temas.push(AGENDA);
     if (estado.tema && temas.indexOf(estado.tema) === -1) estado.tema = '';
     $('prTemas').innerHTML = [''].concat(temas).map(function (t) {
       var ativo = t === estado.tema;
-      return '<button type="button" data-pr-tema="' + esc(t) + '" aria-pressed="' + ativo + '"' + (ativo ? ' class="ativo"' : '') + '>' + (t ? esc(t) : 'Todos') + '</button>';
+      var nome = t === AGENDA ? 'Cursos e eventos' : t ? t : 'Todos';
+      return '<button type="button" data-pr-tema="' + esc(t) + '" aria-pressed="' + ativo + '"' + (ativo ? ' class="ativo"' : '') + (t === AGENDA ? ' data-pr-agenda' : '') + '>' + esc(nome) + '</button>';
     }).join('');
+    // a fonte só filtra notícias
+    $('prFonte').disabled = estado.tema === AGENDA;
     var porFonte = {};
     itens.forEach(function (n) { porFonte[n.fonteId] = (porFonte[n.fonteId] || 0) + 1; });
     var comNoticia = fontes.filter(function (f) { return porFonte[f.id]; });
@@ -225,13 +236,15 @@
     var lista = filtradas();
     var filtrando = Boolean(estado.busca || estado.tema || estado.fonte);
     var partes = [];
-    var resumo = lista.length === 1 ? '1 notícia' : lista.length + ' notícias';
-    if (estado.tema) resumo += ' sobre ' + estado.tema.toLowerCase();
-    if (estado.fonte) resumo += ' de ' + nomeDaFonte(estado.fonte);
+    var naAgenda = estado.tema === AGENDA;
+    var resumo = naAgenda ? (lista.length === 1 ? '1 curso ou evento' : lista.length + ' cursos e eventos') : (lista.length === 1 ? '1 notícia' : lista.length + ' notícias');
+    if (estado.tema && !naAgenda) resumo += ' sobre ' + estado.tema.toLowerCase();
+    if (estado.fonte && !naAgenda) resumo += ' de ' + nomeDaFonte(estado.fonte);
     if (estado.busca) resumo += ' com «' + estado.busca + '»';
     $('prResultado').innerHTML = esc(resumo) + (filtrando ? ' <button type="button" class="pr-limpar" data-pr-limpar>Limpar filtros</button>' : '');
+    desenharAgendaAoLado();
     if (!lista.length) {
-      $('prLista').innerHTML = '<div class="pr-vazio"><p>Nenhuma notícia encontrada com esses filtros.</p><button type="button" data-pr-limpar>Ver todas as notícias</button></div>';
+      $('prLista').innerHTML = '<div class="pr-vazio"><p>' + (naAgenda ? 'Nenhum curso ou evento encontrado.' : 'Nenhuma notícia encontrada com esses filtros.') + '</p><button type="button" data-pr-limpar>Ver todas as notícias</button></div>';
       $('prMais').hidden = true;
       return;
     }
@@ -259,6 +272,21 @@
     $('prMais').hidden = lista.length <= estado.mostrando;
   }
 
+  // na página principal: só os próximos cursos e eventos, no máximo 3, ao lado da lista
+  function desenharAgendaAoLado() {
+    var caixa = $('prAgenda');
+    if (!caixa) return;
+    var mostrar = agenda.length && estado.tema !== AGENDA;
+    caixa.hidden = !mostrar;
+    if (!mostrar) return;
+    $('prAgendaLista').innerHTML = agenda.slice(0, AGENDA_NO_INICIO).map(function (n) {
+      return '<li><small>' + esc(n.fonte) + ' · ' + esc(quando(n.data)) + '</small>' + linkDe(n) + '</li>';
+    }).join('');
+    var todos = $('prAgendaTodos');
+    todos.hidden = agenda.length <= AGENDA_NO_INICIO;
+    todos.textContent = 'Ver todos (' + agenda.length + ') →';
+  }
+
   function mudou() { estado.mostrando = POR_VEZ; gravarEndereco(); desenharFiltros(); desenhar(); }
 
   function ligarEventos() {
@@ -276,11 +304,19 @@
       var t = evento.target.closest ? evento.target : null;
       if (!t) return;
       var tema = t.closest('[data-pr-tema]');
-      if (tema) { estado.tema = tema.getAttribute('data-pr-tema'); mudou(); return; }
+      if (tema) {
+        estado.tema = tema.getAttribute('data-pr-tema');
+        if (estado.tema === AGENDA) estado.fonte = '';
+        mudou();
+        var grade = document.querySelector('.pr-grade');
+        if (tema.id === 'prAgendaTodos' && grade && grade.getBoundingClientRect().top < 0) window.scrollTo({ top:grade.getBoundingClientRect().top + window.scrollY - 80, behavior:'smooth' });
+        return;
+      }
       var fonte = t.closest('[data-pr-fonte]');
       if (fonte) {
         var id = fonte.getAttribute('data-pr-fonte');
         estado.fonte = estado.fonte === id ? '' : id;
+        if (estado.tema === AGENDA) estado.tema = '';   // fonte é coisa das notícias
         mudou();
         var topo = document.querySelector('.pr-grade');
         if (topo && topo.getBoundingClientRect().top < 0) window.scrollTo({ top:topo.getBoundingClientRect().top + window.scrollY - 80, behavior:'smooth' });
@@ -323,6 +359,9 @@
       fontes = (Array.isArray(dados.fontes) ? dados.fontes : []).filter(function (f) { return f && typeof f.id === 'string' && fontesOcultas.indexOf(f.id) === -1; });
       itens = dados.itens.filter(function (n) {
         return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link) && fontesOcultas.indexOf(n.fonteId) === -1;
+      }).sort(function (a, b) { return String(b.data).localeCompare(String(a.data)); });
+      agenda = (Array.isArray(dados.agenda) ? dados.agenda : []).filter(function (n) {
+        return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link);
       }).sort(function (a, b) { return String(b.data).localeCompare(String(a.data)); });
       if ($('prArtigo')) { desenharLeitura(); return; }
       var q = quando(dados.atualizadoEm);

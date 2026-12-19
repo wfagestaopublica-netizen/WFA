@@ -12,6 +12,10 @@
 // guarda a descrição que o próprio site publica e o começo da matéria (um
 // trecho, nunca o texto inteiro), para a página /noticias/ mostrar sem sair do
 // site, sempre com a fonte e o link para continuar lendo lá. Nada é inventado.
+//
+// Cursos e eventos: anúncios de inscrições, cursos, seminários e encontros da
+// área, de Minas e de órgãos nacionais, guardados à parte em "agenda" (não
+// entram na lista de notícias nem na faixa da página inicial).
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
@@ -61,6 +65,27 @@ const TEMAS = [
   ['Transparência', ['transparencia', 'acesso a informacao', 'integridade', 'governanca']],
   ['Municípios', ['municipio', 'prefeitura', 'municipal', 'fpm', 'repasse']],
 ];
+
+// cursos e eventos: anúncios recentes de Minas e de órgãos nacionais
+const AGENDA_MAXIMO = 12;
+const AGENDA_DIAS = 45;
+const AGENDA_FONTES = [
+  { id: 'agenda', nome: 'Cursos e eventos', url: google('(inscrições OR curso OR capacitação OR seminário OR "encontro técnico" OR jornada OR webinário OR "congresso mineiro") ("TCE-MG" OR TCEMG OR "Escola de Contas" OR AMM OR CRCMG OR "Minas Gerais") ("contabilidade pública" OR "controle interno" OR "gestão fiscal" OR "prestação de contas" OR "tribunal de contas") when:45d') },
+  { id: 'agenda', nome: 'Cursos e eventos', url: google('("inscrições abertas" OR "curso gratuito" OR "curso de formação" OR "encontro técnico" OR webinário) ("contabilidade pública" OR "controle interno" OR "gestão fiscal" OR "tribunal de contas") when:45d') },
+  { id: 'agenda', nome: 'Cursos e eventos', url: google('(inscrições OR "curso gratuito" OR capacitação OR seminário OR webinário OR "semana contábil" OR "encontro técnico") (TCU OR Serzedello OR "Tesouro Nacional" OR Enap OR "Escola Virtual de Governo" OR CFC OR Conaci OR CNM OR Atricon OR "Instituto Rui Barbosa") ("contabilidade pública" OR "controle interno" OR "controle externo" OR "gestão fiscal" OR "setor público") when:45d') },
+];
+const AGENDA_TIPO = ['inscric', 'inscrev', 'curso', 'capacitac', 'seminario', 'encontro tecnico', 'encontro estadual', 'encontro nacional', 'congresso mineiro', 'congresso brasileiro', 'congresso internacional', 'forum', 'webinario', 'webinar', 'jornada', 'oficina', 'treinamento', 'palestra', 'workshop', 'semana contabil', 'trilha', 'pos-graduacao', 'especializacao', 'mestrado'];
+const AGENDA_ASSUNTO = ['contabilidade publica', 'contabilidade aplicada', 'setor publico', 'controle interno', 'controle externo', 'tribunal de contas', 'tce', 'tcu', 'gestao fiscal', 'responsabilidade fiscal', 'lrf', 'orcament', 'prestacao de contas', 'sicom', 'siconfi', 'mcasp', 'pcasp', 'auditoria', 'licitac', 'contratacoes publicas', 'gestao publica', 'financas publicas', 'rpps', 'municipios', 'prefeituras', 'transparencia'];
+const AGENDA_LOCAL = ['minas gerais', 'mineir', 'mg', 'tcemg', 'tce-mg', 'amm', 'crcmg', 'belo horizonte', 'tcu', 'serzedello', 'tesouro nacional', 'enap', 'escola virtual', 'cfc', 'conselho federal de contabilidade', 'cnm', 'confederacao nacional de municipios', 'conaci', 'atricon', 'irb', 'instituto rui barbosa', 'cgu', 'secofem', 'conferencia nacional', 'encontro nacional', 'nacional de contabilidade'];
+// concurso não é curso; e notícia de evento que já aconteceu não é convite
+const AGENDA_FORA = ['concurso', 'concursos', 'salario', 'salarios', 'reajuste', 'reajustes', 'gabarito', 'exame de suficiencia', 'encerra', 'encerrou', 'reuniu', 'realizou', 'promoveu', 'participa', 'participam', 'participaram', 'participou', 'durante', 'defende', 'debate', 'debateu', 'dominam', 'veto', 'vetos', 'angola', 'portugal', 'mocambique'];
+const palavraInteira = (t, termo) => new RegExp('(^|[^a-z0-9])' + termo + '([^a-z0-9]|$)').test(t);
+function pontuarAgenda(texto) {
+  const t = semAcento(texto);
+  const tem = (lista) => lista.some((x) => contem(t, x));
+  if (!tem(AGENDA_TIPO) || !tem(AGENDA_ASSUNTO) || !tem(AGENDA_LOCAL) || AGENDA_FORA.some((x) => palavraInteira(t, x))) return -99;
+  return 3 + (contem(t, 'inscric') ? 3 : 0) + (/gratuit|a distancia|(^|[^a-z])ead([^a-z]|$)|online|on-line/.test(t) ? 1 : 0);
+}
 
 const semAcento = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const contem = (texto, termo) => new RegExp('(^|[^a-z0-9])' + termo.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(texto);
@@ -177,7 +202,7 @@ function lerFeed(xml, fonte) {
     link = linkSeguro(decodificar(link));
     const quando = new Date(textoPuro(campo(b, 'pubDate')) || textoPuro(campo(b, 'published')) || textoPuro(campo(b, 'updated')) || textoPuro(campo(b, 'dc:date')));
     if (!titulo || !link || isNaN(quando)) continue;
-    if (agora - quando.getTime() > DIAS * 864e5 || quando.getTime() - agora > 2 * 864e5) continue;
+    if (agora - quando.getTime() > (fonte.dias || DIAS) * 864e5 || quando.getTime() - agora > 2 * 864e5) continue;
     const origem = textoPuro(campo(b, 'source'));
     // no Google Notícias o título termina com " - Nome do veículo"
     if (origem && titulo.endsWith(' - ' + origem)) titulo = titulo.slice(0, -(origem.length + 3)).trim();
@@ -185,9 +210,11 @@ function lerFeed(xml, fonte) {
     let resumo = textoPuro(campo(b, 'description') || campo(b, 'summary'));
     if (resumo.startsWith(titulo.slice(0, 40)) || /^leia mais|^the post /i.test(resumo)) resumo = '';
     resumo = resumo.replace(/\s*(O post|The post) .* apareceu primeiro em .*$/i, '').replace(/\s*\[(…|\.\.\.)\]\s*$/, '…');
-    const pontos = pontuar(titulo + ' ' + resumo);
+    // nos cursos e eventos, quem publicou também conta (ex.: «Tribunal de Contas do Estado de Minas Gerais»)
+    const pontos = fonte.pontuar ? fonte.pontuar(titulo + ' ' + resumo + ' ' + origem) : pontuar(titulo + ' ' + resumo);
     if (pontos < fonte.min) continue;
-    const nomeOrigem = fonte.fonteDoItem && origem ? origem.replace(/^:+/, '').slice(0, 40) : fonte.nome;
+    // «AMM | Associação Mineira de Municípios» vira «AMM»; «Conselho Federal de Contabilidade:: |» perde a sobra
+    const nomeOrigem = fonte.fonteDoItem && origem ? origem.replace(/^[:|\s]+|[:|\s]+$/g, '').split(/\s+\|\s+/)[0].trim().slice(0, 40) : fonte.nome;
     r.push({
       titulo: titulo.slice(0, 220),
       link,
@@ -196,7 +223,7 @@ function lerFeed(xml, fonte) {
       data: quando.toISOString(),
       resumo: resumir(resumo),
       imagem: imagemDe(b),
-      tema: temaDe(titulo + ' ' + resumo, fonte.tema),
+      tema: fonte.temaFixo || temaDe(titulo + ' ' + resumo, fonte.tema),
       pontos,
     });
   }
@@ -416,7 +443,36 @@ async function principal() {
     .slice(0, MAXIMO)
     .map(({ pontos, ...n }) => n);
 
+  // cursos e eventos, à parte
+  const doAgenda = [];
+  let agendaFalhou = false;
+  for (const f of AGENDA_FONTES) {
+    try {
+      await new Promise((r) => setTimeout(r, 2000));
+      doAgenda.push(...lerFeed(await baixar(f.url), { ...f, min: 3, dias: AGENDA_DIAS, pontuar: pontuarAgenda, temaFixo: 'Cursos e eventos', fonteDoItem: true }));
+    } catch (erro) {
+      console.warn(`Cursos e eventos: falhou (${erro.message})`);
+      agendaFalhou = true;
+    }
+  }
+  const jaNasNoticias = new Set(itens.flatMap((n) => [n.link, chaveDoTitulo(n.titulo)]));
+  const vistosAgenda = new Set(), palavrasAgenda = [];
+  let agenda = doAgenda
+    .sort((a, b) => b.data.localeCompare(a.data) || (b.pontos || 0) - (a.pontos || 0))
+    .filter((n) => {
+      const k1 = n.link, k2 = chaveDoTitulo(n.titulo), p = palavras(n.titulo);
+      if (jaNasNoticias.has(k1) || jaNasNoticias.has(k2) || vistosAgenda.has(k1) || vistosAgenda.has(k2) || palavrasAgenda.some((g) => parecidas(p, g))) return false;
+      vistosAgenda.add(k1); vistosAgenda.add(k2); palavrasAgenda.push(p);
+      return true;
+    })
+    .slice(0, AGENDA_MAXIMO)
+    .map(({ pontos, ...n }) => ({ ...n, fonteId: 'agenda' }));
+  // a busca falhou de vez: fica a agenda anterior (só o que ainda é recente)
+  if (!agenda.length && agendaFalhou) agenda = (anterior.agenda || []).filter((n) => Date.now() - new Date(n.data).getTime() < AGENDA_DIAS * 864e5);
+  console.log(`Cursos e eventos: ${agenda.length}`);
+
   await completarLeitura(itens, anterior.itens || []);
+  await completarLeitura(agenda, anterior.agenda || []);
   // a mesma matéria vinda direto e pelo Google Notícias: fica uma só
   const enderecos = new Set();
   const unicas = itens.filter((n) => !enderecos.has(n.link) && enderecos.add(n.link));
@@ -428,12 +484,12 @@ async function principal() {
     return;
   }
   const fontes = FONTES.map(({ id, nome, descricao }) => ({ id, nome, descricao }));
-  if (JSON.stringify(anterior.itens) === JSON.stringify(itens) && JSON.stringify(anterior.fontes) === JSON.stringify(fontes)) {
+  if (JSON.stringify(anterior.itens) === JSON.stringify(itens) && JSON.stringify(anterior.fontes) === JSON.stringify(fontes) && JSON.stringify(anterior.agenda || []) === JSON.stringify(agenda)) {
     console.log('Nada novo.');
     return;
   }
   await mkdir(dirname(ARQUIVO), { recursive: true });
-  await writeFile(ARQUIVO, JSON.stringify({ atualizadoEm: new Date().toISOString(), fontes, itens }, null, 1) + '\n');
+  await writeFile(ARQUIVO, JSON.stringify({ atualizadoEm: new Date().toISOString(), fontes, itens, agenda }, null, 1) + '\n');
   console.log(`${itens.length} notícias gravadas em ${ARQUIVO}` + (falharam.length ? ` (falharam: ${falharam.join(', ')})` : ''));
 }
 

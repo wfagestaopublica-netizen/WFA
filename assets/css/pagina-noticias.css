@@ -168,3 +168,19 @@ html.pr-aguardando body { visibility: hidden; }
   .pr-proxima { grid-column: auto; text-align: left; }
   .pr-outras { grid-template-columns: 1fr; }
 }
+
+/* cursos e eventos: na página principal, no máximo 3, ao lado da lista (a aba própria mostra todos) */
+.pr-agenda { margin-bottom: 38px; }
+.pr-agenda[hidden] { display: none; }
+.pr-agenda-lista { display: block; }
+.pr-agenda-todos { margin-top: 14px; padding: 0; border: 0; background: none; color: var(--navy-900); font-size: 12px; font-weight: 800; letter-spacing: .04em; cursor: pointer; }
+.pr-agenda-todos:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pr-agenda-todos[hidden] { display: none; }
+.pr-fonte:disabled { opacity: .45; cursor: not-allowed; }
+@media (max-width: 1060px) {
+  .pr-agenda-lista { display: block; }
+}
+/* no computador a coluna ao lado já filtra por fonte: o seletor sai e as abas cabem numa linha */
+@media (min-width: 1061px) {
+  .pr-fonte { display: none; }
+}
