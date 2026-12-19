@@ -55,6 +55,9 @@ const CONTRA = [
   ['exame de suficiencia', 6], ['gabarito', 6], ['concurso', 4], ['homenagem', 4], ['aniversario', 4], ['natal', 3],
   ['radioterapia', 5], ['cancer', 5], ['bebidas', 3], ['pos-graduacao', 3], ['mba', 3], ['inscricoes abertas', 3], ['ipva', 3],
   ['secao das sessoes', 6], ['cidadao honorario', 6], ['titulo de cidadao', 6], ['show', 4], ['guarda municipal', 4], ['futebol', 5], ['carnaval', 3],
+  // política partidária e eleitoral: parece propaganda e não é o assunto do site
+  ['diplomad', 10], ['diplomacao', 10], ['eleicoes', 10], ['eleitoral', 10], ['candidat', 10], ['pre-candidat', 10], ['campanha eleitoral', 10],
+  ['partido', 10], ['senador', 10], ['deputad', 10], ['lula', 10], ['bolsonaro', 10], ['governador eleito', 10], ['prefeito eleito', 10], ['oposicao', 10],
 ];
 const TEMAS = [
   ['Controle externo', ['tribunal de contas', 'tce', 'tcu', 'controle externo', 'fiscaliza', 'parecer previo']],
@@ -75,15 +78,17 @@ const AGENDA_FONTES = [
   { id: 'agenda', nome: 'Cursos e eventos', url: google('(inscrições OR "curso gratuito" OR capacitação OR seminário OR webinário OR "semana contábil" OR "encontro técnico") (TCU OR Serzedello OR "Tesouro Nacional" OR Enap OR "Escola Virtual de Governo" OR CFC OR Conaci OR CNM OR Atricon OR "Instituto Rui Barbosa") ("contabilidade pública" OR "controle interno" OR "controle externo" OR "gestão fiscal" OR "setor público") when:45d') },
 ];
 const AGENDA_TIPO = ['inscric', 'inscrev', 'curso', 'capacitac', 'seminario', 'encontro tecnico', 'encontro estadual', 'encontro nacional', 'congresso mineiro', 'congresso brasileiro', 'congresso internacional', 'forum', 'webinario', 'webinar', 'jornada', 'oficina', 'treinamento', 'palestra', 'workshop', 'semana contabil', 'trilha', 'pos-graduacao', 'especializacao', 'mestrado'];
-const AGENDA_ASSUNTO = ['contabilidade publica', 'contabilidade aplicada', 'setor publico', 'controle interno', 'controle externo', 'tribunal de contas', 'tce', 'tcu', 'gestao fiscal', 'responsabilidade fiscal', 'lrf', 'orcament', 'prestacao de contas', 'sicom', 'siconfi', 'mcasp', 'pcasp', 'auditoria', 'licitac', 'contratacoes publicas', 'gestao publica', 'financas publicas', 'rpps', 'municipios', 'prefeituras', 'transparencia'];
+const AGENDA_ASSUNTO = ['contabilidade publica', 'contabilidade aplicada', 'setor publico', 'controle interno', 'controle externo', 'tribunal de contas', 'tce', 'tcu', 'cgu', 'gestao fiscal', 'responsabilidade fiscal', 'lrf', 'orcament', 'prestacao de contas', 'sicom', 'siconfi', 'mcasp', 'pcasp', 'auditoria', 'licitac', 'contratacoes publicas', 'gestao publica', 'gestao municipal', 'gestores municipais', 'gestores publicos', 'administracao publica', 'financas publicas', 'rpps', 'transparencia', 'encerramento do exercicio', 'exercicio financeiro', 'esocial', 'patrimonio publico', 'imoveis publicos', 'reforma tributaria', 'congresso mineiro de municipios', 'egm', 'escola de contas', 'escola de gestao'];
 const AGENDA_LOCAL = ['minas gerais', 'mineir', 'mg', 'tcemg', 'tce-mg', 'amm', 'crcmg', 'belo horizonte', 'tcu', 'serzedello', 'tesouro nacional', 'enap', 'escola virtual', 'cfc', 'conselho federal de contabilidade', 'cnm', 'confederacao nacional de municipios', 'conaci', 'atricon', 'irb', 'instituto rui barbosa', 'cgu', 'secofem', 'conferencia nacional', 'encontro nacional', 'nacional de contabilidade'];
 // concurso não é curso; e notícia de evento que já aconteceu não é convite
-const AGENDA_FORA = ['concurso', 'concursos', 'salario', 'salarios', 'reajuste', 'reajustes', 'gabarito', 'exame de suficiencia', 'encerra', 'encerrou', 'reuniu', 'realizou', 'promoveu', 'participa', 'participam', 'participaram', 'participou', 'durante', 'defende', 'debate', 'debateu', 'dominam', 'veto', 'vetos', 'angola', 'portugal', 'mocambique'];
+const AGENDA_FORA = ['concurso', 'concursos', 'carreira', 'carreiras', 'salario', 'salarios', 'reajuste', 'reajustes', 'gabarito', 'exame de suficiencia', 'encerra', 'encerrou', 'reuniu', 'realizou', 'promoveu', 'participa', 'participam', 'participaram', 'participou', 'durante', 'defende', 'apresentado', 'apresentada', 'debate', 'debateu', 'dominam', 'veto', 'vetos', 'angola', 'portugal', 'mocambique'];
 const palavraInteira = (t, termo) => new RegExp('(^|[^a-z0-9])' + termo + '([^a-z0-9]|$)').test(t);
-function pontuarAgenda(texto) {
-  const t = semAcento(texto);
-  const tem = (lista) => lista.some((x) => contem(t, x));
-  if (!tem(AGENDA_TIPO) || !tem(AGENDA_ASSUNTO) || !tem(AGENDA_LOCAL) || AGENDA_FORA.some((x) => palavraInteira(t, x))) return -99;
+// tipo (curso, evento) e assunto têm de estar na própria notícia; quem publicou só
+// ajuda a saber se é de Minas ou de um órgão nacional
+function pontuarAgenda(texto, origem = '') {
+  const t = semAcento(texto), local = t + ' ' + semAcento(origem);
+  const tem = (lista, onde = t) => lista.some((x) => contem(onde, x));
+  if (!tem(AGENDA_TIPO) || !tem(AGENDA_ASSUNTO) || !tem(AGENDA_LOCAL, local) || AGENDA_FORA.some((x) => palavraInteira(t, x))) return -99;
   return 3 + (contem(t, 'inscric') ? 3 : 0) + (/gratuit|a distancia|(^|[^a-z])ead([^a-z]|$)|online|on-line/.test(t) ? 1 : 0);
 }
 
@@ -211,7 +216,7 @@ function lerFeed(xml, fonte) {
     if (resumo.startsWith(titulo.slice(0, 40)) || /^leia mais|^the post /i.test(resumo)) resumo = '';
     resumo = resumo.replace(/\s*(O post|The post) .* apareceu primeiro em .*$/i, '').replace(/\s*\[(…|\.\.\.)\]\s*$/, '…');
     // nos cursos e eventos, quem publicou também conta (ex.: «Tribunal de Contas do Estado de Minas Gerais»)
-    const pontos = fonte.pontuar ? fonte.pontuar(titulo + ' ' + resumo + ' ' + origem) : pontuar(titulo + ' ' + resumo);
+    const pontos = fonte.pontuar ? fonte.pontuar(titulo + ' ' + resumo, origem) : pontuar(titulo + ' ' + resumo);
     if (pontos < fonte.min) continue;
     // «AMM | Associação Mineira de Municípios» vira «AMM»; «Conselho Federal de Contabilidade:: |» perde a sobra
     const nomeOrigem = fonte.fonteDoItem && origem ? origem.replace(/^[:|\s]+|[:|\s]+$/g, '').split(/\s+\|\s+/)[0].trim().slice(0, 40) : fonte.nome;

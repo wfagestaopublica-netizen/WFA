@@ -14,6 +14,7 @@
   // cursos e eventos ficam à parte: uma aba própria e, na página principal, só um bloco curto ao lado
   var agenda = [];
   var AGENDA = 'agenda', AGENDA_NO_INICIO = 3;
+  var OFICIAIS = ['tcu', 'tce-mg', 'cfc', 'crcmg', 'amm'];
   var $ = function (id) { return document.getElementById(id); };
 
   function esc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -248,11 +249,21 @@
       $('prMais').hidden = true;
       return;
     }
-    // sem filtro, a notícia mais recente com foto e resumo abre a página
+    // sem filtro, o destaque é a notícia mais recente de uma fonte oficial (TCU, TCE-MG,
+    // CFC, CRCMG, AMM) com foto e resumo; a imprensa só entra no destaque se não houver nenhuma
     if (!filtrando) {
       var iD = -1;
-      lista.slice(0, 8).some(function (n, i) { if (imagemOk(n.imagem) && n.resumo && n.resumo.length > 60) { iD = i; return true; } return false; });
-      if (iD === -1) lista.slice(0, 8).some(function (n, i) { if (n.resumo && n.resumo.length > 60) { iD = i; return true; } return false; });
+      var oficial = function (n) { return OFICIAIS.indexOf(n.fonteId) !== -1; };
+      var comResumo = function (n) { return n.resumo && n.resumo.length > 60; };
+      [
+        function (n) { return oficial(n) && imagemOk(n.imagem) && comResumo(n); },
+        function (n) { return oficial(n) && comResumo(n); },
+        function (n) { return imagemOk(n.imagem) && comResumo(n); },
+        comResumo,
+      ].some(function (regra) {
+        lista.slice(0, 12).some(function (n, i) { if (regra(n)) { iD = i; return true; } return false; });
+        return iD !== -1;
+      });
       if (iD === -1) iD = 0;
       partes.push(destaqueHtml(lista[iD]));
       lista = lista.slice(0, iD).concat(lista.slice(iD + 1));
