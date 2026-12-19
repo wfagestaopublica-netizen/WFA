@@ -1,6 +1,6 @@
 {
-  "v": 2,
-  "atualizadoEm": "2026-12-15T23:27:14.704Z",
+  "v": 3,
+  "atualizadoEm": "2026-12-19T01:05:54.945Z",
   "blocos": {
     "inicio.b2": {
       "v": "Gestão pública com <span><span class=\"cor-navy\"><span class=\"cor-ouro\">controle</span></span>, <span class=\"cor-ouro\">clareza</span></span> e direção.",
@@ -224,14 +224,12 @@
           "largura": 1,
           "numero": "01",
           "sigla": "CT",
-          "titulo": "Contabilidade aplicada ao Setor Público",
-          "texto": "Assessoria contábil especializada, assegurando a qualidade das informações, a conformidade normativa e a segurança dos registros contábeis.",
+          "titulo": "Contabilidade aplicada ao setor público",
+          "texto": "Organização e acompanhamento dos registros contábeis conforme as normas vigentes.",
           "itens": [
-            "Escrituração e conciliações contábeis",
-            "<span style=\"color: rgb(92, 108, 119);\">Demonstrações contábeis – DCASP</span>",
-            "<span style=\"color: rgb(92, 108, 119);\">Acompanhamento do MCASP e PCASP</span>",
-            "<span style=\"color: rgb(92, 108, 119);\">Encerramento do exercício financeiro</span>",
-            "Gestão das fontes de recursos"
+            "Conciliações e fechamentos",
+            "Demonstrações contábeis",
+            "Acompanhamento do PCASP"
           ]
         },
         {
@@ -239,15 +237,12 @@
           "largura": 1,
           "numero": "02",
           "sigla": "OR",
-          "titulo": "Planejamento Orçamentário",
-          "texto": "Elaboração e acompanhamento dos instrumentos de planejamento governamental, integrando prioridades, metas fiscais e execução orçamentária.Elaboração e acompanhamento dos instrumentos de planejamento governamental, integrando prioridades, metas fiscais e execução orçamentária.",
+          "titulo": "Planejamento orçamentário",
+          "texto": "Integração entre prioridades da gestão, instrumentos de planejamento e execução.",
           "itens": [
             "Elaboração de PPA, LDO e LOA",
-            "Créditos adicionais e alterações orçamentárias",
-            "Metas e cenários fiscais",
-            "Impactos orçamentários e financeiros",
-            "Acompanhamento da execução orçamentária",
-            "Avaliação das metas fiscais"
+            "Créditos e fontes de recursos",
+            "Metas e cenários fiscais"
           ]
         },
         {
@@ -255,61 +250,51 @@
           "largura": 1,
           "numero": "03",
           "sigla": "PC",
-          "titulo": "<strong>Prestação de Contas e Órgãos de controle</strong>",
-          "texto": "Assessoria técnica no cumprimento das obrigações legais e na preparação das informações destinadas aos órgãos de fiscalização e controle externo.",
+          "titulo": "Prestação de contas",
+          "texto": "Conferência e preparação técnica das informações destinadas aos órgãos de controle.",
           "itens": [
             "SICOM e obrigações periódicas",
-            "Validação e consistência das informações",
-            "Atendimento às diligências do TCEMG",
-            "Subsídios técnicos para defesas e esclarecimentos",
-            "<br>",
-            "Novo item"
+            "Validação de dados",
+            "Apoio em diligências"
           ]
         },
         {
           "id": "srv-4",
           "largura": 1,
           "numero": "04",
-          "sigla": "GRF",
-          "titulo": "<strong>Gestão e Responsabilidade Fiscal</strong>",
-          "texto": "Monitoramento preventivo dos indicadores fiscais, visando ao equilíbrio das contas públicas e ao cumprimento dos limites legais e constitucionais.",
+          "sigla": "RF",
+          "titulo": "Responsabilidade fiscal",
+          "texto": "Monitoramento preventivo de limites, resultados e indicadores essenciais.",
           "itens": [
-            "Relatórios de Gestão Fiscal – RGF",
-            "Relatórios de Execução Orçamentária – RREO",
-            "Limites de despesas com pessoal",
-            "Limites constitucionais de saúde e educação",
-            "Equilíbrio fiscal e financeiro"
+            "Relatórios de gestão fiscal",
+            "Limites constitucionais",
+            "Análise de resultado"
           ]
         },
         {
           "id": "srv-5",
           "largura": 1,
           "numero": "05",
-          "sigla": "ATL",
-          "titulo": "<strong>Assessoria Técnica ao Poder Legislativo</strong>",
-          "texto": "Soluções especializadas para Câmaras Municipais, respeitando as particularidades contábeis, orçamentárias, financeiras e institucionais do Poder Legislativo.",
+          "sigla": "TR",
+          "titulo": "Transparência e controle",
+          "texto": "Informação pública organizada para fortalecer governança e controle social.",
           "itens": [
-            "Planejamento e gestão orçamentária do Legislativo",
-            "Acompanhamento dos limites constitucionais",
-            "Gestão dos repasses de duodécimos",
-            "Estudos de impacto orçamentário e financeiro",
-            "Prestação de contas e controle interno",
-            "Assessoria técnica às Mesas Diretoras"
+            "Relatórios e demonstrativos",
+            "Suporte ao portal",
+            "Organização documental"
           ]
         },
         {
           "id": "srv-6",
           "largura": 1,
           "numero": "06",
-          "sigla": "CCT",
-          "titulo": "<strong>Controladoria, Controle Interno e Transparência</strong>",
-          "texto": "Fortalecimento dos mecanismos de governança, controle preventivo, gestão de riscos e transparência na administração pública",
+          "sigla": "CG",
+          "titulo": "Consultoria gerencial",
+          "texto": "Leitura estratégica dos números para decisões mais claras e responsáveis.",
           "itens": [
-            "Planos anuais de controle interno e auditoria",
-            "Relatórios e pareceres técnicos",
-            "Avaliação de riscos e conformidade",
-            "Transparência pública e ouvidoria",
-            "Monitoramento dos procedimentos administrativos"
+            "Painéis e indicadores",
+            "Análise de cenários",
+            "Apoio à alta gestão"
           ]
         }
       ]
@@ -324,5 +309,21 @@
   "cores": {
     "--red-mg": "#ff000d"
   },
-  "emConstrucao": true
+  "emConstrucao": true,
+  "estilos": {},
+  "listas": {},
+  "secoes": {
+    "ordem": [],
+    "ocultas": [],
+    "fundo": {
+      "noticias": "#051521"
+    },
+    "espaco": {},
+    "novas": {}
+  },
+  "fontes": {},
+  "noticias": {
+    "tema": "colunas",
+    "rolar": true
+  }
 }
