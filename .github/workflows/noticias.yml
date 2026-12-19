@@ -1,11 +1,11 @@
-# Atualiza dados/noticias.json sozinho, quatro vezes por dia.
+# Atualiza dados/noticias.json sozinho, a cada duas horas.
 # Só cria um commit quando aparecem notícias novas. Nunca mexe em conteudo/.
 # Para rodar na hora: aba Actions > "Atualizar notícias" > Run workflow.
 name: Atualizar notícias
 
 on:
   schedule:
-    - cron: '17 1,7,13,19 * * *'   # 22h17, 4h17, 10h17 e 16h17 em Brasília
+    - cron: '17 */2 * * *'   # a cada duas horas, aos 17 minutos (o GitHub pode atrasar alguns minutos)
   workflow_dispatch:
 
 permissions:

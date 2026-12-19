@@ -20,8 +20,8 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
 
-const ARQUIVO = 'dados/noticias.json';
-const MAXIMO = 80;          // quantas notícias o arquivo guarda (a página /noticias/ mostra todas)
+const ARQUIVO = process.env.NOTICIAS_ARQUIVO || 'dados/noticias.json';   // a variável serve só para testar no computador
+const MAXIMO = 120;         // quantas notícias o arquivo guarda (a página /noticias/ mostra todas)
 const POR_FONTE = 20;       // para nenhuma fonte tomar conta da lista
 const DIAS = 120;           // notícia mais velha que isso sai
 const AGENTE = 'Mozilla/5.0 (compatible; leitor-rss/1.0)';
@@ -35,6 +35,9 @@ const FONTES = [
   { id: 'cfc', nome: 'CFC', descricao: 'Conselho Federal de Contabilidade', url: 'https://cfc.org.br/feed/', min: 3, tema: 'Contabilidade' },
   { id: 'crcmg', nome: 'CRCMG', descricao: 'Conselho Regional de Contabilidade de Minas Gerais', url: 'https://crcmg.org.br/feed/', min: 3, tema: 'Contabilidade' },
   { id: 'amm', nome: 'AMM', descricao: 'Associação Mineira de Municípios', url: google('site:portalamm.org.br when:30d'), min: 4, tema: 'Municípios' },
+  { id: 'cnm', nome: 'CNM', descricao: 'Confederação Nacional de Municípios', url: google('site:cnm.org.br when:30d'), min: 4, max: 8, tema: 'Municípios' },
+  { id: 'cgu', nome: 'CGU', descricao: 'Controladoria-Geral da União', url: google('site:gov.br/cgu when:30d'), min: 4, max: 8, tema: 'Auditoria' },
+  { id: 'atricon', nome: 'Atricon e IRB', descricao: 'Entidades dos tribunais de contas', url: google('site:atricon.org.br OR site:irbcontas.org.br when:45d'), min: 4, max: 8, tema: 'Controle externo' },
   { id: 'imprensa', nome: 'Imprensa mineira', descricao: 'Jornais e portais de Minas sobre contas municipais', url: google('("tribunal de contas" OR TCE-MG OR auditoria OR "responsabilidade fiscal" OR "prestação de contas") ("Minas Gerais" OR MG OR mineiro) (prefeitura OR município OR municípios) when:21d'), min: 5, fonteDoItem: true },
   { id: 'contabilidade', nome: 'Imprensa especializada', descricao: 'Portais de contabilidade e finanças públicas', url: google('"contabilidade pública" OR "contabilidade aplicada ao setor público" OR "gestão fiscal" when:45d'), min: 2, fonteDoItem: true },
 ];
@@ -54,6 +57,8 @@ const CONTRA = [
   ['oficina', 6], ['pintura', 6], ['exposicao', 5], ['galeria', 5], ['espaco aberto', 6], ['centro cultural', 6], ['gibi', 4],
   ['exame de suficiencia', 6], ['gabarito', 6], ['concurso', 4], ['homenagem', 4], ['aniversario', 4], ['natal', 3],
   ['radioterapia', 5], ['cancer', 5], ['bebidas', 3], ['pos-graduacao', 3], ['mba', 3], ['inscricoes abertas', 3], ['ipva', 3],
+  ['elege', 6], ['mesa diretora', 6], ['sessao solene', 6], ['posse', 4], ['bienio', 4], ['novos dirigentes', 6], ['equipe dirigente', 6],
+  ['segurado', 10], ['cpf', 10],
   ['secao das sessoes', 6], ['cidadao honorario', 6], ['titulo de cidadao', 6], ['show', 4], ['guarda municipal', 4], ['futebol', 5], ['carnaval', 3],
   // política partidária e eleitoral: parece propaganda e não é o assunto do site
   ['diplomad', 10], ['diplomacao', 10], ['eleicoes', 10], ['eleitoral', 10], ['candidat', 10], ['pre-candidat', 10], ['campanha eleitoral', 10],
@@ -70,25 +75,47 @@ const TEMAS = [
 ];
 
 // cursos e eventos: anúncios recentes de Minas e de órgãos nacionais
-const AGENDA_MAXIMO = 12;
+const AGENDA_MAXIMO = 20;
 const AGENDA_DIAS = 45;
+const AGENDA_POR_VEICULO = 4;   // para nenhuma instituição tomar conta da agenda
+// uma busca por instituição: assim a agenda não fica só com quem mais publica (a AMM)
+const EVENTO = '(curso OR cursos OR inscrições OR capacitação OR seminário OR webinário OR encontro OR congresso OR fórum OR jornada OR treinamento)';
 const AGENDA_FONTES = [
-  { id: 'agenda', nome: 'Cursos e eventos', url: google('(inscrições OR curso OR capacitação OR seminário OR "encontro técnico" OR jornada OR webinário OR "congresso mineiro") ("TCE-MG" OR TCEMG OR "Escola de Contas" OR AMM OR CRCMG OR "Minas Gerais") ("contabilidade pública" OR "controle interno" OR "gestão fiscal" OR "prestação de contas" OR "tribunal de contas") when:45d') },
+  ['site:tce.mg.gov.br', 'TCE-MG'],
+  ['site:portalamm.org.br', 'AMM'],
+  ['site:crcmg.org.br', 'CRCMG'],
+  ['site:cfc.org.br', 'CFC'],
+  ['site:cnm.org.br', 'CNM'],
+  ['site:tcu.gov.br', 'TCU'],
+  ['site:enap.gov.br OR site:escolavirtual.gov.br', 'Enap'],
+  ['site:atricon.org.br OR site:irbcontas.org.br', ''],
+  ['site:cgu.gov.br OR site:gov.br/cgu', 'CGU'],
+].map(([onde, quem]) => ({ id: 'agenda', nome: 'Cursos e eventos', quem, url: google(onde + ' ' + EVENTO + ' when:45d') })).concat([
+  { id: 'agenda', nome: 'Cursos e eventos', url: google('"Escola de Contas" (TCEMG OR "TCE-MG") when:45d') },
   { id: 'agenda', nome: 'Cursos e eventos', url: google('("inscrições abertas" OR "curso gratuito" OR "curso de formação" OR "encontro técnico" OR webinário) ("contabilidade pública" OR "controle interno" OR "gestão fiscal" OR "tribunal de contas") when:45d') },
-  { id: 'agenda', nome: 'Cursos e eventos', url: google('(inscrições OR "curso gratuito" OR capacitação OR seminário OR webinário OR "semana contábil" OR "encontro técnico") (TCU OR Serzedello OR "Tesouro Nacional" OR Enap OR "Escola Virtual de Governo" OR CFC OR Conaci OR CNM OR Atricon OR "Instituto Rui Barbosa") ("contabilidade pública" OR "controle interno" OR "controle externo" OR "gestão fiscal" OR "setor público") when:45d') },
-];
+]);
+
 const AGENDA_TIPO = ['inscric', 'inscrev', 'curso', 'capacitac', 'seminario', 'encontro tecnico', 'encontro estadual', 'encontro nacional', 'congresso mineiro', 'congresso brasileiro', 'congresso internacional', 'forum', 'webinario', 'webinar', 'jornada', 'oficina', 'treinamento', 'palestra', 'workshop', 'semana contabil', 'trilha', 'pos-graduacao', 'especializacao', 'mestrado'];
 const AGENDA_ASSUNTO = ['contabilidade publica', 'contabilidade aplicada', 'setor publico', 'controle interno', 'controle externo', 'tribunal de contas', 'tce', 'tcu', 'cgu', 'gestao fiscal', 'responsabilidade fiscal', 'lrf', 'orcament', 'prestacao de contas', 'sicom', 'siconfi', 'mcasp', 'pcasp', 'auditoria', 'licitac', 'contratacoes publicas', 'gestao publica', 'gestao municipal', 'gestores municipais', 'gestores publicos', 'administracao publica', 'financas publicas', 'rpps', 'transparencia', 'encerramento do exercicio', 'exercicio financeiro', 'esocial', 'patrimonio publico', 'imoveis publicos', 'reforma tributaria', 'congresso mineiro de municipios', 'egm', 'escola de contas', 'escola de gestao'];
 const AGENDA_LOCAL = ['minas gerais', 'mineir', 'mg', 'tcemg', 'tce-mg', 'amm', 'crcmg', 'belo horizonte', 'tcu', 'serzedello', 'tesouro nacional', 'enap', 'escola virtual', 'cfc', 'conselho federal de contabilidade', 'cnm', 'confederacao nacional de municipios', 'conaci', 'atricon', 'irb', 'instituto rui barbosa', 'cgu', 'secofem', 'conferencia nacional', 'encontro nacional', 'nacional de contabilidade'];
 // concurso não é curso; e notícia de evento que já aconteceu não é convite
-const AGENDA_FORA = ['concurso', 'concursos', 'carreira', 'carreiras', 'salario', 'salarios', 'reajuste', 'reajustes', 'gabarito', 'exame de suficiencia', 'encerra', 'encerrou', 'reuniu', 'realizou', 'promoveu', 'participa', 'participam', 'participaram', 'participou', 'durante', 'defende', 'apresentado', 'apresentada', 'recebe encontro', 'recebe o encontro', 'recebeu', 'sedia', 'sediou', 'debate', 'debateu', 'dominam', 'veto', 'vetos', 'angola', 'portugal', 'mocambique'];
+const AGENDA_FORA = ['concurso', 'concursos', 'carreira', 'carreiras', 'salario', 'salarios', 'reajuste', 'reajustes', 'gabarito', 'exame de suficiencia', 'encerra', 'encerrou', 'reuniu', 'realizou', 'promoveu', 'participa', 'participam', 'participaram', 'participou', 'durante', 'defende', 'apresentado', 'apresentada', 'recebe encontro', 'recebe o encontro', 'recebeu', 'sedia', 'sediou', 'debate', 'debateu', 'dominam', 'veto', 'vetos', 'angola', 'portugal', 'mocambique', 'leva', 'recebem', 'elege', 'aprovados', 'resultado', 'lista final', 'relatorio', 'balanco', 'aborda', 'abordou', 'discute', 'discutiu'];
+// nomes longos de quem publicou viram a sigla que o público conhece
+const SIGLAS = [
+  [/tribunal de contas do estado de minas|tce-?mg|tcemg/, 'TCE-MG'], [/conselho regional de contabilidade de minas|crcmg/, 'CRCMG'],
+  [/conselho federal de contabilidade/, 'CFC'], [/confederacao nacional de municipios/, 'CNM'], [/associacao mineira de municipios/, 'AMM'],
+  [/portal tcu|tribunal de contas da uniao|contas\.tcu/, 'TCU'], [/enap|escola virtual/, 'Enap'], [/controladoria-geral da uniao/, 'CGU'], [/atricon/, 'Atricon'], [/instituto rui barbosa/, 'IRB'],
+];
+const sigla = (nome) => (SIGLAS.find(([re]) => re.test(semAcento(nome))) || [])[1] || (nome.match(/\s[-–]\s([A-Z][A-Za-z]{1,7})$/) || [])[1] || nome;
+// «Edição Iguatu/CE», «(SC)», «CRCGO»: evento de outro estado
+const OUTRO_ESTADO = /[(/](ac|al|ap|am|ba|ce|df|go|ma|mt|ms|pa|pb|pr|pe|pi|rj|rn|rs|ro|rr|sc|sp|se|to)([^a-z]|$)|(^|[^a-z])crc(?!mg)[a-z]{2}([^a-z]|$)|goian|paulista|carioca|gauch|baian|cearense|paranaense|catarinense|pernambucan/;
 const palavraInteira = (t, termo) => new RegExp('(^|[^a-z0-9])' + termo + '([^a-z0-9]|$)').test(t);
 // tipo (curso, evento) e assunto têm de estar na própria notícia; quem publicou só
 // ajuda a saber se é de Minas ou de um órgão nacional
 function pontuarAgenda(texto, origem = '') {
   const t = semAcento(texto), local = t + ' ' + semAcento(origem);
   const tem = (lista, onde = t) => lista.some((x) => contem(onde, x));
-  if (!tem(AGENDA_TIPO) || !tem(AGENDA_ASSUNTO) || !tem(AGENDA_LOCAL, local) || AGENDA_FORA.some((x) => palavraInteira(t, x))) return -99;
+  if (!tem(AGENDA_TIPO) || !tem(AGENDA_ASSUNTO) || !tem(AGENDA_LOCAL, local) || AGENDA_FORA.some((x) => palavraInteira(t, x)) || OUTRO_ESTADO.test(t)) return -99;
   return 3 + (contem(t, 'inscric') ? 3 : 0) + (/gratuit|a distancia|(^|[^a-z])ead([^a-z]|$)|online|on-line/.test(t) ? 1 : 0);
 }
 
@@ -210,8 +237,10 @@ function lerFeed(xml, fonte) {
     if (agora - quando.getTime() > (fonte.dias || DIAS) * 864e5 || quando.getTime() - agora > 2 * 864e5) continue;
     const origem = textoPuro(campo(b, 'source'));
     // no Google Notícias o título termina com " - Nome do veículo"
-    if (origem && titulo.endsWith(' - ' + origem)) titulo = titulo.slice(0, -(origem.length + 3)).trim();
-    titulo = titulo.replace(/\s+[-–|]\s+Tribunal de Contas d[aoe]s? [^-–|]{3,60}$/i, '').trim();   // nome do órgão colado no fim
+    for (const sep of [' - ', ' — ', ' – ', ' | ']) if (origem && titulo.endsWith(sep + origem)) titulo = titulo.slice(0, -(origem.length + sep.length)).trim();
+    titulo = titulo.replace(/\s+[-–|]\s+Tribunal de Contas d[aoe]s? [^-–|]{3,60}$/i, '').replace(/\s+[—–-]\s+(Controladoria-Geral da União|CGU)$/i, '').trim();   // nome do órgão colado no fim
+    // páginas do Diário Oficial e tabelas que o Google lista como se fossem notícia
+    if (/^TRIBUNAL DE CONTAS DO ESTADO|Classifica[çc][ãa]o Final|Gabinete_do|^Processo:/.test(titulo)) continue;
     let resumo = textoPuro(campo(b, 'description') || campo(b, 'summary'));
     if (resumo.startsWith(titulo.slice(0, 40)) || /^leia mais|^the post /i.test(resumo)) resumo = '';
     resumo = resumo.replace(/\s*(O post|The post) .* apareceu primeiro em .*$/i, '').replace(/\s*\[(…|\.\.\.)\]\s*$/, '…');
@@ -219,7 +248,7 @@ function lerFeed(xml, fonte) {
     const pontos = fonte.pontuar ? fonte.pontuar(titulo + ' ' + resumo, origem) : pontuar(titulo + ' ' + resumo);
     if (pontos < fonte.min) continue;
     // «AMM | Associação Mineira de Municípios» vira «AMM»; «Conselho Federal de Contabilidade:: |» perde a sobra
-    const nomeOrigem = fonte.fonteDoItem && origem ? origem.replace(/^[:|\s]+|[:|\s]+$/g, '').split(/\s+\|\s+/)[0].trim().slice(0, 40) : fonte.nome;
+    const nomeOrigem = fonte.quem ? fonte.quem : fonte.fonteDoItem && origem ? sigla(origem.replace(/^[:|\s]+|[:|\s]+$/g, '').split(/\s+\|\s+/)[0].trim()).slice(0, 40) : fonte.nome;
     r.push({
       titulo: titulo.slice(0, 220),
       link,
@@ -232,7 +261,7 @@ function lerFeed(xml, fonte) {
       pontos,
     });
   }
-  return r.sort((a, b) => b.data.localeCompare(a.data)).slice(0, POR_FONTE);
+  return r.sort((a, b) => b.data.localeCompare(a.data)).slice(0, fonte.max || POR_FONTE);
 }
 
 const chaveDoTitulo = (t) => semAcento(t).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 70);
@@ -461,12 +490,14 @@ async function principal() {
     }
   }
   const jaNasNoticias = new Set(itens.flatMap((n) => [n.link, chaveDoTitulo(n.titulo)]));
-  const vistosAgenda = new Set(), palavrasAgenda = [];
+  const vistosAgenda = new Set(), palavrasAgenda = [], porVeiculoAgenda = {};
   let agenda = doAgenda
     .sort((a, b) => b.data.localeCompare(a.data) || (b.pontos || 0) - (a.pontos || 0))
     .filter((n) => {
       const k1 = n.link, k2 = chaveDoTitulo(n.titulo), p = palavras(n.titulo);
       if (jaNasNoticias.has(k1) || jaNasNoticias.has(k2) || vistosAgenda.has(k1) || vistosAgenda.has(k2) || palavrasAgenda.some((g) => parecidas(p, g))) return false;
+      porVeiculoAgenda[n.fonte] = (porVeiculoAgenda[n.fonte] || 0) + 1;
+      if (porVeiculoAgenda[n.fonte] > AGENDA_POR_VEICULO) return false;
       vistosAgenda.add(k1); vistosAgenda.add(k2); palavrasAgenda.push(p);
       return true;
     })
