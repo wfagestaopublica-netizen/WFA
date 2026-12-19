@@ -1,11 +1,13 @@
-/* Atualize-se (/noticias/): a página com todas as notícias de dados/noticias.json.
-   O arquivo é atualizado sozinho pelo GitHub Actions (scripts/noticias.mjs).
-   Daqui só se lê: nada é enviado a lugar nenhum. */
+/* Atualize-se (/noticias/): a página com todas as notícias de dados/noticias.json,
+   e a página de cada notícia (/noticias/ler/?n=…), que mostra o começo da matéria
+   sem sair do site. O arquivo é atualizado sozinho pelo GitHub Actions
+   (scripts/noticias.mjs). Daqui só se lê: nada é enviado a lugar nenhum. */
 (function () {
   'use strict';
 
   var POR_VEZ = 20;
   var MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  var MESES_LONGOS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
   var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(window.location.hostname);
   var estado = { busca:'', tema:'', fonte:'', mostrando:POR_VEZ };
   var dados = null, itens = [], fontes = [], fontesOcultas = [];
@@ -86,7 +88,7 @@
       if (estado.tema && n.tema !== estado.tema) return false;
       if (estado.fonte && n.fonteId !== estado.fonte) return false;
       if (!termos.length) return true;
-      var texto = semAcento([n.titulo, n.resumo, n.fonte, n.tema].join(' '));
+      var texto = semAcento([n.titulo, n.resumo, n.linha, n.fonte, n.tema].join(' '));
       return termos.every(function (t) { return texto.indexOf(t) !== -1; });
     });
   }
@@ -98,7 +100,8 @@
       (n.tema ? '<span class="pr-tema">' + esc(n.tema) + '</span>' : '') +
       '<time' + (isNaN(d) ? '' : ' datetime="' + esc(d.toISOString()) + '"') + '>' + esc(quando(n.data)) + '</time></div>';
   }
-  function titulo(n, tag) { return '<' + tag + '><a href="' + esc(linkOk(n.link)) + '" target="_blank" rel="noopener noreferrer">' + esc(n.titulo) + '</a></' + tag + '>'; }
+  function linkDe(n) { return '<a href="' + esc(enderecoDe(n)) + '"' + (temLeitura(n) ? '' : ' target="_blank" rel="noopener noreferrer"') + '>' + esc(n.titulo) + '</a>'; }
+  function titulo(n, tag) { return '<' + tag + '>' + linkDe(n) + '</' + tag + '>'; }
   function img(src) { return '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'; }
 
   function destaqueHtml(n) {
@@ -107,13 +110,92 @@
       (foto ? '<span class="pr-destaque-foto">' + img(foto) + '</span>' : '') +
       '<div class="pr-destaque-txt">' + meta(n) + titulo(n, 'h2') +
       (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') +
-      '<span class="pr-ler" aria-hidden="true">Ler a notícia <span>↗</span></span></div></article>';
+      '<span class="pr-ler" aria-hidden="true">' + (temLeitura(n) ? 'Ler a notícia <span>→</span>' : 'Ler na fonte <span>↗</span>') + '</span></div></article>';
   }
   function itemHtml(n) {
     var foto = imagemOk(n.imagem);
     return '<article class="pr-item' + (foto ? ' com-imagem' : '') + '"><div class="pr-item-txt">' + meta(n) + titulo(n, 'h3') +
       (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') + '</div>' +
       (foto ? '<span class="pr-thumb">' + img(foto) + '</span>' : '') + '</article>';
+  }
+
+  /* ---- página de cada notícia ---- */
+  // o trecho vem do robô de notícias (scripts/noticias.mjs): a descrição que o
+  // próprio site publica e o começo da matéria, sempre com o link para continuar lá
+  function trechoDe(n) { return Array.isArray(n.trecho) ? n.trecho.filter(function (p) { return typeof p === 'string' && p.trim(); }) : []; }
+  function temLeitura(n) { return Boolean(n && (trechoDe(n).length || (typeof n.linha === 'string' && n.linha.length > 60))); }
+  // o endereço de cada notícia sai do título (que já é único na lista)
+  function slug(t) {
+    var k = semAcento(t).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
+    if (k.length > 70) { k = k.slice(0, 71); k = k.slice(0, k.lastIndexOf(' ') > 40 ? k.lastIndexOf(' ') : 70); }
+    return k.trim().replace(/ /g, '-');
+  }
+  function enderecoDe(n) { return temLeitura(n) ? '/noticias/ler/?n=' + encodeURIComponent(slug(n.titulo)) : linkOk(n.link); }
+  function dataLonga(iso) {
+    var d = new Date(iso);
+    return isNaN(d) ? '' : d.getDate() + ' de ' + MESES_LONGOS[d.getMonth()] + ' de ' + d.getFullYear();
+  }
+  function hostDe(u) { try { return new URL(u).hostname.replace(/^www\d?\./, ''); } catch (erro) { return ''; } }
+  function nomeCompleto(n) {
+    if (n.fonteId === 'imprensa' || n.fonteId === 'contabilidade') return n.fonte;
+    var f = fontes.find(function (x) { return x.id === n.fonteId; });
+    return f && f.descricao ? f.descricao : n.fonte;
+  }
+
+  function desenharLeitura() {
+    var pedido = (new URLSearchParams(window.location.search).get('n') || '').slice(0, 90);
+    var n = itens.find(function (x) { return slug(x.titulo) === pedido; });
+    var artigo = $('prArtigo');
+    // voltar leva à lista do jeito que estava (com os mesmos filtros)
+    try {
+      var ref = document.referrer ? new URL(document.referrer) : null;
+      if (ref && ref.origin === window.location.origin && /^\/noticias\/?$/.test(ref.pathname)) $('prVoltar').href = ref.pathname + ref.search;
+    } catch (erro) { /* ignora */ }
+    if (!n) {
+      artigo.innerHTML = '<div class="pr-vazio"><p>Esta notícia não está mais na lista. As mais antigas saem com o tempo.</p><a href="/noticias/">Ver todas as notícias</a></div>';
+      desenharOutras();
+      return;
+    }
+    document.title = n.titulo + ' | WFA Gestão Pública';
+    var foto = imagemOk(n.imagem), trecho = trechoDe(n);
+    var linha = typeof n.linha === 'string' ? n.linha : '';
+    // a descrição só aparece quando não repete o começo de um parágrafo
+    var chave = semAcento(linha).replace(/(\.\.\.|…)$/, '').slice(0, 60);
+    if (linha && trecho.some(function (p) { return semAcento(p).indexOf(chave) === 0; })) linha = '';
+    if (!trecho.length && linha) { trecho = [linha]; linha = ''; }
+    var d = new Date(n.data), host = hostDe(n.link);
+    var ir = linkOk(n.link);
+    artigo.innerHTML =
+      '<div class="pr-meta"><span class="pr-fonte-nome">' + esc(n.fonte) + '</span>' + (n.tema ? '<span class="pr-tema">' + esc(n.tema) + '</span>' : '') +
+        '<time' + (isNaN(d) ? '' : ' datetime="' + esc(d.toISOString()) + '"') + '>' + esc(dataLonga(n.data)) + '</time></div>' +
+      '<h1>' + esc(n.titulo) + '</h1>' +
+      (linha ? '<p class="pr-artigo-linha">' + esc(linha) + '</p>' : '') +
+      (foto ? '<figure class="pr-artigo-foto"><img src="' + esc(foto) + '" alt="" decoding="async" referrerpolicy="no-referrer"></figure>' : '') +
+      (trecho.length ? '<div class="pr-artigo-texto">' + trecho.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' : '') +
+      '<div class="pr-artigo-fim">' +
+        (ir ? '<a class="pr-artigo-ir" href="' + esc(ir) + '" target="_blank" rel="noopener noreferrer">Continuar lendo em ' + esc(n.fonte) + ' <span aria-hidden="true">↗</span></a>' : '') +
+        '<p class="pr-artigo-credito">' + (trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
+      '</div>';
+    // anterior e próxima seguem a ordem da lista (a mais recente primeiro)
+    var lidas = itens.filter(temLeitura), k = lidas.indexOf(n);
+    var antes = k > 0 ? lidas[k - 1] : null, depois = k >= 0 && k < lidas.length - 1 ? lidas[k + 1] : null;
+    $('prNavegar').innerHTML =
+      (antes ? '<a class="pr-anterior" rel="prev" href="' + esc(enderecoDe(antes)) + '"><span>← Anterior</span><b>' + esc(antes.titulo) + '</b></a>' : '') +
+      (depois ? '<a class="pr-proxima" rel="next" href="' + esc(enderecoDe(depois)) + '"><span>Próxima →</span><b>' + esc(depois.titulo) + '</b></a>' : '');
+    $('prNavegar').hidden = !antes && !depois;
+    document.addEventListener('keydown', function (evento) {
+      if (evento.altKey || evento.ctrlKey || evento.metaKey || /^(INPUT|TEXTAREA|SELECT)$/.test((evento.target && evento.target.tagName) || '')) return;
+      var alvo = evento.key === 'ArrowLeft' ? antes : evento.key === 'ArrowRight' ? depois : null;
+      if (alvo) window.location.href = enderecoDe(alvo);
+    });
+    desenharOutras([n, antes, depois]);
+  }
+  function desenharOutras(fora) {
+    fora = fora || [];
+    var outras = itens.filter(function (x) { return fora.indexOf(x) === -1; }).slice(0, 6);
+    $('prOutras').innerHTML = outras.map(function (x) {
+      return '<li><small>' + esc(x.fonte) + ' · ' + esc(quando(x.data)) + '</small>' + linkDe(x) + '</li>';
+    }).join('');
   }
 
   function desenharFiltros() {
@@ -180,6 +262,8 @@
   function mudou() { estado.mostrando = POR_VEZ; gravarEndereco(); desenharFiltros(); desenhar(); }
 
   function ligarEventos() {
+    ligarComuns();
+    if (!$('prBusca')) return;   // página de uma notícia: sem filtros
     var espera = null;
     $('prBusca').value = estado.busca;
     $('prBusca').addEventListener('input', function () {
@@ -204,11 +288,13 @@
       }
       if (t.closest('[data-pr-limpar]')) { estado.busca = ''; estado.tema = ''; estado.fonte = ''; $('prBusca').value = ''; mudou(); }
     });
+  }
+  function ligarComuns() {
     // foto que não carrega some sem deixar buraco
     document.addEventListener('error', function (evento) {
       var el = evento.target;
       if (!el || el.tagName !== 'IMG' || !el.closest) return;
-      var caixa = el.closest('.pr-thumb, .pr-destaque-foto');
+      var caixa = el.closest('.pr-thumb, .pr-destaque-foto, .pr-artigo-foto');
       if (!caixa) return;
       var art = caixa.closest('.pr-item, .pr-destaque');
       if (art) art.classList.remove('com-imagem');
@@ -238,6 +324,7 @@
       itens = dados.itens.filter(function (n) {
         return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link) && fontesOcultas.indexOf(n.fonteId) === -1;
       }).sort(function (a, b) { return String(b.data).localeCompare(String(a.data)); });
+      if ($('prArtigo')) { desenharLeitura(); return; }
       var q = quando(dados.atualizadoEm);
       $('prQuando').textContent = q ? 'Atualizado ' + (/^\d/.test(q) ? 'em ' + q : q.charAt(0).toLowerCase() + q.slice(1).replace(', ', ', às ')) : '';
       if (!itens.length) {

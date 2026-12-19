@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Notícia sobre gestão pública reunida pela WFA Gestão Pública, com o trecho publicado pela fonte e o link para a matéria completa.">
+  <!-- o texto é da fonte original: a página serve para ler aqui, não para aparecer na busca no lugar dela -->
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#071b2b">
+  <title>Notícia | WFA Gestão Pública</title>
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261218j">
+  <link rel="stylesheet" href="/assets/css/pagina-noticias.css?v=20261219d">
+  <script>
+    /* Enquanto o site estiver em construção, esta página abre para quem entrou no
+       sistema (login) e na aba da pré-visualização (wfagestaopublica.com.br/#homepage).
+       O resto é decidido em pagina-noticias.js, que lê o conteúdo publicado. */
+    (function () {
+      var liberado = false;
+      try { liberado = sessionStorage.getItem('wfaPreviaPublica') === '1' || localStorage.getItem('wfaSessaoSistema') === '1'; } catch (erro) { liberado = false; }
+      document.documentElement.className = liberado ? 'pr-liberado' : 'pr-aguardando';
+    }());
+  </script>
+</head>
+<body class="pagina-noticias pagina-leitura">
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>Assessoria contábil especializada em gestão pública</span>
+      <div class="utility-links"><a href="/#municipios">Atuação em Minas Gerais</a><a href="/#contato">Solicitar atendimento</a></div>
+    </div>
+  </div>
+
+  <header class="main-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="WFA Gestão Pública — página inicial">
+        <span class="brand-symbol" aria-hidden="true"><span class="wf-letters">WF</span><span class="a-letter"></span></span>
+        <span class="brand-name"><strong>WFA</strong><span>Gestão Pública</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="/#empresa">A empresa</a><a href="/#servicos">Soluções</a><a href="/#municipios">Atuação</a><a href="/#metodo">Método</a><a href="/noticias/" aria-current="page">Atualize-se</a><a href="/#contato">Contato</a>
+      </nav>
+      <a class="client-login pr-falar" href="/#contato">Fale com a WFA</a>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    </div>
+  </header>
+
+  <main class="pr pr-leitura">
+    <div class="container pr-voltar-linha"><a class="pr-voltar" id="prVoltar" href="/noticias/"><span aria-hidden="true">←</span> Todas as notícias</a></div>
+
+    <div class="container pr-grade pr-grade-leitura">
+      <div class="pr-conteudo">
+        <article class="pr-artigo" id="prArtigo">
+          <div class="pr-esqueleto"></div><div class="pr-esqueleto"></div>
+        </article>
+        <nav class="pr-navegar" id="prNavegar" aria-label="Notícia anterior e próxima" hidden></nav>
+      </div>
+
+      <aside class="pr-lado" aria-label="Outras notícias">
+        <p class="pr-rotulo">Outras notícias</p>
+        <ul class="pr-outras" id="prOutras"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="/"><span class="brand-symbol" aria-hidden="true"><span class="wf-letters">WF</span><span class="a-letter"></span></span><span class="brand-name"><strong>WFA</strong><span>Gestão Pública</span></span></a><p>Assessoria contábil, orçamentária e fiscal para uma gestão pública mais clara, segura e responsável.</p></div>
+      <div class="footer-column"><b>Navegação</b><a href="/#empresa">A empresa</a><a href="/#servicos">Soluções</a><a href="/#municipios">Atuação</a><a href="/#metodo">Método</a><a href="/noticias/">Atualize-se</a><a href="/#contato">Contato</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 WFA Gestão Pública</span><span>Rigor técnico. Presença mineira.</span></div>
+  </footer>
+
+  <script src="/assets/js/pagina-noticias.js?v=20261219d" defer></script>
+</body>
+</html>

@@ -4733,7 +4733,20 @@
           (comTema && n.tema ? '<span class="news-tema">' + escapeAttr(n.tema) + '</span>' : '') +
           '<time' + (isNaN(data) ? '' : ' datetime="' + escapeAttr(data.toISOString()) + '"') + '>' + quandoFoi(n.data) + '</time></div>';
       }
-      function tituloNoticia(n) { return '<h3><a href="' + escapeAttr(linkDeNoticia(n.link)) + '" target="_blank" rel="noopener noreferrer">' + escapeAttr(n.titulo) + '</a></h3>'; }
+      // com o trecho guardado pelo robô de notícias, a notícia abre na página dela, dentro
+      // do site (/noticias/ler/); sem trecho, vai direto para o site da fonte.
+      // O endereço sai do título, igual ao de assets/js/pagina-noticias.js
+      function temLeituraNoticia(n) { return Boolean((Array.isArray(n.trecho) && n.trecho.length) || (typeof n.linha === 'string' && n.linha.length > 60)); }
+      function slugNoticia(t) {
+        var k = String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
+        if (k.length > 70) { k = k.slice(0, 71); k = k.slice(0, k.lastIndexOf(' ') > 40 ? k.lastIndexOf(' ') : 70); }
+        return k.trim().replace(/ /g, '-');
+      }
+      function tituloNoticia(n) {
+        var dentro = temLeituraNoticia(n);
+        var href = dentro ? '/noticias/ler/?n=' + encodeURIComponent(slugNoticia(n.titulo)) : linkDeNoticia(n.link);
+        return '<h3><a href="' + escapeAttr(href) + '"' + (dentro ? '' : ' target="_blank" rel="noopener noreferrer"') + '>' + escapeAttr(n.titulo) + '</a></h3>';
+      }
       function imgNoticia(src) { return '<img src="' + escapeAttr(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'; }
       function cartaoNoticia(n, cfg, destaque) {
         var img = imagemDeNoticia(n, cfg);
@@ -4741,7 +4754,7 @@
           (img ? '<span class="news-capa">' + imgNoticia(img) + '</span>' : '') +
           metaNoticia(n, true) + tituloNoticia(n) +
           (cfg.resumo !== false && n.resumo ? '<p>' + escapeAttr(n.resumo) + '</p>' : '') +
-          '<span class="news-abrir" aria-hidden="true">Ler a notícia <span>↗</span></span></article>';
+          '<span class="news-abrir" aria-hidden="true">' + (temLeituraNoticia(n) ? 'Ler a notícia <span>→</span>' : 'Ler na fonte <span>↗</span>') + '</span></article>';
       }
       function itemFaixa(n, comFoto) {
         var img = comFoto && imagemValida(n.imagem) ? n.imagem : null;

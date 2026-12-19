@@ -7,6 +7,11 @@
 // Fontes: feeds oficiais (TCU, CFC, CRCMG) e buscas no Google Notícias para
 // quem não publica feed (TCE-MG, AMM) e para a imprensa em geral. Tudo passa
 // por um filtro de assunto, para ficar só o que tem a ver com gestão pública.
+//
+// Leitura rápida: de cada notícia nova, o robô abre a página original uma vez e
+// guarda a descrição que o próprio site publica e o começo da matéria (um
+// trecho, nunca o texto inteiro), para a página /noticias/ mostrar sem sair do
+// site, sempre com a fonte e o link para continuar lendo lá. Nada é inventado.
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
@@ -76,10 +81,18 @@ function temaDe(texto, padrao) {
 const ENTIDADES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', hellip: '…', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', ordm: 'º', ordf: 'ª', deg: '°',
   aacute: 'á', agrave: 'à', acirc: 'â', atilde: 'ã', eacute: 'é', ecirc: 'ê', iacute: 'í', oacute: 'ó', ocirc: 'ô', otilde: 'õ', uacute: 'ú', ccedil: 'ç',
   Aacute: 'Á', Agrave: 'À', Acirc: 'Â', Atilde: 'Ã', Eacute: 'É', Ecirc: 'Ê', Iacute: 'Í', Oacute: 'Ó', Ocirc: 'Ô', Otilde: 'Õ', Uacute: 'Ú', Ccedil: 'Ç' };
+Object.assign(ENTIDADES, { laquo: '«', raquo: '»', sect: '§', middot: '·', bull: '•', euro: '€', copy: '©', reg: '®', shy: '' });
+const ACENTOS = { acute: '\u0301', grave: '\u0300', circ: '\u0302', tilde: '\u0303', uml: '\u0308', cedil: '\u0327' };
+function entidade(n) {
+  if (n in ENTIDADES) return ENTIDADES[n];
+  const m = n.match(/^([a-zA-Z])(acute|grave|circ|tilde|uml|cedil)$/);   // &uuml; &Egrave; …
+  return m ? (m[1] + ACENTOS[m[2]]).normalize('NFC') : null;
+}
+const caractere = (n) => (n > 0 && n < 0x110000 ? String.fromCodePoint(n) : '');
 function decodificar(t) {
-  return t.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
-    .replace(/&([a-z]+);/gi, (m, n) => (n in ENTIDADES ? ENTIDADES[n] : m));
+  return t.replace(/&#x([0-9a-f]+);/gi, (_, h) => caractere(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => caractere(Number(d)))
+    .replace(/&([a-z]+);/gi, (m, n) => entidade(n) ?? m);
 }
 function textoPuro(t) {
   t = (t || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
@@ -168,6 +181,7 @@ function lerFeed(xml, fonte) {
     const origem = textoPuro(campo(b, 'source'));
     // no Google Notícias o título termina com " - Nome do veículo"
     if (origem && titulo.endsWith(' - ' + origem)) titulo = titulo.slice(0, -(origem.length + 3)).trim();
+    titulo = titulo.replace(/\s+[-–|]\s+Tribunal de Contas d[aoe]s? [^-–|]{3,60}$/i, '').trim();   // nome do órgão colado no fim
     let resumo = textoPuro(campo(b, 'description') || campo(b, 'summary'));
     if (resumo.startsWith(titulo.slice(0, 40)) || /^leia mais|^the post /i.test(resumo)) resumo = '';
     resumo = resumo.replace(/\s*(O post|The post) .* apareceu primeiro em .*$/i, '').replace(/\s*\[(…|\.\.\.)\]\s*$/, '…');
@@ -191,6 +205,171 @@ function lerFeed(xml, fonte) {
 
 const chaveDoTitulo = (t) => semAcento(t).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 70);
 const palavras = (t) => new Set(chaveDoTitulo(semAcento(t).replace(/[^a-z0-9 ]/g, ' ')).split(' ').filter((p) => p.length > 3));
+
+/* ---- leitura rápida: descrição e começo da matéria, lidos da página original ---- */
+const TRECHO_OFICIAL = 1100;   // órgãos públicos e conselhos: até uns 3 parágrafos
+const TRECHO_OUTROS = 550;     // imprensa e associações: só a abertura
+const OFICIAL = /(^|\.)(gov\.br|leg\.br|jus\.br|mp\.br|cfc\.org\.br|crcmg\.org\.br)$/i;
+const LER_POR_VEZ = 60;        // páginas abertas por atualização; as outras ficam para a próxima
+const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function lerPagina(url) {
+  const ctrl = new AbortController();
+  const tempo = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': AGENTE, Accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', 'Accept-Language': 'pt-BR,pt;q=0.9' }, signal: ctrl.signal, redirect: 'follow' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const tipo = res.headers.get('content-type') || '';
+    if (tipo && !/html/i.test(tipo)) throw new Error('não é uma página');
+    const bytes = new Uint8Array(await res.arrayBuffer()).slice(0, 2e6);
+    const doCabecalho = (tipo.match(/charset=["']?([\w-]+)/i) || [])[1];
+    const daPagina = (new TextDecoder('latin1').decode(bytes.slice(0, 5000)).match(/<meta[^>]+charset=["']?([\w-]+)/i) || [])[1];
+    let dec;
+    try { dec = new TextDecoder(doCabecalho || daPagina || 'utf-8'); } catch { dec = new TextDecoder('utf-8'); }
+    return { html: dec.decode(bytes), url: res.url || url };
+  } finally {
+    clearTimeout(tempo);
+  }
+}
+
+// o Google Notícias esconde o endereço da matéria atrás de um código; este é o
+// mesmo pedido que a página dele faz para descobrir para onde levar o leitor
+async function enderecoReal(link) {
+  const id = new URL(link).pathname.split('/').pop();
+  const { html } = await lerPagina('https://news.google.com/rss/articles/' + id);
+  const sg = (html.match(/data-n-a-sg="([^"]+)"/) || [])[1];
+  const ts = (html.match(/data-n-a-ts="([^"]+)"/) || [])[1];
+  if (!sg || !ts) return null;
+  const pedido = [[['Fbv4je', JSON.stringify(['garturlreq', [['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1], 'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0], id, Number(ts), sg]), null, 'generic']]];
+  const ctrl = new AbortController();
+  const tempo = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    const res = await fetch('https://news.google.com/_/DotsSplashUi/data/batchexecute', {
+      method: 'POST', signal: ctrl.signal,
+      headers: { 'User-Agent': AGENTE, 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: 'f.req=' + encodeURIComponent(JSON.stringify(pedido)),
+    });
+    const texto = await res.text();
+    const url = linkSeguro(JSON.parse(JSON.parse(texto.split('\n\n')[1])[0][2])[1]);
+    return url && !/(^|\.)google\./.test(new URL(url).hostname) ? url : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(tempo);
+  }
+}
+
+// negrito, links e afins somem sem deixar espaço; o resto das marcas vira espaço
+const textoDaPagina = (t) => decodificar(String(t || '')
+  .replace(/<\/?(a|b|strong|em|i|u|span|abbr|small|sup|sub|font|mark)\b[^>]*>/gi, '')
+  .replace(/<[^>]+>/g, ' '))
+  .replace(/\s+/g, ' ').replace(/\s+([.,;:!?)])/g, '$1').replace(/\(\s+/g, '(').trim();
+function metaDe(cabeca, nomes) {
+  for (const nome of nomes) {
+    for (const [tag] of cabeca.matchAll(/<meta\b[^>]*>/gi)) {
+      const chave = (tag.match(/\b(?:property|name)\s*=\s*["']([^"']+)["']/i) || [])[1];
+      if (!chave || chave.toLowerCase() !== nome) continue;
+      const v = (tag.match(/\bcontent\s*=\s*"([^"]*)"/i) || tag.match(/\bcontent\s*=\s*'([^']*)'/i) || [])[1];
+      if (v && v.trim()) return textoDaPagina(v);
+    }
+  }
+  return '';
+}
+function fotoDaPagina(cabeca, base) {
+  let u = metaDe(cabeca, ['og:image', 'og:image:url', 'twitter:image']);
+  if (!u) u = ((cabeca.match(/<link\b[^>]*rel=["']image_src["'][^>]*>/i) || [''])[0].match(/href=["']([^"']+)["']/i) || [])[1] || '';
+  if (!u || u.length > 500) return '';
+  try {
+    const a = new URL(u, base);
+    return a.protocol === 'https:' && !/\.(svg|ico)(\?|$)/i.test(a.pathname) ? a.href : '';
+  } catch { return ''; }
+}
+
+const PARAR = /^(leia (tamb[eé]m|mais)|veja (tamb[eé]m|mais)|saiba mais|not[ií]cias relacionadas|mat[eé]rias relacionadas|relacionad[ao]s:|mais lidas|compartilhe)/i;
+const PULAR = /cookie|javascript|direitos reservados|todos os direitos|copyright|assine|newsletter|whatsapp|telegram|clique aqui|inscreva-se|publicidade|^\(?fotos?:|^cr[eé]ditos?:/i;
+function paragrafosDa(html, titulo) {
+  const limpo = html.replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<(script|style|noscript|svg|nav|footer|aside|form|figcaption|header)\b[\s\S]*?<\/\1>/gi, ' ');
+  // começa logo depois do título da matéria; sem ele, no <article> ou no <main>
+  const alvo = palavras(titulo);
+  let inicio = -1;
+  for (const m of limpo.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)) {
+    if (parecidas(palavras(textoDaPagina(m[1])), alvo)) { inicio = m.index + m[0].length; break; }
+  }
+  if (inicio < 0) inicio = limpo.search(/<article\b/i);
+  if (inicio < 0) inicio = limpo.search(/<main\b/i);
+  const saida = [];
+  for (const m of limpo.slice(Math.max(0, inicio)).matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)) {
+    const t = textoDaPagina(m[1]);
+    if (PARAR.test(t)) break;
+    if (t.length < 60 || PULAR.test(t) || saida.includes(t)) continue;
+    saida.push(t);
+    if (saida.length >= 8) break;
+  }
+  return saida;
+}
+function cortarFrase(t, max) {
+  if (t.length <= max) return t;
+  const corte = t.slice(0, max);
+  const fim = Math.max(corte.lastIndexOf('. '), corte.lastIndexOf('! '), corte.lastIndexOf('? '));
+  return fim > max * 0.5 ? corte.slice(0, fim + 1) : resumir(t, max);
+}
+function montarTrecho(pars, linha, limite) {
+  const comeco = semAcento(linha).slice(0, 60);
+  const saida = [];
+  let total = 0;
+  for (const p of pars) {
+    if (comeco && semAcento(p).startsWith(comeco) && p.length <= linha.length + 20) continue;   // a descrição repetida
+    if (total && total + p.length > limite * 1.15) break;
+    const pedaco = cortarFrase(p, Math.max(200, limite - total));
+    saida.push(pedaco);
+    total += pedaco.length;
+    if (total >= limite * 0.8) break;
+  }
+  return saida;
+}
+function guardarLeitura(n, l) {
+  if (l.g) n.g = l.g;
+  n.link = l.link;
+  if (!n.imagem && l.imagem) n.imagem = l.imagem;
+  if (!n.resumo && l.linha) n.resumo = resumir(l.linha);
+  n.linha = l.linha || '';
+  n.trecho = l.trecho || [];
+}
+
+async function completarLeitura(itens, antigos) {
+  const lidas = new Map();
+  for (const a of antigos) if (a && Array.isArray(a.trecho)) lidas.set(a.g || a.link, a);
+  let abertas = 0, comTrecho = 0;
+  for (const n of itens) {
+    const velha = lidas.get(n.g || n.link);
+    if (velha) { guardarLeitura(n, velha); continue; }
+    if (Array.isArray(n.trecho) || abertas >= LER_POR_VEZ) continue;
+    abertas += 1;
+    let endereco = n.link, g = '';
+    if (/^https:\/\/news\.google\.com\//.test(n.link)) {
+      endereco = await enderecoReal(n.link).catch(() => null);
+      await espera(1200);
+      if (!endereco) continue;       // tenta de novo na próxima atualização
+      g = n.link;
+    }
+    try {
+      const { html, url } = await lerPagina(endereco);
+      const fim = html.search(/<\/head>/i);
+      const cabeca = html.slice(0, fim > 0 ? fim : 150000);
+      let linha = metaDe(cabeca, ['og:description', 'description', 'twitter:description']).replace(/^compa?rtilhe? ?(essa|esta) mat[eé]ria\s*/i, '');
+      if (linha.length < 60 || semAcento(linha).startsWith(semAcento(n.titulo).slice(0, 50))) linha = '';
+      const host = new URL(url).hostname;
+      const trecho = montarTrecho(paragrafosDa(html, n.titulo), linha, OFICIAL.test(host) ? TRECHO_OFICIAL : TRECHO_OUTROS);
+      guardarLeitura(n, { g, link: g ? (linkSeguro(url) || endereco) : n.link, linha: resumir(linha, 320), trecho, imagem: fotoDaPagina(cabeca, url) });
+      if (trecho.length) comTrecho += 1;
+    } catch (erro) {
+      console.warn(`leitura: ${endereco} (${erro.message})`);
+      guardarLeitura(n, { g, link: g ? endereco : n.link, linha: '', trecho: [], imagem: '' });
+    }
+  }
+  if (abertas) console.log(`leitura rápida: ${abertas} páginas abertas, ${comTrecho} com trecho`);
+}
 function parecidas(a, b) {
   let comum = 0;
   for (const p of a) if (b.has(p)) comum += 1;
@@ -236,6 +415,13 @@ async function principal() {
     })
     .slice(0, MAXIMO)
     .map(({ pontos, ...n }) => n);
+
+  await completarLeitura(itens, anterior.itens || []);
+  // a mesma matéria vinda direto e pelo Google Notícias: fica uma só
+  const enderecos = new Set();
+  const unicas = itens.filter((n) => !enderecos.has(n.link) && enderecos.add(n.link));
+  itens.length = 0;
+  itens.push(...unicas);
 
   if (!itens.length) {
     console.warn('Nenhuma notícia encontrada: o arquivo anterior fica como está.');
