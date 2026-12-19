@@ -13,7 +13,7 @@
   var dados = null, itens = [], fontes = [], fontesOcultas = [];
   // cursos e eventos ficam à parte: uma aba própria e, na página principal, só um bloco curto ao lado
   var agenda = [];
-  var AGENDA = 'agenda', AGENDA_NO_INICIO = 3;
+  var AGENDA = 'agenda';
   var OFICIAIS = ['tcu', 'tce-mg', 'cfc', 'crcmg', 'amm'];
   var $ = function (id) { return document.getElementById(id); };
 
@@ -243,7 +243,6 @@
     if (estado.fonte && !naAgenda) resumo += ' de ' + nomeDaFonte(estado.fonte);
     if (estado.busca) resumo += ' com «' + estado.busca + '»';
     $('prResultado').innerHTML = esc(resumo) + (filtrando ? ' <button type="button" class="pr-limpar" data-pr-limpar>Limpar filtros</button>' : '');
-    desenharAgendaAoLado();
     if (!lista.length) {
       $('prLista').innerHTML = '<div class="pr-vazio"><p>' + (naAgenda ? 'Nenhum curso ou evento encontrado.' : 'Nenhuma notícia encontrada com esses filtros.') + '</p><button type="button" data-pr-limpar>Ver todas as notícias</button></div>';
       $('prMais').hidden = true;
@@ -283,21 +282,6 @@
     $('prMais').hidden = lista.length <= estado.mostrando;
   }
 
-  // na página principal: só os próximos cursos e eventos, no máximo 3, ao lado da lista
-  function desenharAgendaAoLado() {
-    var caixa = $('prAgenda');
-    if (!caixa) return;
-    var mostrar = agenda.length && estado.tema !== AGENDA;
-    caixa.hidden = !mostrar;
-    if (!mostrar) return;
-    $('prAgendaLista').innerHTML = agenda.slice(0, AGENDA_NO_INICIO).map(function (n) {
-      return '<li><small>' + esc(n.fonte) + ' · ' + esc(quando(n.data)) + '</small>' + linkDe(n) + '</li>';
-    }).join('');
-    var todos = $('prAgendaTodos');
-    todos.hidden = agenda.length <= AGENDA_NO_INICIO;
-    todos.textContent = 'Ver todos (' + agenda.length + ') →';
-  }
-
   function mudou() { estado.mostrando = POR_VEZ; gravarEndereco(); desenharFiltros(); desenhar(); }
 
   function ligarEventos() {
@@ -319,8 +303,6 @@
         estado.tema = tema.getAttribute('data-pr-tema');
         if (estado.tema === AGENDA) estado.fonte = '';
         mudou();
-        var grade = document.querySelector('.pr-grade');
-        if (tema.id === 'prAgendaTodos' && grade && grade.getBoundingClientRect().top < 0) window.scrollTo({ top:grade.getBoundingClientRect().top + window.scrollY - 80, behavior:'smooth' });
         return;
       }
       var fonte = t.closest('[data-pr-fonte]');

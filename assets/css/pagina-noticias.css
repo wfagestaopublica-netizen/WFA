@@ -5,8 +5,11 @@ html.pr-aguardando body { visibility: hidden; }
 .pr-falar { text-decoration: none; }
 
 /* sem título nem banner: logo abaixo do cabeçalho vem uma barra fina com os assuntos
-   (como abas), a busca e a fonte. Ela acompanha a rolagem no computador. */
-.pr { padding-top: 130px; }
+   (como abas), a busca e a fonte. Ela acompanha a rolagem no computador.
+   Aqui o cabeçalho do site entra no fluxo da página (na inicial ele fica por cima da
+   foto), então a barra começa colada nele, sem espaço sobrando. */
+.pagina-noticias .main-header { position: relative; top: 0; }
+.pr { padding-top: 0; }
 .pr-barra { position: sticky; top: 0; z-index: 15; background: white; border-bottom: 1px solid #e2ded3; box-shadow: 0 1px 0 rgba(7, 27, 43, .02); }
 .pr-barra-dentro { display: flex; align-items: center; gap: 28px; }
 .pr-temas { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; column-gap: 26px; }
@@ -116,16 +119,13 @@ html.pr-aguardando body { visibility: hidden; }
   .pr-thumb { width: 96px; aspect-ratio: 1; }
   .pr-fontes { grid-template-columns: 1fr; }
 }
-@media (max-width: 700px) {
-  .pr { padding-top: 118px; }
-}
 
 /* página de cada notícia (/noticias/ler/?n=…): o começo da matéria, sem sair do site */
-.pr-voltar-linha { padding-top: 28px; }
+.pr-voltar-linha { padding-top: 18px; }
 .pr-voltar { display: inline-flex; align-items: center; gap: 8px; color: var(--slate); font-size: 13px; font-weight: 700; text-decoration: none; transition: color .18s; }
 .pr-voltar:hover { color: var(--navy-900); }
-.pr-grade-leitura { padding-top: 20px; }
-.pr-artigo { padding: 46px 56px 42px; background: white; }
+.pr-grade-leitura { padding-top: 12px; }
+.pr-artigo { padding: 36px 56px 42px; background: white; }
 .pr-artigo h1 { margin: 18px 0; color: var(--navy-900); font: 700 clamp(30px, 3.3vw, 44px)/1.13 var(--fonte-titulos); letter-spacing: -.02em; }
 .pr-artigo .pr-meta { font-size: 12px; }
 .pr-artigo-linha { margin: 0 0 30px; color: var(--navy-700); font-size: 19px; line-height: 1.55; }
@@ -158,10 +158,12 @@ html.pr-aguardando body { visibility: hidden; }
   .pr-outras { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; }
 }
 @media (max-width: 700px) {
-  .pr-artigo { padding: 26px 20px 28px; }
+  .pr-voltar-linha { padding-top: 14px; }
+  .pr-grade-leitura { padding-top: 10px; }
+  .pr-artigo { padding: 22px 18px 26px; }
   .pr-artigo h1 { font-size: 28px; }
   .pr-artigo-linha { font-size: 17px; }
-  .pr-artigo-foto { margin: 0 -20px 26px; }
+  .pr-artigo-foto { margin: 0 -18px 24px; }
   .pr-artigo-texto p { font-size: 16px; }
   .pr-artigo-ir { flex: 1 1 100%; justify-content: center; }
   .pr-navegar { grid-template-columns: 1fr; }
@@ -169,18 +171,53 @@ html.pr-aguardando body { visibility: hidden; }
   .pr-outras { grid-template-columns: 1fr; }
 }
 
-/* cursos e eventos: na página principal, no máximo 3, ao lado da lista (a aba própria mostra todos) */
-.pr-agenda { margin-bottom: 38px; }
-.pr-agenda[hidden] { display: none; }
-.pr-agenda-lista { display: block; }
-.pr-agenda-todos { margin-top: 14px; padding: 0; border: 0; background: none; color: var(--navy-900); font-size: 12px; font-weight: 800; letter-spacing: .04em; cursor: pointer; }
-.pr-agenda-todos:hover { text-decoration: underline; text-underline-offset: 3px; }
-.pr-agenda-todos[hidden] { display: none; }
 .pr-fonte:disabled { opacity: .45; cursor: not-allowed; }
-@media (max-width: 1060px) {
-  .pr-agenda-lista { display: block; }
-}
 /* no computador a coluna ao lado já filtra por fonte: o seletor sai e as abas cabem numa linha */
 @media (min-width: 1061px) {
   .pr-fonte { display: none; }
+}
+
+/* telas menores: a lista de fontes não desce para baixo das notícias (no tablet o
+   seletor de fonte faz esse papel) */
+@media (max-width: 1060px) {
+  .pagina-noticias .main-nav { top: 100%; }
+  .pr-lado-fontes { display: none; }
+  /* tablet e celular: sem a faixa de cima, menu com o ícone de três linhas e abas numa linha só */
+  .pagina-noticias .utility-bar { display: none; }
+  .pagina-noticias .menu-button { position: relative; font-size: 0; }
+  .pagina-noticias .menu-button::before, .pagina-noticias .menu-button::after { content: ""; position: absolute; left: 11px; right: 11px; height: 2px; background: currentColor; }
+  .pagina-noticias .menu-button::before { top: 15px; box-shadow: 0 6px 0 currentColor; }
+  .pagina-noticias .menu-button::after { bottom: 14px; }
+  .pr-temas { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .pr-temas::-webkit-scrollbar { display: none; }
+  .pr-temas button { flex: none; }
+  .pr-temas button::after { bottom: 0; }
+}
+
+/* celular: cabeçalho, abas e rodapé enxutos, para a leitura começar logo */
+@media (max-width: 760px) {
+  .pagina-noticias .pr-falar { display: none; }
+  .pagina-noticias .header-inner { height: 66px; gap: 12px; }
+  .pagina-noticias .main-header .brand-symbol { width: 40px; height: 40px; }
+  .pagina-noticias .main-nav { left: 16px; right: 16px; }
+
+  .pr-temas { column-gap: 22px; margin-right: -16px; padding-right: 16px; }
+  .pr-temas button { height: 44px; }
+  .pr-ferramentas { padding: 0 0 10px; border-top: 0; }
+  .pr-busca { height: 38px; }
+  .pr-fonte { display: none; }
+
+  .pr-item .pr-tema { display: none; }
+  .pr-artigo .pr-meta time { flex-basis: 100%; }
+  .pr-artigo .pr-meta time::before { display: none; }
+  .pr-grade { padding: 16px 0 34px; gap: 0; }
+  .pr-situacao { margin-bottom: 14px; }
+  .pr-mais { margin-top: 26px; }
+
+  .pagina-noticias .footer-main { padding: 24px 0 16px; gap: 14px; }
+  .pagina-noticias .footer-brand p { display: none; }
+  .pagina-noticias .footer-column { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; }
+  .pagina-noticias .footer-column b { display: none; }
+  .pagina-noticias .footer-bottom { min-height: 0; padding: 12px 0 16px; flex-direction: row; justify-content: flex-start; }
+  .pagina-noticias .footer-bottom span + span { display: none; }
 }
