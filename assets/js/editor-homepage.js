@@ -251,7 +251,7 @@
         var coresMudadas = Object.keys(coresAtuais()).filter(function (k) { return String(coresAtuais()[k]).toLowerCase() !== String(coresNoAr[k] || '').toLowerCase(); }).length;
         Object.keys(coresNoAr).forEach(function (k) { if (!(k in coresAtuais())) coresMudadas += 1; });
         var total = Object.keys(alteracoes).length + Object.keys(imagensPendentes).length + coresMudadas;
-        if (areaMudou()) total += 1;
+        if (areaDiferenteDaPublicada()) total += 1;
         var construcaoPublicada = publicado && typeof publicado.emConstrucao === 'boolean' ? publicado.emConstrucao : true;
         if (construcaoAtual() !== construcaoPublicada) total += 1;
         total += mudancasDeLayout();
@@ -296,7 +296,7 @@
           var campo = mapa.blocos[chave];
           if (campo) blocos[chave] = { v:alteracoes[chave], o:campo.orig };
         });
-        var areasSalvas = areaMudou() ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : null;
+        var areasSalvas = areaDiferenteDaPublicada() ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : null;
         try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ blocos:blocos, areas:areasSalvas, cores:coresAtuais(), emConstrucao:construcaoAtual(), estilos:layout.estilos, listas:layout.listas, secoes:layout.secoes, fontes:layout.fontes, noticias:layout.noticias, imagens:imagensCopiadas })); }
         catch (error) { /* sem espaço */ }
         atualizarBotoes();
@@ -411,7 +411,7 @@
         }));
       }
       function areaPublicadaJson() { return JSON.stringify((publicado && publicado.areas && publicado.areas[AREA]) || null); }
-      function areaMudou() { return Boolean(areaModelo) && JSON.stringify(areaModelo) !== areaPublicadaJson(); }
+      function areaDiferenteDaPublicada() { return Boolean(areaModelo) && JSON.stringify(areaModelo) !== areaPublicadaJson(); }
       var textosOriginaisDaArea = null;   // os cartões como vêm no arquivo, lidos antes do conteúdo publicado
       function modeloDaTela() {
         var grade = areaGrade();
@@ -4605,7 +4605,7 @@
           atualizadoEm: new Date().toISOString(),
           // trechos de itens e seções que foram apagados não vão mais ao ar
           blocos: soVivas(Object.assign({}, (publicado && publicado.blocos) || {}, blocos)),
-          areas: Object.assign({}, (publicado && publicado.areas) || {}, areaMudou() ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : {}),
+          areas: Object.assign({}, (publicado && publicado.areas) || {}, areaDiferenteDaPublicada() ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : {}),
           imagens: soVivas(Object.assign({}, (publicado && publicado.imagens) || {}, imagensCopiadas)),
           cores: coresAtuais(),
           emConstrucao: construcaoAtual(),
