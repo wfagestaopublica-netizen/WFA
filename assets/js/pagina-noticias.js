@@ -1,0 +1,255 @@
+/* Atualize-se (/noticias/): a página com todas as notícias de dados/noticias.json.
+   O arquivo é atualizado sozinho pelo GitHub Actions (scripts/noticias.mjs).
+   Daqui só se lê: nada é enviado a lugar nenhum. */
+(function () {
+  'use strict';
+
+  var POR_VEZ = 20;
+  var MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(window.location.hostname);
+  var estado = { busca:'', tema:'', fonte:'', mostrando:POR_VEZ };
+  var dados = null, itens = [], fontes = [], fontesOcultas = [];
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function semAcento(t) { return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function linkOk(u) { return typeof u === 'string' && /^https?:\/\/[^\s"'<>]+$/.test(u) ? u : null; }
+  function imagemOk(u) { return typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u) ? u : null; }
+  function pad2(n) { return String(n).padStart(2, '0'); }
+  function diasAtras(d) {
+    var hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+    var dia = new Date(d.getTime()); dia.setHours(0, 0, 0, 0);
+    return Math.round((hoje - dia) / 864e5);
+  }
+  function quando(iso) {
+    var d = new Date(iso);
+    if (isNaN(d)) return '';
+    var n = diasAtras(d), hora = pad2(d.getHours()) + 'h' + pad2(d.getMinutes());
+    if (n <= 0) return 'Hoje, ' + hora;
+    if (n === 1) return 'Ontem, ' + hora;
+    return d.getDate() + ' ' + MESES[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
+  }
+  function grupo(iso) {
+    var d = new Date(iso);
+    var n = isNaN(d) ? 99 : diasAtras(d);
+    if (n <= 0) return 'Hoje';
+    if (n === 1) return 'Ontem';
+    if (n < 7) return 'Nesta semana';
+    if (n < 31) return 'Neste mês';
+    return 'Anteriores';
+  }
+
+  /* ---- o que está publicado: site em construção, cores e fontes escondidas ---- */
+  function lerConteudo() {
+    return fetch('/conteudo/home.json?v=' + Date.now(), { cache:'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+  }
+  function aplicarCores(cores) {
+    if (!cores || typeof cores !== 'object') return;
+    if (cores.destaque) cores = { '--gold-500': cores.destaque };
+    Object.keys(cores).forEach(function (k) {
+      if (/^--[a-z0-9-]{2,40}$/.test(k) && /^#[0-9a-f]{3,8}$/i.test(String(cores[k]))) document.documentElement.style.setProperty(k, cores[k]);
+    });
+  }
+  function liberarPagina() {
+    document.documentElement.classList.remove('pr-aguardando');
+    document.documentElement.classList.add('pr-liberado');
+  }
+
+  /* ---- leitura das notícias ---- */
+  function lerNoticias() {
+    return fetch('/dados/noticias.json?v=' + Math.floor(Date.now() / 6e5), { cache:'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+  }
+
+  /* ---- endereço com os filtros (para mandar o link já filtrado) ---- */
+  function lerEndereco() {
+    var p = new URLSearchParams(window.location.search);
+    estado.busca = (p.get('q') || '').slice(0, 80);
+    estado.tema = (p.get('assunto') || '').slice(0, 40);
+    estado.fonte = (p.get('fonte') || '').slice(0, 30);
+  }
+  function gravarEndereco() {
+    var p = new URLSearchParams();
+    if (estado.busca) p.set('q', estado.busca);
+    if (estado.tema) p.set('assunto', estado.tema);
+    if (estado.fonte) p.set('fonte', estado.fonte);
+    var busca = p.toString();
+    try { window.history.replaceState(null, '', window.location.pathname + (busca ? '?' + busca : '')); } catch (erro) { /* ignora */ }
+  }
+
+  function filtradas() {
+    var termos = semAcento(estado.busca).split(/\s+/).filter(Boolean);
+    return itens.filter(function (n) {
+      if (estado.tema && n.tema !== estado.tema) return false;
+      if (estado.fonte && n.fonteId !== estado.fonte) return false;
+      if (!termos.length) return true;
+      var texto = semAcento([n.titulo, n.resumo, n.fonte, n.tema].join(' '));
+      return termos.every(function (t) { return texto.indexOf(t) !== -1; });
+    });
+  }
+  function nomeDaFonte(id) { var f = fontes.find(function (x) { return x.id === id; }); return f ? f.nome : id; }
+
+  function meta(n) {
+    var d = new Date(n.data);
+    return '<div class="pr-meta"><span class="pr-fonte-nome">' + esc(n.fonte) + '</span>' +
+      (n.tema ? '<span class="pr-tema">' + esc(n.tema) + '</span>' : '') +
+      '<time' + (isNaN(d) ? '' : ' datetime="' + esc(d.toISOString()) + '"') + '>' + esc(quando(n.data)) + '</time></div>';
+  }
+  function titulo(n, tag) { return '<' + tag + '><a href="' + esc(linkOk(n.link)) + '" target="_blank" rel="noopener noreferrer">' + esc(n.titulo) + '</a></' + tag + '>'; }
+  function img(src) { return '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">'; }
+
+  function destaqueHtml(n) {
+    var foto = imagemOk(n.imagem);
+    return '<article class="pr-destaque' + (foto ? ' com-imagem' : '') + '">' +
+      (foto ? '<span class="pr-destaque-foto">' + img(foto) + '</span>' : '') +
+      '<div class="pr-destaque-txt">' + meta(n) + titulo(n, 'h2') +
+      (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') +
+      '<span class="pr-ler" aria-hidden="true">Ler a notícia <span>↗</span></span></div></article>';
+  }
+  function itemHtml(n) {
+    var foto = imagemOk(n.imagem);
+    return '<article class="pr-item' + (foto ? ' com-imagem' : '') + '"><div class="pr-item-txt">' + meta(n) + titulo(n, 'h3') +
+      (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') + '</div>' +
+      (foto ? '<span class="pr-thumb">' + img(foto) + '</span>' : '') + '</article>';
+  }
+
+  function desenharFiltros() {
+    var conta = {};
+    itens.forEach(function (n) { if (n.tema) conta[n.tema] = (conta[n.tema] || 0) + 1; });
+    var temas = Object.keys(conta).sort(function (a, b) { return conta[b] - conta[a]; });
+    if (estado.tema && temas.indexOf(estado.tema) === -1) estado.tema = '';
+    $('prTemas').innerHTML = [''].concat(temas).map(function (t) {
+      var ativo = t === estado.tema;
+      return '<button type="button" data-pr-tema="' + esc(t) + '" aria-pressed="' + ativo + '"' + (ativo ? ' class="ativo"' : '') + '>' + (t ? esc(t) : 'Todos') + '</button>';
+    }).join('');
+    var porFonte = {};
+    itens.forEach(function (n) { porFonte[n.fonteId] = (porFonte[n.fonteId] || 0) + 1; });
+    var comNoticia = fontes.filter(function (f) { return porFonte[f.id]; });
+    if (estado.fonte && !porFonte[estado.fonte]) estado.fonte = '';
+    $('prFonte').innerHTML = '<option value="">Todas as fontes</option>' + comNoticia.map(function (f) {
+      return '<option value="' + esc(f.id) + '"' + (f.id === estado.fonte ? ' selected' : '') + '>' + esc(f.nome) + ' (' + porFonte[f.id] + ')</option>';
+    }).join('');
+    $('prFontes').innerHTML = comNoticia.map(function (f) {
+      var ativo = f.id === estado.fonte;
+      return '<li><button type="button" data-pr-fonte="' + esc(f.id) + '" aria-pressed="' + ativo + '"' + (ativo ? ' class="ativo"' : '') + '>' +
+        '<b>' + esc(f.nome) + '</b>' + (f.descricao ? '<span>' + esc(f.descricao) + '</span>' : '') + '<em>' + porFonte[f.id] + '</em></button></li>';
+    }).join('');
+  }
+
+  function desenhar() {
+    var lista = filtradas();
+    var filtrando = Boolean(estado.busca || estado.tema || estado.fonte);
+    var partes = [];
+    var resumo = lista.length === 1 ? '1 notícia' : lista.length + ' notícias';
+    if (estado.tema) resumo += ' sobre ' + estado.tema.toLowerCase();
+    if (estado.fonte) resumo += ' de ' + nomeDaFonte(estado.fonte);
+    if (estado.busca) resumo += ' com «' + estado.busca + '»';
+    $('prResultado').innerHTML = esc(resumo) + (filtrando ? ' <button type="button" class="pr-limpar" data-pr-limpar>Limpar filtros</button>' : '');
+    if (!lista.length) {
+      $('prLista').innerHTML = '<div class="pr-vazio"><p>Nenhuma notícia encontrada com esses filtros.</p><button type="button" data-pr-limpar>Ver todas as notícias</button></div>';
+      $('prMais').hidden = true;
+      return;
+    }
+    // sem filtro, a notícia mais recente com foto e resumo abre a página
+    if (!filtrando) {
+      var iD = -1;
+      lista.slice(0, 8).some(function (n, i) { if (imagemOk(n.imagem) && n.resumo && n.resumo.length > 60) { iD = i; return true; } return false; });
+      if (iD === -1) lista.slice(0, 8).some(function (n, i) { if (n.resumo && n.resumo.length > 60) { iD = i; return true; } return false; });
+      if (iD === -1) iD = 0;
+      partes.push(destaqueHtml(lista[iD]));
+      lista = lista.slice(0, iD).concat(lista.slice(iD + 1));
+    }
+    var atual = null;
+    lista.slice(0, estado.mostrando).forEach(function (n) {
+      var g = grupo(n.data);
+      if (g !== atual) {
+        if (atual !== null) partes.push('</div>');
+        partes.push('<h2 class="pr-grupo">' + g + '</h2><div class="pr-itens">');
+        atual = g;
+      }
+      partes.push(itemHtml(n));
+    });
+    if (atual !== null) partes.push('</div>');
+    $('prLista').innerHTML = partes.join('');
+    $('prMais').hidden = lista.length <= estado.mostrando;
+  }
+
+  function mudou() { estado.mostrando = POR_VEZ; gravarEndereco(); desenharFiltros(); desenhar(); }
+
+  function ligarEventos() {
+    var espera = null;
+    $('prBusca').value = estado.busca;
+    $('prBusca').addEventListener('input', function () {
+      window.clearTimeout(espera);
+      espera = window.setTimeout(function () { estado.busca = $('prBusca').value.trim().slice(0, 80); mudou(); }, 160);
+    });
+    $('prFonte').addEventListener('change', function () { estado.fonte = $('prFonte').value; mudou(); });
+    $('prMais').addEventListener('click', function () { estado.mostrando += POR_VEZ; desenhar(); });
+    document.addEventListener('click', function (evento) {
+      var t = evento.target.closest ? evento.target : null;
+      if (!t) return;
+      var tema = t.closest('[data-pr-tema]');
+      if (tema) { estado.tema = tema.getAttribute('data-pr-tema'); mudou(); return; }
+      var fonte = t.closest('[data-pr-fonte]');
+      if (fonte) {
+        var id = fonte.getAttribute('data-pr-fonte');
+        estado.fonte = estado.fonte === id ? '' : id;
+        mudou();
+        var topo = document.querySelector('.pr-grade');
+        if (topo && topo.getBoundingClientRect().top < 0) window.scrollTo({ top:topo.getBoundingClientRect().top + window.scrollY - 80, behavior:'smooth' });
+        return;
+      }
+      if (t.closest('[data-pr-limpar]')) { estado.busca = ''; estado.tema = ''; estado.fonte = ''; $('prBusca').value = ''; mudou(); }
+    });
+    // foto que não carrega some sem deixar buraco
+    document.addEventListener('error', function (evento) {
+      var el = evento.target;
+      if (!el || el.tagName !== 'IMG' || !el.closest) return;
+      var caixa = el.closest('.pr-thumb, .pr-destaque-foto');
+      if (!caixa) return;
+      var art = caixa.closest('.pr-item, .pr-destaque');
+      if (art) art.classList.remove('com-imagem');
+      caixa.remove();
+    }, true);
+    // menu do celular
+    var menu = $('mainNav'), botao = $('menuButton');
+    if (menu && botao) {
+      botao.addEventListener('click', function () { var aberto = menu.classList.toggle('open'); botao.setAttribute('aria-expanded', String(aberto)); });
+      menu.addEventListener('click', function (evento) { if (evento.target.closest('a')) { menu.classList.remove('open'); botao.setAttribute('aria-expanded', 'false'); } });
+    }
+  }
+
+  function iniciar() {
+    lerEndereco();
+    ligarEventos();
+    Promise.all([lerConteudo(), lerNoticias()]).then(function (r) {
+      var conteudo = r[0], noticias = r[1];
+      var previa = document.documentElement.classList.contains('pr-liberado');
+      // site ainda em construção para o público: esta página também fica fechada
+      if (!LOCAL && !previa && !(conteudo && conteudo.emConstrucao === false)) { window.location.replace('/'); return; }
+      if (conteudo) aplicarCores(conteudo.cores);
+      if (conteudo && conteudo.noticias && Array.isArray(conteudo.noticias.sem)) fontesOcultas = conteudo.noticias.sem.filter(function (x) { return typeof x === 'string'; });
+      liberarPagina();
+      dados = noticias && Array.isArray(noticias.itens) ? noticias : { itens:[], fontes:[] };
+      fontes = (Array.isArray(dados.fontes) ? dados.fontes : []).filter(function (f) { return f && typeof f.id === 'string' && fontesOcultas.indexOf(f.id) === -1; });
+      itens = dados.itens.filter(function (n) {
+        return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link) && fontesOcultas.indexOf(n.fonteId) === -1;
+      }).sort(function (a, b) { return String(b.data).localeCompare(String(a.data)); });
+      var q = quando(dados.atualizadoEm);
+      $('prQuando').textContent = q ? 'Atualizado ' + (/^\d/.test(q) ? 'em ' + q : q.charAt(0).toLowerCase() + q.slice(1).replace(', ', ', às ')) : '';
+      if (!itens.length) {
+        $('prLista').innerHTML = '<div class="pr-vazio"><p>' + (noticias ? 'Ainda não há notícias reunidas. Elas aparecem na próxima atualização automática.' : 'As notícias não puderam ser lidas agora. Tente de novo em instantes.') + '</p></div>';
+        $('prResultado').textContent = '';
+        return;
+      }
+      desenharFiltros();
+      desenhar();
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);
+  else iniciar();
+}());

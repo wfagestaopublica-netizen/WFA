@@ -1,0 +1,257 @@
+// Atualiza dados/noticias.json com notícias sobre auditoria, controle externo,
+// contabilidade pública e responsabilidade fiscal. Roda sozinho no GitHub
+// Actions (.github/workflows/noticias.yml); não precisa de nenhuma dependência.
+//
+// Para testar no computador:  node scripts/noticias.mjs
+//
+// Fontes: feeds oficiais (TCU, CFC, CRCMG) e buscas no Google Notícias para
+// quem não publica feed (TCE-MG, AMM) e para a imprensa em geral. Tudo passa
+// por um filtro de assunto, para ficar só o que tem a ver com gestão pública.
+
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { dirname } from 'node:path';
+
+const ARQUIVO = 'dados/noticias.json';
+const MAXIMO = 80;          // quantas notícias o arquivo guarda (a página /noticias/ mostra todas)
+const POR_FONTE = 20;       // para nenhuma fonte tomar conta da lista
+const DIAS = 120;           // notícia mais velha que isso sai
+const AGENTE = 'Mozilla/5.0 (compatible; leitor-rss/1.0)';
+
+const google = (q) => 'https://news.google.com/rss/search?' + new URLSearchParams({ q, hl: 'pt-BR', gl: 'BR', ceid: 'BR:pt-419' });
+
+// min = pontuação mínima de assunto para entrar (feeds gerais pedem mais)
+const FONTES = [
+  { id: 'tcu', nome: 'TCU', descricao: 'Tribunal de Contas da União', url: 'https://portal.tcu.gov.br/rss/noticias.xml', min: 3, tema: 'Controle externo' },
+  { id: 'tce-mg', nome: 'TCE-MG', descricao: 'Tribunal de Contas do Estado de Minas Gerais', url: google('site:tce.mg.gov.br when:45d'), min: 2, tema: 'Controle externo' },
+  { id: 'cfc', nome: 'CFC', descricao: 'Conselho Federal de Contabilidade', url: 'https://cfc.org.br/feed/', min: 3, tema: 'Contabilidade' },
+  { id: 'crcmg', nome: 'CRCMG', descricao: 'Conselho Regional de Contabilidade de Minas Gerais', url: 'https://crcmg.org.br/feed/', min: 3, tema: 'Contabilidade' },
+  { id: 'amm', nome: 'AMM', descricao: 'Associação Mineira de Municípios', url: google('site:portalamm.org.br when:30d'), min: 4, tema: 'Municípios' },
+  { id: 'imprensa', nome: 'Imprensa mineira', descricao: 'Jornais e portais de Minas sobre contas municipais', url: google('("tribunal de contas" OR TCE-MG OR auditoria OR "responsabilidade fiscal" OR "prestação de contas") ("Minas Gerais" OR MG OR mineiro) (prefeitura OR município OR municípios) when:21d'), min: 5, fonteDoItem: true },
+  { id: 'contabilidade', nome: 'Imprensa especializada', descricao: 'Portais de contabilidade e finanças públicas', url: google('"contabilidade pública" OR "contabilidade aplicada ao setor público" OR "gestão fiscal" when:45d'), min: 2, fonteDoItem: true },
+];
+
+// assunto: termos que contam a favor e contra (sem acento, minúsculas)
+const A_FAVOR = [
+  ['tribunal de contas', 4], ['tce', 3], ['tcu', 3], ['controle externo', 4], ['controle interno', 4], ['auditoria', 4],
+  ['prestacao de contas', 4], ['responsabilidade fiscal', 4], ['lrf', 4], ['gestao fiscal', 4], ['contabilidade publica', 4],
+  ['setor publico', 3], ['gasto publico', 3], ['financas publicas', 3], ['transparencia', 3], ['orcament', 3], ['ldo', 3],
+  ['loa', 2], ['ppa', 2], ['rreo', 4], ['rgf', 4], ['sicom', 4], ['mcasp', 4], ['precatorio', 2], ['fundeb', 3], ['fundef', 3],
+  ['licitac', 2], ['contratac', 2], ['irregularidade', 3], ['fiscaliza', 3], ['prefeitura', 1], ['municipio', 1], ['municipal', 1],
+  ['governanca', 2], ['integridade', 2], ['divida', 2], ['despesa com pessoal', 3], ['gastos com pessoal', 3], ['limite', 1],
+  ['repasse', 2], ['fpm', 3], ['reforma tributaria', 2], ['ibs', 1], ['convenio', 2], ['patrimonio publico', 3], ['custos', 1],
+  ['qualidade do gasto', 4], ['contas publicas', 4], ['parecer previo', 4], ['rejeita contas', 4], ['contas rejeitadas', 4],
+];
+const CONTRA = [
+  ['oficina', 6], ['pintura', 6], ['exposicao', 5], ['galeria', 5], ['espaco aberto', 6], ['centro cultural', 6], ['gibi', 4],
+  ['exame de suficiencia', 6], ['gabarito', 6], ['concurso', 4], ['homenagem', 4], ['aniversario', 4], ['natal', 3],
+  ['radioterapia', 5], ['cancer', 5], ['bebidas', 3], ['pos-graduacao', 3], ['mba', 3], ['inscricoes abertas', 3], ['ipva', 3],
+  ['secao das sessoes', 6], ['cidadao honorario', 6], ['titulo de cidadao', 6], ['show', 4], ['guarda municipal', 4], ['futebol', 5], ['carnaval', 3],
+];
+const TEMAS = [
+  ['Controle externo', ['tribunal de contas', 'tce', 'tcu', 'controle externo', 'fiscaliza', 'parecer previo']],
+  ['Auditoria', ['auditoria', 'controle interno', 'irregularidade']],
+  ['Responsabilidade fiscal', ['lrf', 'responsabilidade fiscal', 'gestao fiscal', 'despesa com pessoal', 'gastos com pessoal', 'divida', 'limite']],
+  ['Orçamento', ['orcament', 'ldo', 'loa', 'ppa', 'rreo', 'rgf']],
+  ['Contabilidade', ['contabil', 'mcasp', 'demonstra', 'balanco', 'custos', 'patrimonio']],
+  ['Transparência', ['transparencia', 'acesso a informacao', 'integridade', 'governanca']],
+  ['Municípios', ['municipio', 'prefeitura', 'municipal', 'fpm', 'repasse']],
+];
+
+const semAcento = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const contem = (texto, termo) => new RegExp('(^|[^a-z0-9])' + termo.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(texto);
+function pontuar(texto) {
+  const t = semAcento(texto);
+  let p = 0;
+  for (const [termo, peso] of A_FAVOR) if (contem(t, termo)) p += peso;
+  for (const [termo, peso] of CONTRA) if (contem(t, termo)) p -= peso;
+  return p;
+}
+function temaDe(texto, padrao) {
+  const t = semAcento(texto);
+  for (const [nome, termos] of TEMAS) if (termos.some((x) => contem(t, x))) return nome;
+  return padrao || '';
+}
+
+/* ---- leitura do RSS/Atom sem dependências ---- */
+const ENTIDADES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', hellip: '…', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', ordm: 'º', ordf: 'ª', deg: '°',
+  aacute: 'á', agrave: 'à', acirc: 'â', atilde: 'ã', eacute: 'é', ecirc: 'ê', iacute: 'í', oacute: 'ó', ocirc: 'ô', otilde: 'õ', uacute: 'ú', ccedil: 'ç',
+  Aacute: 'Á', Agrave: 'À', Acirc: 'Â', Atilde: 'Ã', Eacute: 'É', Ecirc: 'Ê', Iacute: 'Í', Oacute: 'Ó', Ocirc: 'Ô', Otilde: 'Õ', Uacute: 'Ú', Ccedil: 'Ç' };
+function decodificar(t) {
+  return t.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&([a-z]+);/gi, (m, n) => (n in ENTIDADES ? ENTIDADES[n] : m));
+}
+function textoPuro(t) {
+  t = (t || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
+  t = decodificar(t);                       // o HTML costuma vir escapado dentro do XML
+  t = t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ');
+  return decodificar(t).replace(/\s+/g, ' ').trim();
+}
+function blocos(xml, tag) {
+  const re = new RegExp('<' + tag + '\\b[^>]*>([\\s\\S]*?)</' + tag + '>', 'gi');
+  const r = [];
+  let m;
+  while ((m = re.exec(xml))) r.push(m[1]);
+  return r;
+}
+function campo(xml, tag) {
+  const m = xml.match(new RegExp('<' + tag + '\\b[^>]*>([\\s\\S]*?)</' + tag + '>', 'i'));
+  return m ? m[1] : '';
+}
+function resumir(t, max = 200) {
+  if (t.length <= max) return t;
+  const corte = t.slice(0, max);
+  return corte.slice(0, corte.lastIndexOf(' ') > 120 ? corte.lastIndexOf(' ') : max).replace(/[\s,.;:–-]+$/, '') + '…';
+}
+// imagem da notícia, quando o feed traz: media:content / media:thumbnail /
+// enclosure, ou a primeira <img> do texto. O Google Notícias não traz imagem.
+function imagemDe(b) {
+  const attr = (tag, nome) => (tag.match(new RegExp('\\b' + nome + '=["\']([^"\']+)["\']', 'i')) || [])[1] || '';
+  for (const tag of b.match(/<(media:content|media:thumbnail|enclosure)\b[^>]*>/gi) || []) {
+    const tipo = attr(tag, 'type'), meio = attr(tag, 'medium');
+    if (/^enclosure/i.test(tag.slice(1)) && !/^image\//i.test(tipo)) continue;
+    if (meio && meio !== 'image') continue;
+    const u = imagemSegura(attr(tag, 'url'));
+    if (u) return u;
+  }
+  const html = decodificar((campo(b, 'content:encoded') || campo(b, 'description')).replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1'));
+  for (const img of html.match(/<img\b[^>]*>/gi) || []) {
+    const largura = Number(attr(img, 'width')), altura = Number(attr(img, 'height'));
+    if ((largura && largura < 200) || (altura && altura < 120)) continue;   // ícones e emojis
+    if (largura && altura && largura / altura > 3.2) continue;             // faixas de propaganda
+    const u = imagemSegura(attr(img, 'src'));
+    if (u) return u;
+  }
+  return '';
+}
+function imagemSegura(u) {
+  if (!u || u.length > 400) return '';
+  try {
+    const a = new URL(decodificar(u).trim());
+    return a.protocol === 'https:' && /\.(jpe?g|png|webp|gif)(\?|$)/i.test(a.pathname + a.search) ? a.href : '';
+  } catch { return ''; }
+}
+function linkSeguro(u) {
+  try { const a = new URL(u.trim()); return a.protocol === 'https:' || a.protocol === 'http:' ? a.href : null; } catch { return null; }
+}
+
+async function baixar(url) {
+  const ctrl = new AbortController();
+  const tempo = setTimeout(() => ctrl.abort(), 25000);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': AGENTE, Accept: 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.5' }, signal: ctrl.signal, redirect: 'follow' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const bytes = new Uint8Array(await res.arrayBuffer());
+    const inicio = new TextDecoder('latin1').decode(bytes.slice(0, 300));
+    const cod = (inicio.match(/encoding=["']([\w-]+)["']/i) || [])[1] || 'utf-8';
+    let dec;
+    try { dec = new TextDecoder(cod); } catch { dec = new TextDecoder('utf-8'); }
+    return dec.decode(bytes);
+  } finally {
+    clearTimeout(tempo);
+  }
+}
+
+function lerFeed(xml, fonte) {
+  const itens = blocos(xml, 'item');
+  const entradas = itens.length ? itens : blocos(xml, 'entry');
+  const agora = Date.now();
+  const r = [];
+  for (const b of entradas) {
+    let titulo = textoPuro(campo(b, 'title'));
+    let link = textoPuro(campo(b, 'link'));
+    if (!link) link = (b.match(/<link\b[^>]*href=["']([^"']+)["']/i) || [])[1] || '';
+    link = linkSeguro(decodificar(link));
+    const quando = new Date(textoPuro(campo(b, 'pubDate')) || textoPuro(campo(b, 'published')) || textoPuro(campo(b, 'updated')) || textoPuro(campo(b, 'dc:date')));
+    if (!titulo || !link || isNaN(quando)) continue;
+    if (agora - quando.getTime() > DIAS * 864e5 || quando.getTime() - agora > 2 * 864e5) continue;
+    const origem = textoPuro(campo(b, 'source'));
+    // no Google Notícias o título termina com " - Nome do veículo"
+    if (origem && titulo.endsWith(' - ' + origem)) titulo = titulo.slice(0, -(origem.length + 3)).trim();
+    let resumo = textoPuro(campo(b, 'description') || campo(b, 'summary'));
+    if (resumo.startsWith(titulo.slice(0, 40)) || /^leia mais|^the post /i.test(resumo)) resumo = '';
+    resumo = resumo.replace(/\s*(O post|The post) .* apareceu primeiro em .*$/i, '').replace(/\s*\[(…|\.\.\.)\]\s*$/, '…');
+    const pontos = pontuar(titulo + ' ' + resumo);
+    if (pontos < fonte.min) continue;
+    const nomeOrigem = fonte.fonteDoItem && origem ? origem.replace(/^:+/, '').slice(0, 40) : fonte.nome;
+    r.push({
+      titulo: titulo.slice(0, 220),
+      link,
+      fonte: nomeOrigem,
+      fonteId: fonte.id,
+      data: quando.toISOString(),
+      resumo: resumir(resumo),
+      imagem: imagemDe(b),
+      tema: temaDe(titulo + ' ' + resumo, fonte.tema),
+      pontos,
+    });
+  }
+  return r.sort((a, b) => b.data.localeCompare(a.data)).slice(0, POR_FONTE);
+}
+
+const chaveDoTitulo = (t) => semAcento(t).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 70);
+const palavras = (t) => new Set(chaveDoTitulo(semAcento(t).replace(/[^a-z0-9 ]/g, ' ')).split(' ').filter((p) => p.length > 3));
+function parecidas(a, b) {
+  let comum = 0;
+  for (const p of a) if (b.has(p)) comum += 1;
+  return comum / (a.size + b.size - comum || 1) >= 0.4;
+}
+const POR_VEICULO = 4;
+
+async function principal() {
+  let anterior = { itens: [] };
+  try { anterior = JSON.parse(await readFile(ARQUIVO, 'utf8')); } catch { /* primeira vez */ }
+
+  const todas = [];
+  const falharam = [];
+  for (const fonte of FONTES) {
+    try {
+      const xml = await baixar(fonte.url);
+      const itens = lerFeed(xml, fonte);
+      console.log(`${fonte.nome}: ${itens.length} notícias no assunto`);
+      todas.push(...itens);
+    } catch (erro) {
+      console.warn(`${fonte.nome}: falhou (${erro.message}); mantendo as notícias anteriores dela`);
+      falharam.push(fonte.id);
+      todas.push(...(anterior.itens || []).filter((n) => n.fonteId === fonte.id));
+    }
+    if (fonte.url.includes('news.google.com')) await new Promise((r) => setTimeout(r, 2000));
+  }
+
+  // sem repetidas: mesmo link ou mesmo título (o mesmo fato em dois veículos)
+  const vistos = new Set();
+  const guardadas = [];
+  const porVeiculo = {};
+  const itens = todas
+    .sort((a, b) => b.data.localeCompare(a.data) || (b.pontos || 0) - (a.pontos || 0))
+    .filter((n) => {
+      const k1 = n.link, k2 = chaveDoTitulo(n.titulo), p = palavras(n.titulo);
+      if (vistos.has(k1) || vistos.has(k2) || guardadas.some((g) => parecidas(p, g))) return false;
+      if (n.fonteId === 'imprensa' || n.fonteId === 'contabilidade') {
+        porVeiculo[n.fonte] = (porVeiculo[n.fonte] || 0) + 1;
+        if (porVeiculo[n.fonte] > POR_VEICULO) return false;
+      }
+      vistos.add(k1); vistos.add(k2); guardadas.push(p);
+      return true;
+    })
+    .slice(0, MAXIMO)
+    .map(({ pontos, ...n }) => n);
+
+  if (!itens.length) {
+    console.warn('Nenhuma notícia encontrada: o arquivo anterior fica como está.');
+    return;
+  }
+  const fontes = FONTES.map(({ id, nome, descricao }) => ({ id, nome, descricao }));
+  if (JSON.stringify(anterior.itens) === JSON.stringify(itens) && JSON.stringify(anterior.fontes) === JSON.stringify(fontes)) {
+    console.log('Nada novo.');
+    return;
+  }
+  await mkdir(dirname(ARQUIVO), { recursive: true });
+  await writeFile(ARQUIVO, JSON.stringify({ atualizadoEm: new Date().toISOString(), fontes, itens }, null, 1) + '\n');
+  console.log(`${itens.length} notícias gravadas em ${ARQUIVO}` + (falharam.length ? ` (falharam: ${falharam.join(', ')})` : ''));
+}
+
+principal().catch((erro) => {
+  console.error(erro);
+  process.exit(1);
+});

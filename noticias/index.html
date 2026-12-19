@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Atualize-se: notícias do TCU, do TCE-MG, dos conselhos de contabilidade e da AMM sobre controle externo, contabilidade pública e responsabilidade fiscal, reunidas automaticamente pela WFA Gestão Pública.">
+  <meta name="theme-color" content="#071b2b">
+  <title>Atualize-se | WFA Gestão Pública</title>
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261218j">
+  <link rel="stylesheet" href="/assets/css/pagina-noticias.css?v=20261218f">
+  <script>
+    /* Enquanto o site estiver em construção, esta página só abre na mesma aba
+       da pré-visualização (wfagestaopublica.com.br/#homepage). O resto é
+       decidido em pagina-noticias.js, que lê o conteúdo publicado. */
+    (function () {
+      var liberado = false;
+      try { liberado = sessionStorage.getItem('wfaPreviaPublica') === '1'; } catch (erro) { liberado = false; }
+      document.documentElement.className = liberado ? 'pr-liberado' : 'pr-aguardando';
+    }());
+  </script>
+</head>
+<body class="pagina-noticias">
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>Assessoria contábil especializada em gestão pública</span>
+      <div class="utility-links"><a href="/#municipios">Atuação em Minas Gerais</a><a href="/#contato">Solicitar atendimento</a></div>
+    </div>
+  </div>
+
+  <header class="main-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="WFA Gestão Pública — página inicial">
+        <span class="brand-symbol" aria-hidden="true"><span class="wf-letters">WF</span><span class="a-letter"></span></span>
+        <span class="brand-name"><strong>WFA</strong><span>Gestão Pública</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="/#empresa">A empresa</a><a href="/#servicos">Soluções</a><a href="/#municipios">Atuação</a><a href="/#metodo">Método</a><a href="/noticias/" aria-current="page">Atualize-se</a><a href="/#contato">Contato</a>
+      </nav>
+      <a class="client-login pr-falar" href="/#contato">Fale com a WFA</a>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    </div>
+  </header>
+
+  <main class="pr">
+    <h1 class="pr-oculto">Atualize-se: notícias sobre controle externo, contabilidade pública e responsabilidade fiscal</h1>
+
+    <div class="pr-barra">
+      <div class="container pr-barra-dentro">
+        <div class="pr-temas" id="prTemas" role="group" aria-label="Filtrar por assunto"></div>
+        <div class="pr-ferramentas">
+          <label class="pr-busca">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+            <input type="search" id="prBusca" placeholder="Buscar notícias" aria-label="Buscar nas notícias" autocomplete="off">
+          </label>
+          <select id="prFonte" class="pr-fonte" aria-label="Filtrar por fonte"><option value="">Todas as fontes</option></select>
+        </div>
+      </div>
+    </div>
+
+    <div class="container pr-grade">
+      <div class="pr-conteudo">
+        <div class="pr-situacao"><p class="pr-resultado" id="prResultado" aria-live="polite"></p><span class="pr-atualizado" id="prQuando"></span></div>
+        <div class="pr-lista" id="prLista">
+          <div class="pr-esqueleto"></div><div class="pr-esqueleto"></div><div class="pr-esqueleto"></div>
+        </div>
+        <button type="button" class="pr-mais" id="prMais" hidden>Mostrar mais notícias</button>
+      </div>
+
+      <aside class="pr-lado" aria-label="Fontes">
+        <p class="pr-rotulo">Fontes</p>
+        <ul class="pr-fontes" id="prFontes"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="/"><span class="brand-symbol" aria-hidden="true"><span class="wf-letters">WF</span><span class="a-letter"></span></span><span class="brand-name"><strong>WFA</strong><span>Gestão Pública</span></span></a><p>Assessoria contábil, orçamentária e fiscal para uma gestão pública mais clara, segura e responsável.</p></div>
+      <div class="footer-column"><b>Navegação</b><a href="/#empresa">A empresa</a><a href="/#servicos">Soluções</a><a href="/#municipios">Atuação</a><a href="/#metodo">Método</a><a href="/noticias/">Atualize-se</a><a href="/#contato">Contato</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 WFA Gestão Pública</span><span>Rigor técnico. Presença mineira.</span></div>
+  </footer>
+
+  <script src="/assets/js/pagina-noticias.js?v=20261218f" defer></script>
+</body>
+</html>

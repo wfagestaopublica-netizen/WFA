@@ -1,0 +1,43 @@
+# Atualiza dados/noticias.json sozinho, quatro vezes por dia.
+# Só cria um commit quando aparecem notícias novas. Nunca mexe em conteudo/.
+# Para rodar na hora: aba Actions > "Atualizar notícias" > Run workflow.
+name: Atualizar notícias
+
+on:
+  schedule:
+    - cron: '17 1,7,13,19 * * *'   # 22h17, 4h17, 10h17 e 16h17 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buscar notícias
+        run: node scripts/noticias.mjs
+      - name: Gravar se mudou
+        run: |
+          git add dados/noticias.json
+          if git diff --cached --quiet; then
+            echo "Sem notícias novas."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza notícias"
+          for tentativa in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 10
+          done
+          exit 1

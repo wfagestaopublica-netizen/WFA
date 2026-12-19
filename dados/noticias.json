@@ -1,0 +1,582 @@
+{
+ "atualizadoEm": "2026-12-19T00:21:26.184Z",
+ "fontes": [
+  {
+   "id": "tcu",
+   "nome": "TCU",
+   "descricao": "Tribunal de Contas da União"
+  },
+  {
+   "id": "tce-mg",
+   "nome": "TCE-MG",
+   "descricao": "Tribunal de Contas do Estado de Minas Gerais"
+  },
+  {
+   "id": "cfc",
+   "nome": "CFC",
+   "descricao": "Conselho Federal de Contabilidade"
+  },
+  {
+   "id": "crcmg",
+   "nome": "CRCMG",
+   "descricao": "Conselho Regional de Contabilidade de Minas Gerais"
+  },
+  {
+   "id": "amm",
+   "nome": "AMM",
+   "descricao": "Associação Mineira de Municípios"
+  },
+  {
+   "id": "imprensa",
+   "nome": "Imprensa mineira",
+   "descricao": "Jornais e portais de Minas sobre contas municipais"
+  },
+  {
+   "id": "contabilidade",
+   "nome": "Imprensa especializada",
+   "descricao": "Portais de contabilidade e finanças públicas"
+  }
+ ],
+ "itens": [
+  {
+   "titulo": "TCEMG adequa regras do Sicom à nova sistemática de remessas",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXBNMFk2SVhSWDRjVkZfUE9Ibzd1ZWZaQjJoVEl0cjVjZTBjTUZQczd1YzZodW1yeTZKYktyd0x1RExoZlhwa25RVTQ0VDZnMUo0X3N5U1NKWkdiN2ItR0ZwZWRxNy1LMl9hbGFMQVdzQnNwSUQyMkp2VEhVWXA3eWhlX3hBLWhWbWpRUkJ5UGxjRGpGMDZJbA?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-18T19:13:33.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-18T17:09:24.000Z",
+   "resumo": "Ensaio discute a responsabilização de gestores públicos e propõe critérios para a definição de débitos",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/18/download.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "TCU estabelece novas regras para desenvolvimento e uso de soluções digitais",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-18T16:58:02.000Z",
+   "resumo": "Portaria permite que unidades e servidores do Tribunal desenvolvam soluções tecnológicas, com controles de acordo com o nível de risco e regras específicas para o uso de inteligência artificial",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/18/7fa4b0fa-4c7c-47ec-9434-40913b9f9638.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Senado aprova texto para regulamentar Conselho de Gestão Fiscal",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOUd4RVBQQS1WbmFDeHd4WUZ2UXN1UzNfWXdkREU3S3hfWWtDdVU3c1FxTFVQak51dFlRTnR0SnZXWnZsSDl2bGt6TEpFSXJ0WlpVd2JQLTI4TXJxWVFCcWlkeXhjYXh3SU1NWTBVRG1JbUx3VzhjQzBSUDBrYko3T2VIMTRSN3phQWtLT3psakt2VlhRS195MmpMcHpLNG9ISmp6Xw?oc=5",
+   "fonte": "Mix Vale",
+   "fonteId": "contabilidade",
+   "data": "2026-12-17T23:31:44.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Acordo Paulista renegocia R$ 70 bilhões em dívidas e transforma a gestão fiscal do Estado",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmMzSVZWNDBUb3V1YU9laEVwdVQ5UEd5ZHRhOUF5NnluQVZHNGFRTWdfX0FOcGlGaDkydXA0ZHZzSW4wUGlzcUtIc0xTTXVwZnRRUkpzVFFZSlMxVW9SNE1LSnFtMmZMNVZqYTBxOXNWZVZrVUYyc1M5NEd5UHhIRkpsbldjdm83bkJjc1I0TFkyVGJWdVpoSFJFQlRBbWRtQzV1aEh2dFRzeDl6SkJhRzdrWVdzcVUxZmZFdWtCclhybzFNWEw2bmVUWQ?oc=5",
+   "fonte": "Jornal Digital da Região Oeste",
+   "fonteId": "contabilidade",
+   "data": "2026-12-17T16:38:55.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "CGE-MG consulta população sobre prioridades de auditoria para 2027",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWl4YV84QTNpZm9BSjhQS1dTVnh2bTZ5dGtWZkE4MGlyakZpbWhaMEhjdVhZeXpsNzZyN0hTTG1vQmRLM211Q2Ixb2ZldlRwcFIzcFNSSWlGODJhTXJ5cXU5OUFXWVJSRTRrUWtzdlJEekhIYUJGY0JQb3p0cE00ODZGLVlMX2RQRUtITk9RaVVZVFo0QVRjNV83Tm9tdHAzMnc?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-17T16:23:32.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Auditoria"
+  },
+  {
+   "titulo": "Linguagem simples amplia o acesso da sociedade às informações do controle externo",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/linguagem-simples-amplia-o-acesso-da-sociedade-as-informacoes-do-controle-externo",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-17T15:32:25.000Z",
+   "resumo": "Atricon publica manual para orientar os tribunais de contas na adoção da linguagem simples. TCU realiza consulta pública sobre materiais voltados ao tema",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/17/Manual_de_Linguagem_Simples_nos_Tribunais_de_Contas.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Tribunal de Contas emite três alertas sobre a gestão fiscal de Andradina",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVJnYzRHTEpvZTB5a21ka2JwMzZfdFdpRm9pMS1nWEZ2SlRwd091bHNaT0tTVDdjOFpoMEZzZ0pMX2RTdUZkQ1BoWVFlR0tNdm9Id1IwUlhEM3dpWUo3SG1MTXlnckpQRXJzd0xOSE5uRzQzQWpOeUdfWlBPVTNJTk9Pckh1QkZnZ2RrclRYQWlNV3QxMkFJd3VQWDF5QURvSlFvemJfRnZ0MHZUV1VoeWNpc0Z0SkVKSjlURUJvUUxYUGZ0eUE?oc=5",
+   "fonte": "Hojemais.com.br",
+   "fonteId": "contabilidade",
+   "data": "2026-12-17T11:18:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Senado aprova Política Nacional de Economia Circular e avança na regulamentação do Conselho de Gestão Fiscal",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMV93aHplVnljZ1BoQXVqTDFwUjJkQXZhaDN4Xzk4cWxWYVVXSkk2MUl2ZFIxZ0o2WFB2WGNPb3ptS2Q1WFJMQjl3bmpRLWIyRGVROWQzYUQzbXVYVVA0R0hQc2hOYjEyT1NfLXNJWFZhbjB6RWc?oc=5",
+   "fonte": "ABC Agora",
+   "fonteId": "contabilidade",
+   "data": "2026-12-16T22:21:11.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Indicação de Marcílio Barenco para conselheiro do TCEMG é aprovada pela ALMG",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1AzOUdiODh0dnlEZjdxekhEUHAxM3JkVl9JVDc5Rkp2cW9ia0dDcDBjV3RoR0FOenFReE43ZXIwYzlWTWtEM1BZZWx3RHVYT1dicnVnOExoNEt3cDVFdGJNREhmMUVRM0ZUZ3Z0SW5odWdGZHFGdzliYnQtWWlEWUZ0ZnFBcjNVRHhpQTVjbEtXME8zbjJvRER3eTJYTHdzaXVnZERMNlBvODRHSEFLX1pLQnYzcDdhZVBURjhYSEpqdTds?oc=5",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-16T21:04:21.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Regulamentação do Conselho de Gestão Fiscal é aprovada",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanRBWTNIMDdUckNCSGZ5dENfWF9tRlZZMEJBZjAzejI5QXZuR2ZneEtKaGtuUVdkTktSWkZ4SmVXOU9WMUx3RVRPVmRYc3ZCdWhhVUk5MHFTYktUNU9MbDQxWkxPM0RpRGF4TEVCbHJ2clFxY2xQUHRRS3AtSHo4MzhpT0ZfVDBBalNRaHNJLUZhcmNBTklmMWV2c0tJQTRIUEh3bnFYZnN2a1ZBX3c?oc=5",
+   "fonte": "Senado Federal",
+   "fonteId": "contabilidade",
+   "data": "2026-12-16T19:04:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Sumário Executivo traz análise sobre Custo Brasil no setor de telecomunicações",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/sumario-executivo-traz-analise-sobre-custo-brasil-no-setor-de-telecomunicacoes",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-16T18:06:09.000Z",
+   "resumo": "Documento apresenta pontos relevantes da auditoria que avaliou principais barreiras que compõem o Custo Brasil e seus impactos nos pequenos provedores",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/Custo-Brasil-Telecom-1920x1080.png",
+   "tema": "Auditoria"
+  },
+  {
+   "titulo": "Senado autoriza crédito para programa de gestão fiscal do Ministério da Fazenda — Rádio Senado",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdWtlMmxHT0pteFdpaG1WQVBiZkVXQi1EbjZabFU0ejBHRUY0WHg2UDBJeDhFOEJ6bkZxWkVDY0FqUkVKVnloc05aVzBVZHk0Zlk1ekw4SnV1dFJqbHN1cTU0bGY0d1M0RXYwY1V0clFuMkVBMnYzWkZwMWpWTWMxbWRsWld1NUhpcWtrb21TX0RxLS0wU2FkUmx0SUlTZERkU1F6WlhfQVdKLU11MXcwMm5ablpPd25SYVRkclI1bW5BSmhJenlxUGhRTGFNRWM?oc=5",
+   "fonte": "Senado Federal",
+   "fonteId": "contabilidade",
+   "data": "2026-12-16T17:57:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "TCU avalia gestão de resultados e riscos comerciais da Pré-Sal Petróleo S/A",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-avalia-gestao-de-resultados-e-riscos-comerciais-da-pre-sal-petroleo-s-a",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-16T14:00:53.000Z",
+   "resumo": "Auditoria na empresa pública federal analisou relação entre maximização dos resultados econômicos e redução de riscos operacionais, logísticos, contratuais e de mercado",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/IMGL6112.JPG",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Brasil na ONU fortalece integração do controle e amplia alcance das auditorias",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/brasil-na-onu-fortalece-integracao-do-controle-e-amplia-alcance-das-auditorias",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-16T12:14:48.000Z",
+   "resumo": "Em dois anos, o projeto AuditaONU mobilizou 150 auditores e contribuiu para o aprimoramento das práticas de fiscalização no Brasil e no exterior",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/8976f754-b2d5-4ac8-a22f-7ba9ecb4019e.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Contrata +Valor em Saúde: TCU expõe resultados de auditorias colaborativas no SUS",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/contrata-valor-em-saude-tcu-expoe-resultados-de-auditorias-colaborativas-no-sus",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-16T11:46:19.000Z",
+   "resumo": "Com mais de 600 inscritos, seminário fortalece atuação integrada das instituições de controle para melhorar eficiência e qualidade dos serviços hospitalares",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/Portal_do_TCU_Card_Destaque_e_Noticia_960x540px.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Primeiro leilão para contratar energia em baterias é analisado pelo TCU",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/primeiro-leilao-para-contratar-energia-em-baterias-e-analisado-pelo-tcu",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-15T18:06:03.000Z",
+   "resumo": "Auditoria avaliou preparação do primeiro leilão brasileiro para contratar armazenamento de energia em baterias. Riscos apontados não comprometem concorrência",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/15/leilao.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "link": "https://crcmg.org.br/noticias/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos/",
+   "fonte": "CRCMG",
+   "fonteId": "crcmg",
+   "data": "2026-12-15T17:48:24.000Z",
+   "resumo": "Por Receita Federal A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro…",
+   "imagem": "",
+   "tema": "Contabilidade"
+  },
+  {
+   "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
+   "link": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
+   "fonte": "CFC",
+   "fonteId": "cfc",
+   "data": "2026-12-15T17:46:12.000Z",
+   "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber…",
+   "imagem": "https://cfc.org.br/wp-content/uploads/2026/12/C6AF2ADB-46DC-40EC-868E-779504F9B11A.png",
+   "tema": "Contabilidade"
+  },
+  {
+   "titulo": "Prefeituras recebem repasses de ICMS e Fundeb nesta terça (15/12)",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTJOOU9xaTQzdFVneElfWnBYODhVTTJ0WEVnX0xsczUxMC1zTzQ3N25NQkVCNzY1QUtuc0VEWEtsYVZZNUlPTzh4RUtJRlJxVkx4eW5HLVRUWDY5TkdwNi0xRHBuU0t4cUdYZzlGS3Q0Tlg1eVpoOVNRTWliOWxFQjBRVkdYMHhraDNQZy1DY1hCV2JCeUFjbG5MaGI?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-15T14:58:30.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios"
+  },
+  {
+   "titulo": "Tribunal analisa Projeto de Lei Orçamentária Anual para 2027",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/tribunal-analisa-projeto-de-lei-orcamentaria-anual-para-2027",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-15T13:52:35.000Z",
+   "resumo": "Auditoria verifica que orçamento da União para o próximo ano é compatível com a meta, mas tem pouca folga",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/15/loa-tcu.png",
+   "tema": "Auditoria"
+  },
+  {
+   "titulo": "Nova Mutum fica em 2º lugar em prêmio nacional de gestão fiscal e transparência",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb3FINWstMUFWMDgtRThCalNxUTJQbHB0d1dia0VWYUpnSHN4U3hCcWs3MHA4Q0xxR2c3UnM3MEhNMWxLQmE3ekY4SzdOYm1WWHlOVDM5NEw1U3NaZ19zTG9mVWw2am1vWFhfT3ZTVWJHRDV0dGJja283LU5RV1FFVGhfTlBzVTZyRmtBWEs5em5yOTlIbTNFTjRORW02LUtJZlRCZ3RSSkRjLW4yTHRPcnN3VTBzZ0wtS2RIV2FuLWFsRWRNZldzbw?oc=5",
+   "fonte": "Fatos de Mato Grosso",
+   "fonteId": "contabilidade",
+   "data": "2026-12-15T12:05:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "TCE-PR e Secretaria da Fazenda firmam acordo para aprimorar gestão fiscal e contabilidade pública",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnBjQnNOVWJpa3plN1Rxc253Nm12M1psVGhLUl9FUzg5TWMxNVRTdkktZjhJTlhjd1BGdkk3MFZTY2FsRkx5REFLM0FVeTNjTDIyWngxSmFVSXZRRm5ocHpQZlNmaUJ5YVlJLWpleUhydHRiVzlacDRwNjRjZzhkNTV1bldOSEt0YVVBUmNINmRJS1FfR2FrS1lVYnZtWU9jQXBZcGlzQ2tyVy1ucjBJeFNiRjlwdGVOQ1JqRzFpWWt4bEk3WVE?oc=5",
+   "fonte": "Associação das Emissoras de Radiodifusão",
+   "fonteId": "contabilidade",
+   "data": "2026-12-14T23:57:19.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Painel debate efeitos da reforma tributária nas concessões de infraestrutura",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/painel-debate-efeitos-da-reforma-tributaria-nas-concessoes-de-infraestrutura",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-14T14:03:43.000Z",
+   "resumo": "TCU e AGU reuniram setores público e privado para ouvir dúvidas e preocupações de cada segmento. Objetivo foi encontrar soluções que tragam segurança jurídica para investidores e consumidores",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/14/_JHC6519.JPG",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "COMUNICADO SICOM N. 16/2026",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03TkQ4OG11Z1lxeENIU0xTNm1fczNZc2U5MnYtRjBfT2RsanE0bURvWjZwUGFkRDZySXpMcWg5d3o1blBhYXhtN3g4VGtPN0xOejA0VW9QMFFYdlJhemMxaEl1S3k4c3NySGZUdjE3Q0EwODNKQ2NsbWs4YzY?oc=5",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-13T19:51:38.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "AMM aponta que 10 municípios terão aumento no FPM em 2027",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXUyekN6dENsb2lUUVdmRC1aNDZtTGJWOVlWaHN4aFZxSHk0M3cxNXVMVExmZms5WHk4QkxsaDBlcUtRYVAtcGpScmZSWFp0RkFRei1vcURpMHM0ZlR2akZiMEVscldsaE1JMk81VS04SHJadkFYMDNuWUh0ZlE3cl9GMWE3T25TcGVCaFA1MkFVYkxCYUE?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-11T17:20:10.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios"
+  },
+  {
+   "titulo": "Tribunal lança gibi que aproxima o controle externo do dia a dia dos cidadãos",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/tribunal-lanca-gibi-que-aproxima-o-controle-externo-do-dia-a-dia-dos-cidadaos",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-11T09:30:08.000Z",
+   "resumo": "Publicação apresenta, por meio de histórias em quadrinhos, trabalhos do TCU nas áreas de saúde, educação e meio ambiente",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/11/FCF_0135.JPG",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Prefeitura realiza capacitação “Comunicação em Auditoria Interna”",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmtqcHNiT1Zya2NOVnF1dUExQmcyZ2NsYVJpY0owZEY3cGxWOXdHSGNDRnhqakEtdjg2QzZHOW9xVHQtWDVXMzluVlV6LXFJcE5TSFVXLU9yejJVM2ZWUzZaZnpaZ3JoRUZNQVMyUHNGOUVrTFY2Y2xLa25ndFZ2QS1jQ0g2TDhCbUxwYzhlMURvN05yb2pWX09nVVg2SlRnSndiNDRMQ1Rqek55?oc=5",
+   "fonte": "Portal da Prefeitura de Uberlândia",
+   "fonteId": "imprensa",
+   "data": "2026-12-10T20:36:15.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Auditoria"
+  },
+  {
+   "titulo": "Municípios mineiros recebem R$1,35bi do repasse de 1% do FPM hoje (10)",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUo3S09tLW1xTE5LSy1WeDhienM1VFR2RzUtd3ZWaXM5cVFjUTh0NTgzbjBBRzZwRHp3aHZncklsN0h3MXBFdGs3RFFaLWdhSm9DclUzc25SQlRhRUx0OU82ZnplazhTUDI0bTFfTDE3UlhIZEVpZFR3SEJ4QlpxSmZQQjNNd0w0bk1TNHppRWgxY0tkeV9kbGhkOTlLMm13?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-10T16:34:35.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios"
+  },
+  {
+   "titulo": "TCU lança consulta pública sobre Guia de Linguagem Simples e Glossário do Controle",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-lanca-consulta-publica-sobre-guia-de-linguagem-simples-e-glossario-do-controle",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-09T17:44:10.000Z",
+   "resumo": "Público pode opinar sobre clareza e eficácia de publicações até 1º de fevereiro de 2027",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/0af0b869-5f12-48a7-a5c6-606480f85032.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Ministro Jorge Oliveira toma posse como presidente do TCU",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-09T15:23:36.000Z",
+   "resumo": "Com o ministro Antonio Anastasia na Vice-Presidência, a nova gestão para o biênio 2027-2028 terá como diretrizes a continuidade dos projetos institucionais, a modernização e o diálogo com os gestores…",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/Posse_Jorge_3.JPG",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Professora do ISC recebe prêmio por adaptar jogo ao ensino de políticas públicas",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/professora-do-isc-recebe-premio-por-adaptar-jogo-ao-ensino-de-politicas-publicas",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-09T14:03:55.000Z",
+   "resumo": "Débora Costa Ferreira ficou em segundo lugar com simulação lúdica que inclui o controle externo em negociações e busca de acordo",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/caapa_-.jpg",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Mestrado Profissional do TCU tem artigo premiado no XX Congresso ANPCONT",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/mestrado-profissional-do-tcu-tem-artigo-premiado-no-xx-congresso-anpcont",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-09T12:53:35.000Z",
+   "resumo": "Estudo sobre transparência das contas de Goiás foi premiado; outras três pesquisas do programa de pós-graduação também foram aprovadas",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/Imagem_ia.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "TRIBUNAL DE CONTAS DO ESTADO DE MINAS GERAIS Processo: Natureza: Segurado(a): CPF do Segurado(a): PENSÃO CIVIL ADAO SOUZA DOS S",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zUkxFM2VCa1FWOTBhUkNRSEJYVU9ic3l1VzVyeDVTN0VNUHo0aUQ5OUNnX1hCOGlOS29pLW1DWFprajZFQThLdkRFeXhPd1diSDdxZ0dRSkxYVi04bFZScTV5TFY1MG42YWdOZXFrVWkyZw?oc=5",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-09T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Senado aprova empréstimo de R$ 301 milhões para modernizar gestão fiscal do Piauí",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlY1Y1VxWW1meldLTTJsZUFRSzl1YUhVS0d2R2w5T1pLUDlySjRJNm1fczlmMFJOQ1AxQXczMEpSVnl1QWcyS3FVUkdxODd5ek5ZT19mWnRjbHB3Q2FXN0Z6X1JUWlY0LU1rT21majJLQ1c4aklTb2pjaEFCS09vSVV2SkNZTTBpWldPSmFIYlhmSzNNZzBLVm14OE1tNFNxVl9sTnJGMnROdDVTQ001TTVha0JDajk0amFyU1BKUUUtVjlXcW9xX0ZCTWrSAdIBQVVfeXFMTVVSamk5Y3dmSTdEWmg1eXBldHltYWNzV0luMWxjY0FSd1MzTjJqUHJoMEx0TFp5ZERhdy1oNFRaNTk5UXhuRUozMTlHaWVobVZ6cnRBMmZ6RTZRNWRMYzNSRDYtdUtXV0VmMXV2c01JM3FnTEo5QnNsR0o4MmlZMFlpU2JaMFJCM2pNaE1mZW5FYkxFazJPVkQzaHA2MW9jS09BYmpKWHVia2wzeW1nV1F4SlJSbXBGUTcyc2VRWEcwdnZRbWw4Z2hBRTN3TTVCSjZn?oc=5",
+   "fonte": "Portal Piauí Hoje",
+   "fonteId": "contabilidade",
+   "data": "2026-12-09T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-desafios-da-fiscalizacao-do-mercado-de-bebidas",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-07T16:15:36.000Z",
+   "resumo": "Cristiane Foja, presidente-executiva da Abrabe, e Cézar Batalha, auditor do Tribunal, debatem formas de atuação do mercado ilegal e ações para enfrentar o problema",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/07/FCF_0135.JPG",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Avanço significativo na gestão fiscal e contábil das empresas",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ09KellndlJwVzVGY2VnckktaU5yMFRVWU9NME5Hd3FIYm52bnoxV1VoMzdsQUdEOXRxNm9TTWVFdlRUaWFOSldJZ1pKaTVDNC1tM2pmVklidE5TWDZYcTkyNGtmN0dwVVdvVmJ2dzlEUjd2Q0QyTG1fLUV5U3kyRDJXUkFFOEFvNGdXM2FMa1oxY1FnTjh5ekktNHM1QTRfcGsxREhwZ1JFM3NaSTJmOE1zRGNMU05ZWWkzdXE5dlJsYVRtVWpJV0VBLTNGcGY1?oc=5",
+   "fonte": "Jornal de Angola",
+   "fonteId": "contabilidade",
+   "data": "2026-12-07T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Guia de Custos avança nos estados e fortalece o papel da contabilidade pública na qualidade do gasto",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQek1DV0dHOVgtV1JRX3c1T2R5NmdwUE0ySXo0aWh5SEVhUElidDNLUHE1X085VHpiV3hfejRlSkdkd1JYaGFOMWtCUTZTcmlBbDdIOW80TUg1N0FVd09BYThnZlllZV9LcWxnNkZKMkRPQ0l3Nzhrb2QyblVqQU1PUG9rSWsyN001enFtTnJfejREYWlPUHNyZ0k5am5nMjFyRUFuZkVQbmhYYVdWem5YRnpUWnV2cFJ6ZkVYWko2WjZHXzc3R3hHOA?oc=5",
+   "fonte": "Conselho Federal de Contabilidade:: |",
+   "fonteId": "contabilidade",
+   "data": "2026-12-05T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Contabilidade"
+  },
+  {
+   "titulo": "Fiscalizações do TCU são destaque no 2º Fórum Nacional de Auditoria de TI",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/fiscalizacoes-do-tcu-sao-destaque-no-2%C2%BA-forum-nacional-de-auditoria-de-ti",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-04T14:31:11.000Z",
+   "resumo": "Auditores apresentaram trabalhos do Tribunal sobre inteligência artificial, implantação de sistemas, aquisições de TI e computação em nuvem",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/WhatsApp_Image_2026-11-30_at_18.37.58.jpeg",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Eficiência na saúde: TCU debate experiências de gestão hospitalar em Goiás e no DF",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/eficiencia-na-saude-tcu-debate-experiencias-de-gestao-hospitalar-em-goias-e-no-df",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-04T13:50:48.000Z",
+   "resumo": "Webinário apresentou boas práticas de gestão integrada, monitoramento de indicadores e otimização dos recursos do SUS",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/mockup_pcx.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "TCU lança guia de orientação sobre precatórios do Fundef",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-lanca-guia-de-orientacao-sobre-precatorios-do-fundef",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-04T12:48:53.000Z",
+   "resumo": "Publicação reúne orientações práticas para gestores e profissionais da educação para fortalecer transparência e controle social dos recursos",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/FUNDEF_PORTALEXTERNO.png",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Decisão do TCU autoriza repasse extra a 18 municípios mineiros",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkdoVUtBaXFTX2VvdnlUYm43anB3Z05FRHdNb05URm8ydk1Ka2U2clB1X2diX1ZtYnRBdUtaYWhlaTFpRElTS3JUY3NjS0pzLW5Zc1JzSktlUmQ0SnUxZ25FajEyZ3czbTdscjAwRmpMSE03N3FFVUVFaW9zY2czSHdUbXQtMkVSdm1OUGJLT1JidEVxbS1jRE1Rc1Y?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-04T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Robô do Tribunal de Contas monitora licitações das 853 cidades mineiras e já fiscalizou R$ 12 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRid2FzT0lJQUV1TzQ2Z2FIb29acXE0Nkxid095YzJLRzh1ZlRCWjBlVk55SXZEYV95dGpkUnhOVDlOR1JFUmZDUEpkRkcxcXJaaFBmdUt5N2t3YkF4b3hfdTM2V3lxYnRFNDVmQ05xSUFXV0cyVG1ZbzQ0SXF4S1RoZ3ZJSVpsX1AyY29hSjRhNXl5YVpVYmRlVjdoZnR5R2pvY29WcUZOUQ?oc=5",
+   "fonte": "Moon BH",
+   "fonteId": "imprensa",
+   "data": "2026-12-04T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "PNTP reconhece instituições de destaque no acesso à informação",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/pntp-reconhece-instituicoes-de-destaque-no-acesso-a-informacao",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-03T17:09:50.000Z",
+   "resumo": "Premiação é idealizada pela Atricon e segue critérios de avaliação que ajudam a medir o grau de transparência das organizações federais",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/03/PNTP_3.jpg",
+   "tema": "Transparência"
+  },
+  {
+   "titulo": "SINDAF-SC leva a Júlio Garcia propostas para modernizar a gestão fiscal e das finanças públicas de SC",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDQ0ZE05MlpZUnczalhlaTNOXzc5dFVHcExkMEJJYnEyQWNXdkFiNDRkQTE1VEFMRFJnRE1vbDlKMDVNQVFNZVdJUmFpVG5iYTJrWkFyaFZjLURVdzRhdDRGdU95VVlLTGhQS0RtQzNaMG1BSUxvbGF5SFRKM3d1X0hhQ0Z4NngzbHBHUmJIRjNOQnlfd2Mza3lyMF9mb3BqQU44ZWo2UTlnTk9sMkpFb2FPRkxCdlVqY0owbnI5OFFMenc5M0lqcFBzR081LXfSAdQBQVVfeXFMTjNNd19QMTAxcWl5ei1nSjhBUFBnUnJXVE04RGZvdURIa0t6cGVrQ3dEM2lBN1Q5aGFoYzNoa3dGZzZvd21fZFJRbVROejN3MUdkUXZWSVZCLU1iS2M4ZVUwR0NUTEtESlBYY2s2dFB2cU1HQjhqaUhsSGFUTndLVkttR1dWU1l4NGVOTVpZY3o1YmlTSGR2RmtCTjZsNkhFN01mZ2tfV0pHbmdobEdYY29oVHBWOWkwVklmRnBCRDd5aF9MYnF3NS1uVXltUEQ3cXMtdkU?oc=5",
+   "fonte": "Blog do Prisco",
+   "fonteId": "contabilidade",
+   "data": "2026-12-03T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Nova regra da LRF exigirá mais controle de despesa para os municípios",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNwYWx5a1FTbDgteVpMLVpQdDdmaVNOenJVeWhZS3N6WFdhZ0JDYzJ0eGdQY1piRU1mM1pTRDF6REs1dkJ3Nk82czB0c0ZGbm5nbXp1UUdlWXp4cnJTRDdYWFpVb2p1WndiaGFjd2FpSmFySTVSVEVPQ2VOakRvRnVCTGZGYzMxeThTZzB2Z2wwRjB3dVFtRk1oRnBIdnpJSEQyZXV3?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-03T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Sejus apresenta experiência na construção de metodologia de custos do Estado em seminário de contabilidade pública",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWt6LW9BcTdqRzJEYTJVVFF0aXhYX0FKaFVubEZYN3hnLXJ0M0U1OEpJQVdoZXp6MHpCX2FYLWFBQ1JWZER3VmtPRm5KMHd0elJXQWIzOUdfZ1VZYVhUWHd5NkdRSDJqNC1wOGVBWVdvZ1RPMVh5NTBfS3RSUlBpWGMwZmN2Q0FJRjdoRTdQSlRNdGdodnVteWk4T0pDMWdJUkpkTHVqazh5aU5lNGJyd3dzSUk1TjJneEV1RzUtdjJvem9rTkc3ZWt1SE9ZNmtQeEdodnlDckJyRTdrVVNYZHdyS3oxX0FQRUR2bUJ5Nk4?oc=5",
+   "fonte": "MidiaNews",
+   "fonteId": "contabilidade",
+   "data": "2026-12-03T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Contabilidade"
+  },
+  {
+   "titulo": "Professor de Contabilidade Pública: salário (dez/2026)",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2xaZUUxd2ZVZDUyV3pNX3cweUdxQmxFYlpWNFRoM29UWHBvRHRBbG9yWWpCNUpST3NYYlRKdlJ6NHQ3b2ZQeTF2YnNTTlhaSXdlQzVHYjZKWHZPbHdLak9DYVVtdkFqS2xaX2pvQVhnOUdxUWZzeVV5ZXZ6NzA4b3hHbEMtX01vc0xr?oc=5",
+   "fonte": "Portal Salário",
+   "fonteId": "contabilidade",
+   "data": "2026-12-03T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Contabilidade"
+  },
+  {
+   "titulo": "Acordo AMM, TRF6, TCEMG e Caixa devolve mais R$ 2,3 mi a municípios",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkVxVWpzV0FJNlZ1SnZIVHkwQms5LUxLT3ZQX1ZSY1JXZDR1NVRqdzhLLTAwTzRiNEZhRGpiS2xRcW1ocTYyMkx4WnZWTmtuSEg1WXp4enNBbDROdW1uZHRWTlFJazU5cHJiQXc1Z1RxWUZxRWpFZjN3VktxWG1Jb3pPWngzdDY2RkxGUVJkYmtRcnpjMTFhVFNINEd1QQ?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-02T21:00:49.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Qive automatiza gestão fiscal e reduz custos no setor imobil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa0ptTkZqdTdQcWRlLXd2OFFGZ2ZfZnNJcHNrOHdOcVphemhrVFh5QzZtaEI0OUpsR1pIb041ZGJNNHdhUHVuVFRMYWZFLXZsTERDcnJoRFRJMkpyNnJtWno1TWFiMVltZHpFXzZpNGxkYUpLT1lzUTRoVWRRVldKNFdyYV83MEdVNkJiVThHcktPR0NJRVM3TjFFQzFGWVdwMGZfVHJ0VGxLcVd2SVF4Zng1U0w3WmxjejRsaHNB0gHDAUFVX3lxTE4tbkFqVF95dWtoUWpLdTFqUzMxTmhwbVNKUGhETEV3V0ZRVkxPMkpEXzRhdEFacW1aamNWLUxzMHRSM3NPdUE1YkZZZ0hOamhWQVlGRDRmdzRqaTBKS2RWc2VRaE9yY203RjRfWWx1SFNSQlRUdnFjTEVCMmFvUlhsVG5uRlhIQy1fckR1Z1lkNWlzLTlic013M0xVdFVTaEoweUxjWVVneVlUUUc1TFVVanpBU3BLVi1fUy1uXzRyOXplMA?oc=5",
+   "fonte": "Estado de Minas",
+   "fonteId": "contabilidade",
+   "data": "2026-11-30T22:15:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Demora do TCE em gestões passadas livra ex-vereadores de Nova Lima de devolver verba paga sem prestação de contas",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY3lpSDlTU3FkbVRQZXNhZHB0NTdsOEZqODhmaTlIcV9RTGg1cWFLU0ZpYTJyOXlZUUxZVGEtN0ViRUp6TUNXbWwyRkR2OVhsOTJxNmlRVTdvSGRnWGEzRmw5dWp3cEYwT2dvWVdaNUI1cFJyNVlqOWxKdndlWlNhcW5FeHJtTVZscUpmRnhsMnVrdHF4NEVROG1MSEZ0V0tRcXpiUEYwOFd3TzdDNV9pcXdmVmgwbmsxeFdKUExJSmV6LVNoYlpZa0dYYjZzNXItWGxDbjRFcktPaTA0UWtvZg?oc=5",
+   "fonte": "O Fator",
+   "fonteId": "imprensa",
+   "data": "2026-11-30T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "MUNICÍPIOS MINERADORES | AMIG Brasil defende autonomia municipal na fiscalização",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnBIc1h3bU11eXhGdDJIeE5LS0NZMV82MW53R2JYMzRCSTAxS3BhdlpsdXg1WjJZTVBEX1J1WG5YeVVDcVVTdFd5aVFtbWVxSHdBMjBTYVIwQ080MHRqNWZlSkxGT0w5Z29iNnVvU0FCTHhabEtQb19TNXNDNVZyamhSZTRMemhJSTRjRUtoNV8wSE5UcHRyWA?oc=5",
+   "fonte": "Brasil Mineral",
+   "fonteId": "imprensa",
+   "data": "2026-11-30T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
+   "titulo": "Municípios podem consultar resultados da Complementação-VAAR do Fundeb",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUS1mQ0dQVUU3UGY3WWRocXhjeVQzS29Oa3QtdU9EbGpValJkMUpJSVNQYmpodEYxb1c3ZlJ2Tmg4WWwxcm1WY1Jfd0JCTXJTcEZxRWRwdkI2STNMaFVmaGhOVFV0dGdhRHpBcWx4TlBqYkI3RmdQOHFhX2gwUVMwLWctMkpZTmhkb2NoNGY3eTFLMkxkUTB5bG5tOFYwWFVzSUlrOUxXUQ?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-11-26T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios"
+  },
+  {
+   "titulo": "Segundo repasse do FPM será creditado nesta quinta-feira (19/11)",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVHhpdUdhNHVEejM5U0NiVnRQd0J6aU53MXowX1VzemdkR25mekw4UXdWaG9FNERaVGgtaGlxVW11dkZicjZMbnhIOEs3Q2k3U05fcTV3WmJlS0c2ZmxiQ0JzVVJUUTcwR2NGeWhmdTNxODAzYkh0THg3bzZNYjBOQTdSdnNsaXcxT3pYUHJ4RUhYUjdmNlVsbDA2MA?oc=5",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-11-19T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios"
+  }
+ ]
+}

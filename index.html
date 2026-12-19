@@ -6,7 +6,8 @@
   <meta name="description" content="WFA Gestão Pública — assessoria contábil, orçamentária e fiscal para municípios de Minas Gerais.">
   <meta name="theme-color" content="#071b2b">
   <title>WFA Gestão Pública | Assessoria Contábil em Minas Gerais</title>
-  <link rel="stylesheet" href="/assets/css/site.css?v=20260825g">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261218j">
+  <link rel="stylesheet" href="/assets/css/editor.css?v=20261218h">
 </head>
 <body class="em-construcao" data-construcao="on">
   <div class="construction-gate" id="constructionGate" role="dialog" aria-label="Site em construção">
@@ -78,7 +79,7 @@
         <span class="brand-name"><strong data-bloco="main-header.b2">WFA</strong><span data-bloco="main-header.b3">Gestão Pública</span></span>
       </a>
       <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
-        <a data-bloco="main-header.b4" href="#empresa">A empresa</a><a data-bloco="main-header.b5" href="#servicos">Soluções</a><a data-bloco="main-header.b6" href="#municipios">Atuação</a><a data-bloco="main-header.b7" href="#metodo">Método</a><a data-bloco="main-header.b8" href="#contato">Contato</a>
+        <a data-bloco="main-header.b4" href="#empresa">A empresa</a><a data-bloco="main-header.b5" href="#servicos">Soluções</a><a data-bloco="main-header.b6" href="#municipios">Atuação</a><a data-bloco="main-header.b7" href="#metodo">Método</a><a data-bloco="main-header.b11" href="/noticias/">Atualize-se</a><a data-bloco="main-header.b8" href="#contato">Contato</a>
       </nav>
       <button data-bloco="main-header.b9" class="client-login" type="button" data-open-login><span class="user-icon" aria-hidden="true"></span> Login</button>
       <button data-bloco="main-header.b10" class="menu-button" id="menuButton" type="button" aria-label="Abrir menu" aria-expanded="false">Menu</button>
@@ -102,6 +103,15 @@
           </div>
         </div>
         <aside class="hero-sidecard"><span data-bloco="inicio.b11">31</span><h2 data-bloco="inicio.b12">Compromisso com Minas Gerais.</h2><p data-bloco="inicio.b13">Técnica nacional, proximidade regional e responsabilidade em cada entrega.</p><i></i></aside>
+      </div>
+    </section>
+
+    <section class="news news-faixa" id="noticias" aria-label="Notícias sobre gestão pública">
+      <div class="container news-corpo">
+        <div class="news-filtros" id="newsFiltros" role="group" aria-label="Filtrar notícias por assunto" hidden></div>
+        <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+        <div class="news-acoes"><span class="news-setas"><button type="button" data-news-seta="-1" aria-label="Notícia anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" data-news-seta="1" aria-label="Próxima notícia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></span><a class="news-ver-todas" href="/noticias/">Ver todas <span aria-hidden="true">→</span></a></div>
+        <div class="news-rodape"><a class="news-mais" id="newsMais" href="/noticias/" hidden>Ver todas as notícias</a><p class="news-nota" id="newsNota"></p></div>
       </div>
     </section>
 
@@ -199,7 +209,7 @@
   <footer>
     <div class="container footer-main">
       <div class="footer-brand"><a class="brand" href="#inicio"><span class="brand-symbol" aria-hidden="true"><span data-bloco="footer.b1" class="wf-letters">WF</span><span class="a-letter"></span></span><span class="brand-name"><strong data-bloco="footer.b2">WFA</strong><span data-bloco="footer.b3">Gestão Pública</span></span></a><p data-bloco="footer.b4">Assessoria contábil, orçamentária e fiscal para uma gestão pública mais clara, segura e responsável.</p></div>
-      <div class="footer-column"><b data-bloco="footer.b5">Navegação</b><a data-bloco="footer.b6" href="#empresa">A empresa</a><a data-bloco="footer.b7" href="#servicos">Soluções</a><a data-bloco="footer.b8" href="#municipios">Atuação</a><a data-bloco="footer.b9" href="#metodo">Método</a><a data-bloco="footer.b10" href="#contato">Contato</a></div>
+      <div class="footer-column"><b data-bloco="footer.b5">Navegação</b><a data-bloco="footer.b6" href="#empresa">A empresa</a><a data-bloco="footer.b7" href="#servicos">Soluções</a><a data-bloco="footer.b8" href="#municipios">Atuação</a><a data-bloco="footer.b9" href="#metodo">Método</a><a data-bloco="footer.b17" href="/noticias/">Atualize-se</a><a data-bloco="footer.b10" href="#contato">Contato</a></div>
       <div class="footer-column"><b data-bloco="footer.b11">Sistema</b><button data-bloco="footer.b12" type="button" data-open-login>Fazer login ↗</button><span data-bloco="footer.b13">Ambiente reservado</span><span data-bloco="footer.b14">Minas Gerais • Brasil</span></div>
     </div>
     <div class="container footer-bottom"><span data-bloco="footer.b15">© 2026 WFA Gestão Pública</span><span data-bloco="footer.b16">Rigor técnico. Presença mineira.</span></div>
@@ -462,14 +472,18 @@
       </div>
     </div>
     <div class="drop-overlay" id="dropOverlay" hidden><div><strong>Solte os PDFs aqui</strong><span>Os relatórios são identificados automaticamente</span></div></div>
-    <div class="cms-format-bar" id="cmsFormatBar" hidden><button type="button" id="cmsFmtBold" title="Negrito"><b>N</b></button><button type="button" id="cmsFmtItalic" title="Itálico"><i>I</i></button><button type="button" id="cmsFormatOn" title="Destaque na fonte do site">Destaque</button><span class="cms-cores"><button type="button" data-cor="cor-ouro" style="--c:#c39a57" title="Dourado" aria-label="Dourado"></button><button type="button" data-cor="cor-navy" style="--c:#0a2940" title="Azul escuro" aria-label="Azul escuro"></button><button type="button" data-cor="cor-vermelho" style="--c:#b72d35" title="Vermelho" aria-label="Vermelho"></button><button type="button" data-cor="cor-branco" style="--c:#ffffff" title="Branco" aria-label="Branco"></button><button type="button" class="cms-cor-livre" id="cmsCorLivreBotao" title="Escolher outra cor" aria-label="Escolher outra cor">+</button><input type="color" id="cmsCorLivre" value="#205e8a" tabindex="-1" aria-hidden="true"></span><button type="button" id="cmsFormatOff" title="Remover formatação do trecho">Limpar</button></div>
+    <div class="cms-format-bar" id="cmsFormatBar" hidden><button type="button" id="cmsFmtBold" title="Negrito" aria-label="Negrito" data-ic="bold"></button><button type="button" id="cmsFmtItalic" title="Itálico" aria-label="Itálico" data-ic="italic"></button><button type="button" id="cmsFmtUnder" title="Sublinhado" aria-label="Sublinhado" data-ic="underline"></button><button type="button" id="cmsFormatOn" title="Destaque na fonte do site" aria-label="Destaque" data-ic="sparkle"></button><i class="cms-sep"></i><span class="cms-cores"><button type="button" data-cor="cor-ouro" style="--c:#c39a57" title="Dourado" aria-label="Dourado"></button><button type="button" data-cor="cor-navy" style="--c:#0a2940" title="Azul escuro" aria-label="Azul escuro"></button><button type="button" data-cor="cor-vermelho" style="--c:#b72d35" title="Vermelho" aria-label="Vermelho"></button><button type="button" data-cor="cor-branco" style="--c:#ffffff" title="Branco" aria-label="Branco"></button><button type="button" class="cms-cor-livre" id="cmsCorLivreBotao" title="Escolher outra cor" aria-label="Escolher outra cor" data-ic="plus"></button><input type="color" id="cmsCorLivre" value="#205e8a" tabindex="-1" aria-hidden="true"></span><i class="cms-sep"></i><span class="cms-alinhar" aria-label="Alinhamento do bloco"><button type="button" data-alinhar="left" title="Alinhar à esquerda" data-ic="al-left"></button><button type="button" data-alinhar="center" title="Centralizar" data-ic="al-center"></button><button type="button" data-alinhar="right" title="Alinhar à direita" data-ic="al-right"></button><button type="button" data-alinhar="justify" title="Justificar" data-ic="al-justify"></button></span><i class="cms-sep"></i><button type="button" id="cmsFormatOff" title="Remover formatação do trecho" aria-label="Limpar formatação" data-ic="clear-format"></button></div>
     <div class="cms-edit-bar" id="cmsEditBar">
-      <span class="cms-bar-title">Modo de edição</span>
+      <span class="cms-bar-title"><i class="cms-bar-ponto"></i>Modo de edição</span>
+      <span class="cms-bar-teste" id="cmsBarTeste" hidden>Cópia de teste</span>
       <span class="cms-bar-count" id="cmsBarCount">Nenhuma alteração</span>
-      <button type="button" id="cmsBarColors">🎨 Cores do site</button>
+      <i class="cms-sep"></i>
+      <button type="button" id="cmsBarUndo" title="Desfazer a última mudança de layout" data-ic="undo" disabled>Desfazer</button>
+      <button type="button" id="cmsBarColors" title="Cores e fontes do site inteiro" data-ic="palette">Cores e fontes</button>
+      <i class="cms-sep"></i>
+      <button type="button" class="cms-bar-drop" id="cmsBarDiscard" title="Apagar todas as alterações não publicadas" data-ic="trash" disabled>Descartar</button>
+      <button type="button" id="cmsBarExit" title="Sair da edição sem publicar" data-ic="exit">Sair</button>
       <button type="button" class="cms-bar-save" id="cmsBarPublish" disabled>Publicar alterações</button>
-      <button type="button" id="cmsBarExit">Sair sem publicar</button>
-      <button type="button" class="cms-bar-drop" id="cmsBarDiscard" disabled>Descartar tudo</button>
       <span class="cms-bar-status" id="cmsBarStatus" hidden></span>
     </div>
     <div class="cms-color-panel" id="cmsColorPanel" hidden>
@@ -486,9 +500,15 @@
           <label><input type="color" data-cms-var="--ink" value="#102331"><span>Cor do texto corrido</span></label>
         </div>
         <button type="button" id="cmsResetCores">Voltar às cores originais</button>
+        <h4 class="cms-fontes-titulo">Fontes do site</h4>
+        <p>Valem para a homepage inteira. Para mudar só um texto, clique nele e use o painel à direita.</p>
+        <div class="cms-palette-grid">
+          <label class="cms-fonte"><span>Títulos</span><select id="cmsFonteTitulos"></select></label>
+          <label class="cms-fonte"><span>Texto corrido</span><select id="cmsFonteTexto"></select></label>
+        </div>
       </div>
     </div>
-    <button class="cms-img-btn" id="cmsImgBtn" type="button" hidden>⤒ Trocar imagem</button>
+    <button class="cms-img-btn" id="cmsImgBtn" type="button" data-ic="image" hidden>Trocar imagem</button>
     <div class="site-preview-bar previa" id="previewPublicBar"><span>Pré-visualização — o site ainda não está aberto ao público</span><button type="button" id="endPreview">Encerrar</button></div>
     <div class="site-preview-bar" id="sitePreviewBar"><span>Pré-visualizando a homepage como visitante</span><button type="button" id="backToApp">Voltar ao sistema</button></div>
 
@@ -508,6 +528,6 @@
 
   <script src="/assets/js/firebase-config.js" defer></script>
   <script src="/assets/js/firebase-auth.js" type="module"></script>
-  <script src="/assets/js/editor-homepage.js?v=20260825g" defer></script>
+  <script src="/assets/js/editor-homepage.js?v=20261218j" defer></script>
 </body>
 </html>
