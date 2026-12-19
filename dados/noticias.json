@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-19T06:11:20.989Z",
+ "atualizadoEm": "2026-12-19T10:58:11.235Z",
  "fontes": [
   {
    "id": "tcu",
@@ -40,13 +40,19 @@
  "itens": [
   {
    "titulo": "TCEMG adequa regras do Sicom à nova sistemática de remessas",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXBNMFk2SVhSWDRjVkZfUE9Ibzd1ZWZaQjJoVEl0cjVjZTBjTUZQczd1YzZodW1yeTZKYktyd0x1RExoZlhwa25RVTQ0VDZnMUo0X3N5U1NKWkdiN2ItR0ZwZWRxNy1LMl9hbGFMQVdzQnNwSUQyMkp2VEhVWXA3eWhlX3hBLWhWbWpRUkJ5UGxjRGpGMDZJbA?oc=5",
+   "link": "https://portalamm.org.br/noticias/tcemg-adequa-regras-do-sicom-a-nova-sistematica-de-remessas",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-12-18T19:13:33.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Os setores de contabilidade e de controle interno dos municípios devem manter os procedimentos atuais para o fechamento de 2026 e acompanhar as orientações",
+   "imagem": "https://api.portalamm.org.br/uploads/news/sicom-tcemg-1797615314992-505111600.webp",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXBNMFk2SVhSWDRjVkZfUE9Ibzd1ZWZaQjJoVEl0cjVjZTBjTUZQczd1YzZodW1yeTZKYktyd0x1RExoZlhwa25RVTQ0VDZnMUo0X3N5U1NKWkdiN2ItR0ZwZWRxNy1LMl9hbGFMQVdzQnNwSUQyMkp2VEhVWXA3eWhlX3hBLWhWbWpRUkJ5UGxjRGpGMDZJbA?oc=5",
+   "linha": "Os setores de contabilidade e de controle interno dos municípios devem manter os procedimentos atuais para o fechamento de 2026 e acompanhar as orientações",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) publicou no Diário Oficial de Contas de 15 de dezembro de 2026 a Instrução Normativa nº 05/2026, aprovada pelo Tribunal Pleno em 10 de dezembro, que altera a Instrução Normativa nº 3/2015.",
+    "A instrução disciplina a remessa, pelos municípios, dos instrumentos de planejamento e das informações orçamentárias, financeiras, contábeis, operacionais e patrimoniais por meio do Sistema Informatizado de Contas dos Municípios (Sicom)."
+   ]
   },
   {
    "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
@@ -56,7 +62,13 @@
    "data": "2026-12-18T17:09:24.000Z",
    "resumo": "Ensaio discute a responsabilização de gestores públicos e propõe critérios para a definição de débitos",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/18/download.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Ensaio discute a responsabilização de gestores públicos e propõe critérios para a definição de débitos",
+   "trecho": [
+    "A Revista do Tribunal de Contas da União (RTCU) publicou nesta quinta-feira (17/12) o artigo \"Proporcionalidade e responsabilidade do gestor público perante os tribunais de contas: entre a ilusão da reparação integral do dano e a modulação do débito\", do procurador do Ministério Público junto ao TCU (MPTCU) Rodrigo Medeiros de Lima.",
+    "O ensaio analisa a responsabilidade dos gestores públicos no controle externo à luz dos princípios da proporcionalidade e da racionalidade. O autor discute em que circunstâncias o valor a ser ressarcido aos cofres públicos pode ser ajustado à gravidade da conduta e às condições do agente, com base no Código Civil e na Lei de Introdução às Normas do Direito Brasileiro (Lindb).",
+    "O texto reúne doutrina, jurisprudência do TCU e experiências de outros países que adotam o modelo de tribunal de contas. Também aborda temas ainda pouco explorados no controle externo brasileiro, como a culpa concorrente da administração pública. Ao final, o autor propõe critérios para orientar decisões mais previsíveis, coerentes e proporcionais."
+   ]
   },
   {
    "titulo": "TCU estabelece novas regras para desenvolvimento e uso de soluções digitais",
@@ -66,37 +78,60 @@
    "data": "2026-12-18T16:58:02.000Z",
    "resumo": "Portaria permite que unidades e servidores do Tribunal desenvolvam soluções tecnológicas, com controles de acordo com o nível de risco e regras específicas para o uso de inteligência artificial",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/18/7fa4b0fa-4c7c-47ec-9434-40913b9f9638.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Portaria permite que unidades e servidores do Tribunal desenvolvam soluções tecnológicas, com controles de acordo com o nível de risco e regras específicas para o uso de inteligência artificial",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) estabeleceu novas regras para criar, contratar, testar, usar e desativar soluções de tecnologia, incluindo as que usam inteligência artificial (IA). O novo modelo de governança está previsto na Portaria-TCU 180, de 9 de dezembro de 2026, publicada em 10 de dezembro e já em vigor. A norma substitui a regulamentação vigente desde 2017.",
+    "A medida busca conciliar a autonomia das unidades do Tribunal no desenvolvimento de soluções digitais com a necessidade de garantir a segurança da informação, a proteção de dados pessoais e o uso eficiente dos recursos institucionais.",
+    "Criar tecnologia ficou muito mais fácil. Hoje existem ferramentas que permitem montar sistemas e automações quase sem programar, chamadas de plataformas de baixo código ou sem código. Há programas usados pela internet mediante assinatura, sem instalação. Existem ainda ferramentas de inteligência artificial capazes de gerar textos, analisar documentos e executar tarefas."
+   ]
   },
   {
    "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeVlvVmlpc2JqZzduWEk1ZzFJVl9UcnRvS0pJOVVHT3BIV3p4Mm9lMWVQNE5WSWc0R3E5SU1naFRQX2JVbVV5U01rRS1lRWVKNGlVMVpUdGQtUDF6WDEzMU5IekJVSGtyOUtQaXQ0ZnNWaHJpRWtpVHN3dGpiNlVOVjA4WjRHSzFaaWtuaV80elJrcGI5NG9KWkRadWhqUzRTbzczcHZsNjQydw?oc=5",
+   "link": "https://www.contabeis.com.br/noticias/81892/senado-avanca-com-regulamentacao-do-conselho-de-gestao-fiscal/",
    "fonte": "Portal Contábeis",
    "fonteId": "contabilidade",
    "data": "2026-12-17T17:30:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "PL prevê 15 integrantes e define atribuições do Conselho de Gestão Fiscal previsto na LRF.",
+   "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74807-df4f037167ed21af7c843188ea403db3-og.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeVlvVmlpc2JqZzduWEk1ZzFJVl9UcnRvS0pJOVVHT3BIV3p4Mm9lMWVQNE5WSWc0R3E5SU1naFRQX2JVbVV5U01rRS1lRWVKNGlVMVpUdGQtUDF6WDEzMU5IekJVSGtyOUtQaXQ0ZnNWaHJpRWtpVHN3dGpiNlVOVjA4WjRHSzFaaWtuaV80elJrcGI5NG9KWkRadWhqUzRTbzczcHZsNjQydw?oc=5",
+   "linha": "PL prevê 15 integrantes e define atribuições do Conselho de Gestão Fiscal previsto na LRF.",
+   "trecho": [
+    "Após a aprovação na CTFC, o projeto seguiu para a Comissão de Constituição, Justiça e Cidadania (CCJ), onde aguardava a designação de um relator em 16 de dezembro de 2026.",
+    "A proposta tem origem no PL 3.744/2000, apresentado na Câmara dos Deputados, e busca regulamentar o artigo 67 da Lei Complementar 101/2000, que prevê a criação do Conselho de Gestão Fiscal."
+   ]
   },
   {
    "titulo": "Acordo Paulista renegocia R$ 70 bilhões em dívidas e transforma a gestão fiscal do Estado",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmMzSVZWNDBUb3V1YU9laEVwdVQ5UEd5ZHRhOUF5NnluQVZHNGFRTWdfX0FOcGlGaDkydXA0ZHZzSW4wUGlzcUtIc0xTTXVwZnRRUkpzVFFZSlMxVW9SNE1LSnFtMmZMNVZqYTBxOXNWZVZrVUYyc1M5NEd5UHhIRkpsbldjdm83bkJjc1I0TFkyVGJWdVpoSFJFQlRBbWRtQzV1aEh2dFRzeDl6SkJhRzdrWVdzcVUxZmZFdWtCclhybzFNWEw2bmVUWQ?oc=5",
+   "link": "https://jornaldigitaldaregiaooeste.com.br/acordo-paulista-renegocia-r-70-bilhoes-em-dividas-e-transforma-a-gestao-fiscal-do-estado/",
    "fonte": "Jornal Digital da Região Oeste",
    "fonteId": "contabilidade",
    "data": "2026-12-17T16:38:55.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Compatilhe essa matéria O programa <b>Acordo Paulista</b> alcançou a marca expressiva de mais de R$ 70 bilhões em dívidas renegociadas, beneficiando diretamente mais de 66 mil contribuintes desde a…",
+   "imagem": "https://jornaldigitaldaregiaooeste.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-02-11-at-14.20.50.jpeg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmMzSVZWNDBUb3V1YU9laEVwdVQ5UEd5ZHRhOUF5NnluQVZHNGFRTWdfX0FOcGlGaDkydXA0ZHZzSW4wUGlzcUtIc0xTTXVwZnRRUkpzVFFZSlMxVW9SNE1LSnFtMmZMNVZqYTBxOXNWZVZrVUYyc1M5NEd5UHhIRkpsbldjdm83bkJjc1I0TFkyVGJWdVpoSFJFQlRBbWRtQzV1aEh2dFRzeDl6SkJhRzdrWVdzcVUxZmZFdWtCclhybzFNWEw2bmVUWQ?oc=5",
+   "linha": "Compatilhe essa matéria O programa <b>Acordo Paulista</b> alcançou a marca expressiva de mais de R$ 70 bilhões em dívidas renegociadas, beneficiando diretamente mais de 66 mil contribuintes desde a estreia de sua primeira chamada pública em 2024. A iniciativa é conduzida pela Procuradoria Geral do Estado de São Paulo…",
+   "trecho": [
+    "Há quatro anos, o Governo de São Paulo coloca 46 milhões de pessoas no centro de suas ações,…",
+    "O programa <b>Acordo Paulista</b> alcançou a marca expressiva de mais de R$ 70 bilhões em dívidas renegociadas, beneficiando diretamente mais de 66 mil contribuintes desde a estreia de sua primeira chamada pública em 2024. A iniciativa é conduzida pela Procuradoria Geral do Estado de São Paulo (PGE/SP) e fundamenta-se como um dos pilares do Plano São Paulo na Direção Certa, focado em inovação administrativa, responsabilidade fiscal e atração de novos…"
+   ]
   },
   {
    "titulo": "CGE-MG consulta população sobre prioridades de auditoria para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWl4YV84QTNpZm9BSjhQS1dTVnh2bTZ5dGtWZkE4MGlyakZpbWhaMEhjdVhZeXpsNzZyN0hTTG1vQmRLM211Q2Ixb2ZldlRwcFIzcFNSSWlGODJhTXJ5cXU5OUFXWVJSRTRrUWtzdlJEekhIYUJGY0JQb3p0cE00ODZGLVlMX2RQRUtITk9RaVVZVFo0QVRjNV83Tm9tdHAzMnc?oc=5",
+   "link": "https://portalamm.org.br/noticias/cge-mg-consulta-populacao-sobre-prioridades-de-auditoria-para-2027",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-12-17T16:23:32.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Auditoria"
+   "resumo": "Pesquisa Cidadã está aberta até 20 de dezembro e aborda temas como saúde, educação, segurança pública e prevenção de desastres",
+   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-17-at-13-1797524539064-709318316.webp",
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWl4YV84QTNpZm9BSjhQS1dTVnh2bTZ5dGtWZkE4MGlyakZpbWhaMEhjdVhZeXpsNzZyN0hTTG1vQmRLM211Q2Ixb2ZldlRwcFIzcFNSSWlGODJhTXJ5cXU5OUFXWVJSRTRrUWtzdlJEekhIYUJGY0JQb3p0cE00ODZGLVlMX2RQRUtITk9RaVVZVFo0QVRjNV83Tm9tdHAzMnc?oc=5",
+   "linha": "Pesquisa Cidadã está aberta até 20 de dezembro e aborda temas como saúde, educação, segurança pública e prevenção de desastres",
+   "trecho": [
+    "A Controladoria-Geral do Estado de Minas Gerais (CGE-MG), por meio da Auditoria-Geral (AUGE), está realizando a Pesquisa Cidadã para definir as prioridades de auditoria governamental para 2027. A iniciativa busca ouvir a população mineira e identificar temas considerados relevantes para orientar o planejamento das ações de fiscalização do próximo ano."
+   ]
   },
   {
    "titulo": "Linguagem simples amplia o acesso da sociedade às informações do controle externo",
@@ -106,37 +141,62 @@
    "data": "2026-12-17T15:32:25.000Z",
    "resumo": "Atricon publica manual para orientar os tribunais de contas na adoção da linguagem simples. TCU realiza consulta pública sobre materiais voltados ao tema",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/17/Manual_de_Linguagem_Simples_nos_Tribunais_de_Contas.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Atricon publica manual para orientar os tribunais de contas na adoção da linguagem simples. TCU realiza consulta pública sobre materiais voltados ao tema",
+   "trecho": [
+    "Tornar as decisões e os resultados das fiscalizações dos tribunais de contas mais acessíveis à sociedade é um dos objetivos da adoção da linguagem simples no controle externo. A medida contribui para fortalecer a transparência, ampliar a participação cidadã e facilitar o cumprimento das deliberações pelos gestores públicos.",
+    "Para incentivar a adoção dessas práticas, a Associação dos Membros dos Tribunais de Contas do Brasil (Atricon) publicou o Manual de Linguagem Simples nos Tribunais de Contas. O documento reúne orientações para a elaboração de textos mais claros, objetivos e acessíveis, sem comprometer a precisão técnica e jurídica das informações.",
+    "O manual apresenta conceitos, técnicas e exemplos de aplicação da linguagem simples em decisões, documentos processuais e relatórios de fiscalização. Também aborda aspectos relacionados à acessibilidade visual e digital e disponibiliza modelos e ferramentas para auxiliar na produção e na revisão de textos."
+   ]
   },
   {
    "titulo": "Tribunal de Contas emite três alertas sobre a gestão fiscal de Andradina",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVJnYzRHTEpvZTB5a21ka2JwMzZfdFdpRm9pMS1nWEZ2SlRwd091bHNaT0tTVDdjOFpoMEZzZ0pMX2RTdUZkQ1BoWVFlR0tNdm9Id1IwUlhEM3dpWUo3SG1MTXlnckpQRXJzd0xOSE5uRzQzQWpOeUdfWlBPVTNJTk9Pckh1QkZnZ2RrclRYQWlNV3QxMkFJd3VQWDF5QURvSlFvemJfRnZ0MHZUV1VoeWNpc0Z0SkVKSjlURUJvUUxYUGZ0eUE?oc=5",
+   "link": "https://www.hojemais.com.br/andradina/noticia/politica/tribunal-de-contas-emite-tres-alertas-sobre-a-gestao-fiscal-de-andradina",
    "fonte": "Hojemais.com.br",
    "fonteId": "contabilidade",
    "data": "2026-12-17T11:18:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Despesas correntes atingem 93,92% das receitas arrecadadas; órgão fiscalizador também aponta incompatibilidade entre metas orçamentárias e insuficiência na redução dos restos a pagar.",
+   "imagem": "https://www.hojemais.com.br/imagem/noticia/750/461/1797506778_79114.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVJnYzRHTEpvZTB5a21ka2JwMzZfdFdpRm9pMS1nWEZ2SlRwd091bHNaT0tTVDdjOFpoMEZzZ0pMX2RTdUZkQ1BoWVFlR0tNdm9Id1IwUlhEM3dpWUo3SG1MTXlnckpQRXJzd0xOSE5uRzQzQWpOeUdfWlBPVTNJTk9Pckh1QkZnZ2RrclRYQWlNV3QxMkFJd3VQWDF5QURvSlFvemJfRnZ0MHZUV1VoeWNpc0Z0SkVKSjlURUJvUUxYUGZ0eUE?oc=5",
+   "linha": "Despesas correntes atingem 93,92% das receitas arrecadadas; órgão fiscalizador também aponta incompatibilidade entre metas orçamentárias e insuficiência na redução dos restos a pagar.",
+   "trecho": [
+    "O Tribunal de Contas do Estado de São Paulo (TCE-SP) emitiu, em 5 de dezembro de 2026, uma notificação contendo três alertas sobre a gestão fiscal da Prefeitura de Andradina. O documento, referente a outubro deste ano, integra o processo TC 3677/989/26, sob relatoria do conselheiro Maxwell Vieira, e identifica como responsável o prefeito Mario Celso Lopes.",
+    "Os apontamentos foram elaborados a partir de informações declaradas pela própria administração municipal ao órgão fiscalizador."
+   ]
   },
   {
    "titulo": "Senado aprova Política Nacional de Economia Circular e avança na regulamentação do Conselho de Gestão Fiscal",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMV93aHplVnljZ1BoQXVqTDFwUjJkQXZhaDN4Xzk4cWxWYVVXSkk2MUl2ZFIxZ0o2WFB2WGNPb3ptS2Q1WFJMQjl3bmpRLWIyRGVROWQzYUQzbXVYVVA0R0hQc2hOYjEyT1NfLXNJWFZhbjB6RWc?oc=5",
+   "link": "https://abcagora.com.br/2026/12/16/senado-aprova-economia-circular/",
    "fonte": "ABC Agora",
    "fonteId": "contabilidade",
    "data": "2026-12-16T22:21:11.000Z",
    "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "imagem": "https://abcagora.com.br/wp-content/uploads/2026/12/Senado-aprova-Politica-Nacional-de-Economia-Circular-e-avanca-na-regulamentacao-do-Conselho-de-Gestao-Fiscal.webp",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMV93aHplVnljZ1BoQXVqTDFwUjJkQXZhaDN4Xzk4cWxWYVVXSkk2MUl2ZFIxZ0o2WFB2WGNPb3ptS2Q1WFJMQjl3bmpRLWIyRGVROWQzYUQzbXVYVVA0R0hQc2hOYjEyT1NfLXNJWFZhbjB6RWc?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Senado Federal aprovou, nesta quarta-feira (16), duas matérias relevantes para a sustentabilidade econômica e a transparência das contas públicas no Brasil, com impacto direto na indústria e nas administrações municipais, inclusive nas sete cidades do Grande ABC. Em plenário, os senadores concluíram a votação do Projeto de Lei (PL) 1.874/2022, que institui a Política Nacional de Economia Circular e segue agora para sanção presidencial."
+   ]
   },
   {
    "titulo": "Indicação de Marcílio Barenco para conselheiro do TCEMG é aprovada pela ALMG",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1AzOUdiODh0dnlEZjdxekhEUHAxM3JkVl9JVDc5Rkp2cW9ia0dDcDBjV3RoR0FOenFReE43ZXIwYzlWTWtEM1BZZWx3RHVYT1dicnVnOExoNEt3cDVFdGJNREhmMUVRM0ZUZ3Z0SW5odWdGZHFGdzliYnQtWWlEWUZ0ZnFBcjNVRHhpQTVjbEtXME8zbjJvRER3eTJYTHdzaXVnZERMNlBvODRHSEFLX1pLQnYzcDdhZVBURjhYSEpqdTds?oc=5",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629411",
    "fonte": "TCE-MG",
    "fonteId": "tce-mg",
    "data": "2026-12-16T21:04:21.000Z",
    "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629411.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1AzOUdiODh0dnlEZjdxekhEUHAxM3JkVl9JVDc5Rkp2cW9ia0dDcDBjV3RoR0FOenFReE43ZXIwYzlWTWtEM1BZZWx3RHVYT1dicnVnOExoNEt3cDVFdGJNREhmMUVRM0ZUZ3Z0SW5odWdGZHFGdzliYnQtWWlEWUZ0ZnFBcjNVRHhpQTVjbEtXME8zbjJvRER3eTJYTHdzaXVnZERMNlBvODRHSEFLX1pLQnYzcDdhZVBURjhYSEpqdTds?oc=5",
+   "linha": "",
+   "trecho": [
+    "A Assembleia Legislativa de Minas Gerais aprovou, por unanimidade, nesta quarta-feira (16/12), a indicação de Marcílio Barenco para o cargo de conselheiro do Tribunal de Contas de Minas Gerais. Barenco foi escolhido pelo governador Mateus Simões a partir da lista tríplice votada e aprovada pelos conselheiros do TCEMG em julho de 2026.",
+    "Ele vai ocupar a vaga aberta com a aposentadoria do então conselheiro Cláudio Terrão, que deixou o Tribunal em outubro de 2024 e foi substituído temporariamente pelo conselheiro-substituto Hamilton Coelho. Barenco vai ocupar a cadeira de conselheiro destinada a integrantes da carreira do Ministério Público de Contas do Estado de Minas Gerais (MPCMG).",
+    "Trajetória reúne experiência na segurança pública e no controle externo",
+    "Marcílio Barenco Corrêa de Mello é formado em Direito pela Universidade Católica de Petrópolis. Antes de ingressar no Ministério Público de Contas, atuou na advocacia privada e na segurança pública."
+   ]
   },
   {
    "titulo": "Sumário Executivo traz análise sobre Custo Brasil no setor de telecomunicações",
@@ -146,17 +206,28 @@
    "data": "2026-12-16T18:06:09.000Z",
    "resumo": "Documento apresenta pontos relevantes da auditoria que avaliou principais barreiras que compõem o Custo Brasil e seus impactos nos pequenos provedores",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/Custo-Brasil-Telecom-1920x1080.png",
-   "tema": "Auditoria"
+   "tema": "Auditoria",
+   "linha": "Documento apresenta pontos relevantes da auditoria que avaliou principais barreiras que compõem o Custo Brasil e seus impactos nos pequenos provedores",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) publicou o sumário executivo Custo Brasil no Setor de Telecomunicações. O documento apresenta, de modo resumido, os pontos mais relevantes encontrados na auditoria realizada para avaliar as principais barreiras que compõem o Custo Brasil no setor de telecomunicações e seus impactos sobre os pequenos provedores de internet.",
+    "A publicação, além de conter os dados da fiscalização, contextualiza o cenário atual dos pequenos provedores e apresenta as conclusões do relatório que serviram de base para as decisões proferidas no Acórdão 2553/2026 - Plenário, sob relatoria do ministro Antonio Anastasia.",
+    "O foco da auditoria se concentrou nas barreiras e políticas públicas que afetam os pequenos provedores de internet e seu ambiente de negócios. Grande parte dos acessos à internet banda larga é resultado do esforço dessas prestadoras, principalmente nas regiões mais remotas ou sem atratividade econômica."
+   ]
   },
   {
    "titulo": "Senado autoriza crédito para programa de gestão fiscal do Ministério da Fazenda — Rádio Senado",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdWtlMmxHT0pteFdpaG1WQVBiZkVXQi1EbjZabFU0ejBHRUY0WHg2UDBJeDhFOEJ6bkZxWkVDY0FqUkVKVnloc05aVzBVZHk0Zlk1ekw4SnV1dFJqbHN1cTU0bGY0d1M0RXYwY1V0clFuMkVBMnYzWkZwMWpWTWMxbWRsWld1NUhpcWtrb21TX0RxLS0wU2FkUmx0SUlTZERkU1F6WlhfQVdKLU11MXcwMm5ablpPd25SYVRkclI1bW5BSmhJenlxUGhRTGFNRWM?oc=5",
+   "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-autoriza-credito-para-programa-de-gestao-fiscal-do-ministerio-da-fazenda",
    "fonte": "Senado Federal",
    "fonteId": "contabilidade",
    "data": "2026-12-16T17:57:00.000Z",
    "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "imagem": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-autoriza-credito-para-programa-de-gestao-fiscal-do-ministerio-da-fazenda/@@images/b4fc3576-1903-4c12-b05e-b119005699b3.jpeg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdWtlMmxHT0pteFdpaG1WQVBiZkVXQi1EbjZabFU0ejBHRUY0WHg2UDBJeDhFOEJ6bkZxWkVDY0FqUkVKVnloc05aVzBVZHk0Zlk1ekw4SnV1dFJqbHN1cTU0bGY0d1M0RXYwY1V0clFuMkVBMnYzWkZwMWpWTWMxbWRsWld1NUhpcWtrb21TX0RxLS0wU2FkUmx0SUlTZERkU1F6WlhfQVdKLU11MXcwMm5ablpPd25SYVRkclI1bW5BSmhJenlxUGhRTGFNRWM?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Senado aprovou um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID) (PRS 80/2026). Os recursos serão usados para financiar o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda. O texto vai à promulgação."
+   ]
   },
   {
    "titulo": "TCU avalia gestão de resultados e riscos comerciais da Pré-Sal Petróleo S/A",
@@ -166,7 +237,13 @@
    "data": "2026-12-16T14:00:53.000Z",
    "resumo": "Auditoria na empresa pública federal analisou relação entre maximização dos resultados econômicos e redução de riscos operacionais, logísticos, contratuais e de mercado",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/IMGL6112.JPG",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Auditoria na empresa pública federal analisou relação entre maximização dos resultados econômicos e redução de riscos operacionais, logísticos, contratuais e de mercado",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) realizou, sob a relatoria do ministro Augusto Nardes, auditoria operacional para avaliar o gerenciamento da Pré-Sal Petróleo S/A (PPSA) em relação ao equilíbrio entre a maximização dos resultados econômicos da União e a mitigação dos riscos operacionais, logísticos, contratuais e de mercado na comercialização do seu excedente em óleo nos contratos de partilha de produção.",
+    "Foram examinadas três frentes: a maturidade de sua estrutura de integridade, a adequação da normatização e dos controles do macroprocesso de comercialização e a existência de processo decisório estratégico formal para avaliação de novos modelos de comercialização.",
+    "\"O objeto da auditoria, portanto, é o processo de comercialização do óleo da União pela PPSA, compreendendo as atividades realizadas pela estatal para monetizar o excedente em óleo de propriedade da União, oriundo dos contratos de partilha de produção (CPP), por meio de diferentes modalidades de venda\", explicou o ministro-relator Augusto Nardes."
+   ]
   },
   {
    "titulo": "Brasil na ONU fortalece integração do controle e amplia alcance das auditorias",
@@ -176,7 +253,12 @@
    "data": "2026-12-16T12:14:48.000Z",
    "resumo": "Em dois anos, o projeto AuditaONU mobilizou 150 auditores e contribuiu para o aprimoramento das práticas de fiscalização no Brasil e no exterior",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/8976f754-b2d5-4ac8-a22f-7ba9ecb4019e.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Em dois anos, o projeto AuditaONU mobilizou 150 auditores e contribuiu para o aprimoramento das práticas de fiscalização no Brasil e no exterior",
+   "trecho": [
+    "A integração entre as instituições de controle brasileiras, os resultados das auditorias internacionais e o legado da experiência para a gestão pública estiveram entre os principais temas da reunião híbrida do presidente do TCU, ministro Vital do Rêgo, com a equipe brasileira que atua no Conselho de Auditores da Organização das Nações Unidas (ONU), em Nova Iorque e com os dirigentes da Secretaria de Controle Externo da ONU. O encontro marcou um balanço dos dois primeiros anos da participação do Brasil no colegiado.",
+    "Desde o início do mandato brasileiro, em julho de 2024, o projeto AuditaONU já mobilizou 150 auditores de 21 das 27 unidades da Federação. Atualmente, a iniciativa conta com equipe de 55 profissionais do TCU, da Controladoria-Geral da União (CGU) e de tribunais de contas estaduais e municipais. A diversidade das equipes também se reflete na participação feminina, que representa 35% dos profissionais que já integraram os trabalhos."
+   ]
   },
   {
    "titulo": "Contrata +Valor em Saúde: TCU expõe resultados de auditorias colaborativas no SUS",
@@ -186,7 +268,13 @@
    "data": "2026-12-16T11:46:19.000Z",
    "resumo": "Com mais de 600 inscritos, seminário fortalece atuação integrada das instituições de controle para melhorar eficiência e qualidade dos serviços hospitalares",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/16/Portal_do_TCU_Card_Destaque_e_Noticia_960x540px.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Com mais de 600 inscritos, seminário fortalece atuação integrada das instituições de controle para melhorar eficiência e qualidade dos serviços hospitalares",
+   "trecho": [
+    "Nos dias 9 e 10 de dezembro, o Tribunal de Contas da União (TCU), em parceria com a Rede Integrar, realizou o 1º Seminário Contrata +Valor em Saúde: Contratualização de Hospitais no SUS. Com mais de 600 inscritos, o evento apresentou os primeiros resultados consolidados das auditorias em contratualização hospitalar realizadas de forma colaborativa por instituições de controle externo e interno de diferentes regiões do país.",
+    "O seminário contou com seis horas de programação, transmitidas pelo canal do TCU no YouTube, e reuniu auditores, gestores públicos, dirigentes hospitalares e profissionais de saúde.",
+    "A iniciativa faz parte da estratégia do TCU de melhorar o desempenho dos hospitais no Sistema Único de Saúde (SUS), considerando que uma contratualização bem estruturada pode ampliar o acesso aos serviços, melhorar a qualidade da assistência e tornar o uso dos recursos públicos mais eficiente."
+   ]
   },
   {
    "titulo": "Primeiro leilão para contratar energia em baterias é analisado pelo TCU",
@@ -196,7 +284,13 @@
    "data": "2026-12-15T18:06:03.000Z",
    "resumo": "Auditoria avaliou preparação do primeiro leilão brasileiro para contratar armazenamento de energia em baterias. Riscos apontados não comprometem concorrência",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/15/leilao.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Auditoria avaliou preparação do primeiro leilão brasileiro para contratar armazenamento de energia em baterias. Riscos apontados não comprometem concorrência",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) realizou a primeira etapa do 1º Leilão de Reserva de Capacidade na forma de Potência por meio de Sistemas de Armazenamento de Energia em Baterias (LRCAP 2026 - Armazenamento). Nessa fase, foram analisados os seguintes tópicos: preparação do leilão, estudos que orientaram suas regras e escolhas feitas pelos órgãos responsáveis. A segunda etapa, prevista para 2027, vai avaliar se os resultados ficaram dentro do esperado e se as regras e os modelos econômicos adotados funcionaram bem.",
+    "A contratação foi organizada em dois leilões. O primeiro, previsto para 2 de dezembro de 2026, foi destinado exclusivamente a sistemas que atendam às exigências de produção nacional definidas pelo BNDES. O segundo, previsto para 4 de dezembro de 2026, foi aberto a sistemas de qualquer origem.",
+    "Os contratos terão duração de quinze anos, com início da operação comercial em 1º de agosto de 2028. As empresas receberão um valor fixo por ano para manter a potência contratada disponível. Esse valor será corrigido pelo IPCA, índice que mede a inflação."
+   ]
   },
   {
    "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
@@ -205,8 +299,14 @@
    "fonteId": "crcmg",
    "data": "2026-12-15T17:48:24.000Z",
    "resumo": "Por Receita Federal A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro…",
-   "imagem": "",
-   "tema": "Contabilidade"
+   "imagem": "https://crcmg.org.br/wp-content/uploads/2022/05/CRCMG-icon-square.png",
+   "tema": "Contabilidade",
+   "linha": "Por Receita Federal A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro […]",
+   "trecho": [
+    "A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026, que consolida, detalha e uniformiza nacionalmente as regras relativas à emissão e à utilização dos documentos fiscais eletrônicos no contexto da Reforma Tributária do Consumo.",
+    "O ato regulamenta obrigações já previstas na Lei Complementar nº 214, de 2025, e nos regulamentos do IBS e da CBS, publicados em abril de 2026. Não altera as regras de incidência, as bases de cálculo, as alíquotas ou a sujeição passiva dos tributos, tampouco modifica as bases sobre as quais vem sendo realizado o trabalho de preparação das empresas para a Reforma Tributária.",
+    "A medida tem como principais objetivos proporcionar segurança jurídica, ampliar a previsibilidade para os contribuintes e facilitar a operacionalização da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS)."
+   ]
   },
   {
    "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
@@ -216,17 +316,30 @@
    "data": "2026-12-15T17:46:12.000Z",
    "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber…",
    "imagem": "https://cfc.org.br/wp-content/uploads/2026/12/C6AF2ADB-46DC-40EC-868E-779504F9B11A.png",
-   "tema": "Contabilidade"
+   "tema": "Contabilidade",
+   "linha": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber quanto custam suas políticas públicas”, de autoria do presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra…",
+   "trecho": [
+    "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber quanto custam suas políticas públicas”, de autoria do presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, publicado nesta terça-feira (15), no portal Congresso em Foco.",
+    "A temática insere-se na agenda institucional do Sistema CFC/CRCs de fortalecimento da contabilidade como instrumento de governança pública, transparência e eficiência na aplicação dos recursos públicos.",
+    "A mensuração dos custos das políticas públicas permite qualificar a tomada de decisões dos gestores, avaliar a eficiência dos serviços prestados à população e ampliar os mecanismos de controle social, contribuindo para uma administração pública orientada por resultados.",
+    "O tema também esteve presente no pronunciamento de Bezerra durante a sessão solene realizada no Senado Federal, na última quinta-feira (10), em homenagem aos 80 anos do Sistema CFC/CRCs e aos 55 anos do Instituto de Auditoria Independente do…"
+   ]
   },
   {
    "titulo": "Prefeituras recebem repasses de ICMS e Fundeb nesta terça (15/12)",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTJOOU9xaTQzdFVneElfWnBYODhVTTJ0WEVnX0xsczUxMC1zTzQ3N25NQkVCNzY1QUtuc0VEWEtsYVZZNUlPTzh4RUtJRlJxVkx4eW5HLVRUWDY5TkdwNi0xRHBuU0t4cUdYZzlGS3Q0Tlg1eVpoOVNRTWliOWxFQjBRVkdYMHhraDNQZy1DY1hCV2JCeUFjbG5MaGI?oc=5",
+   "link": "https://portalamm.org.br/noticias/prefeituras-recebem-repasses-de-icms-e-fundeb-nesta-terca-1512",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-12-15T14:58:30.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Municípios"
+   "resumo": "As prefeituras também recebem o montante destinado à cota-parte do Estado para o Fundeb",
+   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-15-at-11-1797346561464-747600836.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTJOOU9xaTQzdFVneElfWnBYODhVTTJ0WEVnX0xsczUxMC1zTzQ3N25NQkVCNzY1QUtuc0VEWEtsYVZZNUlPTzh4RUtJRlJxVkx4eW5HLVRUWDY5TkdwNi0xRHBuU0t4cUdYZzlGS3Q0Tlg1eVpoOVNRTWliOWxFQjBRVkdYMHhraDNQZy1DY1hCV2JCeUFjbG5MaGI?oc=5",
+   "linha": "As prefeituras também recebem o montante destinado à cota-parte do Estado para o Fundeb",
+   "trecho": [
+    "As prefeituras de Minas Gerais recebem o terceiro repasse da cota-parte do Imposto Sobre Circulação de Mercadorias e Serviços (ICMS), de dezembro de 2026, nesta terça (15/12). Conforme dados da Superintendência Central de Administração Financeira da Secretaria de Estado da Fazenda, o montante bruto é de R$ 1.237.230.035,00.",
+    "As prefeituras também recebem o montante destinado à cota-parte do Estado para o Fundeb. Confira os valores repassados:"
+   ]
   },
   {
    "titulo": "Tribunal analisa Projeto de Lei Orçamentária Anual para 2027",
@@ -236,27 +349,43 @@
    "data": "2026-12-15T13:52:35.000Z",
    "resumo": "Auditoria verifica que orçamento da União para o próximo ano é compatível com a meta, mas tem pouca folga",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/15/loa-tcu.png",
-   "tema": "Auditoria"
+   "tema": "Auditoria",
+   "linha": "Auditoria verifica que orçamento da União para o próximo ano é compatível com a meta, mas tem pouca folga",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) identificou riscos fiscais relevantes no Projeto de Lei Orçamentária Anual (PLOA) da União para 2027. A fiscalização apontou que incertezas nas estimativas de receitas e despesas podem comprometer o cumprimento da meta fiscal estabelecida para o próximo exercício. No pior cenário analisado pela auditoria, se não entrarem as receitas que ainda dependem de aprovação ou de outras decisões pendentes, e se nenhuma medida for tomada para compensar essa perda, o resultado primário poderá ficar R$ 13,1 bilhões abaixo do limite inferior da meta.",
+    "A análise foi feita no processo TC 016.141/2026-1, sob relatoria do ministro Antonio Anastasia. Por meio do Acórdão 3.308/2026, aprovado por unanimidade em 2/12/2026, o Tribunal informou 11 achados da auditoria à Comissão Mista de Orçamento (CMO) do Congresso Nacional. Essas informações vão auxiliar a análise da proposta orçamentária pelos parlamentares."
+   ]
   },
   {
    "titulo": "Nova Mutum fica em 2º lugar em prêmio nacional de gestão fiscal e transparência",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb3FINWstMUFWMDgtRThCalNxUTJQbHB0d1dia0VWYUpnSHN4U3hCcWs3MHA4Q0xxR2c3UnM3MEhNMWxLQmE3ekY4SzdOYm1WWHlOVDM5NEw1U3NaZ19zTG9mVWw2am1vWFhfT3ZTVWJHRDV0dGJja283LU5RV1FFVGhfTlBzVTZyRmtBWEs5em5yOTlIbTNFTjRORW02LUtJZlRCZ3RSSkRjLW4yTHRPcnN3VTBzZ0wtS2RIV2FuLWFsRWRNZldzbw?oc=5",
+   "link": "https://www.fatosdematogrosso.com.br/cidades/nova-mutum-fica-em-2-lugar-em-premio-nacional-de-gestao-fiscal-e-transparencia/20467",
    "fonte": "Fatos de Mato Grosso",
    "fonteId": "contabilidade",
    "data": "2026-12-15T12:05:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Nova Mutum ficou em 2º lugar entre cidades de 30 mil a 100 mil habitantes em governança, eficiência fiscal e transparência. Aripuanã foi vice em outra faixa.",
+   "imagem": "https://cdn.fatosdematogrosso.com.br/storage/webdisco/2026/12/15/1200x900/5bdc9b33b69d61744958d5aaef6d3764.png",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb3FINWstMUFWMDgtRThCalNxUTJQbHB0d1dia0VWYUpnSHN4U3hCcWs3MHA4Q0xxR2c3UnM3MEhNMWxLQmE3ekY4SzdOYm1WWHlOVDM5NEw1U3NaZ19zTG9mVWw2am1vWFhfT3ZTVWJHRDV0dGJja283LU5RV1FFVGhfTlBzVTZyRmtBWEs5em5yOTlIbTNFTjRORW02LUtJZlRCZ3RSSkRjLW4yTHRPcnN3VTBzZ0wtS2RIV2FuLWFsRWRNZldzbw?oc=5",
+   "linha": "Nova Mutum ficou em 2º lugar entre cidades de 30 mil a 100 mil habitantes em governança, eficiência fiscal e transparência. Aripuanã foi vice em outra faixa.",
+   "trecho": [
+    "Nova Mutum venceu quatro categorias na etapa estadual antes da final em Brasília",
+    "Nova Mutum ficou em segundo lugar no país em Governança, Eficiência Fiscal e Transparência entre os municípios de 30 mil a 100 mil habitantes no Prêmio Band Cidades Excelentes. O resultado foi anunciado na noite de segunda-feira (14), em Brasília. Joaçaba, em Santa Catarina, venceu a disputa e Canaã dos Carajás, no Pará, ficou em terceiro."
+   ]
   },
   {
    "titulo": "TCE-PR e Secretaria da Fazenda firmam acordo para aprimorar gestão fiscal e contabilidade pública",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnBjQnNOVWJpa3plN1Rxc253Nm12M1psVGhLUl9FUzg5TWMxNVRTdkktZjhJTlhjd1BGdkk3MFZTY2FsRkx5REFLM0FVeTNjTDIyWngxSmFVSXZRRm5ocHpQZlNmaUJ5YVlJLWpleUhydHRiVzlacDRwNjRjZzhkNTV1bldOSEt0YVVBUmNINmRJS1FfR2FrS1lVYnZtWU9jQXBZcGlzQ2tyVy1ucjBJeFNiRjlwdGVOQ1JqRzFpWWt4bEk3WVE?oc=5",
+   "link": "https://aerp.org.br/redeaerp/tce-pr-e-secretaria-da-fazenda-firmam-acordo-para-aprimorar-gestao-fiscal-e-contabilidade-publica/",
    "fonte": "Associação das Emissoras de Radiodifusão",
    "fonteId": "contabilidade",
    "data": "2026-12-14T23:57:19.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "O TCE-PR e a Secretaria da Fazenda do Paraná firmaram acordo para desenvolver estudos e soluções tecnológicas voltados à convergência das normas",
+   "imagem": "https://aerp.org.br/wp-content/uploads/2025/09/Tribunal-de-Contas.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnBjQnNOVWJpa3plN1Rxc253Nm12M1psVGhLUl9FUzg5TWMxNVRTdkktZjhJTlhjd1BGdkk3MFZTY2FsRkx5REFLM0FVeTNjTDIyWngxSmFVSXZRRm5ocHpQZlNmaUJ5YVlJLWpleUhydHRiVzlacDRwNjRjZzhkNTV1bldOSEt0YVVBUmNINmRJS1FfR2FrS1lVYnZtWU9jQXBZcGlzQ2tyVy1ucjBJeFNiRjlwdGVOQ1JqRzFpWWt4bEk3WVE?oc=5",
+   "linha": "O TCE-PR e a Secretaria da Fazenda do Paraná firmaram acordo para desenvolver estudos e soluções tecnológicas voltados à convergência das normas",
+   "trecho": [
+    "O TCE-PR e a Secretaria da Fazenda do Paraná firmaram acordo para desenvolver estudos e soluções tecnológicas voltados à convergência das normas contábeis, ao aprimoramento da fiscalização da receita pública e à melhoria da previsibilidade da arrecadação tributária municipal."
+   ]
   },
   {
    "titulo": "Painel debate efeitos da reforma tributária nas concessões de infraestrutura",
@@ -266,17 +395,30 @@
    "data": "2026-12-14T14:03:43.000Z",
    "resumo": "TCU e AGU reuniram setores público e privado para ouvir dúvidas e preocupações de cada segmento. Objetivo foi encontrar soluções que tragam segurança jurídica para investidores e consumidores",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/14/_JHC6519.JPG",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "TCU e AGU reuniram setores público e privado para ouvir dúvidas e preocupações de cada segmento. Objetivo foi encontrar soluções que tragam segurança jurídica para investidores e consumidores",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) e a Advocacia-Geral da União (AGU) reuniram representantes do governo federal, agências reguladoras, associações empresariais e concessionárias para debater os efeitos da Reforma Tributária sobre os contratos de concessão ligados à infraestrutura, especialmente em setores como transportes, energia e saneamento.",
+    "Organizado pelos grupos de trabalho sobre os impactos da Reforma Tributária nos contratos de concessão e outras outorgas da AGU e do TCU, que vêm trabalhando juntos nos últimos tempos, o seminário reuniu informações, percepções e preocupações sobre os impactos da reforma nos contratos e projetos, com foco no que precisa ser feito a partir do próximo ano.",
+    "O consultor-geral da AGU, André Dantas, abriu o evento e explicou que a câmara de infraestrutura do órgão tem reunido especialistas para debater os efeitos da Reforma Tributária sobre contratos de concessão e, também, administrativos."
+   ]
   },
   {
-   "titulo": "AMM aponta que 10 municípios terão aumento no FPM em 2027",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXUyekN6dENsb2lUUVdmRC1aNDZtTGJWOVlWaHN4aFZxSHk0M3cxNXVMVExmZms5WHk4QkxsaDBlcUtRYVAtcGpScmZSWFp0RkFRei1vcURpMHM0ZlR2akZiMEVscldsaE1JMk81VS04SHJadkFYMDNuWUh0ZlE3cl9GMWE3T25TcGVCaFA1MkFVYkxCYUE?oc=5",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-11T17:20:10.000Z",
+   "titulo": "COMUNICADO SICOM N. 16/2026",
+   "link": "https://portalsicom1.tce.mg.gov.br/comunicado/comunicado-sicom-n-16-2026",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-13T19:51:38.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Municípios"
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03TkQ4OG11Z1lxeENIU0xTNm1fczNZc2U5MnYtRjBfT2RsanE0bURvWjZwUGFkRDZySXpMcWg5d3o1blBhYXhtN3g4VGtPN0xOejA0VW9QMFFYdlJhemMxaEl1S3k4c3NySGZUdjE3Q0EwODNKQ2NsbWs4YzY?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais, por meio da Coordenadoria dos Sistemas Informatizados de Contas dos Municípios – Sicom, em conjunto com a Coordenadoria de Acompanhamento da Gestão Fiscal – CGF, comunica aos senhores jurisdicionados que a partir de julho/2026 as “Notificações do Acompanhamento da Gestão Fiscal” estarão disponíveis para download no ambiente de envio das remessas do Portal do Sicom.",
+    "As “Notificações do Acompanhamento da Gestão Fiscal” serão geradas e disponibilizadas a partir das apurações de descumprimentos das normas fiscais pelo sistema LRF Eletrônica uma única vez para cada bimestre.",
+    "Essas notificações das normas fiscais estarão disponíveis para os gestores titulares dos órgãos/entidades responsáveis pelo envio de dados ao Tribunal, no botão “Notificação LRF” do Portal do Sicom/Envio, referentes ao descumprimento de uma ou mais normas do 1° bimestre de 2026 em diante."
+   ]
   },
   {
    "titulo": "Tribunal lança gibi que aproxima o controle externo do dia a dia dos cidadãos",
@@ -286,47 +428,107 @@
    "data": "2026-12-11T09:30:08.000Z",
    "resumo": "Publicação apresenta, por meio de histórias em quadrinhos, trabalhos do TCU nas áreas de saúde, educação e meio ambiente",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/11/FCF_0135.JPG",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Publicação apresenta, por meio de histórias em quadrinhos, trabalhos do TCU nas áreas de saúde, educação e meio ambiente",
+   "trecho": [
+    "Já imaginou conhecer o trabalho do Tribunal de Contas da União (TCU) por meio de histórias em quadrinhos? Essa é a proposta do gibi \"Na rota com Levi - O que o TCU tem a ver com a sua vida?\", que foi lançado no dia 9 de dezembro, no Centro Cultural TCU (CCTCU), em evento com a participação de estudantes do ensino fundamental.",
+    "O gibi apresenta três auditorias realizadas pelo Tribunal nas áreas de educação, saúde e meio ambiente. Os assuntos técnicos foram transformados em histórias em quadrinhos, com linguagem simples e acessível.",
+    "Para a secretária Vanessa Lopes de Lima, o gibi traduz a complexidade do trabalho do TCU em uma linguagem que faça sentido para quem está fora do Tribunal. \"Isso não significa diminuir a profundidade ou a importância do que fazemos. Ao contrário, significa ampliar o alcance do nosso trabalho, democratizar o acesso à informação e fortalecer a conexão entre o Tribunal e a sociedade\", afirmou."
+   ]
+  },
+  {
+   "titulo": "AMM aponta que 10 municípios terão aumento no FPM em 2027",
+   "link": "https://portalamm.org.br/noticias/amm-aponta-que-10-municipios-terao-aumento-no-fpm-em-2027",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-11T08:00:00.000Z",
+   "resumo": "Os impactos da Decisão Normativa 223/2026 do TCU em Minas Gerais; o estado lidera ranking nacional de cidades com ganho de faixa populacional",
+   "imagem": "https://api.portalamm.org.br/uploads/news/images-(3)-1797009459789-947101366.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXUyekN6dENsb2lUUVdmRC1aNDZtTGJWOVlWaHN4aFZxSHk0M3cxNXVMVExmZms5WHk4QkxsaDBlcUtRYVAtcGpScmZSWFp0RkFRei1vcURpMHM0ZlR2akZiMEVscldsaE1JMk81VS04SHJadkFYMDNuWUh0ZlE3cl9GMWE3T25TcGVCaFA1MkFVYkxCYUE?oc=5",
+   "linha": "Os impactos da Decisão Normativa 223/2026 do TCU em Minas Gerais; o estado lidera ranking nacional de cidades com ganho de faixa populacional",
+   "trecho": [
+    "A Decisão Normativa (DN) nº 223/2026 do Tribunal de Contas da União (TCU) revela que 10 municípios de Minas Gerais terão elevação nos coeficientes individuais do Fundo de Participação dos Municípios (FPM) a partir de 1º de janeiro de 2027. Com esse resultado, Minas Gerais lidera o ranking nacional entre os estados com maior número de cidades contempladas com ganho real de faixa, sem necessidade de aplicação de redutor financeiro."
+   ]
   },
   {
    "titulo": "Prefeitura realiza capacitação “Comunicação em Auditoria Interna”",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmtqcHNiT1Zya2NOVnF1dUExQmcyZ2NsYVJpY0owZEY3cGxWOXdHSGNDRnhqakEtdjg2QzZHOW9xVHQtWDVXMzluVlV6LXFJcE5TSFVXLU9yejJVM2ZWUzZaZnpaZ3JoRUZNQVMyUHNGOUVrTFY2Y2xLa25ndFZ2QS1jQ0g2TDhCbUxwYzhlMURvN05yb2pWX09nVVg2SlRnSndiNDRMQ1Rqek55?oc=5",
+   "link": "https://www.uberlandia.mg.gov.br/2026/12/10/prefeitura-realiza-capacitacao-comunicacao-em-auditoria-interna/",
    "fonte": "Portal da Prefeitura de Uberlândia",
    "fonteId": "imprensa",
    "data": "2026-12-10T20:36:15.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Auditoria"
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmtqcHNiT1Zya2NOVnF1dUExQmcyZ2NsYVJpY0owZEY3cGxWOXdHSGNDRnhqakEtdjg2QzZHOW9xVHQtWDVXMzluVlV6LXFJcE5TSFVXLU9yejJVM2ZWUzZaZnpaZ3JoRUZNQVMyUHNGOUVrTFY2Y2xLa25ndFZ2QS1jQ0g2TDhCbUxwYzhlMURvN05yb2pWX09nVVg2SlRnSndiNDRMQ1Rqek55?oc=5",
+   "linha": "",
+   "trecho": [
+    "A Prefeitura de Uberlândia, por meio da Controladoria-Geral do Município (CGM), iniciou nesta quinta (10) e continua nesta sexta (11), a capacitação “Comunicação em Auditoria Interna”, destinada à equipe da Auditoria-Geral do Município. O curso está sendo realizado nas dependências do Centro Municipal de Cultura, localizado na praça Professor Jacy de Assis, com carga horária intensiva, das 8h às 17h30. O mesmo integra a política de qualificação permanente dos servidores públicos municipais, adotada como estratégia para o aprimoramento da gestão pública, seguindo diretriz do prefeito Paulo Sérgio.",
+    "“Ressaltamos que a capacitação integra os esforços da Prefeitura de Uberlândia, por meio da Controladoria-Geral do Município, voltados ao fortalecimento da governança, ao aprimoramento dos conhecimentos técnicos da equipe e ao desenvolvimento contínuo das atividades de auditoria interna, contribuindo para o aperfeiçoamento dos serviços prestados à Administração Pública Municipal”, destacou o controlador-geral do Município, Modesto Geraldo Rabelo."
+   ]
   },
   {
-   "titulo": "TCEMG suspende municipalização da Casa de Saúde Padre Damião e determina manutenção do apoio financeiro do Estado - Tribunal de Contas do Estado de Minas Gerais",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTDN2VXFMZTJ4MVlnTnFiSEtBSDFfb3FRbTkxNk16TkhULUhNV3BWUzJFdnhXR2tSZmdnUmxXOElEb0NsQWNWcEhHNGV1T2JId25xWF8wTUFsYU93UGZQbk51dXhrakRIS2V1Rk1RNHdtT0tpNy04aHdrZTdaZnpUSVdtUE5fWGtQaURXTkFRUXU3S0tpLVYtdG9NN0MzVkJRZFQ5Qlh5cmhxME1sWC1seTNVTHRZLThTMlRSelpadndxT0VhZVg1NTZvcWNCbnZ5VTU3S0NTaVlHMVVVdWZIVDAyd2ZaQ1JaRTllTE1IUzFfbzNHeGc?oc=5",
+   "titulo": "TCEMG suspende municipalização da Casa de Saúde Padre Damião e determina manutenção do apoio financeiro do Estado",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629388",
    "fonte": "TCE-MG",
    "fonteId": "tce-mg",
    "data": "2026-12-10T20:23:34.000Z",
    "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629388.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTDN2VXFMZTJ4MVlnTnFiSEtBSDFfb3FRbTkxNk16TkhULUhNV3BWUzJFdnhXR2tSZmdnUmxXOElEb0NsQWNWcEhHNGV1T2JId25xWF8wTUFsYU93UGZQbk51dXhrakRIS2V1Rk1RNHdtT0tpNy04aHdrZTdaZnpUSVdtUE5fWGtQaURXTkFRUXU3S0tpLVYtdG9NN0MzVkJRZFQ5Qlh5cmhxME1sWC1seTNVTHRZLThTMlRSelpadndxT0VhZVg1NTZvcWNCbnZ5VTU3S0NTaVlHMVVVdWZIVDAyd2ZaQ1JaRTllTE1IUzFfbzNHeGc?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) suspendeu a conclusão do processo de municipalização da Casa de Saúde Padre Damião, em Ubá, na Zona da Mata, e determinou que o Governo de Minas, por meio da Secretaria de Estado de Saúde (SES-MG) e da Fundação Hospitalar do Estado de Minas Gerais (Fhemig), mantenha o suporte financeiro, administrativo, operacional e assistencial à unidade. A decisão preventiva, referendada pelo Tribunal Pleno em sessão desta quinta-feira (10/12), busca evitar a interrupção dos serviços de saúde prestados à população enquanto são esclarecidas as condições necessárias para a transferência definitiva da gestão ao município. O processo, de número 1.221.333, tem como relator o conselheiro em exercício Hamilton Coelho e reúne duas representações: uma apresentada pelo deputado estadual Lucas Lasmar e outra pelo prefeito de Ubá, José Damato Neto."
+   ]
   },
   {
    "titulo": "Municípios mineiros recebem R$1,35bi do repasse de 1% do FPM hoje (10)",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUo3S09tLW1xTE5LSy1WeDhienM1VFR2RzUtd3ZWaXM5cVFjUTh0NTgzbjBBRzZwRHp3aHZncklsN0h3MXBFdGs3RFFaLWdhSm9DclUzc25SQlRhRUx0OU82ZnplazhTUDI0bTFfTDE3UlhIZEVpZFR3SEJ4QlpxSmZQQjNNd0w0bk1TNHppRWgxY0tkeV9kbGhkOTlLMm13?oc=5",
+   "link": "https://portalamm.org.br/noticias/municipios-mineiros-recebem-r135bi-do-repasse-de-1-do-fpm-hoje-10",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-12-10T16:34:35.000Z",
+   "resumo": "Instituído pela EC 55/2007 após intensa mobilização do movimento municipalista, o repasse extra de dezembro chega ao seu vigésimo ano de vigência",
+   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-10-at-13-1796918884387-966102406.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUo3S09tLW1xTE5LSy1WeDhienM1VFR2RzUtd3ZWaXM5cVFjUTh0NTgzbjBBRzZwRHp3aHZncklsN0h3MXBFdGs3RFFaLWdhSm9DclUzc25SQlRhRUx0OU82ZnplazhTUDI0bTFfTDE3UlhIZEVpZFR3SEJ4QlpxSmZQQjNNd0w0bk1TNHppRWgxY0tkeV9kbGhkOTlLMm13?oc=5",
+   "linha": "Instituído pela EC 55/2007 após intensa mobilização do movimento municipalista, o repasse extra de dezembro chega ao seu vigésimo ano de vigência",
+   "trecho": [
+    "Os 853 municípios de Minas Gerais recebem nesta quinta-feira (10) o crédito referente ao repasse extra de 1% do Fundo de Participação dos Municípios (FPM) de dezembro. De acordo com dados da Secretaria do Tesouro Nacional (STN), o montante total destinado ao estado atinge R$1.366.358.897,14 em valores brutos, resultando em R$ 1.352.695.308,17 em valores líquidos, para os cofres municipais após o desconto de 1% referente ao Pasep (R$ 13.663.588,97)."
+   ]
+  },
+  {
+   "titulo": "IA e gestão pública serão temas de evento no TCEMG",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629386",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-10T08:00:00.000Z",
    "resumo": "",
-   "imagem": "",
-   "tema": "Municípios"
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629386.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTV9WOWo1eXJyWGlmY3IzY2U1WkFzYXh4WUEtdTEzMERicDE4LWZwNk1xc2pxXzFQbGYta0UxZ2JocHAwWGxXc29aSndEb0toX0RGVjhQMkJqeXVZQUtabHowb0hVX2lDaW1LUFVjYlhXQ0lmWDRGQUQ2cXpVSHFYbnVXVHAwS1R0OUNYaVJuY1U0M0Fibm4xb3QxRUVKSm9JWGc?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas de Minas Gerais (TCEMG) sediará, nos dias 14 e 15 de dezembro, o evento “Inteligência Artificial na transformação e nos resultados da Gestão Pública”, voltado à discussão do uso da inteligência artificial e da análise de dados para modernizar a administração pública. O encontro irá apresentar soluções e experiências práticas que podem aumentar a eficiência, a produtividade e a qualidade dos serviços prestados ao cidadão.",
+    "A programação abordará temas relacionados à transformação digital no setor público, com destaque para palestras como “Microsoft 365 Copilot: uma nova forma de trabalhar no setor público”, “Do prompt ao processo: agentificação na prática” e “Segurança e governança para a adoção responsável de IA”. Também serão debatidas estratégias para ampliar o uso de dados e inteligência analítica por meio do Microsoft Fabric.",
+    "O evento é direcionado a prefeitos/as, presidentes de câmaras municipais, gestores/as públicos, controladores/as internos, profissionais de tecnologia da informação, servidores/as públicos e colaboradores/as de órgãos de controle e…"
+   ]
   },
   {
    "titulo": "Senado aprova empréstimos para mobilidade e gestão fiscal",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzYtZFhlQnlmR2E2UDNDZ203R0d5bzBSMnZ1NnFCZXFFcWZ1by14TlYtMW8ySTVvZzA1Tzc2dWpWZkpwaTdJa0poQUtqeWFKUUNjTEtXc0NUdnU4UklwYmFSbFd3V2F4bXpwcTNVbUFEb1JZdUNBckdZdjVSZnJpdmlGZVJjQW9FS1ctRDNJT0twSFdyYjRkYUJCRkNzMEVKdEwxUGxWek5JcFdNdXNvT2JueE4tVFpkYklwVG9R?oc=5",
+   "link": "https://www.tribunadoagreste.com.br/politica/2026/12/09/1041106-senado-aprova-emprestimos-para-mobilidade-e-gestao-fiscal",
    "fonte": "Tribuna do Agreste",
    "fonteId": "contabilidade",
    "data": "2026-12-09T21:47:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
+   "imagem": "https://img.dhost.cloud/ls9HpWIc_oceUKxgY2EbgNcNY-c=/1200x630/smart/https://tdan.nyc3.digitaloceanspaces.com/images/607cb/f1a0065901b59c58c5719aaa1d3c39d7423.jfif?name=plenario-do-senado.jfif",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzYtZFhlQnlmR2E2UDNDZ203R0d5bzBSMnZ1NnFCZXFFcWZ1by14TlYtMW8ySTVvZzA1Tzc2dWpWZkpwaTdJa0poQUtqeWFKUUNjTEtXc0NUdnU4UklwYmFSbFd3V2F4bXpwcTNVbUFEb1JZdUNBckdZdjVSZnJpdmlGZVJjQW9FS1ctRDNJT0twSFdyYjRkYUJCRkNzMEVKdEwxUGxWek5JcFdNdXNvT2JueE4tVFpkYklwVG9R?oc=5",
+   "linha": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
+   "trecho": [
+    "O Senado aprovou nesta quarta-feira (9) projetos de resolução que autorizam operações de crédito externo com garantia da União. Também foi autorizada a renegociação de uma dívida de Gana com o Brasil.",
+    "As propostas abrangem investimentos em mobilidade urbana sustentável, modernização da administração fiscal de Goiás e Maranhão e reescalonamento de compromissos financeiros do país africano com o governo brasileiro."
+   ]
   },
   {
    "titulo": "TCU lança consulta pública sobre Guia de Linguagem Simples e Glossário do Controle",
@@ -336,7 +538,13 @@
    "data": "2026-12-09T17:44:10.000Z",
    "resumo": "Público pode opinar sobre clareza e eficácia de publicações até 1º de fevereiro de 2027",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/0af0b869-5f12-48a7-a5c6-606480f85032.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Público pode opinar sobre clareza e eficácia de publicações até 1º de fevereiro de 2027",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) lançou consulta pública para avaliação do Guia de Linguagem Simples e do Glossário de Termos do Controle. O formulário fica aberto ao público neste link até o dia 1º de fevereiro de 2027. As publicações constituem produtos do projeto de institucionalização da Linguagem Simples no Tribunal.",
+    "A adoção da Linguagem Simples contribui para tornar a comunicação institucional mais clara, compreensível e acessível, facilitando o entendimento das informações pelos cidadãos. A iniciativa também reforça o compromisso do TCU com uma comunicação mais inclusiva e próxima da sociedade, ampliando o acesso à informação e fortalecendo a participação cidadã.",
+    "São 21 perguntas, de preenchimento opcional, a maior parte delas de múltipla escolha. Há, porém, algumas questões abertas, caso a pessoa queira indicar o que entende como melhoria para os produtos."
+   ]
   },
   {
    "titulo": "Ministro Jorge Oliveira toma posse como presidente do TCU",
@@ -346,7 +554,12 @@
    "data": "2026-12-09T15:23:36.000Z",
    "resumo": "Com o ministro Antonio Anastasia na Vice-Presidência, a nova gestão para o biênio 2027-2028 terá como diretrizes a continuidade dos projetos institucionais, a modernização e o diálogo com os gestores…",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/Posse_Jorge_3.JPG",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Com o ministro Antonio Anastasia na Vice-Presidência, a nova gestão para o biênio 2027-2028 terá como diretrizes a continuidade dos projetos institucionais, a modernização e o diálogo com os gestores públicos",
+   "trecho": [
+    "O ministro Jorge Oliveira tomou posse, nesta quarta-feira (9/12), como presidente do Tribunal de Contas da União (TCU). Na mesma ocasião, o ministro Antonio Anastasia assumiu como vice-presidente da instituição. A cerimônia, realizada na sede do Tribunal, em Brasília (DF), reuniu autoridades dos Três Poderes, representantes do Ministério Público, da advocacia e dos tribunais de contas dos estados e municípios.",
+    "O vice-presidente da República, Geraldo Alckmin, o presidente do Senado, Davi Alcolumbre, o presidente da Câmara dos Deputados, Hugo Motta, o presidente do STF, Edson Fachin, o procurador-geral da República, Paulo Gonet, o presidente da Associação dos Membros dos Tribunais de Contas do Brasil (Atricon), Edilson de Souza Silva, o vice-presidente da Ordem dos Advogados do Brasil (OAB), Felipe Sarmento, e a procuradora-geral do Ministério Público junto ao TCU, Cristina Machado, compuseram a mesa de honra da cerimônia, ao lado do ministro Vital do Rêgo."
+   ]
   },
   {
    "titulo": "Professora do ISC recebe prêmio por adaptar jogo ao ensino de políticas públicas",
@@ -356,7 +569,13 @@
    "data": "2026-12-09T14:03:55.000Z",
    "resumo": "Débora Costa Ferreira ficou em segundo lugar com simulação lúdica que inclui o controle externo em negociações e busca de acordo",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/caapa_-.jpg",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Débora Costa Ferreira ficou em segundo lugar com simulação lúdica que inclui o controle externo em negociações e busca de acordo",
+   "trecho": [
+    "A professora doutora do Instituto Serzedello Corrêa (ISC) Débora Costa Ferreira conquistou o segundo lugar na categoria Centro-Oeste da primeira edição do Prêmio Melhores Práticas do Desenvolvimento em Jogo, concedido pelo Ministério da Integração e do Desenvolvimento Regional (MIDR). Auditora federal do Tribunal de Contas da União (TCU), Débora foi premiada por adaptar essa ferramenta educativa do ministério ao ensino de economia, políticas públicas e controle governamental. A prática foi aplicada em turmas de pós-graduação e mestrado do ISC.",
+    "A cerimônia de entrega de troféus e certificados ocorreu em 3 de dezembro, em Brasília. Nesta edição, o MIDR premiou 19 práticas pedagógicas em sete categorias regionais.",
+    "O Desenvolvimento em Jogo foi criado pelo MIDR para discutir a Política Nacional de Desenvolvimento Regional (PNDR) por meio de uma dinâmica lúdica. Débora chamou sua versão de \"Economia, federalismo e políticas públicas: negociação, incentivos e escolhas coletivas em jogo\"."
+   ]
   },
   {
    "titulo": "Mestrado Profissional do TCU tem artigo premiado no XX Congresso ANPCONT",
@@ -366,27 +585,40 @@
    "data": "2026-12-09T12:53:35.000Z",
    "resumo": "Estudo sobre transparência das contas de Goiás foi premiado; outras três pesquisas do programa de pós-graduação também foram aprovadas",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/09/Imagem_ia.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Estudo sobre transparência das contas de Goiás foi premiado; outras três pesquisas do programa de pós-graduação também foram aprovadas",
+   "trecho": [
+    "Um artigo do Mestrado Profissional do Tribunal de Contas da União (TCU) foi premiado na área de Contabilidade e Setor Público do XX Congresso ANPCONT, realizado de 25 a 27 de novembro de 2026, em Natal (RN). O trabalho da mestranda do programa de pós-graduação do ISC/TCU, Luiza Soares Bullock, e do professor doutor Lucas Oliveira Gomes Ferreira trata da transparência das contas públicas de Goiás. Ele foi um dos três indicados na área e saiu premiado.",
+    "Ao todo, o mestrado, oferecido pelo Instituto Serzedello Corrêa (ISC), a Escola Superior do TCU, teve quatro trabalhos aprovados no congresso, promovido pela Associação Nacional dos Programas de Pós-Graduação em Ciências Contábeis (ANPCONT). Todos os estudos foram escritos em coautoria com o professor Lucas, que coordena o programa, e tratam de desafios atuais da gestão e do controle públicos. As pesquisas foram apresentadas nas sessões do evento por Luiza Bullock, pelo professor Lucas e por Renato Lima Cavalcante, mestre pelo programa e autor de um dos trabalhos aprovados."
+   ]
   },
   {
    "titulo": "TRIBUNAL DE CONTAS DO ESTADO DE MINAS GERAIS Processo: Natureza: Segurado(a): CPF do Segurado(a): PENSÃO CIVIL ADAO SOUZA DOS S",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zUkxFM2VCa1FWOTBhUkNRSEJYVU9ic3l1VzVyeDVTN0VNUHo0aUQ5OUNnX1hCOGlOS29pLW1DWFprajZFQThLdkRFeXhPd1diSDdxZ0dRSkxYVi04bFZScTV5TFY1MG42YWdOZXFrVWkyZw?oc=5",
+   "link": "https://tcnotas.tce.mg.gov.br/TCJuris/Nota/BuscarArquivo/4882783",
    "fonte": "TCE-MG",
    "fonteId": "tce-mg",
    "data": "2026-12-09T08:00:00.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zUkxFM2VCa1FWOTBhUkNRSEJYVU9ic3l1VzVyeDVTN0VNUHo0aUQ5OUNnX1hCOGlOS29pLW1DWFprajZFQThLdkRFeXhPd1diSDdxZ0dRSkxYVi04bFZScTV5TFY1MG42YWdOZXFrVWkyZw?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Senado aprova empréstimo de R$ 301 milhões para modernizar gestão fiscal do Piauí",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlY1Y1VxWW1meldLTTJsZUFRSzl1YUhVS0d2R2w5T1pLUDlySjRJNm1fczlmMFJOQ1AxQXczMEpSVnl1QWcyS3FVUkdxODd5ek5ZT19mWnRjbHB3Q2FXN0Z6X1JUWlY0LU1rT21majJLQ1c4aklTb2pjaEFCS09vSVV2SkNZTTBpWldPSmFIYlhmSzNNZzBLVm14OE1tNFNxVl9sTnJGMnROdDVTQ001TTVha0JDajk0amFyU1BKUUUtVjlXcW9xX0ZCTWrSAdIBQVVfeXFMTVVSamk5Y3dmSTdEWmg1eXBldHltYWNzV0luMWxjY0FSd1MzTjJqUHJoMEx0TFp5ZERhdy1oNFRaNTk5UXhuRUozMTlHaWVobVZ6cnRBMmZ6RTZRNWRMYzNSRDYtdUtXV0VmMXV2c01JM3FnTEo5QnNsR0o4MmlZMFlpU2JaMFJCM2pNaE1mZW5FYkxFazJPVkQzaHA2MW9jS09BYmpKWHVia2wzeW1nV1F4SlJSbXBGUTcyc2VRWEcwdnZRbWw4Z2hBRTN3TTVCSjZn?oc=5",
+   "link": "https://piauihoje.com/noticias/politica/senado-aprova-emprestimo-de-r-301-milhoes-para-modernizar-gestao-fiscal-do-piaui-473740.html",
    "fonte": "Portal Piauí Hoje",
    "fonteId": "contabilidade",
    "data": "2026-12-09T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
+   "imagem": "https://piauihoje.com/social-image/post/473740?v=1796876220",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlY1Y1VxWW1meldLTTJsZUFRSzl1YUhVS0d2R2w5T1pLUDlySjRJNm1fczlmMFJOQ1AxQXczMEpSVnl1QWcyS3FVUkdxODd5ek5ZT19mWnRjbHB3Q2FXN0Z6X1JUWlY0LU1rT21majJLQ1c4aklTb2pjaEFCS09vSVV2SkNZTTBpWldPSmFIYlhmSzNNZzBLVm14OE1tNFNxVl9sTnJGMnROdDVTQ001TTVha0JDajk0amFyU1BKUUUtVjlXcW9xX0ZCTWrSAdIBQVVfeXFMTVVSamk5Y3dmSTdEWmg1eXBldHltYWNzV0luMWxjY0FSd1MzTjJqUHJoMEx0TFp5ZERhdy1oNFRaNTk5UXhuRUozMTlHaWVobVZ6cnRBMmZ6RTZRNWRMYzNSRDYtdUtXV0VmMXV2c01JM3FnTEo5QnNsR0o4MmlZMFlpU2JaMFJCM2pNaE1mZW5FYkxFazJPVkQzaHA2MW9jS09BYmpKWHVia2wzeW1nV1F4SlJSbXBGUTcyc2VRWEcwdnZRbWw4Z2hBRTN3TTVCSjZn?oc=5",
+   "linha": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
+   "trecho": [
+    "O Piauí recebeu autorização do Senado Federal para contratar um empréstimo de aproximadamente R$ 301,3 milhões junto ao Banco Interamericano de Desenvolvimento (BID), com garantia da União. O financiamento será utilizado na modernização da gestão fiscal do estado, incluindo investimentos em tecnologia, digitalização de procedimentos administrativos e aperfeiçoamento dos mecanismos de arrecadação e fiscalização."
+   ]
   },
   {
    "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
@@ -396,27 +628,42 @@
    "data": "2026-12-07T16:15:36.000Z",
    "resumo": "Cristiane Foja, presidente-executiva da Abrabe, e Cézar Batalha, auditor do Tribunal, debatem formas de atuação do mercado ilegal e ações para enfrentar o problema",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/07/FCF_0135.JPG",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Cristiane Foja, presidente-executiva da Abrabe, e Cézar Batalha, auditor do Tribunal, debatem formas de atuação do mercado ilegal e ações para enfrentar o problema",
+   "trecho": [
+    "O próximo episódio do Diálogos com TCU discute o mercado ilegal de bebidas alcoólicas no Brasil e os desafios para prevenir a adulteração e a comercialização de produtos irregulares. A conversa aborda os riscos à saúde dos consumidores, as falhas na fiscalização e as medidas necessárias para combater esse mercado.",
+    "O programa recebe Cristiane Foja, presidente-executiva da Associação Brasileira de Bebidas (Abrabe), e Cézar Batalha, auditor do Tribunal de Contas da União (TCU). Os convidados debatem as formas de atuação do mercado ilegal e as iniciativas do poder público e do setor produtivo para enfrentar o problema.",
+    "A crise de intoxicações por metanol, registrada em 2025, evidenciou os riscos da adulteração de bebidas alcoólicas. Segundo o Ministério da Saúde, foram confirmados mais de 70 casos e 22 mortes. O episódio também avalia como bebidas irregulares chegam ao consumidor e as dificuldades para identificar substâncias nocivas, como o metanol, que não pode ser detectado de forma confiável pelo cheiro, sabor ou aparência."
+   ]
   },
   {
    "titulo": "Avanço significativo na gestão fiscal e contábil das empresas",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ09KellndlJwVzVGY2VnckktaU5yMFRVWU9NME5Hd3FIYm52bnoxV1VoMzdsQUdEOXRxNm9TTWVFdlRUaWFOSldJZ1pKaTVDNC1tM2pmVklidE5TWDZYcTkyNGtmN0dwVVdvVmJ2dzlEUjd2Q0QyTG1fLUV5U3kyRDJXUkFFOEFvNGdXM2FMa1oxY1FnTjh5ekktNHM1QTRfcGsxREhwZ1JFM3NaSTJmOE1zRGNMU05ZWWkzdXE5dlJsYVRtVWpJV0VBLTNGcGY1?oc=5",
+   "link": "https://www.jornaldeangola.ao/noticias/4/economia/701033/avan%C3%A7o-significativo--na-gest%C3%A3o-fiscal-e-cont%C3%A1bil--das-empresas",
    "fonte": "Jornal de Angola",
    "fonteId": "contabilidade",
    "data": "2026-12-07T08:00:00.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ09KellndlJwVzVGY2VnckktaU5yMFRVWU9NME5Hd3FIYm52bnoxV1VoMzdsQUdEOXRxNm9TTWVFdlRUaWFOSldJZ1pKaTVDNC1tM2pmVklidE5TWDZYcTkyNGtmN0dwVVdvVmJ2dzlEUjd2Q0QyTG1fLUV5U3kyRDJXUkFFOEFvNGdXM2FMa1oxY1FnTjh5ekktNHM1QTRfcGsxREhwZ1JFM3NaSTJmOE1zRGNMU05ZWWkzdXE5dlJsYVRtVWpJV0VBLTNGcGY1?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Guia de Custos avança nos estados e fortalece o papel da contabilidade pública na qualidade do gasto",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQek1DV0dHOVgtV1JRX3c1T2R5NmdwUE0ySXo0aWh5SEVhUElidDNLUHE1X085VHpiV3hfejRlSkdkd1JYaGFOMWtCUTZTcmlBbDdIOW80TUg1N0FVd09BYThnZlllZV9LcWxnNkZKMkRPQ0l3Nzhrb2QyblVqQU1PUG9rSWsyN001enFtTnJfejREYWlPUHNyZ0k5am5nMjFyRUFuZkVQbmhYYVdWem5YRnpUWnV2cFJ6ZkVYWko2WjZHXzc3R3hHOA?oc=5",
-   "fonte": "Conselho Federal de Contabilidade:: |",
+   "link": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/",
+   "fonte": "Conselho Federal de Contabilidade",
    "fonteId": "contabilidade",
    "data": "2026-12-05T08:00:00.000Z",
-   "resumo": "",
+   "resumo": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na…",
    "imagem": "",
-   "tema": "Contabilidade"
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQek1DV0dHOVgtV1JRX3c1T2R5NmdwUE0ySXo0aWh5SEVhUElidDNLUHE1X085VHpiV3hfejRlSkdkd1JYaGFOMWtCUTZTcmlBbDdIOW80TUg1N0FVd09BYThnZlllZV9LcWxnNkZKMkRPQ0l3Nzhrb2QyblVqQU1PUG9rSWsyN001enFtTnJfejREYWlPUHNyZ0k5am5nMjFyRUFuZkVQbmhYYVdWem5YRnpUWnV2cFJ6ZkVYWko2WjZHXzc3R3hHOA?oc=5",
+   "linha": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação dos profissionais da contabilidade. Poucos…",
+   "trecho": [
+    "A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação dos profissionais da contabilidade. Poucos dias após o lançamento do Guia de Custos para o Setor Público (GCSP), gestores e profissionais da área contábil de diferentes estados brasileiros se reuniram, em Fortaleza (CE), para discutir estratégias de aplicação da ferramenta, cuja adoção conta com o apoio institucional do Conselho Federal de Contabilidade (CFC).",
+    "O encontro ocorreu durante a programação da Semana Fazendária Ceará 2026, no âmbito do Grupo de Trabalho (GT) de Contabilidade do Grupo de Gestores das Finanças Estaduais (Gefin). A reunião contou com a participação de contadores-gerais, gestores e equipes técnicas das secretarias estaduais de Fazenda e Economia, com foco na estruturação de uma agenda de trabalho voltada à produção de informações contábeis de custos que subsidiem as decisões da administração pública."
+   ]
   },
   {
    "titulo": "Fiscalizações do TCU são destaque no 2º Fórum Nacional de Auditoria de TI",
@@ -426,7 +673,12 @@
    "data": "2026-12-04T14:31:11.000Z",
    "resumo": "Auditores apresentaram trabalhos do Tribunal sobre inteligência artificial, implantação de sistemas, aquisições de TI e computação em nuvem",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/WhatsApp_Image_2026-11-30_at_18.37.58.jpeg",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Auditores apresentaram trabalhos do Tribunal sobre inteligência artificial, implantação de sistemas, aquisições de TI e computação em nuvem",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) apresentou sua experiência em fiscalizações de tecnologia da informação no 2º Fórum Nacional de Auditoria de TIC dos Tribunais de Contas (Fonatic), realizado em 30 de novembro e 1º de dezembro, no Tribunal de Contas do Estado do Rio de Janeiro (TCE-RJ). Representando a unidade do TCU especializada em tecnologia da informação, auditores do Tribunal compartilharam métodos e resultados em painéis, palestras e minicursos com equipes de diferentes tribunais, em encontro voltado à troca de conhecimentos e ao fortalecimento da cooperação no controle externo da área.",
+    "No painel \" A Evolução da Auditoria de TIC nos TCs e o Fomento de Parcerias \", que encerrou a programação, o diretor de Avaliação de Gestão de TI do TCU, Marcelo Nascimento Barbosa, relatou a trajetória do setor especializado em TI no TCU, desde os primeiros trabalhos, na década de 1990, até a atual estrutura da unidade, com 37 auditores e quatro diretorias."
+   ]
   },
   {
    "titulo": "Eficiência na saúde: TCU debate experiências de gestão hospitalar em Goiás e no DF",
@@ -436,7 +688,13 @@
    "data": "2026-12-04T13:50:48.000Z",
    "resumo": "Webinário apresentou boas práticas de gestão integrada, monitoramento de indicadores e otimização dos recursos do SUS",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/mockup_pcx.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Webinário apresentou boas práticas de gestão integrada, monitoramento de indicadores e otimização dos recursos do SUS",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) promoveu, no dia 3 de dezembro, o webinário \"Experiências na gestão da eficiência hospitalar: os casos de Goiás e do Distrito Federal\". O encontro encerrou a série de estudos de caso de 2026 do projeto Eficiência na Saúde. A iniciativa busca divulgar boas práticas e contribuir para melhorar a gestão e a qualidade dos serviços prestados pelo Sistema Único de Saúde (SUS).",
+    "Realizado de forma on-line, o evento teve a participação do secretário de Estado da Saúde de Goiás, Rasivel dos Reis, e da secretária executiva de Gestão Hospitalar do Distrito Federal, Micheline Pedrosa, além de integrantes das equipes técnicas das duas secretarias. O debate foi mediado pelo médico especialista em gestão hospitalar Welfane Cordeiro.",
+    "As apresentações tiveram como foco a gestão integrada das redes hospitalares públicas por meio de centrais de comando, que permitem o monitoramento de indicadores em tempo real, a identificação de dificuldades assistenciais e a tomada de decisões com base em dados."
+   ]
   },
   {
    "titulo": "TCU lança guia de orientação sobre precatórios do Fundef",
@@ -446,37 +704,56 @@
    "data": "2026-12-04T12:48:53.000Z",
    "resumo": "Publicação reúne orientações práticas para gestores e profissionais da educação para fortalecer transparência e controle social dos recursos",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/FUNDEF_PORTALEXTERNO.png",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "linha": "Publicação reúne orientações práticas para gestores e profissionais da educação para fortalecer transparência e controle social dos recursos",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) lançou, no dia 2 de dezembro, o Guia de Orientação sobre os Precatórios do Fundef. Apresentado durante webinário promovido pela unidade do TCU especializada em educação, o material busca facilitar o acesso às informações, esclarecer dúvidas e contribuir para a aplicação correta dos recursos destinados à educação pública.",
+    "A publicação foi elaborada em parceria com a Secretaria de Relações Institucionais do TCU e é resultado de processo de escuta de instituições e representantes de diferentes segmentos ligados ao tema. As contribuições permitiram identificar as principais necessidades de informação dos públicos interessados e reunir, em linguagem acessível, orientações até então separadas em normas, decisões judiciais e acórdãos.",
+    "Na abertura do evento, a auditora - chefe Renata Silveira Carvalho ressaltou a necessidade de tornar as informações sobre os precatórios do Fundef mais acessíveis e agradeceu às instituições que contribuíram para a elaboração do material."
+   ]
   },
   {
    "titulo": "Decisão do TCU autoriza repasse extra a 18 municípios mineiros",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkdoVUtBaXFTX2VvdnlUYm43anB3Z05FRHdNb05URm8ydk1Ka2U2clB1X2diX1ZtYnRBdUtaYWhlaTFpRElTS3JUY3NjS0pzLW5Zc1JzSktlUmQ0SnUxZ25FajEyZ3czbTdscjAwRmpMSE03N3FFVUVFaW9zY2czSHdUbXQtMkVSdm1OUGJLT1JidEVxbS1jRE1Rc1Y?oc=5",
+   "link": "https://portalamm.org.br/noticias/decisao-do-tcu-autoriza-repasse-extra-a-18-municipios-mineiros",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-12-04T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Na cota específica para o interior de Minas, que engloba 852 municípios, a divisão é feita por faixa populacional",
+   "imagem": "https://api.portalamm.org.br/uploads/news/tcu-fpm-2026-1796410768456-28901185.webp",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkdoVUtBaXFTX2VvdnlUYm43anB3Z05FRHdNb05URm8ydk1Ka2U2clB1X2diX1ZtYnRBdUtaYWhlaTFpRElTS3JUY3NjS0pzLW5Zc1JzSktlUmQ0SnUxZ25FajEyZ3czbTdscjAwRmpMSE03N3FFVUVFaW9zY2czSHdUbXQtMkVSdm1OUGJLT1JidEVxbS1jRE1Rc1Y?oc=5",
+   "linha": "Na cota específica para o interior de Minas, que engloba 852 municípios, a divisão é feita por faixa populacional",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) aprovou, sob a relatoria do ministro Benjamin Zymler, decisão normativa que fixa os coeficientes individuais do Fundo de Participação dos Municípios (FPM). Minas Gerais tem 18 cidades de grande porte habilitadas a receber o acréscimo do Fundo de Participação dos Municípios (FPM) em 2027. O Estado ocupa o terceiro lugar no número de municípios elegíveis no País, atrás apenas de São Paulo (56) e do Rio de Janeiro (22)."
+   ]
   },
   {
    "titulo": "Procurador jurídico da AMAMS conclui especialização em Finanças Públicas pelo TCEMG",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalBBOE5HSDdkNUpVd0FDbWt2SU5LNGhxYVJ1QlY3V1g0Qm9EZERrTmZZMzdqV1VrLXc3cEVfaDU0LTJQY2NXZkRLVUFjRm5sbjM0b3hHVVEtc0JfaGx6MWFveklZdG5EOXRhQ0pfa2pwRzFzYkx1bVBsNHZxWWsyUTkxTEdWTk5OanY2cC11NHgyX0RmOU5XeWlYWnJHQlJCN2dpdmRuNnlCTXNY?oc=5",
+   "link": "https://gazetanm.com.br/procurador-juridico-da-amams-conclui-especializacao-em-financas-publicas-pelo-tcemg/",
    "fonte": "Gazeta Norte Mineira",
    "fonteId": "imprensa",
    "data": "2026-12-04T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Fellipe Soares Leal apresentou trabalho sobre a autonomia técnica do controle interno nos municípios da comarca de Coração de Jesus. Pesquisa recebeu indicação para publicação pelo Tribunal de Contas…",
+   "imagem": "https://gazetanm.com.br/wp-content/uploads/P3F01-47.jpeg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalBBOE5HSDdkNUpVd0FDbWt2SU5LNGhxYVJ1QlY3V1g0Qm9EZERrTmZZMzdqV1VrLXc3cEVfaDU0LTJQY2NXZkRLVUFjRm5sbjM0b3hHVVEtc0JfaGx6MWFveklZdG5EOXRhQ0pfa2pwRzFzYkx1bVBsNHZxWWsyUTkxTEdWTk5OanY2cC11NHgyX0RmOU5XeWlYWnJHQlJCN2dpdmRuNnlCTXNY?oc=5",
+   "linha": "Fellipe Soares Leal apresentou trabalho sobre a autonomia técnica do controle interno nos municípios da comarca de Coração de Jesus. Pesquisa recebeu indicação para publicação pelo Tribunal de Contas O",
+   "trecho": [
+    "O procurador jurídico da Associação dos Municípios da Área Mineira da Sudene (AMAMS), Fellipe Soares Leal, concluiu, nesta quinta-feira (3), a pós-graduação em Especialização em Finanças Públicas, na modalidade de ensino a distância, oferecida pelo Tribunal de Contas do Estado de Minas Gerais (TCEMG). A formação foi encerrada com a apresentação de um trabalho de conclusão de curso sobre a estrutura e a atuação do controle interno nas administrações municipais."
+   ]
   },
   {
    "titulo": "Robô do Tribunal de Contas monitora licitações das 853 cidades mineiras e já fiscalizou R$ 12 bilhões",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRid2FzT0lJQUV1TzQ2Z2FIb29acXE0Nkxid095YzJLRzh1ZlRCWjBlVk55SXZEYV95dGpkUnhOVDlOR1JFUmZDUEpkRkcxcXJaaFBmdUt5N2t3YkF4b3hfdTM2V3lxYnRFNDVmQ05xSUFXV0cyVG1ZbzQ0SXF4S1RoZ3ZJSVpsX1AyY29hSjRhNXl5YVpVYmRlVjdoZnR5R2pvY29WcUZOUQ?oc=5",
+   "link": "https://moonbh.com.br/politica-e-poder/2026/12/04/robo-solaris-tce-mg-fiscalizacao-licitacoes-prefeituras/",
    "fonte": "Moon BH",
    "fonteId": "imprensa",
    "data": "2026-12-04T08:00:00.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRid2FzT0lJQUV1TzQ2Z2FIb29acXE0Nkxid095YzJLRzh1ZlRCWjBlVk55SXZEYV95dGpkUnhOVDlOR1JFUmZDUEpkRkcxcXJaaFBmdUt5N2t3YkF4b3hfdTM2V3lxYnRFNDVmQ05xSUFXV0cyVG1ZbzQ0SXF4S1RoZ3ZJSVpsX1AyY29hSjRhNXl5YVpVYmRlVjdoZnR5R2pvY29WcUZOUQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "PNTP reconhece instituições de destaque no acesso à informação",
@@ -486,127 +763,342 @@
    "data": "2026-12-03T17:09:50.000Z",
    "resumo": "Premiação é idealizada pela Atricon e segue critérios de avaliação que ajudam a medir o grau de transparência das organizações federais",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/03/PNTP_3.jpg",
-   "tema": "Transparência"
+   "tema": "Transparência",
+   "linha": "Premiação é idealizada pela Atricon e segue critérios de avaliação que ajudam a medir o grau de transparência das organizações federais",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU) realizou, nesta terça-feira (1/12), cerimônia de entrega do Prêmio Nacional de Transparência Pública (PNTP) de 2026. A iniciativa reconhece órgãos públicos e empresas estatais que se destacam na ampliação do acesso à informação, na clareza dos portais institucionais e no fortalecimento da transparência ativa. A premiação é idealizada pela Associação dos Membros dos Tribunais de Contas do Brasil (Atricon).",
+    "A metodologia utilizada pela associação se baseia em mais de 130 critérios de avaliação, que ajudam a medir o grau de transparência das entidades públicas e gerar indicadores de melhoria.",
+    "Durante o evento, o presidente do TCU, ministro Vital do Rêgo, destacou a importância da transparência pública para o exercício da cidadania. \" A transparência deixou de ser um gesto de boa vontade de gestor e passou a ser um dever, ao mesmo tempo, técnico e jurídico. É ela que aproxima a sociedade das instituições, porque permite a qualquer pessoa entender onde o dinheiro público está sendo aplicado e que resultados está produzindo\", avaliou."
+   ]
   },
   {
    "titulo": "SINDAF-SC leva a Júlio Garcia propostas para modernizar a gestão fiscal e das finanças públicas de SC",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDQ0ZE05MlpZUnczalhlaTNOXzc5dFVHcExkMEJJYnEyQWNXdkFiNDRkQTE1VEFMRFJnRE1vbDlKMDVNQVFNZVdJUmFpVG5iYTJrWkFyaFZjLURVdzRhdDRGdU95VVlLTGhQS0RtQzNaMG1BSUxvbGF5SFRKM3d1X0hhQ0Z4NngzbHBHUmJIRjNOQnlfd2Mza3lyMF9mb3BqQU44ZWo2UTlnTk9sMkpFb2FPRkxCdlVqY0owbnI5OFFMenc5M0lqcFBzR081LXfSAdQBQVVfeXFMTjNNd19QMTAxcWl5ei1nSjhBUFBnUnJXVE04RGZvdURIa0t6cGVrQ3dEM2lBN1Q5aGFoYzNoa3dGZzZvd21fZFJRbVROejN3MUdkUXZWSVZCLU1iS2M4ZVUwR0NUTEtESlBYY2s2dFB2cU1HQjhqaUhsSGFUTndLVkttR1dWU1l4NGVOTVpZY3o1YmlTSGR2RmtCTjZsNkhFN01mZ2tfV0pHbmdobEdYY29oVHBWOWkwVklmRnBCRDd5aF9MYnF3NS1uVXltUEQ3cXMtdkU?oc=5",
+   "link": "https://www.blogdoprisco.com.br/sindaf-sc-leva-a-julio-garcia-propostas-para-modernizar-a-gestao-fiscal-e-das-financas-publicas-de-sc/",
    "fonte": "Blog do Prisco",
    "fonteId": "contabilidade",
    "data": "2026-12-03T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
+   "imagem": "https://www.blogdoprisco.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-14.11.13.jpeg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDQ0ZE05MlpZUnczalhlaTNOXzc5dFVHcExkMEJJYnEyQWNXdkFiNDRkQTE1VEFMRFJnRE1vbDlKMDVNQVFNZVdJUmFpVG5iYTJrWkFyaFZjLURVdzRhdDRGdU95VVlLTGhQS0RtQzNaMG1BSUxvbGF5SFRKM3d1X0hhQ0Z4NngzbHBHUmJIRjNOQnlfd2Mza3lyMF9mb3BqQU44ZWo2UTlnTk9sMkpFb2FPRkxCdlVqY0owbnI5OFFMenc5M0lqcFBzR081LXfSAdQBQVVfeXFMTjNNd19QMTAxcWl5ei1nSjhBUFBnUnJXVE04RGZvdURIa0t6cGVrQ3dEM2lBN1Q5aGFoYzNoa3dGZzZvd21fZFJRbVROejN3MUdkUXZWSVZCLU1iS2M4ZVUwR0NUTEtESlBYY2s2dFB2cU1HQjhqaUhsSGFUTndLVkttR1dWU1l4NGVOTVpZY3o1YmlTSGR2RmtCTjZsNkhFN01mZ2tfV0pHbmdobEdYY29oVHBWOWkwVklmRnBCRDd5aF9MYnF3NS1uVXltUEQ3cXMtdkU?oc=5",
+   "linha": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
+   "trecho": [
+    "Apresentar propostas para modernizar a gestão fiscal e a gestão das finanças públicas do Estado. Foi com esse objetivo que representantes do Sindicato dos Auditores Estaduais de Finanças Públicas de Santa Catarina (SINDAF-SC) se reuniram com o presidente da Assembleia Legislativa de Santa Catarina (ALESC), deputado estadual Júlio Garcia, no dia 02 de dezembro, quando foram apresentadas também as demandas de valorização da carreira."
+   ]
   },
   {
    "titulo": "Nova regra da LRF exigirá mais controle de despesa para os municípios",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNwYWx5a1FTbDgteVpMLVpQdDdmaVNOenJVeWhZS3N6WFdhZ0JDYzJ0eGdQY1piRU1mM1pTRDF6REs1dkJ3Nk82czB0c0ZGbm5nbXp1UUdlWXp4cnJTRDdYWFpVb2p1WndiaGFjd2FpSmFySTVSVEVPQ2VOakRvRnVCTGZGYzMxeThTZzB2Z2wwRjB3dVFtRk1oRnBIdnpJSEQyZXV3?oc=5",
+   "link": "https://portalamm.org.br/noticias/nova-regra-da-lrf-exigira-mais-controle-de-despesa-para-os-municipios",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-12-03T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Mudança começa a valer a partir de janeiro, mas o encerramento de 2026 deve ser tratado como o ponto de partida para a nova regra",
+   "imagem": "https://api.portalamm.org.br/uploads/news/notebook-foto-pixabay-1796325272070-845973435.webp",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNwYWx5a1FTbDgteVpMLVpQdDdmaVNOenJVeWhZS3N6WFdhZ0JDYzJ0eGdQY1piRU1mM1pTRDF6REs1dkJ3Nk82czB0c0ZGbm5nbXp1UUdlWXp4cnJTRDdYWFpVb2p1WndiaGFjd2FpSmFySTVSVEVPQ2VOakRvRnVCTGZGYzMxeThTZzB2Z2wwRjB3dVFtRk1oRnBIdnpJSEQyZXV3?oc=5",
+   "linha": "Mudança começa a valer a partir de janeiro, mas o encerramento de 2026 deve ser tratado como o ponto de partida para a nova regra",
+   "trecho": [
+    "Os gestores municipais precisam redobrar a atenção à saúde financeira diante da entrada em vigor de uma alteração na Lei de Responsabilidade Fiscal (LRF). O Artigo 41-A, que estabelece restrições para os Poderes e órgãos que encerrarem o exercício financeiro sem disponibilidade de caixa suficiente para honrar os compromissos, começa a valer a partir de 1º de janeiro de 2027. As consequências são progressivas e podem alcançar desde a concessão de benefícios tributários até decisões relacionadas à gestão de pessoal e à estrutura administrativa."
+   ]
   },
   {
    "titulo": "Sejus apresenta experiência na construção de metodologia de custos do Estado em seminário de contabilidade pública",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWt6LW9BcTdqRzJEYTJVVFF0aXhYX0FKaFVubEZYN3hnLXJ0M0U1OEpJQVdoZXp6MHpCX2FYLWFBQ1JWZER3VmtPRm5KMHd0elJXQWIzOUdfZ1VZYVhUWHd5NkdRSDJqNC1wOGVBWVdvZ1RPMVh5NTBfS3RSUlBpWGMwZmN2Q0FJRjdoRTdQSlRNdGdodnVteWk4T0pDMWdJUkpkTHVqazh5aU5lNGJyd3dzSUk1TjJneEV1RzUtdjJvem9rTkc3ZWt1SE9ZNmtQeEdodnlDckJyRTdrVVNYZHdyS3oxX0FQRUR2bUJ5Nk4?oc=5",
+   "link": "https://www.midianews.com.br/noticias/sejus-apresenta-experiencia-na-construcao-de-metodologia-de-custos-do-estado-em-seminario-de-contabilidade-publica/535740",
    "fonte": "MidiaNews",
    "fonteId": "contabilidade",
    "data": "2026-12-03T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Contabilidade"
+   "resumo": "A Secretaria de Estado de Justiça (Sejus-MT) participou do 3º Seminário de Contabilidade Pública, realizado nos dias 2 e 3 de dezembro, em Cuiabá, com foco na Contabilidade de Custos no Setor…",
+   "imagem": "https://www.midianews.com.br/storage/webdisco/2026/12/03/1200x900/73d486c232b5fd8cd2150ef6b6a60065.jpg",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWt6LW9BcTdqRzJEYTJVVFF0aXhYX0FKaFVubEZYN3hnLXJ0M0U1OEpJQVdoZXp6MHpCX2FYLWFBQ1JWZER3VmtPRm5KMHd0elJXQWIzOUdfZ1VZYVhUWHd5NkdRSDJqNC1wOGVBWVdvZ1RPMVh5NTBfS3RSUlBpWGMwZmN2Q0FJRjdoRTdQSlRNdGdodnVteWk4T0pDMWdJUkpkTHVqazh5aU5lNGJyd3dzSUk1TjJneEV1RzUtdjJvem9rTkc3ZWt1SE9ZNmtQeEdodnlDckJyRTdrVVNYZHdyS3oxX0FQRUR2bUJ5Nk4?oc=5",
+   "linha": "A Secretaria de Estado de Justiça (Sejus-MT) participou do 3º Seminário de Contabilidade Pública, realizado nos dias 2 e 3 de dezembro, em Cuiabá, com foco na Contabilidade de Custos no Setor Público. Representada pelo gestor governamental e chefe...",
+   "trecho": [
+    "A Secretaria de Estado de Justiça (Sejus-MT) participou do 3º Seminário de Contabilidade Pública, realizado nos dias 2 e 3 de dezembro, em Cuiabá, com foco na Contabilidade de Custos no Setor Público. Representada pelo gestor governamental e chefe do Núcleo de Gestão Estratégica para Resultados, Bernardo Morais Filho, a Secretaria apresentou a experiência do Sistema Penitenciário na construção da metodologia de apuração de custos do Estado de Mato Grosso."
+   ]
   },
   {
    "titulo": "Professor de Contabilidade Pública: salário (dez/2026)",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2xaZUUxd2ZVZDUyV3pNX3cweUdxQmxFYlpWNFRoM29UWHBvRHRBbG9yWWpCNUpST3NYYlRKdlJ6NHQ3b2ZQeTF2YnNTTlhaSXdlQzVHYjZKWHZPbHdLak9DYVVtdkFqS2xaX2pvQVhnOUdxUWZzeVV5ZXZ6NzA4b3hHbEMtX01vc0xr?oc=5",
+   "link": "https://www.salario.com.br/profissao/professor-de-contabilidade-publica-cbo-234815/",
    "fonte": "Portal Salário",
    "fonteId": "contabilidade",
    "data": "2026-12-03T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Contabilidade"
+   "resumo": "Professor de Contabilidade Pública ganha em média R$ 5.899 no Brasil (CAGED, dez/2026). Piso de R$ 3.128, teto de R$ 11.404 e jornada de 25h.",
+   "imagem": "https://www.salario.com.br/wp-content/uploads/2018/04/Professor-de-Contabilidade-P%C3%BAblica-cbo-234815-salario.jpg",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd2xaZUUxd2ZVZDUyV3pNX3cweUdxQmxFYlpWNFRoM29UWHBvRHRBbG9yWWpCNUpST3NYYlRKdlJ6NHQ3b2ZQeTF2YnNTTlhaSXdlQzVHYjZKWHZPbHdLak9DYVVtdkFqS2xaX2pvQVhnOUdxUWZzeVV5ZXZ6NzA4b3hHbEMtX01vc0xr?oc=5",
+   "linha": "Professor de Contabilidade Pública ganha em média R$ 5.899 no Brasil (CAGED, dez/2026). Piso de R$ 3.128, teto de R$ 11.404 e jornada de 25h.",
+   "trecho": [
+    "Um Professor de Contabilidade Pública ganha em média R$ 5.899,24 por mês no Brasil, para uma jornada de 25 horas semanais. Em 2026, a remuneração vai do piso salarial de R$ 3.127,76 ao teto salarial de R$ 11.404,00, com base em 142 profissionais admitidos e desligados no regime CLT nos últimos 12 meses.",
+    "A variação depende das funções desempenhadas, do setor e do porte da empresa, da localidade, da formação e do tempo de experiência. Fonte: Portal Salário, com dados oficiais do CAGED."
+   ]
   },
   {
    "titulo": "Acordo AMM, TRF6, TCEMG e Caixa devolve mais R$ 2,3 mi a municípios",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkVxVWpzV0FJNlZ1SnZIVHkwQms5LUxLT3ZQX1ZSY1JXZDR1NVRqdzhLLTAwTzRiNEZhRGpiS2xRcW1ocTYyMkx4WnZWTmtuSEg1WXp4enNBbDROdW1uZHRWTlFJazU5cHJiQXc1Z1RxWUZxRWpFZjN3VktxWG1Jb3pPWngzdDY2RkxGUVJkYmtRcnpjMTFhVFNINEd1QQ?oc=5",
+   "link": "https://portalamm.org.br/noticias/acordo-amm-trf6-tcemg-e-caixa-devolve-mais-r-23-mi-a-municipios",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-12-02T21:00:49.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
-  },
-  {
-   "titulo": "AMM publica Nota Técnica Orientativa sobre artigo 41-A da LRF",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lEckJIcG9uUlFLTkRNWEY4VGwyV1JFNHFoZUc2emFRclVxdU5Sa0NUMTlEbjFjdDN4akpkV1d6VXYyVzNUT3B4UWhJMWdqT1JUTGpjMHdaZnhMOVJHMURpbVl3dlB3SnpfTUoxcC1VQmpSQzZtQnNNa3FvNUhDUS1OX2pDN0dsejRRelNoM3p1Y004WlFLa3lWSQ?oc=5",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-01T20:10:47.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Quatro audiências de conciliação resultaram em acordos que garantem a restituição integral dos recursos desviados por fraudes bancárias",
+   "imagem": "https://api.portalamm.org.br/uploads/news/acordo-fraudes-6-1796238658249-934045714.webp",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkVxVWpzV0FJNlZ1SnZIVHkwQms5LUxLT3ZQX1ZSY1JXZDR1NVRqdzhLLTAwTzRiNEZhRGpiS2xRcW1ocTYyMkx4WnZWTmtuSEg1WXp4enNBbDROdW1uZHRWTlFJazU5cHJiQXc1Z1RxWUZxRWpFZjN3VktxWG1Jb3pPWngzdDY2RkxGUVJkYmtRcnpjMTFhVFNINEd1QQ?oc=5",
+   "linha": "Quatro audiências de conciliação resultaram em acordos que garantem a restituição integral dos recursos desviados por fraudes bancárias",
+   "trecho": [
+    "Após mais de um ano de intensas negociações, a Associação Mineira de Municípios (AMM) comemora importante conquista aos municípios mineiros. A assessoria jurídica da entidade participou, nessa terça-feira, 1º de dezembro de 2026, de quatro audiências de conciliação na sede do Tribunal Regional Federal da 6ª Região (TRF6), em Belo Horizonte, que resultaram na restituição de mais de R$ 2,3 milhões em recursos públicos desviados por meio de fraudes bancárias em contas mantidas na Caixa Econômica Federal."
+   ]
   },
   {
    "titulo": "TCE-MG MULTA PREFEITO DE JOÃO PINHEIRO EM R$ 10 MIL POR FALTA DE PRESTAÇÃO DE CONTAS",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXhjRjQtTk9LTkd5TkJSWllINzdWRmZGRXhhc1RjWVc3UU44NHVqcGVGaS1PcGUwNVl2WEtWNVFGNzY2VTlhLUloNFh2Wm9jWlVWYkE1bFNSVlBIV2R0YTR2a0NCOHZqU1pMU0taYkpGcGplNE1tcFVHd0RqLWlmUm9RRENwS0xUbktfdEt2X0ptb3dMeU9hdldhbDd1VEUxM3NkWlIxM0pPV1A5bk5yUk1oSVVRWnU4MDBrS21nSDNOdDlQWHc?oc=5",
+   "link": "https://sputnikvozdopovo.com.br/2026/12/01/tce-mg-multa-prefeito-de-joao-pinheiro-em-r-10-mil-por-falta-de-prestacao-de-contas/",
    "fonte": "Sputnik Voz do Povo",
    "fonteId": "imprensa",
    "data": "2026-12-01T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Decisão do Tribunal de Contas de Minas Gerais chama atenção para a obrigação de gestores públicos prestarem contas dos recursos",
+   "imagem": "https://sputnikvozdopovo.com.br/wp-content/uploads/2026/12/Retrato-Juridico-diante-da-Justica.png",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXhjRjQtTk9LTkd5TkJSWllINzdWRmZGRXhhc1RjWVc3UU44NHVqcGVGaS1PcGUwNVl2WEtWNVFGNzY2VTlhLUloNFh2Wm9jWlVWYkE1bFNSVlBIV2R0YTR2a0NCOHZqU1pMU0taYkpGcGplNE1tcFVHd0RqLWlmUm9RRENwS0xUbktfdEt2X0ptb3dMeU9hdldhbDd1VEUxM3NkWlIxM0pPV1A5bk5yUk1oSVVRWnU4MDBrS21nSDNOdDlQWHc?oc=5",
+   "linha": "Decisão do Tribunal de Contas de Minas Gerais chama atenção para a obrigação de gestores públicos prestarem contas dos recursos",
+   "trecho": [
+    "Decisão do Tribunal de Contas de Minas Gerais chama atenção para a obrigação de gestores públicos prestarem contas dos recursos e atos da administração.",
+    "O prefeito de João Pinheiro, no Noroeste de Minas, foi multado em R$ 10 mil pelo Tribunal de Contas do Estado de Minas Gerais (TCE-MG) por não prestar contas ao órgão fiscalizador.",
+    "O caso está relacionado à atuação do Tribunal no exercício de sua função de fiscalizar a aplicação dos recursos públicos e verificar o cumprimento das obrigações legais por parte dos gestores municipais."
+   ]
   },
   {
    "titulo": "Qive automatiza gestão fiscal e reduz custos no setor imobil",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa0ptTkZqdTdQcWRlLXd2OFFGZ2ZfZnNJcHNrOHdOcVphemhrVFh5QzZtaEI0OUpsR1pIb041ZGJNNHdhUHVuVFRMYWZFLXZsTERDcnJoRFRJMkpyNnJtWno1TWFiMVltZHpFXzZpNGxkYUpLT1lzUTRoVWRRVldKNFdyYV83MEdVNkJiVThHcktPR0NJRVM3TjFFQzFGWVdwMGZfVHJ0VGxLcVd2SVF4Zng1U0w3WmxjejRsaHNB0gHDAUFVX3lxTE4tbkFqVF95dWtoUWpLdTFqUzMxTmhwbVNKUGhETEV3V0ZRVkxPMkpEXzRhdEFacW1aamNWLUxzMHRSM3NPdUE1YkZZZ0hOamhWQVlGRDRmdzRqaTBKS2RWc2VRaE9yY203RjRfWWx1SFNSQlRUdnFjTEVCMmFvUlhsVG5uRlhIQy1fckR1Z1lkNWlzLTlic013M0xVdFVTaEoweUxjWVVneVlUUUc1TFVVanpBU3BLVi1fUy1uXzRyOXplMA?oc=5",
+   "link": "https://www.em.com.br/mundo-corporativo/2026/11/7546964-qive-automatiza-gestao-fiscal-e-reduz-custos-no-setor-imobil.html",
    "fonte": "Estado de Minas",
    "fonteId": "contabilidade",
    "data": "2026-11-30T22:15:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "A Qive apoia empresas do setor imobiliário na automação da gestão de documentos fiscais, reduzindo gargalos operacionais e ampliando a eficiência financeira. Em parceria com a Guarida, a plataforma…",
+   "imagem": "https://midias.em.com.br/_midias/png/2026/11/30/1000x1000/1_70c5fc89-1163-4af4-ad00-dbe3616de993-68337299.png",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa0ptTkZqdTdQcWRlLXd2OFFGZ2ZfZnNJcHNrOHdOcVphemhrVFh5QzZtaEI0OUpsR1pIb041ZGJNNHdhUHVuVFRMYWZFLXZsTERDcnJoRFRJMkpyNnJtWno1TWFiMVltZHpFXzZpNGxkYUpLT1lzUTRoVWRRVldKNFdyYV83MEdVNkJiVThHcktPR0NJRVM3TjFFQzFGWVdwMGZfVHJ0VGxLcVd2SVF4Zng1U0w3WmxjejRsaHNB0gHDAUFVX3lxTE4tbkFqVF95dWtoUWpLdTFqUzMxTmhwbVNKUGhETEV3V0ZRVkxPMkpEXzRhdEFacW1aamNWLUxzMHRSM3NPdUE1YkZZZ0hOamhWQVlGRDRmdzRqaTBKS2RWc2VRaE9yY203RjRfWWx1SFNSQlRUdnFjTEVCMmFvUlhsVG5uRlhIQy1fckR1Z1lkNWlzLTlic013M0xVdFVTaEoweUxjWVVneVlUUUc1TFVVanpBU3BLVi1fUy1uXzRyOXplMA?oc=5",
+   "linha": "A Qive apoia empresas do setor imobiliário na automação da gestão de documentos fiscais, reduzindo gargalos operacionais e ampliando a eficiência financeira. Em parceria com a Guarida, a plataforma automatizou a captura e conciliação de cerca de 30 mil notas fiscais por mês, reduzindo o tempo de processamento de cada…",
+   "trecho": []
   },
   {
    "titulo": "Demora do TCE em gestões passadas livra ex-vereadores de Nova Lima de devolver verba paga sem prestação de contas",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY3lpSDlTU3FkbVRQZXNhZHB0NTdsOEZqODhmaTlIcV9RTGg1cWFLU0ZpYTJyOXlZUUxZVGEtN0ViRUp6TUNXbWwyRkR2OVhsOTJxNmlRVTdvSGRnWGEzRmw5dWp3cEYwT2dvWVdaNUI1cFJyNVlqOWxKdndlWlNhcW5FeHJtTVZscUpmRnhsMnVrdHF4NEVROG1MSEZ0V0tRcXpiUEYwOFd3TzdDNV9pcXdmVmgwbmsxeFdKUExJSmV6LVNoYlpZa0dYYjZzNXItWGxDbjRFcktPaTA0UWtvZg?oc=5",
+   "link": "https://ofator.com.br/informacao/demora-do-tce-em-gestoes-passadas-livra-ex-vereadores-de-nova-lima-de-devolver-verba-paga-sem-prestacao-de-contas/",
    "fonte": "O Fator",
    "fonteId": "imprensa",
    "data": "2026-11-30T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Tribunal de Contas condenou seis ex-parlamentares a devolver uma verba recebida em 2006 sem previsão legal de ocorrer",
+   "imagem": "https://ofator.com.br/wp-content/uploads/2026/05/DJI_20250826_152243_3819-e1779374240219.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY3lpSDlTU3FkbVRQZXNhZHB0NTdsOEZqODhmaTlIcV9RTGg1cWFLU0ZpYTJyOXlZUUxZVGEtN0ViRUp6TUNXbWwyRkR2OVhsOTJxNmlRVTdvSGRnWGEzRmw5dWp3cEYwT2dvWVdaNUI1cFJyNVlqOWxKdndlWlNhcW5FeHJtTVZscUpmRnhsMnVrdHF4NEVROG1MSEZ0V0tRcXpiUEYwOFd3TzdDNV9pcXdmVmgwbmsxeFdKUExJSmV6LVNoYlpZa0dYYjZzNXItWGxDbjRFcktPaTA0UWtvZg?oc=5",
+   "linha": "Tribunal de Contas condenou seis ex-parlamentares a devolver uma verba recebida em 2006 sem previsão legal de ocorrer",
+   "trecho": [
+    "A Justiça de Nova Lima, na Região Metropolitana de Belo Horizonte, anulou a cobrança feita pela prefeitura a seis ex-vereadores da cidade condenados pelo Tribunal de Contas do Estado de Minas Gerais (TCE-MG) a devolver R$ 237 mil recebidos em 2006 como verba indenizatória de forma ilegal."
+   ]
   },
   {
    "titulo": "MUNICÍPIOS MINERADORES | AMIG Brasil defende autonomia municipal na fiscalização",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnBIc1h3bU11eXhGdDJIeE5LS0NZMV82MW53R2JYMzRCSTAxS3BhdlpsdXg1WjJZTVBEX1J1WG5YeVVDcVVTdFd5aVFtbWVxSHdBMjBTYVIwQ080MHRqNWZlSkxGT0w5Z29iNnVvU0FCTHhabEtQb19TNXNDNVZyamhSZTRMemhJSTRjRUtoNV8wSE5UcHRyWA?oc=5",
+   "link": "https://brasilmineral.com.br/noticias/amig-brasil-defende-autonomia-municipal-na-fiscalizacao",
    "fonte": "Brasil Mineral",
    "fonteId": "imprensa",
    "data": "2026-11-30T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Nazareno (MG), onde indícios reunidos pela prefeitura levaram a ANM a apurar débito de R$ 38 milhões de CFEM, ainda sujeito à defesa, foi apresentado como ex...",
+   "imagem": "https://brasilmineral.com.br/api/og-image?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Fbrasil-mineral-newsletter.firebasestorage.app%2Fo%2Farticle-images%252Fartigos%252Famig-brasil-defende-autonomia-municipal-na-fiscalizacao%252Fabertura-9c1b6d5b19.jpg%3Falt%3Dmedia%26token%3Df88b2744-df10-48b6-b12f-0e4989a71839",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnBIc1h3bU11eXhGdDJIeE5LS0NZMV82MW53R2JYMzRCSTAxS3BhdlpsdXg1WjJZTVBEX1J1WG5YeVVDcVVTdFd5aVFtbWVxSHdBMjBTYVIwQ080MHRqNWZlSkxGT0w5Z29iNnVvU0FCTHhabEtQb19TNXNDNVZyamhSZTRMemhJSTRjRUtoNV8wSE5UcHRyWA?oc=5",
+   "linha": "Nazareno (MG), onde indícios reunidos pela prefeitura levaram a ANM a apurar débito de R$ 38 milhões de CFEM, ainda sujeito à defesa, foi apresentado como ex...",
+   "trecho": [
+    "Nazareno (MG), onde indícios reunidos pela prefeitura levaram a ANM a apurar débito de R$ 38 milhões de CFEM, ainda sujeito à defesa, foi apresentado como exemplo em encontro no TCE-MG"
+   ]
   },
   {
    "titulo": "Municípios podem consultar resultados da Complementação-VAAR do Fundeb",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUS1mQ0dQVUU3UGY3WWRocXhjeVQzS29Oa3QtdU9EbGpValJkMUpJSVNQYmpodEYxb1c3ZlJ2Tmg4WWwxcm1WY1Jfd0JCTXJTcEZxRWRwdkI2STNMaFVmaGhOVFV0dGdhRHpBcWx4TlBqYkI3RmdQOHFhX2gwUVMwLWctMkpZTmhkb2NoNGY3eTFLMkxkUTB5bG5tOFYwWFVzSUlrOUxXUQ?oc=5",
+   "link": "https://portalamm.org.br/noticias/municipios-podem-consultar-resultados-da-complementacao-vaar-do-fundeb",
    "fonte": "AMM",
    "fonteId": "amm",
    "data": "2026-11-26T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Municípios"
+   "resumo": "As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec).",
+   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-11-26-at-12-1795708025765-900835488.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUS1mQ0dQVUU3UGY3WWRocXhjeVQzS29Oa3QtdU9EbGpValJkMUpJSVNQYmpodEYxb1c3ZlJ2Tmg4WWwxcm1WY1Jfd0JCTXJTcEZxRWRwdkI2STNMaFVmaGhOVFV0dGdhRHpBcWx4TlBqYkI3RmdQOHFhX2gwUVMwLWctMkpZTmhkb2NoNGY3eTFLMkxkUTB5bG5tOFYwWFVzSUlrOUxXUQ?oc=5",
+   "linha": "As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec).",
+   "trecho": [
+    "As secretarias de Educação dos municípios, Estados e Distrito Federal já podem consultar os resultados completos da Complementação-Valor Aluno Ano por Resultados (VAAR) do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), referentes ao ciclo 2026/2027. As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec)."
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "titulo": "EGM divulga grade de cursos para janeiro de 2027",
+   "link": "https://portalamm.org.br/noticias/egm-divulga-grade-de-cursos-para-janeiro-de-2027",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-17T00:47:13.000Z",
+   "resumo": "As capacitações da AMM também podem chegar à sua região, por meio das microrregionais e das prefeituras",
+   "imagem": "https://api.portalamm.org.br/uploads/news/cursos-da-egm-arte-geral-1797449070346-721515750.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWhsckswc05PWXdWeTI3aHF1TWttUk1uOVRNaHFhUkZBaDV4OW5PbWZnZjNhTVo0LWlfNFp1SkstYm90ZDVzUWlMMHhDdXFmREtsS3ZCaGlVR0tEcjQ2M05FbDRGQWVLMGJXcHF5dTdXYmdHVmRObHp3M0dKRS1HQjRseFpDVGQwRGc?oc=5",
+   "linha": "As capacitações da AMM também podem chegar à sua região, por meio das microrregionais e das prefeituras",
+   "trecho": [
+    "O ano está terminando, e o balanço da Escola de Gestão Municipalista (EGM) da AMM é altamente positivo, com 141 cursos concluídos com muito sucesso. Para 2027, a Associação preparou uma programação que promete inovações e muita capacitação de qualidade. Confira a agenda e faça a sua inscrição.",
+    "Por meio da Escola de Gestão Municipalista (EGM), a AMM promove capacitações e atividades de formação para prefeitos, servidores e equipes técnicas."
+   ]
   },
   {
-   "titulo": "Segundo repasse do FPM será creditado nesta quinta-feira (19/11)",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVHhpdUdhNHVEejM5U0NiVnRQd0J6aU53MXowX1VzemdkR25mekw4UXdWaG9FNERaVGgtaGlxVW11dkZicjZMbnhIOEs3Q2k3U05fcTV3WmJlS0c2ZmxiQ0JzVVJUUTcwR2NGeWhmdTNxODAzYkh0THg3bzZNYjBOQTdSdnNsaXcxT3pYUHJ4RUhYUjdmNlVsbDA2MA?oc=5",
+   "titulo": "42º Congresso Mineiro de Municípios já tem 40% dos estandes vendidos",
+   "link": "https://portalamm.org.br/noticias/42-congresso-mineiro-de-municipios-ja-tem-40-dos-estandes-vendidos",
    "fonte": "AMM",
-   "fonteId": "amm",
+   "fonteId": "agenda",
+   "data": "2026-12-15T17:08:24.000Z",
+   "resumo": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
+   "imagem": "https://api.portalamm.org.br/uploads/news/42%C3%A2%C2%BA-congresso-mineiro_-estandes-dispon%C3%A3%C2%ADveis-1797354227455-2773434.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1NBQzFoV3RLQ2FhRzlIdExZRjgzZHc5VzEyT0p3SjhwbmhUNko2VXRGS0dfRHVfYTg2eG42cVkyZWlLaVo4U3NpS2tEUTZmUjYweWRvcEFnYkt6UFBlWkd5NnNERk93M1FVM21VMmhaSlFsX21aYkFMckxaU1BfdTNtU1lpTUx4US1oOF80b3UtUk9pUS1jZXMySFpWQnExLUE?oc=5",
+   "linha": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
+   "trecho": [
+    "A comercialização dos estandes para o 42º Congresso Mineiro de Municípios já começou e 40% dos espaços disponíveis já foram vendidos. Promovido pela Associação Mineira de Municípios (AMM), o evento será realizado nos dias 4 e 5 de maio de 2027 e deve reunir gestores públicos, lideranças políticas, instituições e empresas interessadas em apresentar soluções para a administração municipal."
+   ]
+  },
+  {
+   "titulo": "Abertas inscrições para o Imóveis Públicos Summit",
+   "link": "https://portalamm.org.br/noticias/abertas-inscricoes-para-o-imoveis-publicos-summit",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-01T19:05:47.000Z",
+   "resumo": "Painelistas convidados falam sobre alienação, habitação, fundos imobiliários, consórcios públicos, turismo e a Carta de Brasília para Imóveis Públicos",
+   "imagem": "https://api.portalamm.org.br/uploads/news/im%C3%A3%C2%B3veis-summit-2026-1796151699181-216030670.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREFhd0hpYlBMS1Z0QUk4bUJGNmxlRVVleXI4cnBEWmVCdFUzSTZDdGF6RXYyRVIyVXg3WWVEOVdJeEIxN1paWlg0QkhweEJOeEV5ZG15Vno1VjVsakxuZ3M5VUFrNmFodDc2dmJrUS1QU0tCamdReVF4YVZOekRETXNRdTlZb08tMEFz?oc=5",
+   "linha": "Painelistas convidados falam sobre alienação, habitação, fundos imobiliários, consórcios públicos, turismo e a Carta de Brasília para Imóveis Públicos",
+   "trecho": [
+    "Especialistas, gestores e autoridades reunidos para debater e encaminhar soluções concretas para a gestão, a destinação e a geração de valor dos imóveis públicos no “Imóveis Públicos Summit”, no dia 10 de dezembro de 2026, a partir das 13h30, no Auditório Nereu Ramos, Anexo II, na Câmara dos Deputados, em Brasília.",
+    "No evento, serão debatidos temas fundamentais para a gestão pública:",
+    "Mais informações e inscrições aqui: https://imoveispublicossummit.indip.org.br/"
+   ]
+  },
+  {
+   "titulo": "Inscrições abertas:15º Prêmio AMM de Boas Práticas na Gestão Municipal",
+   "link": "https://portalamm.org.br/noticias/inscricoes-abertas15-premio-amm-de-boas-praticas-na-gestao-municipal",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Educação, Desenvolvimento Econômico, Meio Ambiente e Turismo são os quatro eixos da premiação, que recebe inscrições até 19 de fevereiro de 2027",
+   "imagem": "https://api.portalamm.org.br/uploads/news/banner-15-premio-1796129468115-777795131.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEVhOFBlR203d2lxUlRSOTFEVnBBcGxvMi1VQ2htTmVlTzNuQS1IbjZ5OEFzNkpXSXYtUXpPWVVqaFlWaEFJZ3phMl9pZkR4SFhHb1Vpb0JXOXk2VW9TS0w2WjdSZXg2TExjcVM0clBTYXRBLVhoSTJKekh2ZmRUdEZlWFJyMjQ4VDNFLUpYaVNvZkxGcmk4T095b1NEaXNwRjQ3OQ?oc=5",
+   "linha": "Educação, Desenvolvimento Econômico, Meio Ambiente e Turismo são os quatro eixos da premiação, que recebe inscrições até 19 de fevereiro de 2027",
+   "trecho": [
+    "A partir desta terça-feira, 1º de dezembro, as prefeituras mineiras podem se inscrever no 15º Prêmio AMM de Boas Práticas na Gestão Municipal – Ciclo 2027. A premiação reconhece projetos que fazem a diferença na administração pública e na vida da população, incentivando soluções inovadoras, a melhoria dos serviços municipais e o compartilhamento de experiências que podem inspirar outras cidades."
+   ]
+  },
+  {
+   "titulo": "CNM Qualifica promove capacitação para gestores municipais em BH",
+   "link": "https://portalamm.org.br/noticias/cnm-qualifica-promove-capacitacao-para-gestores-municipais-em-bh",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Evento, com apoio da AMM, será realizado no dia 8 de dezembro e contará com quatro cursos voltados a diferentes áreas da administração pública",
+   "imagem": "https://api.portalamm.org.br/uploads/news/minas-gerais-1796142918881-452989708.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2l5eFROcGlVaTRud3Rzd3VxaWRzWXROZkFIaFIxaUhkaXoyNmExNXRfa1FneWotZmYtcFhMSDBuVV95aVQtOEdBUUxqUjBGUm9SM2QwTTY4TWFVOG53bmdRa2F6a2hsLXhJTGRvd2VmQ05pU29rZDNmMlZXYkNWZWY0V21KXy1lelUzMVEwMURNMWFTdnhvMEhBcmwzOFk?oc=5",
+   "linha": "Evento, com apoio da AMM, será realizado no dia 8 de dezembro e contará com quatro cursos voltados a diferentes áreas da administração pública",
+   "trecho": [
+    "A Confederação Nacional de Municípios (CNM) realiza, no dia 8 de dezembro, em Belo Horizonte, mais uma edição do Conexão CNM – Qualifica, iniciativa voltada à capacitação de gestores, técnicos e servidores públicos municipais. O encontro será no Royal Center Hotel Lourdes, com quatro cursos presenciais sobre temas estratégicos para a administração pública.",
+    "A iniciativa busca ampliar o acesso dos municípios à formação técnica, aproximando conteúdos especializados dos profissionais que atuam nas prefeituras e contribuindo para o aprimoramento das…"
+   ]
+  },
+  {
+   "titulo": "EGM oferece curso sobre eSocial na Administração Pública",
+   "link": "https://portalamm.org.br/noticias/egm-oferece-curso-sobre-esocial-na-administracao-publica",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-11-27T08:00:00.000Z",
+   "resumo": "Ministrado pela contadora e professora Andréa Lacerda, o curso encerra a grade de capacitações da EGM neste ano",
+   "imagem": "https://api.portalamm.org.br/uploads/news/egm-banners-portal-2-1795802146945-10677776.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRlVwaWJuS0w5T3hfcUVtN2h3cE5KMndzdWZyaEN6YnNIVDJnQ2xrVzczRUJzaW5EOWE3eVQ0bUM2UzE5MjQ5UXhVSTdDbzBBa3BpQjhpYXVnLTJoOHJ2Rnc5bU5aODdYT0RUZHo1Uno4c1JncE1XQ3FwcE9xMXZZOGViQlp2Tk9UUDdLMDhybzh3T29H?oc=5",
+   "linha": "Ministrado pela contadora e professora Andréa Lacerda, o curso encerra a grade de capacitações da EGM neste ano",
+   "trecho": [
+    "O eSocial na Administração Pública é uma ferramenta que visa simplificar e unificar as informações trabalhistas e fiscais, proporcionando mais eficiência e menos burocracia. Para auxiliar gestores e servidores públicos nos trâmites do sistema, a Escola de Gestão Municipalista (EGM) da AMM promove o curso on-line “eSocial na Administração Pública”, nos dias 14 e 15 de dezembro de 2026.",
+    "A capacitação tem por objetivo esclarecer dúvidas sobre a transição das informações exigidas no eSocial, que, entre outras obrigações, substituirá a SEFIP; RAIS; CAGED; DIRF."
+   ]
+  },
+  {
+   "titulo": "Webinário da AMM apresenta ações para o encerramento do exercício 2026",
+   "link": "https://portalamm.org.br/noticias/webinario-da-amm-apresenta-acoes-para-o-encerramento-do-exercicio-2026",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-11-26T08:00:00.000Z",
+   "resumo": "O encontro virtual será no dia 27 de novembro, gratuito, e transmitido pelo canal da AMM no YouTube",
+   "imagem": "https://api.portalamm.org.br/uploads/news/webin%C3%A3%C2%A1rio-27-11-2026-1795719130878-950793900.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDRSYllkU2tvYnBMb1V0a0lIb0FhaGczamp0TklZMVJ3NEdyd08xclRScllvWVhJWDJ0SjVxUTRLbTZXbEZPU203NXpyZDFSV1pWYldZR2c4V29ldXNrWTl0SWF4MTMxbVMybXc0Zml0Y3ZodXBfODhiZmVTVXJfQ3NMQVpQRG1tMDV0ZDRrM1dGOHp1SGlyWEtZTmhFQmhFYkpWd21fNA?oc=5",
+   "linha": "O encontro virtual será no dia 27 de novembro, gratuito, e transmitido pelo canal da AMM no YouTube",
+   "trecho": [
+    "Um fechamento de ano bem documentado contribui para a confiabilidade das demonstrações contábeis e fornece uma base mais consistente para o planejamento financeiro e tributário do próximo exercício. O tema será pauta do próximo Webinário Áreas Técnicas da AMM, no dia 27 de novembro, às 10h, pelo canal da AMM no Youtube (assista aqui).",
+    "Na palestra “Ações para o encerramento do Exercício Contábil 2026”, a contadora e presidente da Associação Mineira de Contadores Públicos (AMCP), Glória Aparecida Rodrigues dos Santos, esclarecerá as dúvidas dos…"
+   ]
+  },
+  {
+   "titulo": "Comunicação pública, cerimonial e eSocial serão temas de cursos da EGM",
+   "link": "https://portalamm.org.br/noticias/comunicacao-publica-cerimonial-e-esocial-serao-temas-de-cursos-da-egm",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "Por meio da EGM, a AMM promove atividades de formação para prefeitos, servidores e equipes técnicas",
+   "imagem": "https://api.portalamm.org.br/uploads/news/curso-egm-24-out-20245-1795545329703-860109876.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS29IMjFseTlJVHk1VnM4akpiMXlsUGZreU9jZDF4Xy1vNnNWczQ4YWFmd3Q0dm9VeGx0STdPOG0yaDg2Vjl4RmdNdE51cXBYZUg3NTJlQndOWTRiSVRMYTNnSFFxTklOOW1TZGo0LWFISTI1MkVOWWZTaEtHUlJlclpwc2g3WGdlbmNST2U0b2pKODBTUF9nRmhvMHh1VUw2cE1wcmpR?oc=5",
+   "linha": "Por meio da EGM, a AMM promove atividades de formação para prefeitos, servidores e equipes técnicas",
+   "trecho": [
+    "A Escola de Gestão Municipalista (EGM) da AMM encerra a grade de cursos deste ano com temas que envolvem a comunicação pública e a troca de informações de forma segura.",
+    "Nas capacitações, serão abordados procedimentos, técnicas de planejamento, legislação e dicas práticas para facilitar as atividades do dia a dia de gestores e servidores públicos.",
+    "Por meio da Escola de Gestão Municipalista (EGM), a AMM promove capacitações e atividades de formação para prefeitos, servidores e equipes técnicas."
+   ]
+  },
+  {
+   "titulo": "EGM promove curso sobre Cerimonial Público e Protocolo dias 2 e 3/12",
+   "link": "https://portalamm.org.br/noticias/egm-promove-curso-sobre-cerimonial-publico-e-protocolo-dias-2-e-312",
+   "fonte": "AMM",
+   "fonteId": "agenda",
    "data": "2026-11-19T08:00:00.000Z",
+   "resumo": "Na capacitação, serão abordados procedimentos e técnicas de planejamento, organização e execução de solenidades oficiais",
+   "imagem": "https://api.portalamm.org.br/uploads/news/curso-cerimonial-maio-2023-1795112210734-158884728.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHdsOXVpVDVBVG5qMUdMSDRaV0N6SE9FUlRPakFWMUJPTHNuZ1VsYkt2RmplQWUtaUlTS1dwTWVPX1ctVmVaLWNsTnQ1a01TblNkdTB3Y3BQZmJxWW0yZWRabDJWbldtSVVZTl9GbFlCY1pLMnRlX2UxOEdCNDNLRTBfVDNmeExCRDE0c3RmeThNZzlHNHRMZkpla1pDQ1ZGS3Jv?oc=5",
+   "linha": "Na capacitação, serão abordados procedimentos e técnicas de planejamento, organização e execução de solenidades oficiais",
+   "trecho": [
+    "Planejar, organizar, coordenar e executar solenidades e eventos oficiais no âmbito da Administração Pública Municipal. Esse é o objetivo do curso presencial \"Cerimonial Público e Protocolo – Módulo II – a teoria na prática\" nos dias 2 e 3 de dezembro de 2026, ministrado pela professora Aparecida Canhestro, na sede da AMM, na avenida Raja Gabaglia, 385, em Belo Horizonte."
+   ]
+  },
+  {
+   "titulo": "Inscrições abertas para especialização em Finanças Públicas a distância",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629333",
+   "fonte": "Tribunal de Contas do Estado de Minas Ge",
+   "fonteId": "agenda",
+   "data": "2026-11-13T08:00:00.000Z",
    "resumo": "",
-   "imagem": "",
-   "tema": "Municípios"
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629333.jpg",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOW5CX2VlRDN3a251SWZJRkVOelJHMkR4T0k0RndwcWFyUzF5LW5jbkNuc19CTmtELVpZTkZENWgzUldCMmNCT2s2UHlsMHE2S1RyY0xmTWt2VVJFdC1GdlM3bkJMaXR2VFI2ZnNjQTZIUUkwVlg3Qmg5T3dTS2FLd3FiS1dPZTZZY0I3NExkR0hjcU5iLTNlTDFXa2Z6LUNLZFZyamo3ZEdEbGRLbXJHejRadWpQNVE3cHBpb3dOdw?oc=5",
+   "linha": "",
+   "trecho": [
+    "Servidores públicos municipais e estaduais de Minas Gerais poderão se inscrever, entre os dias 16 e 30 de novembro, no processo seletivo para o Curso de Pós-Graduação Lato Sensu em Finanças Públicas, na modalidade de educação a distância (EaD), oferecido pela Escola de Contas e Capacitação Professor Pedro Aleixo do Tribunal de Contas do Estado de Minas Gerais (TCEMG).",
+    "Ao todo, serão disponibilizadas 120 vagas. O curso é voltado exclusivamente para servidores da administração pública direta municipal e estadual e tem como objetivo capacitar os participantes para atuar no planejamento e na execução da atividade financeira estatal.",
+    "Com carga horária total de 360 horas-aula, a especialização terá início em 22 de fevereiro de 2027 e previsão de término em dezembro do mesmo ano. As atividades serão realizadas principalmente no Ambiente Virtual de Aprendizagem (AVA) da Escola de Contas, mas também contarão com encontros presenciais em Belo Horizonte, incluindo a disciplina introdutória e a apresentação do Trabalho de Conclusão de Curso (TCC)."
+   ]
+  },
+  {
+   "titulo": "AMM apoia Encontro Técnico de Gestores Municipais em Alfenas",
+   "link": "https://portalamm.org.br/noticias/amm-apoia-encontro-tecnico-de-gestores-municipais-em-alfenas",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-11-10T08:00:00.000Z",
+   "resumo": "No evento, os participantes contarão com palestras e oficinas com foco no conhecimento aplicado à prática",
+   "imagem": "https://api.portalamm.org.br/uploads/news/evento-alago-alfenas-2026-1794500777867-659193854.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXRsTmhUZXkyMlFOMXVEY2FjUC15UjE3NC1jYUpVX3ZwX2F0eVlhemtpNERsdGQ4cDg0RjJ3NDJBZjllbzFobzF2YWtPRHgtWjY0ZUQyWDB5YnJlOUVTRzhYcUcyOGZBWnZHT05RYkVKczFkaTlSeWNEa1pTamJsVEJDcEFaMVU3Y2kxbTJkX09CUDNmRWNXWVl3?oc=5",
+   "linha": "No evento, os participantes contarão com palestras e oficinas com foco no conhecimento aplicado à prática",
+   "trecho": [
+    "A gestão pública exige atualização constante, conhecimento técnico e decisões cada vez mais estratégicas. Nos dias 11 e 12 de novembro, Alfenas receberá um encontro pensado para quem deseja aprimorar a atuação e contribuir para o desenvolvimento dos municípios.",
+    "Com o tema \"Governança, Controle e Segurança Jurídica na Gestão Municipal\", o Encontro Técnico de Gestores Municipais oferece capacitação gratuita com conteúdos relevantes, atualização sobre os principais desafios da administração pública, além de conexões estratégicas e troca de…"
+   ]
   }
  ]
 }
