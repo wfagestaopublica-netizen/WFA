@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-19T20:48:36.921Z",
+ "atualizadoEm": "2026-12-19T23:05:05.056Z",
  "fontes": [
   {
    "id": "tcu",
@@ -325,6 +325,19 @@
    ]
   },
   {
+   "titulo": "Devido a desafios operacionais, CNM pede ao MDS prorrogação do prazo de prestação de contas de 2024 e 2025",
+   "link": "https://cnm.org.br/comunicacao/noticias/devido-a-desafios-operacionais-cnm-pede-ao-mds-prorrogacao-do-prazo-de-prestacao-de-contas-de-2024-e-2025",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-16T13:02:43.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZFdIcWRKeF83Q2ptZnhXZUZwRHhtZDI3bXYzWjk1ZGFyLTYwQTd0X0d6aDlURG15MGJXRGJBWXBjXzEyQVViamJzX0NBeGFCR1psRDlEbTlLb1pZME05ZEdCVl83cmIxLVZzNWd0SF9fcm9BdGtsczY5UzBYUllzRXYzR0w5RVV3YzE3M0RuNkFtUER4YzA2QUp6Y1hCNEtmVnN1S0NIcFRfeVVoMmtJc09wRkNibXF1el9qV0xnVmprem53UThVODROa1Q5QmtNbzVSWWxoZG5zSmRFTEE?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "CGU e PF apuram suspeitas de irregularidades em licitações em Roraima",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacoes-em-roraima/54556725559_b6544bab85_k-1.jpg/view",
    "fonte": "CGU",
@@ -496,21 +509,6 @@
    ]
   },
   {
-   "titulo": "TCE dá parecer favorável às contas de Mitre, mas recomenda ajustes na gestão orçamentária",
-   "link": "https://jornalspasso.com.br/tce-da-parecer-favoravel-as-contas-de-mitre-mas-recomenda-ajustes-na-gestao-orcamentaria/",
-   "fonte": "Jornal S'passo",
-   "fonteId": "imprensa",
-   "data": "2026-12-12T11:34:00.000Z",
-   "resumo": "Tribunal aponta problemas relacionados à abertura de créditos, divergências de informações e falhas na rastreabilidade de recursos A segunda Câmara do Tribunal de Contas do Estado de Minas Gerais…",
-   "imagem": "https://jornalspasso.com.br/wp-content/uploads/2026/12/TCE-da-parecer-favoravel-as-contas-de-Mitre-mas-recomenda-ajustes-na-gestao-orcamentaria.jpeg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEc1Zk1QVDRmdFBkbDdVYmp5OU1MN2d3UzdaM0ZjOFZzQnhNZzYtWFRRb1pucEh2SWx3S3JnV2d4Zll4ZXJCZnljbG5ielk2MWxPLURnT1VBelc3Q1M5bHF1cXlGQnJHM05YM1UxY05Jb3dQTkRHSDB0ekVhQy1yaXBjaUJuc20yenc1ZXhnQ0dBcHJ3a0ZfU011YWtISm15WUJGSHNHWjB1aW8xT3Z0dTdncEJabThJ?oc=5",
-   "linha": "Tribunal aponta problemas relacionados à abertura de créditos, divergências de informações e falhas na rastreabilidade de recursos A segunda Câmara do Tribunal de Contas do Estado de Minas Gerais (TCE/MG) emitiu parecer prévio favorável à aprovação das contas de 2025 da Prefeitura de Itaúna. A decisão, tomada por…",
-   "trecho": [
-    "A segunda Câmara do Tribunal de Contas do Estado de Minas Gerais (TCE/MG) emitiu parecer prévio favorável à aprovação das contas de 2025 da Prefeitura de Itaúna. A decisão, tomada por unanimidade, no Processo nº 1.211.171, acompanhou o voto do relator, conselheiro em exercício Adonias Monteiro. Apesar do entendimento favorável, o relatório reúne recomendações ao Executivo, ao Legislativo e ao Controle Interno para corrigir impropriedades na execução orçamentária, nos registros contábeis e no envio de informações ao órgão."
-   ]
-  },
-  {
    "titulo": "CGU esclarece informações sobre publicação de relatórios de auditoria e reafirma caráter técnico do trabalho",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-esclarece-informacoes-sobre-publicacao-de-relatorios-de-auditoria-e-reafirma-carater-tecnico-do-trabalho",
    "fonte": "CGU",
@@ -578,7 +576,7 @@
    "link": "https://portalamm.org.br/noticias/municipios-mineiros-recebem-r135bi-do-repasse-de-1-do-fpm-hoje-10",
    "fonte": "AMM",
    "fonteId": "amm",
-   "data": "2026-12-10T16:34:35.000Z",
+   "data": "2026-12-10T08:00:00.000Z",
    "resumo": "Instituído pela EC 55/2007 após intensa mobilização do movimento municipalista, o repasse extra de dezembro chega ao seu vigésimo ano de vigência",
    "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-10-at-13-1796918884387-966102406.webp",
    "tema": "Municípios",
@@ -1210,6 +1208,22 @@
    ]
   },
   {
+   "titulo": "TCEMG multa responsáveis em Congonhas por falhas em projeto habitacional",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629356",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629356.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2h4azJoNXhjaDdSWnZFOU42cFVpUkRDajVqcmtjUm52YU5McnNReHkxbnZPNFBETzBPVHVmRHpJblJhSFBqeUJ1UHpJbTNnVUF6UVVhZlRURkpRblcxRnFTa2hKR1dHbWlJWXNGQ3R4dS10ejR3YXVfUXNJSEJfUmFXaW04TUFkQzNOcjVQd0YtUWpQQkh2aEFHLUtiMmxIOEZYdExqTzdtNEVqNnVuQkhvMkxQSzdWWm1jd2dNZw?oc=5",
+   "linha": "",
+   "trecho": [
+    "Falhas no planejamento e na execução de um empreendimento habitacional destinado a famílias de baixa renda levaram o Tribunal de Contas do Estado de Minas Gerais (TCEMG) a aplicar multas a ex-gestores da Prefeitura Municipal de Congonhas. Em voto apresentado pelo conselheiro em exercício Hamilton Coelho, a auditoria concluiu que irregularidades no projeto básico, em aditivos contratuais e na fiscalização das obras contribuíram para o fracasso da política pública de moradia prevista para atender 328 famílias em situação de vulnerabilidade social.",
+    "A auditoria de Conformidade (Processo n. 1188092) examinou a Concorrência Pública n. 6/2023 e o Contrato n. 344/2023, que tinham como objetivo a construção das moradias para famílias de baixa renda no município. Durante a fiscalização, foram identificadas falhas importantes no projeto básico, incluindo ausência de estudos geotécnicos específicos; inconsistências entre projeto e orçamento e sobrepreços em diversos itens da contratação."
+   ]
+  },
+  {
    "titulo": "TCEMG restabelece acesso externo a portais institucionais",
    "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629351",
    "fonte": "TCE-MG",
@@ -1224,27 +1238,6 @@
     "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) comunica o restabelecimento do acesso externo a importantes portais institucionais após a adoção de medidas preventivas e corretivas visando diminuir vulnerabilidades críticas de segurança identificadas na tecnologia PHP, amplamente utilizada em sistemas e aplicações web.",
     "Em outubro de 2026, diante da divulgação de falhas críticas de segurança classificadas com elevado grau de severidade, a Diretoria de Tecnologia da Informação (DTI) recomendou a suspensão temporária do acesso externo ao Sistema Eletrônico de Informações (SEI) e, ainda, a diversos portais institucionais, como forma de proteger sistemas, informações e serviços prestados pela Corte de Contas.",
     "Depois de implantar as correções necessárias, a realização de testes e verificações de segurança, foram restabelecidos os acessos externos aos portais Moodle, Primeira Infância, FISCAP, SICOM, Corregedoria, Ouvidoria e Ministério Público de Contas, que já se encontram disponíveis para utilização pelo público externo."
-   ]
-  },
-  {
-   "titulo": "Mais de 160 órgãos públicos de MG serão premiados por sua transparência",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629354",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-23T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629354.png",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVVXWklqZ3hjQW5oU2U1V19PcjBWaFI3WVVSUGxZTDJZdEVYN3Bvb0ZhMDZfTU5EUXpmQThUOTZockpLOGFCMmRmTmpsd2pGbjdkOTg5VDBybXlFdURnNV9Ib2h5WjBtUVpLaXFRMjg1Yk9ROHRLNU1XZXRjTUJQMGlEQS1Vem5PYUdFNWpDZFBkam03bmhNVlRQWWRMcWV2bnBxazJjSlo5X0d5VHdKMS1KLS0zanlETm5zMDZXVQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
-    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
-    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
    ]
   },
   {
@@ -1498,6 +1491,24 @@
     "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
     "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
    ]
+  },
+  {
+   "titulo": "TCEMG coloca lupa sobre o transporte escolar: dos documentos às condições reais dos veículos",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629317",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629317.JPG",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVXRWY1NPakJLaWpKNWhUcVQwNVEyVUpQSzRrMlV0M25GdnYtZ0lXQ0lMd1hGbkp3MVZlRHJVcWRkUHRmNFJiVk4tQ0dKb01FQTRBZXJsZU40eUNPX3Jad3h0aHFibnFESlJRcUhlX1NoVW5RM3Y5d01MeUtRdDd2Q2hhV1p4ektGRm1MT2FlRTdJNTFSNFdzZV9BbFV3bVAtenhLNHBoVnZ5TEtUdU1Edm05NGo1Q1FBV3JBZ2FiX2dWQlhsb2JZRW9YLWd4LW5JZFVqQWFJRzBkdw?oc=5",
+   "linha": "",
+   "trecho": [
+    "Denominada Rota Segura, a operação vai avaliar contratos, situação dos veículos e habilitação dos condutores, percorrendo todas as regiões do estado",
+    "Nesta terça-feira (10/11), o Tribunal de Contas de Minas Gerais dá início, a partir das 8 horas, à Operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar destinado a estudantes das escolas públicas em Minas Gerais, a mais recente auditoria do TCEMG mobiliza mais de 50 auditores e vai visitar, neste momento, 20 cidades mineiras em todas as regiões do estado.",
+    "Juntos, os municípios fiscalizados transportam diariamente mais de 50 mil estudantes e receberam, em 2025, mais de R$ 200 milhões em repasses do governo do Estado para prestação do serviço de transporte escolar público.",
+    "Auditores e auditoras colocam a lupa em contratos e repasses financeiros. Também entram no radar do Tribunal as rotas, os diários de bordo e informações sobre consumo de combustíveis e manutenção dos veículos."
+   ]
   }
  ],
  "agenda": [
@@ -1550,7 +1561,7 @@
    "link": "https://portalamm.org.br/noticias/abertas-inscricoes-para-o-imoveis-publicos-summit",
    "fonte": "AMM",
    "fonteId": "agenda",
-   "data": "2026-12-01T19:05:47.000Z",
+   "data": "2026-12-01T08:00:00.000Z",
    "resumo": "Painelistas convidados falam sobre alienação, habitação, fundos imobiliários, consórcios públicos, turismo e a Carta de Brasília para Imóveis Públicos",
    "imagem": "https://api.portalamm.org.br/uploads/news/im%C3%A3%C2%B3veis-summit-2026-1796151699181-216030670.webp",
    "tema": "Cursos e eventos",
