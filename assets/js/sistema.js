@@ -41,9 +41,12 @@
         document.getElementById('appUserEmail').textContent = user && user.email ? user.email : 'Usuário autenticado';
         selectView(telaPedidaNaUrl || wfaSavedView || 'workspace');
         telaPedidaNaUrl = null;
+        if (window.wfaEmail) window.wfaEmail.aoEntrar();
       }
       function leaveApp() {
         try { localStorage.removeItem('wfaSessaoSistema'); } catch (erro) { /* ignora */ }
+        // ao sair do sistema, o acesso ao e-mail desta aba também acaba
+        if (window.wfaEmail) window.wfaEmail.sair(false);
         voltarParaRaiz();
         document.body.classList.remove('app-active', 'app-compact', 'app-hide-welcome', 'sessao-ativa');
         if (document.body.dataset.construcao === 'on' && !document.body.classList.contains('previa-ativa')) document.body.classList.add('em-construcao');
@@ -625,7 +628,7 @@
       /* ============ Endereços das telas ============
          Cada tela tem um endereço próprio, para poder ser guardada, compartilhada
          e navegada com os botões voltar e avançar do navegador.               */
-      var ROTAS = { workspace:'documentos', 'comparador-fontes':'planilhas', scripts:'scripts', personalizar:'personalizar', configuracoes:'configuracoes' };
+      var ROTAS = { email:'email', workspace:'documentos', 'comparador-fontes':'planilhas', scripts:'scripts', personalizar:'personalizar', configuracoes:'configuracoes' };
       var TELAS_POR_ROTA = Object.keys(ROTAS).reduce(function (mapa, tela) { mapa[ROTAS[tela]] = tela; return mapa; }, {});
       var navegandoPelaRota = false;
 
@@ -664,6 +667,7 @@
         escreverRota(view);
         if (view === 'comparador-fontes') ajustarAlturaDaPlanilha();
         if (view === 'scripts') renderScripts();
+        document.body.classList.toggle('tela-email', view === 'email');
         document.querySelectorAll('[data-view-panel]').forEach(function (panel) { panel.classList.toggle('active', panel.dataset.viewPanel === view); });
         document.querySelectorAll('.app-nav [data-app-view]').forEach(function (button) { button.classList.toggle('active', button.dataset.appView === view); });
         document.querySelectorAll('.app-nav [data-workspace-tool]').forEach(function (button) { button.classList.toggle('active', view === 'comparador-fontes' && button.dataset.workspaceTool === 'compare'); });
@@ -671,6 +675,7 @@
         appSidebar.classList.remove('open');
         if (typeof closeCompareFilesSheet === 'function') closeCompareFilesSheet();
         document.querySelector('.app-main').scrollTo({ top: 0, behavior: 'smooth' });
+        if (view === 'email' && window.wfaEmail) window.wfaEmail.abrir();
         persistWfaLater();
       }
       document.querySelectorAll('[data-app-view]').forEach(function (button) { button.addEventListener('click', function () { selectView(button.dataset.appView); }); });

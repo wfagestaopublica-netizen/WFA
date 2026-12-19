@@ -8,6 +8,7 @@
   <title>WFA Gestão Pública | Assessoria Contábil em Minas Gerais</title>
   <link rel="stylesheet" href="/assets/css/site.css?v=20261218j">
   <link rel="stylesheet" href="/assets/css/editor.css?v=20261218h">
+  <link rel="stylesheet" href="/assets/css/webmail.css?v=20261219a">
 </head>
 <body class="em-construcao" data-construcao="on">
   <div class="construction-gate" id="constructionGate" role="dialog" aria-label="Site em construção">
@@ -218,6 +219,10 @@
   <section class="wfa-app" id="wfaApp" aria-label="Sistema WFA" aria-hidden="true">
     <header class="app-sidebar" id="appSidebar">
       <div class="app-brand"><span class="app-brand-copy"><strong>WFA</strong><span>Gestão Pública</span></span><button class="app-recolher" id="appRecolher" type="button" title="Recolher a barra lateral" aria-label="Recolher a barra lateral"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M11.8 5.5 7.3 10l4.5 4.5"/></svg></button></div>
+      <div class="sidebar-files-heading"><p class="app-nav-label">Comunicação</p></div>
+      <nav class="app-nav" aria-label="Comunicação">
+        <button type="button" data-app-view="email" title="E-mail"><span class="app-nav-icon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="13" height="10" rx="1"/><path d="m4 6 6 4.6L16 6"/></svg></span><span class="app-nav-texto">E-mail</span><span class="app-nav-meta" id="emailNaoLidas" hidden></span></button>
+      </nav>
       <div class="sidebar-files-heading"><p class="app-nav-label">Planilhas</p><button class="sidebar-upload-icon" id="sidebarNovaPlanilha" type="button" title="Nova planilha" aria-label="Nova planilha"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 4.8v10.4M4.8 10h10.4"/></svg></button></div>
       <nav class="app-nav" id="appScriptNav" aria-label="Área de trabalho">
         <button type="button" data-app-view="comparador-fontes" data-script="comparador" title="Área de trabalho"><span class="app-nav-icon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6.5 3.5h7a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1z"/><path d="M8 7h4M8 10h4M8 13h2.5"/></svg></span><span class="app-nav-texto">Área de trabalho</span><span class="app-nav-meta" id="scriptCompareMeta" hidden></span></button>
@@ -238,6 +243,7 @@
     <div class="app-main">
       <header class="app-topbar"><button class="app-menu-toggle" id="appMenuToggle" type="button" aria-label="Abrir menu">☰</button></header>
       <main class="app-content">
+        <section class="app-view email-view" id="emailView" data-view-panel="email" aria-label="E-mail"></section>
         <section class="app-view workspace-view active" data-view-panel="workspace">
           <article class="workspace-banner">
             <div class="workspace-banner-copy"><span class="workspace-eyebrow">Ambiente único de trabalho</span><h2>Central de documentos contábeis</h2><p>Carregue os PDFs pela barra lateral, marque os documentos e escolha aqui a ferramenta que deseja executar.</p></div>
@@ -524,7 +530,8 @@
     </section>
   </div>
 
-  <script src="/assets/js/sistema.js?v=20261218a" defer></script>
+  <script src="/assets/js/webmail.js?v=20261219a" defer></script>
+  <script src="/assets/js/sistema.js?v=20261219a" defer></script>
 
   <script src="/assets/js/firebase-config.js" defer></script>
   <script src="/assets/js/firebase-auth.js" type="module"></script>
