@@ -30,6 +30,9 @@
         loginMessage.classList.remove('show', 'error');
       }
       function enterApp(user) {
+        // marca para as outras páginas do site (ex.: /noticias/) saberem que quem está aqui
+        // entrou no sistema e pode ver o site mesmo em construção
+        try { localStorage.setItem('wfaSessaoSistema', '1'); } catch (erro) { /* ignora */ }
         document.body.classList.remove('em-construcao');
         document.body.classList.add('app-active', 'sessao-ativa');
         document.body.classList.remove('modal-open');
@@ -40,6 +43,7 @@
         telaPedidaNaUrl = null;
       }
       function leaveApp() {
+        try { localStorage.removeItem('wfaSessaoSistema'); } catch (erro) { /* ignora */ }
         voltarParaRaiz();
         document.body.classList.remove('app-active', 'app-compact', 'app-hide-welcome', 'sessao-ativa');
         if (document.body.dataset.construcao === 'on' && !document.body.classList.contains('previa-ativa')) document.body.classList.add('em-construcao');

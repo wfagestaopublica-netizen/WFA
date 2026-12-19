@@ -9,12 +9,12 @@
   <link rel="stylesheet" href="/assets/css/site.css?v=20261218j">
   <link rel="stylesheet" href="/assets/css/pagina-noticias.css?v=20261218f">
   <script>
-    /* Enquanto o site estiver em construção, esta página só abre na mesma aba
-       da pré-visualização (wfagestaopublica.com.br/#homepage). O resto é
-       decidido em pagina-noticias.js, que lê o conteúdo publicado. */
+    /* Enquanto o site estiver em construção, esta página abre para quem entrou no
+       sistema (login) e na aba da pré-visualização (wfagestaopublica.com.br/#homepage).
+       O resto é decidido em pagina-noticias.js, que lê o conteúdo publicado. */
     (function () {
       var liberado = false;
-      try { liberado = sessionStorage.getItem('wfaPreviaPublica') === '1'; } catch (erro) { liberado = false; }
+      try { liberado = sessionStorage.getItem('wfaPreviaPublica') === '1' || localStorage.getItem('wfaSessaoSistema') === '1'; } catch (erro) { liberado = false; }
       document.documentElement.className = liberado ? 'pr-liberado' : 'pr-aguardando';
     }());
   </script>
