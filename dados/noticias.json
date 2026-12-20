@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-20T12:22:53.187Z",
+ "atualizadoEm": "2026-12-20T18:26:49.177Z",
  "fontes": [
   {
    "id": "tcu",
@@ -84,6 +84,19 @@
     "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas ao regime específico de serviços financeiros e de microentidades.",
     "A iniciativa de publicação da orientação técnica voltada ao mercado supervisionado pela Superintendência de Seguros Privados (SUSEP) parte do pressuposto de que o regime regular tratado na Orientação Técnica CFC nº 1/2026 difere do regime específico de serviços financeiros na aplicação das premissas conceituais, no reconhecimento, na mensuração e na evidenciação. Ainda trata do período de transição de 2026."
    ]
+  },
+  {
+   "titulo": "Carta Nacional das Mulheres estabelece agenda de compromissos pela equidade no controle externo",
+   "link": "https://atricon.org.br/blog/carta-nacional-das-mulheres-estabelece-agenda-de-compromissos-pela-equidade-no-controle-externo/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-18T19:53:06.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU08tMXBjcC16Q2xaRDVhMEZpaHlDU2JjMEhNd3o2RzQxNVdoV1c4VHFiVG9uZnB5bXBPN0JMZmdUUlU3ZmFBdGhtZVBBSU5ZN2EzdjU0b0ZlUWhLZ2ZYV0VuTGE3NWRMQTcxLXBGLU1HbWdacG5KLWRlTHlCZklqazZRMWZtejNtcnBQeU9zaDhmejlrVHNrOFdaa0MxaHpxemNCandfcnhsV05Ia0dhYV9TWUNEYkV5ZG44YjVrY1FJUQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "TCEMG adequa regras do Sicom à nova sistemática de remessas",
@@ -242,6 +255,24 @@
    "linha": "",
    "trecho": [
     "O Senado Federal aprovou, nesta quarta-feira (16), duas matérias relevantes para a sustentabilidade econômica e a transparência das contas públicas no Brasil, com impacto direto na indústria e nas administrações municipais, inclusive nas sete cidades do Grande ABC. Em plenário, os senadores concluíram a votação do Projeto de Lei (PL) 1.874/2022, que institui a Política Nacional de Economia Circular e segue agora para sanção presidencial."
+   ]
+  },
+  {
+   "titulo": "Indicação de Marcílio Barenco para conselheiro do TCEMG é aprovada pela ALMG",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629411",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-16T21:04:21.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629411.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1AzOUdiODh0dnlEZjdxekhEUHAxM3JkVl9JVDc5Rkp2cW9ia0dDcDBjV3RoR0FOenFReE43ZXIwYzlWTWtEM1BZZWx3RHVYT1dicnVnOExoNEt3cDVFdGJNREhmMUVRM0ZUZ3Z0SW5odWdGZHFGdzliYnQtWWlEWUZ0ZnFBcjNVRHhpQTVjbEtXME8zbjJvRER3eTJYTHdzaXVnZERMNlBvODRHSEFLX1pLQnYzcDdhZVBURjhYSEpqdTds?oc=5",
+   "linha": "",
+   "trecho": [
+    "A Assembleia Legislativa de Minas Gerais aprovou, por unanimidade, nesta quarta-feira (16/12), a indicação de Marcílio Barenco para o cargo de conselheiro do Tribunal de Contas de Minas Gerais. Barenco foi escolhido pelo governador Mateus Simões a partir da lista tríplice votada e aprovada pelos conselheiros do TCEMG em julho de 2026.",
+    "Ele vai ocupar a vaga aberta com a aposentadoria do então conselheiro Cláudio Terrão, que deixou o Tribunal em outubro de 2024 e foi substituído temporariamente pelo conselheiro-substituto Hamilton Coelho. Barenco vai ocupar a cadeira de conselheiro destinada a integrantes da carreira do Ministério Público de Contas do Estado de Minas Gerais (MPCMG).",
+    "Trajetória reúne experiência na segurança pública e no controle externo",
+    "Marcílio Barenco Corrêa de Mello é formado em Direito pela Universidade Católica de Petrópolis. Antes de ingressar no Ministério Público de Contas, atuou na advocacia privada e na segurança pública."
    ]
   },
   {
@@ -476,21 +507,6 @@
    ]
   },
   {
-   "titulo": "TCE dá parecer favorável às contas de Mitre, mas recomenda ajustes na gestão orçamentária",
-   "link": "https://jornalspasso.com.br/tce-da-parecer-favoravel-as-contas-de-mitre-mas-recomenda-ajustes-na-gestao-orcamentaria/",
-   "fonte": "Jornal S'passo",
-   "fonteId": "imprensa",
-   "data": "2026-12-12T11:34:00.000Z",
-   "resumo": "Tribunal aponta problemas relacionados à abertura de créditos, divergências de informações e falhas na rastreabilidade de recursos A segunda Câmara do Tribunal de Contas do Estado de Minas Gerais…",
-   "imagem": "https://jornalspasso.com.br/wp-content/uploads/2026/12/TCE-da-parecer-favoravel-as-contas-de-Mitre-mas-recomenda-ajustes-na-gestao-orcamentaria.jpeg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEc1Zk1QVDRmdFBkbDdVYmp5OU1MN2d3UzdaM0ZjOFZzQnhNZzYtWFRRb1pucEh2SWx3S3JnV2d4Zll4ZXJCZnljbG5ielk2MWxPLURnT1VBelc3Q1M5bHF1cXlGQnJHM05YM1UxY05Jb3dQTkRHSDB0ekVhQy1yaXBjaUJuc20yenc1ZXhnQ0dBcHJ3a0ZfU011YWtISm15WUJGSHNHWjB1aW8xT3Z0dTdncEJabThJ?oc=5",
-   "linha": "Tribunal aponta problemas relacionados à abertura de créditos, divergências de informações e falhas na rastreabilidade de recursos A segunda Câmara do Tribunal de Contas do Estado de Minas Gerais (TCE/MG) emitiu parecer prévio favorável à aprovação das contas de 2025 da Prefeitura de Itaúna. A decisão, tomada por…",
-   "trecho": [
-    "A segunda Câmara do Tribunal de Contas do Estado de Minas Gerais (TCE/MG) emitiu parecer prévio favorável à aprovação das contas de 2025 da Prefeitura de Itaúna. A decisão, tomada por unanimidade, no Processo nº 1.211.171, acompanhou o voto do relator, conselheiro em exercício Adonias Monteiro. Apesar do entendimento favorável, o relatório reúne recomendações ao Executivo, ao Legislativo e ao Controle Interno para corrigir impropriedades na execução orçamentária, nos registros contábeis e no envio de informações ao órgão."
-   ]
-  },
-  {
    "titulo": "CGU esclarece informações sobre publicação de relatórios de auditoria e reafirma caráter técnico do trabalho",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-esclarece-informacoes-sobre-publicacao-de-relatorios-de-auditoria-e-reafirma-carater-tecnico-do-trabalho",
    "fonte": "CGU",
@@ -608,6 +624,34 @@
    "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0l6T3FjcWJDbXpGVDBGU3FPVWdtOWRKdTJpbWVla2lzMFZuOU10aW9zeEhtNXM3TGFOM0d1RGZ5ckdDQUMwa1dyY0xtdllSQ1FPbmU3R0tZb1pHcXRmc0h4MlhtU1ZXcmtoNHoxTEQ4NHNoUzhaXzZmNzlUUU96b2x1YmtzazMwU01sc29xRjBmak4tYzdUMWVFOUVKWE5janFFdUVPWFBGMnJoVXUxblZZZ3dtMndSZEhCZlpUeW5NMWc?oc=5",
    "linha": "",
    "trecho": []
+  },
+  {
+   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
+   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
+   "fonte": "IT Forum",
+   "fonteId": "contabilidade",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Municípios de Minas recebem R$957,16 milhões no 1º FPM de dezembro",
+   "link": "https://portalamm.org.br/noticias/municipios-de-minas-recebem-r95716-milhoes-no-1-fpm-de-dezembro",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
+   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-10-at-13-1796919108413-79772483.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTY0emlNZEU5UVZtRW1qYi1xM2Zsa1kzNmxCUUFYTnZrRzF5RFhnMzJyVDFza2ZienZjZmR2S3cyVHlfWno4YUhDUERQYW5qdjJJbDNsOGd6bVJQc0YxeUI2SVRlWWQwZ1JUS0hTdm4wRjNYWjdnaFl5ZURqRW8xVm1vOS1RSGlJUXZ4NTExV0NobllrM3RqZUZfTGZ1QQ?oc=5",
+   "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
+   "trecho": [
+    "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
+   ]
   },
   {
    "titulo": "IA e gestão pública serão temas de evento no TCEMG",
@@ -1128,19 +1172,6 @@
    ]
   },
   {
-   "titulo": "Qive automatiza gestão fiscal e reduz custos no setor imobil",
-   "link": "https://www.em.com.br/mundo-corporativo/2026/11/7546964-qive-automatiza-gestao-fiscal-e-reduz-custos-no-setor-imobil.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "contabilidade",
-   "data": "2026-11-30T22:15:00.000Z",
-   "resumo": "A Qive apoia empresas do setor imobiliário na automação da gestão de documentos fiscais, reduzindo gargalos operacionais e ampliando a eficiência financeira. Em parceria com a Guarida, a plataforma…",
-   "imagem": "https://midias.em.com.br/_midias/png/2026/11/30/1000x1000/1_70c5fc89-1163-4af4-ad00-dbe3616de993-68337299.png",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa0ptTkZqdTdQcWRlLXd2OFFGZ2ZfZnNJcHNrOHdOcVphemhrVFh5QzZtaEI0OUpsR1pIb041ZGJNNHdhUHVuVFRMYWZFLXZsTERDcnJoRFRJMkpyNnJtWno1TWFiMVltZHpFXzZpNGxkYUpLT1lzUTRoVWRRVldKNFdyYV83MEdVNkJiVThHcktPR0NJRVM3TjFFQzFGWVdwMGZfVHJ0VGxLcVd2SVF4Zng1U0w3WmxjejRsaHNB0gHDAUFVX3lxTE4tbkFqVF95dWtoUWpLdTFqUzMxTmhwbVNKUGhETEV3V0ZRVkxPMkpEXzRhdEFacW1aamNWLUxzMHRSM3NPdUE1YkZZZ0hOamhWQVlGRDRmdzRqaTBKS2RWc2VRaE9yY203RjRfWWx1SFNSQlRUdnFjTEVCMmFvUlhsVG5uRlhIQy1fckR1Z1lkNWlzLTlic013M0xVdFVTaEoweUxjWVVneVlUUUc1TFVVanpBU3BLVi1fUy1uXzRyOXplMA?oc=5",
-   "linha": "A Qive apoia empresas do setor imobiliário na automação da gestão de documentos fiscais, reduzindo gargalos operacionais e ampliando a eficiência financeira. Em parceria com a Guarida, a plataforma automatizou a captura e conciliação de cerca de 30 mil notas fiscais por mês, reduzindo o tempo de processamento de cada…",
-   "trecho": []
-  },
-  {
    "titulo": "Demora do TCE em gestões passadas livra ex-vereadores de Nova Lima de devolver verba paga sem prestação de contas",
    "link": "https://ofator.com.br/informacao/demora-do-tce-em-gestoes-passadas-livra-ex-vereadores-de-nova-lima-de-devolver-verba-paga-sem-prestacao-de-contas/",
    "fonte": "O Fator",
@@ -1223,19 +1254,6 @@
    "trecho": [
     "As secretarias de Educação dos municípios, Estados e Distrito Federal já podem consultar os resultados completos da Complementação-Valor Aluno Ano por Resultados (VAAR) do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), referentes ao ciclo 2026/2027. As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec)."
    ]
-  },
-  {
-   "titulo": "Auditoria nacional em segurança pública reúne 24 Tribunais de Contas e tem resultados apresentados no X ENTC",
-   "link": "https://atricon.org.br/blog/auditoria-nacional-em-seguranca-publica-reune-24-tribunais-de-contas-e-tem-resultados-apresentados-no-x-entc/",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-11-25T13:44:05.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHlwc3luMDBWOFVKejZ0T1B6dFVLUHIwWFFPcG1oRkRYODB4TEpkaWFuN2NFS2EzWEVjM2VJRE4za3VSMGJqSDRtNDNqYl9QSkU5UnJMbk1hcElHRjIySUM2YWJhUXdFWV9XeXBQLWFabjdPd19VWmR3NFJUb1R2dkxpdnVyTUQtTWJ3dTF2YTc2dnhjUzh2aXRBc2J1RXRUQ3hDQnprTDZ4QjFqVkQ4MTB0NnBfZjJZdnZoY0VHeENCdHp4MEJFQTdpS0ozR0l3WTQ0?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Noticía | IRB, Atricon e Tesouro Nacional lançam Guia de Custos para o Setor Público",
@@ -1568,21 +1586,6 @@
     "Juntos, os municípios fiscalizados transportam diariamente mais de 50 mil estudantes e receberam, em 2025, mais de R$ 200 milhões em repasses do governo do Estado para prestação do serviço de transporte escolar público.",
     "Auditores e auditoras colocam a lupa em contratos e repasses financeiros. Também entram no radar do Tribunal as rotas, os diários de bordo e informações sobre consumo de combustíveis e manutenção dos veículos."
    ]
-  },
-  {
-   "titulo": "Primeira Corrida do TCEMG reúne esporte, solidariedade e aproximação com a sociedade",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629312",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-09T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629312.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2oySGNuSFBLQjE3Mm5OVDJwLXNTVnAxNndkU3lNcjBaZ2RITHpPMDZPc2RlZ3NEazBaLXo5MzFxeGxCR0hkWUp3eXdTYjJ6R0gtVVZHYXBnYlAwMmJhU2ZwanhSZFNRdndyVXYta2pMWmU1N0sxVjVHT1lIMW10NmR4d004dXlCMU9NenZjTG5fb0IzaGhXaXZWSFdHSm94Yy1vRjI2dGhtMkFiWTVxakh3MjM1RzRGX3BwTGp4T0pSQlJZZnpqb3RtXzB5QQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "A primeira edição da Corrida do Tribunal de Contas do Estado de Minas Gerais (TCEMG) reuniu servidoras, servidores, colaboradoras, colaboradores e a comunidade de atletismo no sábado (7/11/2026), no Parque Municipal Américo Renné Giannetti, em Belo Horizonte. Aberto ao público, o evento promoveu a prática esportiva, a integração entre os participantes e uma ação solidária em benefício do Hospital Mário Penna. O presidente do TCEMG, conselheiro Durval Ângelo, também participou da corrida, que teve percurso de cinco quilômetros. Os atletas completaram três voltas no circuito montado no parque e receberam medalhas ao concluir a prova. A programação contou ainda com premiação para os primeiros colocados. Além de incentivar a atividade física, a iniciativa mobilizou os participantes para a arrecadação de alimentos não perecíveis. Durante a retirada dos kits, realizada nos dias 5 e 6 de novembro, na sede do Tribunal, os inscritos contribuíram com dois quilos de alimentos não perecíveis, destinados ao Hospital Mário Penna."
-   ]
   }
  ],
  "agenda": [
@@ -1682,21 +1685,60 @@
    ]
   },
   {
-   "titulo": "Aberta seleção para Pós-Graduação em Finanças Públicas com início em 2027",
-   "link": "https://escoladecontas.tce.mg.gov.br/aberta-selecao-para-pos-graduacao-em-financas-publicas-com-inicio-em-2027-2/",
-   "fonte": "TCE-MG",
+   "titulo": "Encontro Estadual da Mulher Contabilista > REFORMA TRIBUTÁRIA > OPORTUNIDADES > PROTAGONISMO > LIDERANÇA",
+   "link": "https://cfc.org.br/eventoscfc/encontro-estadual-da-mulher-contabilista-reforma-tributaria-oportunidades-protagonismo-lideranca/",
+   "fonte": "CFC",
    "fonteId": "agenda",
-   "data": "2026-11-23T08:00:00.000Z",
+   "data": "2026-11-28T08:00:00.000Z",
+   "resumo": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: Das 8h às 9h Credenciamento com café de boas vindas Abertura: C o n h e c i m e n t o para entender a…",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVEFMRWJMa3AxeXJPNVp5V05SM2I3M1YzYlpmZFRDbHRJS2gwMjJHRVdEVXdhZ2JmVlhMU2FBVWRFeXVRM2JKTUwzbnB0OEpCQjBKTVRPazdfWmxUWEtXNkp4b0d0N3ViVHBERUpUWlZrNThycWpwTXFoS2FEUEVDczFBSTk3blA1YTI4NTg0OFpBaTFTQjlVaDhkbDF6TUtpak93N19veE11T3FBVHZiRFBtQVBwcnlRZkN3U3RNRVZrUV9FOFE?oc=5",
+   "linha": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: Das 8h às 9h Credenciamento com café de boas vindas Abertura: C o n h e c i m e n t o para entender a mudança. P r o t a g o n i s m…",
+   "trecho": [
+    "Das 8h às 9h Credenciamento com café de boas vindas Abertura: C o n h e c i m e n t o para entender a mudança. P r o t a g o n i s m o para liderar o que vem pela frente",
+    "Liderança que Abre Caminhos: Mulheres que Decidem, Influenciam e Transformam - Presidente Talks Palestrante: Heloísa de Castro Convidadas: Flávia Augusto, Suely Gualano Bossa Serrati e Angela Zechinelli Alonso",
+    "Reforma Tributária: 2027 Está Logo Aí! Prepare seus clientes e amplie seus negócios. Com Lieda Amaral.",
+    "F5 CRCSP Atualiza – Reforma Tributária e Novas Oportunidades de Negócios",
+    "ELAS FAZEM ACONTECER: A Próxima Grande Virada Começa em Você! – Palestra com Leila Navarro.",
+    "Encerramento Especial – Mensagens finais, agradecimentos e sorteios com os patrocinadores.",
+    "Show Musical – Happy Hour comCelebração, integração, networking e muitas conexões"
+   ]
+  },
+  {
+   "titulo": "Exposição Renoir inaugura novo ciclo de oficinas gratuitas no Centro Cultural TCU",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/exposicao-renoir-inaugura-novo-ciclo-de-oficinas-gratuitas-no-centro-cultural-tcu",
+   "fonte": "TCU",
+   "fonteId": "agenda",
+   "data": "2026-11-27T08:00:00.000Z",
+   "resumo": "Oficinas do Espaço Aberto começam neste fim de semana com atividades educativas de pintura e desenho de observação",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/11/27/1.jpg",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHRJZmdGN0tBTjFKXy04OGZuYUx0cTZHeWpmR2ZWUjF6a210NFRjeWdRZzhXRHNOcG5KeVd2TUZLbm04Y0s0N2ZnQmtBbjU1elQtOUZwUEktSnZjQWQ1VFZ6VlRIY1NnOGVzTmZ6Wks4OFhBYWlXVnNpazBkb1g5NkJvaUNBTWlhSExjVnlnSV9pSmJDbU43UllkQjNzUFhoNGxLamt0b29McHBmVmhnQWkxOHFJMkpwV2IzNEpTaWV2MEk?oc=5",
+   "linha": "Oficinas do Espaço Aberto começam neste fim de semana com atividades educativas de pintura e desenho de observação",
+   "trecho": [
+    "A chegada da exposição Renoir ao Centro Cultural TCU renova a programação do Espaço Aberto, ciclo de oficinas gratuitas e educativas realizado aos sábados e domingos. Conduzidas pelo Programa Educativo, as atividades dialogam com a mostra e convidam pessoas de todas as idades a experimentar, criar e explorar diferentes linguagens artísticas.",
+    "No sábado (28/11), será realizada a oficina Pintura de observação, que propõe um exercício inspirado nos estudos de Renoir para o desenvolvimento de suas técnicas. A partir da observação de um objeto, cada participante poderá representá-lo por meio da pintura, explorando formas, dimensões e tonalidades. A atividade deste dia conta com tradução em Libras.",
+    "Já no domingo (29/11), a oficina Desenho de observação também parte da percepção do que está diante dos olhos, mas com foco no exercício do traço, no reconhecimento das formas e no domínio das linhas."
+   ]
+  },
+  {
+   "titulo": "Próximos Eventos Seminário de Contabilidade Aplicada ao Terceiro Setor",
+   "link": "https://cfc.org.br/eventoscfc/seminario-de-contabilidade-aplicada-ao-terceiro-setor/",
+   "fonte": "CFC",
+   "fonteId": "agenda",
+   "data": "2026-11-24T08:00:00.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMm1HLWxSN0E3cjFrYy1ENG5PVlR3eFhZVzNLUWJRcGlmNW5qWjFQZWpCWERoTTBuQ1psYWctM0hpZGVlMUU5eWIyb2VVU2VvWWYzek1KUWlYX1BwZmdwRUNMbTBScmZMQ1J2dkdhTlhOVTA5OGxOSE9MTnRoaUlwbDhZRlk1U3ZodUlGOVlfb1lGbFJ0Wk5CVjA2Y1JKRXdjbkJtMmtsT1drVFRLb0M5Wk5UTQ?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWRSVU1XQlRLbkxVSUFVSm9fYjg1SEdhOGpNR1RUUHlGTXVRc0I5bklfMnFfY1VScHVwSnkxeWhfWnNtbTF0X29VZTNsU2hnc3pJMTdwc1oxVllkQmhVNExIaERuX2NvUV9Wend5OTk2dTB1ZWo4MWhXdlFhODd6bnk3Y2RRWTlLaU01Qg?oc=5",
    "linha": "",
    "trecho": [
-    "A Escola de Contas do Tribunal de Contas do Estado de Minas Gerais (TCEMG) está com inscrições abertas para o processo seletivo da Pós-Graduação Lato Sensu em Finanças Públicas, oferecida na modalidade de ensino a distância (EaD). A iniciativa é destinada exclusivamente a servidores públicos e ocupantes de cargos comissionados da administração pública municipal e estadual de Minas Gerais.",
-    "O curso é gratuito e foi desenvolvido para fortalecer a qualificação dos agentes públicos que atuam na gestão financeira governamental, contribuindo para o aprimoramento do planejamento, da execução orçamentária e da administração dos recursos públicos.",
-    "Com carga horária de 360 horas-aula, a especialização oferece formação voltada à prática da gestão pública, abordando temas essenciais para a administração financeira e fiscal, alinhados às exigências atuais do setor público.",
-    "As inscrições para o processo seletivo estarão abertas entre os dias 16 e 30 de novembro de 2026. Os interessados poderão realizar a inscrição por meio do sistema eletrônico da Escola de Contas, disponível no link…"
+    "Eles contêm informações sobre a sua navegação em nossa página e retêm apenas informações relacionadas à suas preferências.",
+    "Assim, essa página consegue armazenar e recuperar os dados sobre os seus hábitos de navegação, de forma a melhorar a experiência de uso, por exemplo. É importante frisar que eles não contêm informações pessoais específicas, como dados sensíveis ou bancários.",
+    "Estabelecer controle de idioma e segurança ao tempo da sessão.",
+    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site.",
+    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análise e melhorar as funções do site."
    ]
   },
   {
@@ -1747,15 +1789,15 @@
    ]
   },
   {
-   "titulo": "3º Seminário sobre Consensualismo na Administração Pública - Presencial",
-   "link": "https://contas.tcu.gov.br/ords/f?p=ISCNET2_PAR:106:6316038837056::NO:106:P106_COD:264007",
+   "titulo": "3º Seminário sobre Consensualismo na Administração Pública - Online",
+   "link": "https://contas.tcu.gov.br/ords/f?p=ISCNET2_PAR:106:6316038837056::NO:106:P106_COD:264008",
    "fonte": "TCU",
    "fonteId": "agenda",
-   "data": "2026-11-09T09:46:59.000Z",
+   "data": "2026-11-10T03:02:28.000Z",
    "resumo": "Inscrições: 28/10 a 18/11/2026 | Objetivo: O evento tem como objetivo ampliar o debate e o grau de conhecimento dos servidores públicos e demais interessados sobre o consensualismo...",
-   "imagem": "https://contas.tcu.gov.br/ords/f?p=706144:5:0:APPLICATION_PROCESS=GETIMGMIN:::ID_IMG_MIN:264007",
+   "imagem": "https://contas.tcu.gov.br/ords/f?p=706144:5:0:APPLICATION_PROCESS=GETIMGMIN:::ID_IMG_MIN:264008",
    "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1podUlLMGs0SURrWUpuN0l5c0V1RzRZMm9SZ2E2b3U2bXNRZ2lObUprX3hJbnlIdzRGbVdrcVhMNGc3aXdHdWU4dVNaME5wSktLS2lLRnlVaDNFRzNhcjNOalEtenVoTEpxRm1lV2ZqbkV4SUpmWDFtaldrTzhZZ24yQlY1YUhQQk5LOXFrYkYtQQ?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3JfRFRDU1V3a0NBWnFEWWhPQmxmOG1TdHFpVUVyWlRJMGpSam9vWnlJYWh3aTlsZEFJY2pZZUdXQ2JQaERxVTNScUJTOTlmdnBnUGdhamxGaWZUdm1nazJlOVltbW5xQ3RFLTBBYmN3NnB0RzYzVE5STkMyQlYxQUp4VmdCYTBRQlFrdjVGMXhxUQ?oc=5",
    "linha": "Inscrições: 28/10 a 18/11/2026 | Objetivo: O evento tem como objetivo ampliar o debate e o grau de conhecimento dos servidores públicos e demais interessados sobre o consensualismo...",
    "trecho": []
   },
