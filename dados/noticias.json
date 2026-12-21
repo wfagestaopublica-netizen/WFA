@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-20T23:37:04.229Z",
+ "atualizadoEm": "2026-12-21T05:44:39.564Z",
  "fontes": [
   {
    "id": "tcu",
@@ -145,6 +145,19 @@
     "A medida busca conciliar a autonomia das unidades do Tribunal no desenvolvimento de soluções digitais com a necessidade de garantir a segurança da informação, a proteção de dados pessoais e o uso eficiente dos recursos institucionais.",
     "Criar tecnologia ficou muito mais fácil. Hoje existem ferramentas que permitem montar sistemas e automações quase sem programar, chamadas de plataformas de baixo código ou sem código. Há programas usados pela internet mediante assinatura, sem instalação. Existem ainda ferramentas de inteligência artificial capazes de gerar textos, analisar documentos e executar tarefas."
    ]
+  },
+  {
+   "titulo": "TCU lança guia sobre o uso dos recursos dos Precatórios do Fundef",
+   "link": "https://atricon.org.br/blog/tcu-lanca-guia-sobre-o-uso-dos-recursos-dos-precatorios-do-fundef/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-17T19:21:37.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGxsQXBDUzY1c0Vvd2RHN1ZrWlNpZThnMVJXbjRXTFphak1sbFRzYjE4OVJjSTFBY3JxcVRsc2g1UlRmbGx4TnJqWWpjZ01kNE5FdEMyQVp1aV9JVlRZMzM4Y3ZiNHZmdWNfMkZUUW1Yak9FMGJOdENtSWxzVFZxblRna1BXcGlhdW1kYUZQdm9DVzMySXFtT2dB?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
@@ -627,19 +640,6 @@
    ]
   },
   {
-   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
-   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
-   "fonte": "IT Forum",
-   "fonteId": "contabilidade",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Senado aprova empréstimos para mobilidade e gestão fiscal",
    "link": "https://www.tribunadoagreste.com.br/politica/2026/12/09/1041106-senado-aprova-emprestimos-para-mobilidade-e-gestao-fiscal",
    "fonte": "Tribuna do Agreste",
@@ -879,22 +879,6 @@
    ]
   },
   {
-   "titulo": "TCU lança guia de orientação sobre precatórios do Fundef",
-   "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-lanca-guia-de-orientacao-sobre-precatorios-do-fundef",
-   "fonte": "TCU",
-   "fonteId": "tcu",
-   "data": "2026-12-04T12:48:53.000Z",
-   "resumo": "Publicação reúne orientações práticas para gestores e profissionais da educação para fortalecer transparência e controle social dos recursos",
-   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/FUNDEF_PORTALEXTERNO.png",
-   "tema": "Controle externo",
-   "linha": "Publicação reúne orientações práticas para gestores e profissionais da educação para fortalecer transparência e controle social dos recursos",
-   "trecho": [
-    "O Tribunal de Contas da União (TCU) lançou, no dia 2 de dezembro, o Guia de Orientação sobre os Precatórios do Fundef. Apresentado durante webinário promovido pela unidade do TCU especializada em educação, o material busca facilitar o acesso às informações, esclarecer dúvidas e contribuir para a aplicação correta dos recursos destinados à educação pública.",
-    "A publicação foi elaborada em parceria com a Secretaria de Relações Institucionais do TCU e é resultado de processo de escuta de instituições e representantes de diferentes segmentos ligados ao tema. As contribuições permitiram identificar as principais necessidades de informação dos públicos interessados e reunir, em linguagem acessível, orientações até então separadas em normas, decisões judiciais e acórdãos.",
-    "Na abertura do evento, a auditora - chefe Renata Silveira Carvalho ressaltou a necessidade de tornar as informações sobre os precatórios do Fundef mais acessíveis e agradeceu às instituições que contribuíram para a elaboração do material."
-   ]
-  },
-  {
    "titulo": "Decisão do TCU autoriza repasse extra a 18 municípios mineiros",
    "link": "https://portalamm.org.br/noticias/decisao-do-tcu-autoriza-repasse-extra-a-18-municipios-mineiros",
    "fonte": "AMM",
@@ -985,21 +969,6 @@
    ]
   },
   {
-   "titulo": "Nova regra da LRF exigirá mais controle de despesa para os municípios",
-   "link": "https://portalamm.org.br/noticias/nova-regra-da-lrf-exigira-mais-controle-de-despesa-para-os-municipios",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-03T08:00:00.000Z",
-   "resumo": "Mudança começa a valer a partir de janeiro, mas o encerramento de 2026 deve ser tratado como o ponto de partida para a nova regra",
-   "imagem": "https://api.portalamm.org.br/uploads/news/notebook-foto-pixabay-1796325272070-845973435.webp",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNwYWx5a1FTbDgteVpMLVpQdDdmaVNOenJVeWhZS3N6WFdhZ0JDYzJ0eGdQY1piRU1mM1pTRDF6REs1dkJ3Nk82czB0c0ZGbm5nbXp1UUdlWXp4cnJTRDdYWFpVb2p1WndiaGFjd2FpSmFySTVSVEVPQ2VOakRvRnVCTGZGYzMxeThTZzB2Z2wwRjB3dVFtRk1oRnBIdnpJSEQyZXV3?oc=5",
-   "linha": "Mudança começa a valer a partir de janeiro, mas o encerramento de 2026 deve ser tratado como o ponto de partida para a nova regra",
-   "trecho": [
-    "Os gestores municipais precisam redobrar a atenção à saúde financeira diante da entrada em vigor de uma alteração na Lei de Responsabilidade Fiscal (LRF). O Artigo 41-A, que estabelece restrições para os Poderes e órgãos que encerrarem o exercício financeiro sem disponibilidade de caixa suficiente para honrar os compromissos, começa a valer a partir de 1º de janeiro de 2027. As consequências são progressivas e podem alcançar desde a concessão de benefícios tributários até decisões relacionadas à gestão de pessoal e à estrutura administrativa."
-   ]
-  },
-  {
    "titulo": "SINDAF-SC leva a Júlio Garcia propostas para modernizar a gestão fiscal e das finanças públicas de SC",
    "link": "https://www.blogdoprisco.com.br/sindaf-sc-leva-a-julio-garcia-propostas-para-modernizar-a-gestao-fiscal-e-das-financas-publicas-de-sc/",
    "fonte": "Blog do Prisco",
@@ -1012,6 +981,21 @@
    "linha": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
    "trecho": [
     "Apresentar propostas para modernizar a gestão fiscal e a gestão das finanças públicas do Estado. Foi com esse objetivo que representantes do Sindicato dos Auditores Estaduais de Finanças Públicas de Santa Catarina (SINDAF-SC) se reuniram com o presidente da Assembleia Legislativa de Santa Catarina (ALESC), deputado estadual Júlio Garcia, no dia 02 de dezembro, quando foram apresentadas também as demandas de valorização da carreira."
+   ]
+  },
+  {
+   "titulo": "Nova regra da LRF exigirá mais controle de despesa para os municípios",
+   "link": "https://portalamm.org.br/noticias/nova-regra-da-lrf-exigira-mais-controle-de-despesa-para-os-municipios",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-03T08:00:00.000Z",
+   "resumo": "Mudança começa a valer a partir de janeiro, mas o encerramento de 2026 deve ser tratado como o ponto de partida para a nova regra",
+   "imagem": "https://api.portalamm.org.br/uploads/news/notebook-foto-pixabay-1796325272070-845973435.webp",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNwYWx5a1FTbDgteVpMLVpQdDdmaVNOenJVeWhZS3N6WFdhZ0JDYzJ0eGdQY1piRU1mM1pTRDF6REs1dkJ3Nk82czB0c0ZGbm5nbXp1UUdlWXp4cnJTRDdYWFpVb2p1WndiaGFjd2FpSmFySTVSVEVPQ2VOakRvRnVCTGZGYzMxeThTZzB2Z2wwRjB3dVFtRk1oRnBIdnpJSEQyZXV3?oc=5",
+   "linha": "Mudança começa a valer a partir de janeiro, mas o encerramento de 2026 deve ser tratado como o ponto de partida para a nova regra",
+   "trecho": [
+    "Os gestores municipais precisam redobrar a atenção à saúde financeira diante da entrada em vigor de uma alteração na Lei de Responsabilidade Fiscal (LRF). O Artigo 41-A, que estabelece restrições para os Poderes e órgãos que encerrarem o exercício financeiro sem disponibilidade de caixa suficiente para honrar os compromissos, começa a valer a partir de 1º de janeiro de 2027. As consequências são progressivas e podem alcançar desde a concessão de benefícios tributários até decisões relacionadas à gestão de pessoal e à estrutura administrativa."
    ]
   },
   {
@@ -1102,6 +1086,19 @@
    "trecho": []
   },
   {
+   "titulo": "AMM publica Nota Técnica Orientativa sobre artigo 41-A da LRF",
+   "link": "https://portalamm.org.br/noticias/amm-publica-nota-tecnica-orientativa-sobre-artigo-41-a-da-lrf",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-01T20:10:47.000Z",
+   "resumo": "Portal de notícias e serviços da Associação Mineira de Municípios.",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lEckJIcG9uUlFLTkRNWEY4VGwyV1JFNHFoZUc2emFRclVxdU5Sa0NUMTlEbjFjdDN4akpkV1d6VXYyVzNUT3B4UWhJMWdqT1JUTGpjMHdaZnhMOVJHMURpbVl3dlB3SnpfTUoxcC1VQmpSQzZtQnNNa3FvNUhDUS1OX2pDN0dsejRRelNoM3p1Y004WlFLa3lWSQ?oc=5",
+   "linha": "Portal de notícias e serviços da Associação Mineira de Municípios.",
+   "trecho": []
+  },
+  {
    "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
    "fonte": "CGU",
@@ -1184,23 +1181,18 @@
    ]
   },
   {
-   "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629362",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-27T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629362.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUpsTGxSdi1tSVpkMWprb2NYTl93dmtubXhrd0FobEZ3Mkx1cEtxblJVTE5uNWl6QXNOMUtqckhIZGhjMmZjVXpHeVd0UkNQaXJQX3dOaUZiUzR2V1Q2aXVoTDNzcno3LVJvTmVBOHlYanFOOXdxTU9tSW93ejdlaXpyU2ZtSkhFT2dWVDVoc3pqYVF6eUptMkVWdzJKZXZhcEpNb3czX09ZbHdnWGZQZlAwMGp4NkpCZ2RwSzhPcHZSWjZFUnJEcnNCNlI?oc=5",
-   "linha": "",
+   "titulo": "Qive automatiza gestão fiscal e reduz custos no setor imobil",
+   "link": "https://www.terra.com.br/noticias/qive-automatiza-gestao-fiscal-e-reduz-custos-no-setor-imobil,87ef6ea21a4eea285bf30d555b9b7680jb1rank1.html",
+   "fonte": "Terra",
+   "fonteId": "contabilidade",
+   "data": "2026-11-30T08:00:00.000Z",
+   "resumo": "A Qive apoia empresas do setor imobiliário na automação da gestão de documentos fiscais, reduzindo gargalos operacionais e ampliando a eficiência financeira. Em parceria com a Guarida, a plataforma…",
+   "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/30/169359119-70c5fc89-1163-4af4-ad00-dbe3616de993.png",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWVVLNGtwcTdISzNUNWxJLVdyYXl1OWNJN0hxdi1aUmlQUVhUdmNGRXZSb2ZjZVRVZnRuVkEzdzVsS1lNd1lZbnUtcGdJSkwtUGVhNHV2akpaNW5WM0hrZDUtT29uV0VCN0JfMk93dnRTdWN6Wkl3QmxVeVZMeEFnRWI3SDJXLW1tVkM4U09VbjZRWXJiaHBXbkpQUFRBblRZSlpvX1FZWElZLUJyVUZkdmw4QlNZaDY3R0ZvdjJWM29OdDVJcWlVVFJ3Y05NeEJNQUxZeHR3WQ?oc=5",
+   "linha": "A Qive apoia empresas do setor imobiliário na automação da gestão de documentos fiscais, reduzindo gargalos operacionais e ampliando a eficiência financeira. Em parceria com a Guarida, a plataforma automatizou a captura e conciliação de cerca de 30 mil notas fiscais por mês, reduzindo o tempo de processamento de cada…",
    "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) participou, durante o X Encontro Nacional dos Tribunais de Contas (ENTC), realizado em Belém (PA), de um debate sobre o papel da mineração no desenvolvimento social.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
+    "A gestão financeira em larga escala no setor imobiliário enfrenta um obstáculo recorrente: a descentralização de documentos fiscais. No segmento condominial, no qual a maior parte dos comprovantes é composta por Notas Fiscais de Serviço eletrônicas (NFSe) emitidas sob padrões municipais distintos, a dependência de processos manuais e recebimentos por e-mail costuma elevar os riscos de extravio e atrasos nos pagamentos."
    ]
   },
   {
@@ -1250,38 +1242,6 @@
    "linha": "Publicação reúne orientações para auxiliar os gestores na aplicação dos recursos públicos e na avaliação dos serviços prestados à população Quanto custa manter…",
    "trecho": [
     "O documento é resultado do trabalho desenvolvido pelo Comitê Técnico de Custos no Setor Público do IRB, em parceria com a Atricon e a Secretaria do Tesouro Nacional, e reúne orientações para a implantação de sistemas de custos nas administrações municipais, estaduais e federal. A publicação foi apresentada inicialmente aos conselheiros reunidos na Assembleia Geral da Atricon e, posteriormente, lançada no auditório principal do evento."
-   ]
-  },
-  {
-   "titulo": "Atricon apoia Auditoria Nacional sobre as Transferências do FNSP e apresenta Sumário Executivo e Painel BI",
-   "link": "https://atricon.org.br/blog/atricon-apoia-auditoria-nacional-sobre-as-transferencias-do-fnsp-e-apresenta-sumario-executivo-e-painel-bi/",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-11-24T20:28:13.000Z",
-   "resumo": "Apresentada durante o X Encontro Nacional dos Tribunais de Contas (ENTC), a auditoria teve como objetivo avaliar a governança estadual e distrital na gestão dos recursos transferidos pelo FNSP, na mod",
-   "imagem": "https://cdn.atricon.org.br/2026/11/WhatsApp-Image-2026-11-24-at-17.18.39-1536x1024.jpeg",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ0cyNzU0NXp6aHpyV25ueVZjVDY5RkliWU9RZ0c3RTZnTDUwS2RfeWNqMkFwWlo4R1BUNHZXdzN0VDI2RWN2aWRKQVlSN0xqZXlSWWhJM2g0bXkyZC1KNktMRGtaZWU5aU5iS2tCaUktVmVLU2ZBb0ZhazRkTjFUUmtaMmpHcms2cDZ5LVkwQjlTN2hqSHBRazBnakQ1LXNJb2lRODNfSmhzMS1YWElkQWFHYVpmRG9zUkxGdlNQa09WbGVOOXRzVkVGV2pWME9W?oc=5",
-   "linha": "Apresentada durante o X Encontro Nacional dos Tribunais de Contas (ENTC), a auditoria teve como objetivo avaliar a governança estadual e distrital na gestão dos recursos transferidos pelo FNSP, na mod",
-   "trecho": [
-    "A Associação dos Membros dos Tribunais de Contas do Brasil (Atricon), por meio da Comissão do Projeto Segurança Pública, apoiou a realização da Auditoria Nacional sobre a Governança estadual/distrital das Transferências Legais do Fundo Nacional de Segurança Pública (FNSP), iniciativa coordenada pelo Comitê Técnico de Segurança Pública do Instituto Rui Barbosa (IRB), que contou com a participação de 24 Tribunais de Contas."
-   ]
-  },
-  {
-   "titulo": "TCEMG restabelece acesso externo a portais institucionais",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629351",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-23T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629351.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTdlRlhaYXhWYTFPN2lmNmZ4MnFMRWVLUnNSNEgxYV9nVjJBSDVscHJmTzlZUDl5WXFvTkVlTUQ0bXp4Vy1HQWd0blcyUEM1VmctcTMxYWhkYTBWb2FJdm9EN051SGVVRGIwZDYzWGFvZm1jUkM1Y2VpMFBINFNWZW9PZnJ2RWhOdlFZSk53TFBKLXZYM2VOWUl4TGVDUldpUGpqekhtdUs2bEk?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) comunica o restabelecimento do acesso externo a importantes portais institucionais após a adoção de medidas preventivas e corretivas visando diminuir vulnerabilidades críticas de segurança identificadas na tecnologia PHP, amplamente utilizada em sistemas e aplicações web.",
-    "Em outubro de 2026, diante da divulgação de falhas críticas de segurança classificadas com elevado grau de severidade, a Diretoria de Tecnologia da Informação (DTI) recomendou a suspensão temporária do acesso externo ao Sistema Eletrônico de Informações (SEI) e, ainda, a diversos portais institucionais, como forma de proteger sistemas, informações e serviços prestados pela Corte de Contas.",
-    "Depois de implantar as correções necessárias, a realização de testes e verificações de segurança, foram restabelecidos os acessos externos aos portais Moodle, Primeira Infância, FISCAP, SICOM, Corregedoria, Ouvidoria e Ministério Público de Contas, que já se encontram disponíveis para utilização pelo público externo."
    ]
   },
   {
@@ -1695,7 +1655,7 @@
    "link": "https://escoladecontas.tce.mg.gov.br/aberta-selecao-para-pos-graduacao-em-financas-publicas-com-inicio-em-2027-2/",
    "fonte": "TCE-MG",
    "fonteId": "agenda",
-   "data": "2026-11-23T08:00:00.000Z",
+   "data": "2026-11-23T14:14:54.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Cursos e eventos",
@@ -1751,16 +1711,16 @@
    ]
   },
   {
-   "titulo": "3º Seminário sobre Consensualismo na Administração Pública - Presencial",
-   "link": "https://contas.tcu.gov.br/ords/f?p=ISCNET2_PAR:106:6316038837056::NO:106:P106_COD:264007",
+   "titulo": "3º Seminário sobre Consensualismo na Administração Pública - Online",
+   "link": "https://contas.tcu.gov.br/ords/f?p=ISCNET2_PAR:106:6316038837056::NO:106:P106_COD:264008",
    "fonte": "TCU",
    "fonteId": "agenda",
-   "data": "2026-11-09T09:46:59.000Z",
-   "resumo": "Inscrições: 28/10 a 18/11/2026 | Objetivo: O evento tem como objetivo ampliar o debate e o grau de conhecimento dos servidores públicos e demais interessados sobre o consensualismo...",
-   "imagem": "https://contas.tcu.gov.br/ords/f?p=706144:5:0:APPLICATION_PROCESS=GETIMGMIN:::ID_IMG_MIN:264007",
+   "data": "2026-11-10T03:02:28.000Z",
+   "resumo": "",
+   "imagem": "",
    "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1podUlLMGs0SURrWUpuN0l5c0V1RzRZMm9SZ2E2b3U2bXNRZ2lObUprX3hJbnlIdzRGbVdrcVhMNGc3aXdHdWU4dVNaME5wSktLS2lLRnlVaDNFRzNhcjNOalEtenVoTEpxRm1lV2ZqbkV4SUpmWDFtaldrTzhZZ24yQlY1YUhQQk5LOXFrYkYtQQ?oc=5",
-   "linha": "Inscrições: 28/10 a 18/11/2026 | Objetivo: O evento tem como objetivo ampliar o debate e o grau de conhecimento dos servidores públicos e demais interessados sobre o consensualismo...",
+   "g": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3JfRFRDU1V3a0NBWnFEWWhPQmxmOG1TdHFpVUVyWlRJMGpSam9vWnlJYWh3aTlsZEFJY2pZZUdXQ2JQaERxVTNScUJTOTlmdnBnUGdhamxGaWZUdm1nazJlOVltbW5xQ3RFLTBBYmN3NnB0RzYzVE5STkMyQlYxQUp4VmdCYTBRQlFrdjVGMXhxUQ?oc=5",
+   "linha": "",
    "trecho": []
   },
   {
