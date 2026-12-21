@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-21T15:29:06.363Z",
+ "atualizadoEm": "2026-12-21T23:03:46.740Z",
  "fontes": [
   {
    "id": "tcu",
@@ -54,6 +54,39 @@
  ],
  "itens": [
   {
+   "titulo": "CGU lança novo guia para fortalecer a integridade e a governança nas empresas estatais",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-para-fortalecer-a-integridade-e-a-governanca-nas-empresas-estatais",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-21T19:59:43.000Z",
+   "resumo": "Publicação incorpora avanços legislativos, novos desafios e boas práticas para a implementação de programas de integridade efetivos; e Pacto Brasil passa a ter módulo específico para estatais",
+   "imagem": "https://www.gov.br/cgu/logo.png",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcXJxZndrSGdnWkJVT0JKS2NsRDNoQkpjc2ZYbW1XamhORlpORC1qd0thQTFJQzRhanRQR3c2NVkyNVNDUDhqQ0ZkSlA2Q0lKNUJ4RkVzbkp0cm5mSktjR1pJZDFiTW90UUhLZ21jZEtMd0ZLSGs1RVlFRW92dWZIMGREOUVaOFZCd0QtdWJwYlFkUXV2ZHpCUWt0cnlVZThaUHhISV9xNHZQa1I4MFIyeF9oaGNxUUNRSmxtNGRqdFMxMUwwcEl2b2JWTEc4RTY5bzhuTlU0amY?oc=5",
+   "linha": "Publicação incorpora avanços legislativos, novos desafios e boas práticas para a implementação de programas de integridade efetivos; e Pacto Brasil passa a ter módulo específico para estatais",
+   "trecho": [
+    "A Controladoria-Geral da União (CGU) lançou, nesta sexta-feira (18/12), o documento Integridade nas Empresas Estatais: Guia de Conformidade, Implementação e Boas Práticas. A publicação reúne orientações atualizadas para auxiliar as empresas estatais na implementação, no monitoramento e no aprimoramento de seus programas de integridade, contribuindo para o fortalecimento da governança corporativa, a prevenção da corrupção e a proteção do interesse público.",
+    "O lançamento foi feito durante o webinar “Integridade nas Empresas Estatais”, transmitido pelo canal oficial da CGU no YouTube. Na ocasião, também foi lançado o Módulo Pacto Brasil para Empresas Estatais, ampliando as iniciativas da Controladoria voltadas à promoção da cultura de integridade no ambiente empresarial."
+   ]
+  },
+  {
+   "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
+   "link": "https://crcmg.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
+   "fonte": "CRCMG",
+   "fonteId": "crcmg",
+   "data": "2026-12-21T16:10:39.000Z",
+   "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. Por…",
+   "imagem": "https://cfc.org.br/wp-content/uploads/2026/12/PEPC-prestacao_de_contas_feed-819x1024.png",
+   "tema": "Contabilidade",
+   "linha": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. Por Comunicação CFC O Conselho Federal […]",
+   "trecho": [
+    "O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação Profissional Continuada (PEPC), referente ao exercício de 2026, será de 1º a 28 de fevereiro de 2027.",
+    "Os profissionais da contabilidade sujeitos ao cumprimento do Programa deverão realizar a prestação de contas por meio do Sistema Web EPC, observando os critérios e requisitos estabelecidos na Norma Brasileira de Contabilidade (NBC) PG 12 (R5), que regulamenta a Educação Profissional Continuada.",
+    "O CFC orienta os profissionais a verificarem previamente as atividades registradas no sistema e a organizarem os documentos comprobatórios necessários. A recomendação é que a prestação de contas seja realizada com antecedência, a fim de evitar eventuais contratempos nos últimos dias do prazo.",
+    "O PEPC tem como objetivo promover o desenvolvimento permanente das competências dos profissionais da contabilidade, contribuindo para a atualização dos conhecimentos técnicos, o aprimoramento da qualidade dos serviços prestados e o fortalecimento da confiança da sociedade na profissão contábil."
+   ]
+  },
+  {
    "titulo": "Brasil: Senado autoriza empréstimo de US$ 278 milhões com o BID para modernizar a gestão fiscal",
    "link": "https://prensamercosur.org/2026/12/21/brasil-senado-autoriza-emprestimo-de-us-278-milhoes-com-o-bid-para-modernizar-a-gestao-fiscal/",
    "fonte": "Prensa Mercosur",
@@ -88,7 +121,7 @@
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-formas-de-combater-assedio-e-discriminacao-em-universidades",
    "fonte": "TCU",
    "fonteId": "tcu",
-   "data": "2026-12-21T09:59:28.000Z",
+   "data": "2026-12-21T09:59:27.000Z",
    "resumo": "Episódio reúne reitora da UnB e auditor do Tribunal para discutir prevenção, acolhimento de vítimas e resultados de fiscalização realizada nas instituições federais de ensino superior",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/21/FCF_0244.JPG",
    "tema": "Controle externo",
@@ -99,29 +132,12 @@
    ]
   },
   {
-   "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
-   "link": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
-   "fonte": "CFC",
-   "fonteId": "cfc",
-   "data": "2026-12-19T19:00:00.000Z",
-   "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O…",
-   "imagem": "https://cfc.org.br/wp-content/uploads/2026/12/PEPC-prestacao_de_contas_feed-819x1024.png",
-   "tema": "Contabilidade",
-   "linha": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação…",
-   "trecho": [
-    "O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação Profissional Continuada (PEPC), referente ao exercício de 2026, será de 1º a 28 de fevereiro de 2027.",
-    "Os profissionais da contabilidade sujeitos ao cumprimento do Programa deverão realizar a prestação de contas por meio do Sistema Web EPC, observando os critérios e requisitos estabelecidos na Norma Brasileira de Contabilidade (NBC) PG 12 (R5), que regulamenta a Educação Profissional Continuada.",
-    "O CFC orienta os profissionais a verificarem previamente as atividades registradas no sistema e a organizarem os documentos comprobatórios necessários. A recomendação é que a prestação de contas seja realizada com antecedência, a fim de evitar eventuais contratempos nos últimos dias do prazo.",
-    "O PEPC tem como objetivo promover o desenvolvimento permanente das competências dos profissionais da contabilidade, contribuindo para a atualização dos conhecimentos técnicos, o aprimoramento da qualidade dos serviços prestados e o fortalecimento da confiança da sociedade na profissão contábil."
-   ]
-  },
-  {
    "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
    "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
    "fonte": "CFC",
    "fonteId": "cfc",
    "data": "2026-12-19T11:58:29.000Z",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre…",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas sobre a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e…",
    "imagem": "",
    "tema": "Contabilidade",
    "linha": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência…",
@@ -180,7 +196,7 @@
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais",
    "fonte": "TCU",
    "fonteId": "tcu",
-   "data": "2026-12-18T16:58:02.000Z",
+   "data": "2026-12-18T16:58:47.000Z",
    "resumo": "Portaria permite que unidades e servidores do Tribunal desenvolvam soluções tecnológicas, com controles de acordo com o nível de risco e regras específicas para o uso de inteligência artificial",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/18/7fa4b0fa-4c7c-47ec-9434-40913b9f9638.png",
    "tema": "Controle externo",
@@ -409,22 +425,6 @@
    ]
   },
   {
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "link": "https://crcmg.org.br/noticias/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos/",
-   "fonte": "CRCMG",
-   "fonteId": "crcmg",
-   "data": "2026-12-15T17:48:24.000Z",
-   "resumo": "Por Receita Federal A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro…",
-   "imagem": "https://crcmg.org.br/wp-content/uploads/2022/05/CRCMG-icon-square.png",
-   "tema": "Contabilidade",
-   "linha": "Por Receita Federal A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro […]",
-   "trecho": [
-    "A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026, que consolida, detalha e uniformiza nacionalmente as regras relativas à emissão e à utilização dos documentos fiscais eletrônicos no contexto da Reforma Tributária do Consumo.",
-    "O ato regulamenta obrigações já previstas na Lei Complementar nº 214, de 2025, e nos regulamentos do IBS e da CBS, publicados em abril de 2026. Não altera as regras de incidência, as bases de cálculo, as alíquotas ou a sujeição passiva dos tributos, tampouco modifica as bases sobre as quais vem sendo realizado o trabalho de preparação das empresas para a Reforma Tributária.",
-    "A medida tem como principais objetivos proporcionar segurança jurídica, ampliar a previsibilidade para os contribuintes e facilitar a operacionalização da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS)."
-   ]
-  },
-  {
    "titulo": "Prefeituras recebem repasses de ICMS e Fundeb nesta terça (15/12)",
    "link": "https://portalamm.org.br/noticias/prefeituras-recebem-repasses-de-icms-e-fundeb-nesta-terca-1512",
    "fonte": "AMM",
@@ -533,19 +533,19 @@
    ]
   },
   {
-   "titulo": "CGU esclarece informações sobre publicação de relatórios de auditoria e reafirma caráter técnico do trabalho",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-esclarece-informacoes-sobre-publicacao-de-relatorios-de-auditoria-e-reafirma-carater-tecnico-do-trabalho",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-11T20:27:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-esclarece-informacoes-sobre-publicacao-de-relatorios-de-auditoria-e-reafirma-carater-tecnico-do-trabalho/nota-de-esclarecimento.png/@@images/54f6f87c-6a46-41cf-b2df-e369b8b90199.png",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaGZqR2NaUFA0VVBJOUtLLU80ODY5N3Y1VC04d1RqeWR3Q1lCOFRWNUJwbENsSmdYM1BiUC1CTHRYa1Ixd1hrelNla2pkcGlobjlFc3hKYzdtclRiUXhJM0JBMHZhc09yWkZOT2tDajlLWkNNbFowUU9MVTBlV2tNLVpXX1pFT1BQVkdQcmlRTXdaNmFMUjY5YVVPc2FhQ0JPdUE3M0xSamo1b0V4dlF3TWhCUGdvaTllc2NsdGJNU2wzUVRrMTNQMjQzaHhvdjdFU3RPbUZKUzJLNmRuVGx4UUFQN2x5SkJXMm9DQnM0Y2t4Q2VUb2c?oc=5",
-   "linha": "",
+   "titulo": "Convênio com a Sefa-PR ampliará fiscalização da gestão fiscal e da receita pública",
+   "link": "https://www.tce.pr.gov.br/noticias/convenio-com-a-sefa-pr-ampliara-fiscalizacao-da-gestao-fiscal-e-da-receita-publica.htm",
+   "fonte": "TCE-PR",
+   "fonteId": "contabilidade",
+   "data": "2026-12-11T21:08:58.000Z",
+   "resumo": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
+   "imagem": "https://www.tce.pr.gov.br/data/files/89/67/98/8B/BB4AF91064191FE9026B6394/Sefa-PR%201.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFF4ZHdsb2ZKNVVhbW5NVW9EajNBWFp1eFFnTjZsajhqaW5fdFFjYXJmU3Y0cldCS254WS05V2lGYlYwSFBsZDBpTnhxbzVvNEc1UGlRcDBJYk43R3RBdzFYQS1BWlRNU3FLYmFvdmxWbDhJRXJXVHplOXZBVVRIVW54bXpDbG12djVFbDBaSk5uSjhtNEV3VnJ4eDBWZkxQYnFpQnJLd3gtNjVpdHZmMGhsSm83V25ZYXd3RHVR?oc=5",
+   "linha": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
    "trecho": [
-    "A Controladoria-Geral da União (CGU) esclarece que é mentirosa a informação publicada pela revista Veja nesta sexta-feira (11) sobre o fluxo de publicações de relatórios do órgão.",
-    "O procedimento de publicação de relatórios de auditoria é o mesmo na CGU desde 2024. Não houve qualquer alteração de fluxo neste ano. É igualmente falsa a informação de que a produção de relatórios teria diminuído 62%. Os dados oficiais, disponíveis para consulta pública no site da Controladoria, demonstram justamente o contrário: a quantidade de relatórios publicados cresceu ano após ano. Em 2023, foram 523 publicações; em 2024, 601; e, em 2025, 635. Somente em 2026, até 11 de dezembro, já foram publicados 733 relatórios de auditoria."
+    "O Tribunal de Contas e a Secretaria de Estado da Fazenda do Paraná (Sefa-PR) firmaram o Termo de Cooperação Técnica nº 17/2026. Entre os objetivos do convênio estão o desenvolvimento de estudos e a apresentação de soluções para a melhoria da convergência de normas contábeis entre o Tribunal de Contas do Estado do Paraná (TCE-PR) e a Secretaria do Tesouro Nacional (STN), de forma que fortaleça a avaliação da gestão fiscal e a fiscalização da arrecadação da receita pública.",
+    "Outro objetivo é desenvolver soluções tecnológicas que permitam a compatibilização de dados entre sistemas normativos distintos e a melhoria na previsibilidade da arrecadação tributária municipal. Ao articular esforços, conhecimentos e bases de dados que, isoladamente, não produziriam o mesmo impacto, a parceria vai fortalecer e aprimorar a gestão pública."
    ]
   },
   {
@@ -577,6 +577,22 @@
    "linha": "Os impactos da Decisão Normativa 223/2026 do TCU em Minas Gerais; o estado lidera ranking nacional de cidades com ganho de faixa populacional",
    "trecho": [
     "A Decisão Normativa (DN) nº 223/2026 do Tribunal de Contas da União (TCU) revela que 10 municípios de Minas Gerais terão elevação nos coeficientes individuais do Fundo de Participação dos Municípios (FPM) a partir de 1º de janeiro de 2027. Com esse resultado, Minas Gerais lidera o ranking nacional entre os estados com maior número de cidades contempladas com ganho real de faixa, sem necessidade de aplicação de redutor financeiro."
+   ]
+  },
+  {
+   "titulo": "CGU esclarece informações sobre publicação de relatórios de auditoria e reafirma caráter técnico do trabalho",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-esclarece-informacoes-sobre-publicacao-de-relatorios-de-auditoria-e-reafirma-carater-tecnico-do-trabalho",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-11T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-esclarece-informacoes-sobre-publicacao-de-relatorios-de-auditoria-e-reafirma-carater-tecnico-do-trabalho/nota-de-esclarecimento.png/@@images/54f6f87c-6a46-41cf-b2df-e369b8b90199.png",
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaGZqR2NaUFA0VVBJOUtLLU80ODY5N3Y1VC04d1RqeWR3Q1lCOFRWNUJwbENsSmdYM1BiUC1CTHRYa1Ixd1hrelNla2pkcGlobjlFc3hKYzdtclRiUXhJM0JBMHZhc09yWkZOT2tDajlLWkNNbFowUU9MVTBlV2tNLVpXX1pFT1BQVkdQcmlRTXdaNmFMUjY5YVVPc2FhQ0JPdUE3M0xSamo1b0V4dlF3TWhCUGdvaTllc2NsdGJNU2wzUVRrMTNQMjQzaHhvdjdFU3RPbUZKUzJLNmRuVGx4UUFQN2x5SkJXMm9DQnM0Y2t4Q2VUb2c?oc=5",
+   "linha": "",
+   "trecho": [
+    "A Controladoria-Geral da União (CGU) esclarece que é mentirosa a informação publicada pela revista Veja nesta sexta-feira (11) sobre o fluxo de publicações de relatórios do órgão.",
+    "O procedimento de publicação de relatórios de auditoria é o mesmo na CGU desde 2024. Não houve qualquer alteração de fluxo neste ano. É igualmente falsa a informação de que a produção de relatórios teria diminuído 62%. Os dados oficiais, disponíveis para consulta pública no site da Controladoria, demonstram justamente o contrário: a quantidade de relatórios publicados cresceu ano após ano. Em 2023, foram 523 publicações; em 2024, 601; e, em 2025, 635. Somente em 2026, até 11 de dezembro, já foram publicados 733 relatórios de auditoria."
    ]
   },
   {
@@ -979,6 +995,21 @@
    "trecho": []
   },
   {
+   "titulo": "Primeira infância: Timóteo terá 90 dias para apresentar plano de ação após auditoria do Tribunal de Contas",
+   "link": "https://www.jornalbairrosnet.com.br/2026/destaques/primeira-infancia-timoteo-tera-90-dias-para-apresentar-plano-de-acao-apos-auditoria-do-tribunal-de-contas/",
+   "fonte": "Jornal Bairros Net",
+   "fonteId": "imprensa",
+   "data": "2026-12-04T03:13:45.000Z",
+   "resumo": "TIMÓTEO - O Tribunal de Contas do Estado de Minas Gerais (TCEMG) aprovou proposta de encaminhamento do relatório de auditoria operacional realizada no município de Timóteo para as ações da Estratégia…",
+   "imagem": "https://www.jornalbairrosnet.com.br/wp-content/uploads/2025/05/O6ugLPrefeitura_de_Timoteo-1-1-e1746657628363.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdEZPczc5Zm9XSllCR3o4ZEJfMk1CemdHSUppQnBhdndLcjhDbWtnVnJiMFFQaFB2dFBjdjV5ZDI5aUN1bUl1U3FmVDlWVXJKNmR0UGo2NE02TXQ0YVl6N3hDWTBYU2o3NFEwcmkyR24ySGI0Q2JuSHRDSkd6ZEF1SnF2VGlMRzZNR2Z1aERCVDRFbkZGcHR3N0pCVUhQeVo1WVg3c3JBLU1Jb3pBZVRtdU1DOWpkY3FtRGdQdGZaNFFRQWNGNEdwNTJ1MWpZQ3RCeUJJNHVHRTVCRlVVVl80UV8yb3cyRklhOEotanpR?oc=5",
+   "linha": "TIMÓTEO - O Tribunal de Contas do Estado de Minas Gerais (TCEMG) aprovou proposta de encaminhamento do relatório de auditoria operacional realizada no município de Timóteo para as ações da Estratégia Saúde da Família (ESF)",
+   "trecho": [
+    "TIMÓTEO – O Tribunal de Contas do Estado de Minas Gerais (TCEMG) aprovou proposta de encaminhamento do relatório de auditoria operacional realizada no município de Timóteo para as ações da Estratégia Saúde da Família (ESF) e do Programa Criança Feliz, reorganizado como Serviço de Proteção Social Básica no Domicílio para Gestantes e Crianças de 0 a 6 anos (PCF/SPSBD-GC). A aprovação do processo nº 1.220.971, relatado pelo conselheiro em exercício Adonias Monteiro, aconteceu durante sessão do Tribunal Pleno na última quarta-feira, 2/12."
+   ]
+  },
+  {
    "titulo": "PNTP reconhece instituições de destaque no acesso à informação",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/pntp-reconhece-instituicoes-de-destaque-no-acesso-a-informacao",
    "fonte": "TCU",
@@ -1129,25 +1160,6 @@
    ]
   },
   {
-   "titulo": "PL da Carreira de Auditoria Federal de Finanças e Controle é enviado ao Congresso Nacional",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/pl-da-carreira-de-auditoria-federal-de-financas-e-controle-e-enviado-ao-congresso-nacional",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-11-27T08:00:00.000Z",
-   "resumo": "Iniciativa busca cumprir o acordo 41/2024, reconhecendo em lei atribuições privativas e prerrogativas da carreira",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/11/pl-da-carreira-de-auditoria-federal-de-financas-e-controle-e-enviado-ao-congresso-nacional/15fae652-a072-43b7-b805-8e91e0682dd5.png/@@images/f1562363-102a-4643-b63d-0aa13a38b817.jpeg",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMjd3YWVYYXRSaHEyZXBLX1FKX19ZZ194WDN2WmRTVkw3Z1VLaDBlei11WTc4NTZqMG1ZTFppYk9qRXQyYVF3dWozR3hwQUVFcGxNTXhrdzRhWWFxSHAxVnQ1X2g5dTBLWERwQWsxbWsxRG1FbXFUUWpRdWNPSTgwQjJFb0xwS2Z4R24zS203V1VlN2V2LTFVNnZzNGZJeXI2MnZ0TV9GUUd6bDV1WFFRai1Yd0o0N0Z3NmVFUWRvMUtsakxnaUNPUU5wU1E4VWl4T3MzekVIRGpjdzNXRFE?oc=5",
-   "linha": "Iniciativa busca cumprir o acordo 41/2024, reconhecendo em lei atribuições privativas e prerrogativas da carreira",
-   "trecho": [
-    "O presidente Luiz Inácio Lula da Silva encaminhou ao Congresso Nacional o Projeto de Lei (PL) da carreira de Auditoria Federal de Finanças e Controle, medida que integra o cumprimento do acordo 41/2024, um compromisso assumido pela Controladoria-Geral da União (CGU) com a valorização da carreira. A informação foi publicada no Diário Oficial desta sexta-feira (27), por meio da Mensagem 901.",
-    "O PL resulta de uma construção conjunta, formada a partir do trabalho da Comissão de servidores, com ampla participação da CGU, Unacon, Secretaria do Tesouro Nacional (STN) e do Ministério da Gestão e da Inovação em Serviços Públicos (MGI).",
-    "A proposta enviada pelo Presidente prevê três pontos principais:",
-    "- Atribuições privativas; - Prerrogativas; - Mais respaldo e segurança.",
-    "Pela primeira vez, atribuições privativas do Auditor Federal de Finanças e Controle no âmbito da CGU ficam previstas em lei. Anteriormente, não havia reserva formal de atividades privativas no desenho vigente."
-   ]
-  },
-  {
    "titulo": "Municípios podem consultar resultados da Complementação-VAAR do Fundeb",
    "link": "https://portalamm.org.br/noticias/municipios-podem-consultar-resultados-da-complementacao-vaar-do-fundeb",
    "fonte": "AMM",
@@ -1235,6 +1247,22 @@
     "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) recebeu, em São Paulo, um troféu de reconhecimento por estar entre os 11 finalistas da categoria Projeto de Inovação Tecnológica do Prêmio de Inovação J.Ex 2026. O TCEMG foi o único Tribunal de Contas do país entre os indicados à premiação na categoria, que reúne iniciativas inovadoras de diferentes instituições do sistema de Justiça e órgãos de controle.",
     "A homenagem foi concedida ao ChatUAI, ferramenta de inteligência artificial (IA) desenvolvida em parceria entre a Secretaria do Pleno e a Diretoria de Tecnologia da Informação (DTI). Representando o TCEMG, receberam o troféu a diretora da Secretaria do Pleno, Flávia Ávila, e Gabriela Guerra, da Coordenadoria de Sistematização de Deliberações e Jurisprudência (CSDJ).",
     "Uma das primeiras iniciativas de inteligência artificial desenvolvidas pelo TCEMG, o ChatUAI já alcança reconhecimento nacional. Desde sua criação, outras soluções de IA foram implementadas, ampliando o uso da tecnologia em diferentes atividades da instituição."
+   ]
+  },
+  {
+   "titulo": "Conselheiro participa de painel sobre governança hídrica na COP31",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629342",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-17T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629342.jpg",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmpHZWJiNldjV3VfRzV6TG9xUXpyUnU1TjNGMWFTZE42emU5dnlsUWlRcExpSHRrRUJndFVMQVQwMy0tTU1yLXR6bDB6dHBOTWxEQWYzejlmdjN1WGNLS1NjV1VnaVRpdlpSQUplSWplLVJyMmxvX2QtNHlYNWtVMDFveW1BV2ZPLVUyUUYzanA3b3IzZnJINGNmUXJQdm9TMzZpZ1ZGMzNHempMMlg5QlEwRVl0Zw?oc=5",
+   "linha": "",
+   "trecho": [
+    "O conselheiro substituto do Tribunal de Contas do Estado de Minas Gerais (TCEMG), Telmo Passareli, participou como painelista da 31ª Conferência das Nações Unidas sobre Mudanças Climáticas (COP31), na Turquia. O encontro reuniu representantes de diferentes setores para discutir estratégias e desafios relacionados às emergências do clima, meio ambiente e sustentabilidade.",
+    "Telmo, que também é membro da Associação Nacional dos Ministros e Conselheiros Substitutos dos Tribunais de Contas (Audcon), integrou o painel \"Governança federativa da Bacia da Pampulha para segurança hídrica, revitalização urbana e adaptação\", promovido pela Frente Nacional de Prefeitas e Prefeitos (FNP). A discussão abordou os desafios de articulação institucional para a recuperação ambiental e a segurança hídrica da Bacia da Pampulha, território compartilhado pelos municípios de Belo Horizonte e Contagem."
    ]
   },
   {
@@ -1475,7 +1503,7 @@
    "link": "https://servidor.adv.br/flavio-dino-direito-administrativo-sancionador-tcemg/",
    "fonte": "Cassel Ruzzarin Advogados",
    "fonteId": "agenda",
-   "data": "2026-12-15T10:12:05.000Z",
+   "data": "2026-12-15T10:11:46.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Cursos e eventos",
@@ -1550,6 +1578,19 @@
    ]
   },
   {
+   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
+   "link": "https://atricon.org.br/blog/uniao-e-fortalecimento-do-controle-externo-marcam-encerramento-do-x-encontro-nacional-dos-tribunais-de-contas/",
+   "fonte": "Atricon",
+   "fonteId": "agenda",
+   "data": "2026-11-30T16:58:25.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Encontro Estadual da Mulher Contabilista > REFORMA TRIBUTÁRIA > OPORTUNIDADES > PROTAGONISMO > LIDERANÇA",
    "link": "https://cfc.org.br/eventoscfc/encontro-estadual-da-mulher-contabilista-reforma-tributaria-oportunidades-protagonismo-lideranca/",
    "fonte": "CFC",
@@ -1604,6 +1645,26 @@
     "Estabelecer controle de idioma e segurança ao tempo da sessão.",
     "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site.",
     "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análise e melhorar as funções do site."
+   ]
+  },
+  {
+   "titulo": "Programa Trilha de Aprendizagem: Aplicação Prática da Reforma Tributária “Módulo 5 – Impactos da Reforma Tributária para as PMEs e os Desafios na Formação de Novos Profissionais”",
+   "link": "https://cfc.org.br/eventoscfc/programa-trilha-de-aprendizagem-aplicacao-pratica-da-reforma-tributaria-modulo-5-impactos-da-reforma-tributaria-para-as-pmes-e-os-desafios-na-formacao-de-novos-profissionais/",
+   "fonte": "CFC",
+   "fonteId": "agenda",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "🚀 A Reforma Tributária está mudando o cenário dos negócios. A sua atuação profissional está acompanhando essa transformação? Para discutir os impactos e os caminhos para enfrentar essas mudanças, o…",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNZHlrcl9FX1gtaEt2cjdhLUlfbklXOUZUTnZLUkd5azdCRG5yZnhkbE8yT0k4ZlJzLTFvUWFzMEJjYmcwNDk2WF9yRnVXZU9MamktQXFaX0FOWW5YR2JrdDhPdEhIYjRWa2xGaDJsUXEyNkNjQ1FfOTh4WWZkSXRiYm5SdDhMeG5oWkNhNzV6UmNjazM3YXNPUHE5NlplTHp2MVNvWS1IME9nZGxLMDdHVTlsLURxT04tWWpmRWYzWmxKcDZaMjlNYVY5bVB2Tmt1QWNRYjh1X3ZIejVDQkFtM3AwMzNOcWtLekdqNTk3ZXYtRVh2YldCVXg5N195M0lJUGJuaTEtNW8zTjlXbFd4R1B0ejhEQmpkTl9ZUkU2c2FWMzMwajJWWnJ6Rkg?oc=5",
+   "linha": "🚀 A Reforma Tributária está mudando o cenário dos negócios. A sua atuação profissional está acompanhando essa transformação? Para discutir os impactos e os caminhos para enfrentar essas mudanças, o CRCSC promove o Módulo 5 da Trilha de Aprendizagem com o tema \"Impactos da Reforma Tributária para as PMEs e…",
+   "trecho": [
+    "Para discutir os impactos e os caminhos para enfrentar essas mudanças, o CRCSC promove o Módulo 5 da Trilha de Aprendizagem com o tema \"Impactos da Reforma Tributária para as PMEs e os Desafios na Formação de Novos Profissionais\"",
+    "O encontro será dia 24 de novembro (terça-feira), às 14h, ao vivo pelo canal oficial do CRCSC no YouTube.",
+    "Eles contêm informações sobre a sua navegação em nossa página e retêm apenas informações relacionadas à suas preferências.",
+    "Assim, essa página consegue armazenar e recuperar os dados sobre os seus hábitos de navegação, de forma a melhorar a experiência de uso, por exemplo. É importante frisar que eles não contêm informações pessoais específicas, como dados sensíveis ou bancários.",
+    "Estabelecer controle de idioma e segurança ao tempo da sessão.",
+    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site."
    ]
   },
   {
