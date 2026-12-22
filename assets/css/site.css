@@ -65,7 +65,11 @@
     .brand-symbol .a-letter::before { content: ""; position: absolute; inset: 0; background: var(--red-mg); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
     .brand-name { display: flex; flex-direction: column; line-height: 1; }
     .brand-name strong { font: 700 27px/1 var(--fonte-titulos); letter-spacing: .055em; }
-    .brand-name span { margin-top: 8px; color: var(--gold-200); font-size: 9px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; }
+    .brand-name span { margin-top: 8px; color: var(--gold-200); font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
+    /* «Gestão Pública» da logo do topo: tamanho, cor e letra fixos, para nenhum ajuste do editor
+       (nem rascunho guardado no navegador) encolher a marca; a página de notícias tem o seu próprio */
+    .main-header .brand-name > span[data-bloco="main-header.b3"] { color: var(--gold-200) !important; font-family: inherit !important; font-size: 10px !important; font-weight: 700 !important; font-style: normal !important; letter-spacing: .22em !important; line-height: 1 !important; text-transform: uppercase !important; }
+    .main-header .brand-name > span[data-bloco="main-header.b3"] * { font: inherit !important; color: inherit !important; letter-spacing: inherit !important; text-transform: inherit !important; }
     .main-nav { display: flex; align-items: center; gap: clamp(22px, 2.5vw, 42px); }
     .main-nav a { position: relative; padding: 36px 0 34px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
     .client-login { white-space: nowrap; }
@@ -102,6 +106,56 @@
     .assurance:last-child { border-right: 0; }
     .assurance b { color: var(--gold-400); font: 700 26px/1 var(--fonte-titulos); }
     .assurance span { color: rgba(255,255,255,.72); font-size: 9px; line-height: 1.5; text-transform: uppercase; letter-spacing: .1em; }
+    /* formulário curto de contato no topo: discreto, embaixo à direita, longe dos rostos da foto;
+       letras no mesmo tamanho dos botões e textos do topo */
+    .hero-contato { align-self: end; justify-self: end; width: min(380px, 100%); margin-bottom: var(--hero-garantias, 142px); padding: 20px 22px; background: rgba(5,21,33,.84); border-top: 3px solid var(--gold-500); box-shadow: 0 18px 40px rgba(0,0,0,.3); backdrop-filter: blur(10px); }
+    .hero-contato h2 { margin: 0 0 4px; font: 700 21px/1.2 var(--fonte-titulos); }
+    .hero-contato > p { margin: 0 0 6px; color: rgba(255,255,255,.66); font-size: 13px; line-height: 1.45; }
+    .hero-form { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; row-gap: 2px; }
+    /* no computador, nome e motivo dividem a linha com outro campo: o quadro fica baixo e cabe
+       inteiro na primeira tela, terminando na altura dos botões, abaixo dos rostos da foto */
+    @media (min-width: 601px) { .hero-form label.hero-campo-largo { grid-column: auto; } }
+    /* tela baixa de notebook: o topo deixa de sobrar espaço em cima e embaixo, para o título,
+       os botões e o quadro de contato aparecerem inteiros sem rolar */
+    @media (min-width: 1061px) and (max-height: 700px) { .hero { min-height: 760px; } }
+    /* computador de tela estreita: o quadro ganha um pouco de largura, para o motivo caber numa linha */
+    @media (min-width: 1061px) and (max-width: 1279px) { .hero-inner { grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; } }
+    .hero-form label { display: block; min-width: 0; }
+    .hero-form .hero-campo-largo, .hero-form button, .hero-form .form-aviso { grid-column: 1 / -1; }
+    .hero-form input, .hero-form select { width: 100%; height: 42px; padding: 0 2px; border: 0; border-bottom: 1px solid rgba(255,255,255,.26); border-radius: 0; background: transparent; color: white; font: inherit; font-size: 13.5px; font-weight: 400; letter-spacing: 0; text-transform: none; outline: 0; transition: border-color .18s; }
+    .hero-form input::placeholder { color: rgba(255,255,255,.5); }
+    .hero-form input:focus, .hero-form select:focus { border-bottom-color: var(--gold-400); }
+    .hero-form select { padding-right: 24px; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23d6b476' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 2px center; background-size: 11px 7px; cursor: pointer; }
+    .hero-form select { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hero-form select.sem-escolha { color: rgba(255,255,255,.5); }
+    .hero-form select option { color: var(--navy-950); background: white; }
+    /* lista aberta do motivo com as cores do site, nos navegadores que deixam (Chrome e Edge) */
+    @supports (appearance: base-select) {
+      .hero-form select, .hero-form select::picker(select) { appearance: base-select; }
+      .hero-form select { display: flex; align-items: center; }
+      .hero-form select::picker-icon { display: none; }
+      .hero-form select::picker(select) { margin: 4px 0; padding: 6px 0; border: 1px solid rgba(214,180,118,.4); background: var(--navy-900); box-shadow: 0 18px 40px rgba(0,0,0,.4); }
+      .hero-form select option { padding: 8px 14px; background: transparent; color: rgba(255,255,255,.82); font-size: 13px; }
+      .hero-form select option::checkmark { display: none; }
+      .hero-form select option:hover, .hero-form select option:focus-visible { background: rgba(195,154,87,.16); color: white; }
+      .hero-form select option:checked { color: var(--gold-400); }
+      .hero-form select option[value=""] { color: rgba(255,255,255,.45); }
+    }
+    .hero-form button { height: 46px; margin-top: 14px; padding: 0 20px; border: 0; background: var(--gold-500); color: var(--navy-950); display: flex; align-items: center; justify-content: space-between; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: background .2s; }
+    .hero-form button:hover { background: var(--gold-400); }
+    .hero-form button:disabled { opacity: .7; cursor: default; }
+    .hero-form .form-aviso { margin: 8px 0 0; color: rgba(255,255,255,.82); font-size: 12.5px; line-height: 1.45; }
+    .hero-form .form-aviso.erro { color: #f2b8a8; }
+    .motivos-editar { display: none; }
+    body.cms-editando .motivos-editar { display: block; margin-top: 8px; padding: 10px 12px; border: 1px dashed rgba(214,180,118,.6); background: rgba(255,255,255,.05); }
+    .motivos-dica { margin: 0 0 6px; color: var(--gold-200); font-size: 11.5px; line-height: 1.4; }
+    .motivos-lista { color: white; font-size: 13px; line-height: 1.6; min-height: 22px; }
+    .rotulo-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .campo-isca { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+    .contact-form .form-aviso { margin: 0; color: var(--navy-800); font-size: 14px; line-height: 1.5; }
+    .contact-form .form-aviso.erro { color: #a3342c; }
+    .button-whatsapp { gap: 12px; }
+    .button-whatsapp svg { width: 18px; height: 18px; flex: none; fill: #25d366; }
     .hero-sidecard { align-self: end; margin-bottom: 4px; justify-self: end; width: 260px; padding: 24px; background: rgba(7,27,43,.86); border-top: 4px solid var(--gold-500); box-shadow: var(--shadow); backdrop-filter: blur(12px); }
     .hero-sidecard > span { color: var(--gold-400); font: 700 52px/1 var(--fonte-titulos); }
     .hero-sidecard h2 { margin: 12px 0 8px; font: 700 20px/1.15 var(--fonte-titulos); }
@@ -411,28 +465,31 @@
     .contact-copy .section-title { color: white; font-size: clamp(38px, 4vw, 54px); }
     .contact-copy > p:last-of-type { color: rgba(255,255,255,.65); }
     .contact-details { margin-top: 40px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.18); display: grid; gap: 18px; }
-    .contact-detail { display: flex; align-items: center; gap: 13px; color: rgba(255,255,255,.78); font-size: 12px; }
-    .contact-detail b { width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid rgba(214,180,118,.55); color: var(--gold-400); font-size: 11px; }
+    .contact-detail { display: flex; align-items: center; gap: 14px; color: rgba(255,255,255,.82); font-size: 14.5px; line-height: 1.4; }
+    .contact-detail b { flex: none; min-width: 38px; height: 38px; padding: 0 4px; display: grid; place-items: center; border: 1px solid rgba(214,180,118,.55); color: var(--gold-400); font-size: 12.5px; }
+    .contact-copy .eyebrow { font-size: 12px; }
     .contact-form { padding: 55px 52px; display: grid; gap: 18px; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-    .contact-form label { display: grid; gap: 7px; color: var(--navy-800); font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-    .contact-form input, .contact-form select, .contact-form textarea { width: 100%; border: 1px solid #ccd3d8; background: #fbfbfa; color: var(--ink); outline: 0; padding: 0 14px; transition: .2s ease; }
-    .contact-form input, .contact-form select { height: 48px; }
+    .contact-form label { display: grid; gap: 8px; color: var(--navy-800); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .contact-form input, .contact-form select, .contact-form textarea { width: 100%; border: 1px solid #ccd3d8; background: #fbfbfa; color: var(--ink); outline: 0; padding: 0 14px; font-size: 15px; font-weight: 400; letter-spacing: 0; text-transform: none; transition: .2s ease; }
+    .contact-form ::placeholder { color: #87939a; }
+    .contact-form select.sem-escolha { color: #87939a; }
+    .contact-form input, .contact-form select { height: 50px; }
     .contact-form textarea { height: 110px; padding-top: 13px; resize: vertical; }
     .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-color: var(--gold-500); box-shadow: 0 0 0 3px rgba(195,154,87,.12); }
-    .contact-form button { min-height: 52px; border: 0; background: var(--gold-500); color: var(--navy-950); padding: 0 22px; display: flex; align-items: center; justify-content: space-between; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+    .contact-form button { min-height: 52px; border: 0; background: var(--gold-500); color: var(--navy-950); padding: 0 22px; display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
     .form-status { margin: -7px 0 0; color: #357653; font-size: 11px; font-weight: 700; }
 
     footer { background: var(--navy-950); color: white; }
     .footer-main { padding: 62px 0 48px; display: grid; grid-template-columns: 1.35fr .65fr .75fr; gap: 80px; }
     .footer-brand .brand { color: white; }
     .footer-brand .brand-symbol { background: transparent; border: 2px solid var(--gold-500); box-shadow: none; }
-    .footer-brand p { max-width: 390px; margin: 24px 0 0; color: rgba(255,255,255,.52); font-size: 12px; }
-    .footer-column { display: grid; align-content: start; gap: 11px; color: rgba(255,255,255,.56); font-size: 11px; }
-    .footer-column b { margin-bottom: 9px; color: var(--gold-400); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+    .footer-brand p { max-width: 410px; margin: 24px 0 0; color: rgba(255,255,255,.62); font-size: 14px; line-height: 1.65; }
+    .footer-column { display: grid; align-content: start; gap: 12px; color: rgba(255,255,255,.64); font-size: 13.5px; }
+    .footer-column b { margin-bottom: 8px; color: var(--gold-400); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; }
     .footer-column a:hover { color: white; }
     .footer-column button { width: max-content; padding: 0; border: 0; background: transparent; color: white; cursor: pointer; font-weight: 700; }
-    .footer-bottom { min-height: 62px; border-top: 1px solid rgba(255,255,255,.1); display: flex; align-items: center; justify-content: space-between; color: rgba(255,255,255,.38); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+    .footer-bottom { min-height: 62px; border-top: 1px solid rgba(255,255,255,.1); display: flex; align-items: center; justify-content: space-between; color: rgba(255,255,255,.48); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
 
     .modal-backdrop { position: fixed; inset: 0; z-index: 100; display: none; place-items: center; padding: 24px; background: rgba(2,13,22,.84); backdrop-filter: blur(9px); }
     .modal-backdrop.open { display: grid; animation: fade-in .2s ease; }
@@ -1507,6 +1564,7 @@
       .client-login { margin-left: auto; }
       .hero-inner { grid-template-columns: 1fr; }
       .hero-sidecard { display: none; }
+      .hero-contato { align-self: start; justify-self: start; width: 100%; max-width: 520px; margin: 8px 0 56px; }
       .credential-grid { grid-template-columns: repeat(2, 1fr); }
       .credential-intro { grid-column: 1 / -1; padding-left: 25px; border-bottom: 1px solid var(--line); }
       .about-grid, .contact-panel { grid-template-columns: 1fr; }
@@ -1535,7 +1593,8 @@
       .brand-symbol .wf-letters { font-size: 16px; }
       .brand-symbol .a-letter { width: 11px; height: 10px; }
       .brand-name strong { font-size: 20px; }
-      .brand-name span { font-size: 7px; }
+      .brand-name span { font-size: 8px; }
+      .main-header .brand-name > span[data-bloco="main-header.b3"] { font-size: 8px !important; }
       .client-login { width: 44px; padding: 0; justify-content: center; font-size: 0; }
       .menu-button { font-size: 0; position: relative; }
       .menu-button::before, .menu-button::after { content: ""; position: absolute; left: 11px; right: 11px; height: 2px; background: currentColor; }
@@ -2948,3 +3007,33 @@
     body.ed-medindo .reveal { opacity: 1 !important; transform: none !important; }
     body.ed-medindo .area-barra { display: none !important; }
 
+    /* ============ Sistema: aba Contatos (pedidos dos formulários do site) ============ */
+    .app-nav button[hidden] { display: none; }
+    .contatos-filtros { margin-bottom: 12px; display: inline-flex; border: 1px solid #c9d5dc; background: white; border-radius: 4px; overflow: hidden; }
+    .contatos-filtros button { padding: 7px 16px; border: 0; background: transparent; color: #4b5d68; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+    .contatos-filtros button + button { border-left: 1px solid #c9d5dc; }
+    .contatos-filtros button.active { background: #205e8a; color: white; }
+    .contatos-lista { max-width: 900px; display: grid; gap: 10px; }
+    .contatos-vazio { margin: 0; padding: 26px 20px; background: white; border: 1px dashed #c9d5dc; border-radius: 4px; color: #63737c; font-size: 13.5px; text-align: center; }
+    .contatos-vazio p { margin: 0 0 4px; }
+    .contato-item { padding: 14px 16px; background: white; border: 1px solid #d9dfe2; border-left: 3px solid #205e8a; border-radius: 4px; }
+    .contato-item.respondido { border-left-color: #c9d5dc; }
+    .contato-item header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+    .contato-item h3 { margin: 0; color: var(--navy-900); font: 700 16px/1.25 var(--fonte-titulos); }
+    .contato-item header p { margin: 3px 0 0; color: #7b8a93; font-size: 12px; }
+    .contato-selo { flex: none; padding: 3px 9px; border-radius: 999px; background: #e3eef6; color: #205e8a; font-size: 11px; font-weight: 700; }
+    .contato-item.respondido .contato-selo { background: #eef0f2; color: #6e7d84; }
+    .contato-item dl { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
+    .contato-item dl div { min-width: 0; }
+    .contato-item dt { color: #7b8a93; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .contato-item dd { margin: 2px 0 0; color: #23343f; font-size: 13.5px; overflow-wrap: anywhere; }
+    .contato-item dd a { color: #205e8a; text-decoration: none; }
+    .contato-item dd a:hover { text-decoration: underline; }
+    .contato-mensagem { margin: 10px 0 0; padding: 10px 12px; background: #f5f8fa; border-radius: 3px; color: #33454f; font-size: 13.5px; line-height: 1.5; white-space: pre-wrap; }
+    .contato-item footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; background: none; color: inherit; }
+    .contato-acao { padding: 7px 13px; border: 1px solid #c9d5dc; border-radius: 3px; background: white; color: #24455c; font: inherit; font-size: 12.5px; font-weight: 600; text-decoration: none; cursor: pointer; }
+    .contato-acao:hover { border-color: #205e8a; color: #205e8a; }
+    .contato-acao.principal { background: #205e8a; border-color: #205e8a; color: white; }
+    .contato-acao.principal:hover { background: #1a4f75; color: white; }
+    .contato-acao.discreta { margin-left: auto; border-color: transparent; color: #8a5a52; }
+    .contato-acao.discreta:hover { border-color: #e2c4bd; color: #a3342c; }

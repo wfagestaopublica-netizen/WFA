@@ -42,6 +42,26 @@ const FONTES = [
   { id: 'contabilidade', nome: 'Imprensa especializada', descricao: 'Portais de contabilidade e finanças públicas', url: google('"contabilidade pública" OR "contabilidade aplicada ao setor público" OR "gestão fiscal" when:45d'), min: 2, fonteDoItem: true },
 ];
 
+// Público geral: dinheiro, impostos e prazos que interessam a empresas, profissionais
+// e cidadãos, e não só a órgãos públicos. Entram só com assunto de economia e
+// impostos (pontuarGeral), vão para a aba «Economia e impostos» e ocupam no máximo
+// 40% da lista. soLink: jornal ou portal comercial — só título, fonte e link para a
+// matéria original; o robô não copia texto dessas páginas.
+const ECONOMIA = 'Economia e impostos';
+const ASSUNTO_GERAL = '(imposto OR impostos OR tributária OR IPTU OR IPVA OR "imposto de renda" OR "salário mínimo" OR "13º salário" OR inflação OR juros OR Selic OR MEI OR "Simples Nacional" OR "nota fiscal" OR orçamento OR "contas públicas")';
+const PARTE_GERAL = 0.4;
+FONTES.push(...[
+  { id: 'contabeis', nome: 'Portal Contábeis', descricao: 'Portal de notícias sobre contabilidade, impostos e rotina das empresas', url: google('site:contabeis.com.br when:10d'), min: 2, max: 10, soLink: true },
+  { id: 'sebrae', nome: 'Agência Sebrae', descricao: 'Agência Sebrae de Notícias, para pequenos negócios e empreendedores', url: google('site:agenciasebrae.com.br when:21d'), min: 2, max: 8, soLink: true },
+  { id: 'agencia-brasil', nome: 'Agência Brasil', descricao: 'Agência pública de notícias (EBC)', url: google('site:agenciabrasil.ebc.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 10 },
+  { id: 'receita', nome: 'Receita Federal', descricao: 'Receita Federal do Brasil', url: google('site:gov.br/receitafederal when:21d'), min: 5, max: 6 },
+  { id: 'agencia-minas', nome: 'Agência Minas', descricao: 'Agência de notícias do Governo de Minas Gerais', url: google('site:agenciaminas.mg.gov.br ' + ASSUNTO_GERAL + ' when:14d'), min: 4, max: 6 },
+  { id: 'otempo', nome: 'O Tempo', descricao: 'Jornal O Tempo, de Minas Gerais', url: google('site:otempo.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 8, soLink: true },
+  { id: 'em', nome: 'Estado de Minas', descricao: 'Jornal Estado de Minas', url: google('site:em.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 8, soLink: true },
+].map((f) => ({ ...f, geral: true, pontuar: (texto) => pontuarGeral(texto), temaFixo: ECONOMIA })));
+const GERAIS = new Set(FONTES.filter((f) => f.geral).map((f) => f.id));
+const SO_LINK = new Set(FONTES.filter((f) => f.soLink).map((f) => f.id));
+
 // assunto: termos que contam a favor e contra (sem acento, minúsculas)
 const A_FAVOR = [
   ['tribunal de contas', 4], ['tce', 3], ['tcu', 3], ['controle externo', 4], ['controle interno', 4], ['auditoria', 4],
@@ -60,10 +80,14 @@ const CONTRA = [
   ['elege', 6], ['mesa diretora', 6], ['sessao solene', 6], ['posse', 4], ['bienio', 4], ['novos dirigentes', 6], ['equipe dirigente', 6],
   ['segurado', 10], ['cpf', 10],
   ['secao das sessoes', 6], ['cidadao honorario', 6], ['titulo de cidadao', 6], ['show', 4], ['guarda municipal', 4], ['futebol', 5], ['carnaval', 3],
-  // política partidária e eleitoral: parece propaganda e não é o assunto do site
+];
+// política partidária e eleitoral: parece propaganda e não é o assunto do site
+const POLITICA = [
   ['diplomad', 10], ['diplomacao', 10], ['eleicoes', 10], ['eleitoral', 10], ['candidat', 10], ['pre-candidat', 10], ['campanha eleitoral', 10],
   ['partido', 10], ['senador', 10], ['deputad', 10], ['lula', 10], ['bolsonaro', 10], ['governador eleito', 10], ['prefeito eleito', 10], ['oposicao', 10],
+  ['zema', 10], ['cleitinho', 10], ['mateus simoes', 10], ['transicao', 6], ['golpe de estado', 10], ['impeachment', 10],
 ];
+CONTRA.push(...POLITICA);
 const TEMAS = [
   ['Controle externo', ['tribunal de contas', 'tce', 'tcu', 'controle externo', 'fiscaliza', 'parecer previo']],
   ['Auditoria', ['auditoria', 'controle interno', 'irregularidade']],
@@ -128,6 +152,36 @@ function pontuar(texto) {
   for (const [termo, peso] of CONTRA) if (contem(t, termo)) p -= peso;
   return p;
 }
+// público geral: precisa falar de dinheiro, impostos ou prazos; cada grupo conta uma vez
+const A_FAVOR_GERAL = [
+  [/imposto de renda|irpf|isencao do ir\b|restituic/, 5], [/\b(ipva|iptu|icms|issqn|iss|itbi|itcd)\b/, 5],
+  [/reforma tributaria|\b(cbs|ibs)\b|imposto seletivo|split payment/, 5], [/simples nacional|\bmei\b|microempreendedor|pequenos negocios|empreendedor/, 4],
+  [/salario minimo|13.? salario|decimo terceiro|\bfgts\b|pis\/pasep|abono salarial/, 4], [/inflacao|\bipca\b|\bselic\b|\bjuros\b|\bcopom\b|boletim focus|\bpib\b/, 4],
+  [/nota fiscal|nfs-?e|\bcnpj\b|\bcpf\b|declarac|\besocial\b|folha de pagamento/, 3], [/imposto|tribut|contribuint|\bfisco\b/, 3],
+  [/orcamento|contas publicas|deficit|divida publica|arcabouco|meta fiscal|ajuste fiscal/, 3], [/contab|contador/, 2], [/prazo|vencimento|calendario/, 1], [/prefeitura|municipio/, 1],
+];
+const CONTRA_GERAL = [
+  [/concurso|edital|\bvagas\b|inscricoes abertas|aprovados/, 8], [/\bpres[oa]s?\b|policia|crime|assassin|homicidio|acidente|morte/, 8],
+  [/futebol|\bshow\b|novela|celebridade|\bbbb\b|carnaval/, 8], [/reconhecid|\bpremi|recorde de imagem|nota recorde|balanco 20\d\d/, 6],
+  [/droga|apreen|contrabando|mercadorias irregulares|\boperacao\b|estrutura organizacional|^perguntas/, 8], [/\bgovernador\b|\bprefeito\b/, 5],
+];
+const ANO = new Date().getFullYear();
+// o Google às vezes lista página antiga como nova («balanço do IPVA de 2013»)
+const deAnoVelho = (t) => { const anos = (t.match(/\b20\d\d\b/g) || []).map(Number); return anos.length > 0 && Math.max(...anos) < ANO - 1; };
+function pontuarGeral(texto) {
+  const t = semAcento(texto);
+  let p = 0;
+  for (const [re, peso] of A_FAVOR_GERAL) if (re.test(t)) p += peso;
+  for (const [re, peso] of CONTRA_GERAL) if (re.test(t)) p -= peso;
+  for (const [termo, peso] of POLITICA) if (contem(t, termo)) p -= peso;
+  return deAnoVelho(t) ? -99 : p;
+}
+// o mesmo assunto quente chega por vários veículos com títulos diferentes:
+// três palavras fortes em comum já é a mesma notícia; e cada assunto tem teto
+const POR_ASSUNTO_GERAL = 6;
+const COMUNS = new Set(['para', 'como', 'mais', 'sobre', 'entre', 'pela', 'pelo', 'pelos', 'pelas', 'apos', 'ainda', 'quem', 'nesta', 'neste', 'esta', 'este', 'essa', 'esse', 'veja', 'saiba', 'confira', 'governo', 'brasil', 'ser\u00e1', 'sera', 'pode', 'podem', 'tem', 'muda', 'mudam', 'novo', 'nova', 'novas', 'novos', 'partir', 'contra', 'desde', 'todo', 'toda']);
+const palavrasFortes = (t) => new Set(semAcento(t).split(/[^a-z0-9]+/).filter((p) => p.length > 3 && !/^\d+$/.test(p) && !COMUNS.has(p)));
+const assuntoGeral = (t) => { const x = semAcento(t); const i = A_FAVOR_GERAL.findIndex(([re]) => re.test(x)); return i < 0 ? 'outro' : String(i); };
 function temaDe(texto, padrao) {
   const t = semAcento(texto);
   for (const [nome, termos] of TEMAS) if (termos.some((x) => contem(t, x))) return nome;
@@ -238,7 +292,7 @@ function lerFeed(xml, fonte) {
     const origem = textoPuro(campo(b, 'source'));
     // no Google Notícias o título termina com " - Nome do veículo"
     for (const sep of [' - ', ' — ', ' – ', ' | ']) if (origem && titulo.endsWith(sep + origem)) titulo = titulo.slice(0, -(origem.length + sep.length)).trim();
-    titulo = titulo.replace(/\s+[-–|]\s+Tribunal de Contas d[aoe]s? [^-–|]{3,60}$/i, '').replace(/\s+[—–-]\s+(Controladoria-Geral da União|CGU)$/i, '').trim();   // nome do órgão colado no fim
+    titulo = titulo.replace(/\s+[-–|]\s+Radioag[eê]ncia Nacional$/i, '').replace(/\s+[-–|]\s+Tribunal de Contas d[aoe]s? [^-–|]{3,60}$/i, '').replace(/\s+[—–-]\s+(Controladoria-Geral da União|CGU)$/i, '').trim();   // nome do órgão colado no fim
     // páginas do Diário Oficial e tabelas que o Google lista como se fossem notícia
     if (/^TRIBUNAL DE CONTAS DO ESTADO|Classifica[çc][ãa]o Final|Gabinete_do|^Processo:/.test(titulo)) continue;
     let resumo = textoPuro(campo(b, 'description') || campo(b, 'summary'));
@@ -414,6 +468,8 @@ async function completarLeitura(itens, antigos) {
       if (!endereco) continue;       // tenta de novo na próxima atualização
       g = n.link;
     }
+    // jornal ou portal comercial: só o endereço da matéria; nenhum texto é copiado
+    if (SO_LINK.has(n.fonteId)) { guardarLeitura(n, { g, link: endereco, linha: '', trecho: [], imagem: '' }); continue; }
     try {
       const { html, url } = await lerPagina(endereco);
       const fim = html.search(/<\/head>/i);
@@ -462,7 +518,8 @@ async function principal() {
   const vistos = new Set();
   const guardadas = [];
   const porVeiculo = {};
-  const itens = todas
+  const geraisVistas = [], porAssunto = {};
+  const itensFiltrados = todas
     .sort((a, b) => b.data.localeCompare(a.data) || (b.pontos || 0) - (a.pontos || 0))
     .filter((n) => {
       const k1 = n.link, k2 = chaveDoTitulo(n.titulo), p = palavras(n.titulo);
@@ -471,11 +528,25 @@ async function principal() {
         porVeiculo[n.fonte] = (porVeiculo[n.fonte] || 0) + 1;
         if (porVeiculo[n.fonte] > POR_VEICULO) return false;
       }
+      if (GERAIS.has(n.fonteId)) {
+        const pf = palavrasFortes(n.titulo);
+        if (geraisVistas.some((g) => [...pf].filter((x) => g.has(x)).length >= 3)) return false;
+        const assunto = assuntoGeral(n.titulo + ' ' + n.resumo);
+        if ((porAssunto[assunto] || 0) >= POR_ASSUNTO_GERAL) return false;
+        porAssunto[assunto] = (porAssunto[assunto] || 0) + 1;
+        geraisVistas.push(pf);
+      }
       vistos.add(k1); vistos.add(k2); guardadas.push(p);
       return true;
-    })
-    .slice(0, MAXIMO)
+    });
+  // o público geral ocupa no máximo 40% da lista, para a página não perder o lado técnico
+  const tecnicas = itensFiltrados.filter((n) => !GERAIS.has(n.fonteId));
+  const gerais = itensFiltrados.filter((n) => GERAIS.has(n.fonteId))
+    .slice(0, Math.min(Math.floor(MAXIMO * PARTE_GERAL), Math.floor(tecnicas.length * PARTE_GERAL / (1 - PARTE_GERAL))));
+  const itens = tecnicas.slice(0, MAXIMO - gerais.length).concat(gerais)
+    .sort((a, b) => b.data.localeCompare(a.data))
     .map(({ pontos, ...n }) => n);
+  console.log(`público geral: ${gerais.length} de ${itens.length}`);
 
   // cursos e eventos, à parte
   const doAgenda = [];
@@ -511,7 +582,9 @@ async function principal() {
   await completarLeitura(agenda, anterior.agenda || []);
   // a mesma matéria vinda direto e pelo Google Notícias: fica uma só
   const enderecos = new Set();
-  const unicas = itens.filter((n) => !enderecos.has(n.link) && enderecos.add(n.link));
+  // e matéria de política, polícia ou esporte (vista pelo endereço real) sai do público geral
+  const foraDoAssunto = (n) => GERAIS.has(n.fonteId) && /\/(politica|policia|esportes?|entretenimento)\//i.test(n.link);
+  const unicas = itens.filter((n) => !foraDoAssunto(n) && !enderecos.has(n.link) && enderecos.add(n.link));
   itens.length = 0;
   itens.push(...unicas);
 

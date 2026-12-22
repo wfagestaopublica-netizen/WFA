@@ -41,12 +41,13 @@
         document.getElementById('appUserEmail').textContent = user && user.email ? user.email : 'Usuário autenticado';
         selectView(telaPedidaNaUrl || wfaSavedView || 'workspace');
         telaPedidaNaUrl = null;
-        if (window.wfaEmail) window.wfaEmail.aoEntrar();
+        if (window.wfaContatos) window.wfaContatos.aoEntrar();
       }
       function leaveApp() {
         try { localStorage.removeItem('wfaSessaoSistema'); } catch (erro) { /* ignora */ }
         // ao sair do sistema, o acesso ao e-mail desta aba também acaba
         if (window.wfaEmail) window.wfaEmail.sair(false);
+        if (window.wfaContatos) window.wfaContatos.sair();
         voltarParaRaiz();
         document.body.classList.remove('app-active', 'app-compact', 'app-hide-welcome', 'sessao-ativa');
         if (document.body.dataset.construcao === 'on' && !document.body.classList.contains('previa-ativa')) document.body.classList.add('em-construcao');
@@ -95,6 +96,9 @@
         toastTimer = setTimeout(function () { appToast.classList.remove('show'); }, 3200);
       }
 
+      // a aba Contatos lê os pedidos com o crachá (token) de quem entrou no sistema
+      window.wfaAuthToken = function () { return authAdapter && authAdapter.token ? authAdapter.token() : Promise.resolve(null); };
+      window.wfaConfirmar = function (texto, titulo, rotuloOk) { return confirmarNoSistema(texto, titulo, rotuloOk); };
       window.registerWfaAuth = function (adapter) {
         authAdapter = adapter;
         adapter.onChange(function (user) { if (user) enterApp(user); else leaveApp(); });
@@ -628,7 +632,7 @@
       /* ============ Endereços das telas ============
          Cada tela tem um endereço próprio, para poder ser guardada, compartilhada
          e navegada com os botões voltar e avançar do navegador.               */
-      var ROTAS = { email:'email', workspace:'documentos', 'comparador-fontes':'planilhas', scripts:'scripts', personalizar:'personalizar', configuracoes:'configuracoes' };
+      var ROTAS = { contatos:'contatos', email:'email', workspace:'documentos', 'comparador-fontes':'planilhas', scripts:'scripts', personalizar:'personalizar', configuracoes:'configuracoes' };
       var TELAS_POR_ROTA = Object.keys(ROTAS).reduce(function (mapa, tela) { mapa[ROTAS[tela]] = tela; return mapa; }, {});
       var navegandoPelaRota = false;
 
@@ -663,6 +667,8 @@
       });
 
       function selectView(view) {
+        // o e-mail ainda não está pronto: fica fora do alcance do cliente
+        if (view === 'email') view = 'contatos';
         wfaCurrentView = view;
         escreverRota(view);
         if (view === 'comparador-fontes') ajustarAlturaDaPlanilha();
@@ -675,7 +681,7 @@
         appSidebar.classList.remove('open');
         if (typeof closeCompareFilesSheet === 'function') closeCompareFilesSheet();
         document.querySelector('.app-main').scrollTo({ top: 0, behavior: 'smooth' });
-        if (view === 'email' && window.wfaEmail) window.wfaEmail.abrir();
+        if (view === 'contatos' && window.wfaContatos) window.wfaContatos.abrir();
         persistWfaLater();
       }
       document.querySelectorAll('[data-app-view]').forEach(function (button) { button.addEventListener('click', function () { selectView(button.dataset.appView); }); });
@@ -4340,7 +4346,7 @@
 
       menuButton.addEventListener('click', function () { const isOpen = menu.classList.toggle('open'); menuButton.setAttribute('aria-expanded', String(isOpen)); });
       menu.querySelectorAll('a').forEach(function (link) { link.addEventListener('click', function () { menu.classList.remove('open'); menuButton.setAttribute('aria-expanded', 'false'); }); });
-      document.getElementById('contactForm').addEventListener('submit', function (event) { event.preventDefault(); document.getElementById('formStatus').hidden = false; });
+      // os formulários de contato do site são tratados em contatos.js
       const revealObserver = new IntersectionObserver(function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: .12 });
       document.querySelectorAll('.reveal').forEach(function (element) { revealObserver.observe(element); });
       // trechos redesenhados depois do carregamento também precisam aparecer

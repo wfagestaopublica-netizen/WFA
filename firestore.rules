@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Pedidos de contato dos formulários do site
+    match /contatos/{id} {
+      // qualquer visitante pode ENVIAR um pedido, dentro dos limites abaixo
+      allow create: if pedidoValido(request.resource.data);
+      // só quem entrou no sistema lê, marca como respondido e exclui
+      allow read, delete: if request.auth != null;
+      allow update: if request.auth != null
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status in ['novo', 'respondido'];
+    }
+
+    // nada mais no banco fica aberto
+    match /{caminho=**} {
+      allow read, write: if false;
+    }
+
+    function textoOpcional(d, campo, maximo) {
+      return !(campo in d) || (d[campo] is string && d[campo].size() <= maximo);
+    }
+
+    function pedidoValido(d) {
+      return d.keys().hasOnly(['nome', 'telefone', 'email', 'municipio', 'interesse', 'mensagem', 'origem', 'status', 'criadoEm'])
+        && d.nome is string && d.nome.size() >= 2 && d.nome.size() <= 120
+        && textoOpcional(d, 'telefone', 40)
+        && textoOpcional(d, 'email', 160)
+        && textoOpcional(d, 'municipio', 120)
+        && textoOpcional(d, 'interesse', 80)
+        && textoOpcional(d, 'mensagem', 2000)
+        && (d.get('telefone', '').size() >= 8 || d.get('email', '').matches('^[^@ ]+@[^@ ]+[.][^@ ]+$'))
+        && d.origem in ['topo', 'contato']
+        && d.status == 'novo'
+        && d.criadoEm == request.time;
+    }
+  }
+}
