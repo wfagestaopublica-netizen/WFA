@@ -407,7 +407,7 @@ body.cms-editando .area-item-txt:empty::before { content: "Escreva o item"; colo
 /* avisos rápidos durante a edição: neutros e acima da barra de baixo */
 body.cms-editando .app-toast { right: 16px; bottom: 76px; max-width: 340px; padding: 12px 14px; border-left: 0; border-radius: 10px; background: var(--e-txt); color: #fff; box-shadow: var(--e-sombra2); font: 500 13px/1.45 var(--e-fonte); }
 /* miniaturas: o que ocupa a largura toda acompanha a miniatura, não a janela */
-.ed-mini .tela-el.tela-fb { left: -24px; width: calc(100% + 48px); }
+.ed-mini .tela-el.tela-fb, .ed-mini-pagina .tela-el.tela-fb { left: -24px; width: calc(100% + 48px); }
 .ed-galeria-caixa header p b { color: var(--e-txt); }
 
 /* ---- notícias automáticas: no editor nada abre ao clicar, e a seção aparece mesmo vazia ---- */
@@ -456,3 +456,24 @@ body.cms-editando .news-cartoes .news-grid::before { content: "Notícias automá
 body.cms-editando .ed-secao-movida { animation: ed-movida .9s ease-out; }
 body.cms-editando .ed-secao-apontada { box-shadow: inset 0 0 0 2px var(--e-ac); }
 body.cms-editando .news.fundo-escuro .news-cartoes .news-grid::before, body.cms-editando .news-cartoes.fundo-escuro .news-grid::before { color: #9ec5ff; }
+
+/* ===== páginas criadas no sistema ===== */
+.ed-pagina-vazia { max-width: 640px; margin: 72px auto; padding: 44px 36px; text-align: center; border: 2px dashed rgba(195,154,87,.55); border-radius: 14px; background: #fbfaf7; color: #33424c; font-size: 15px; line-height: 1.6; }
+.ed-pagina-vazia p { margin: 0 0 18px; }
+.ed-pagina-vazia button { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px; border: 0; border-radius: 8px; background: var(--gold-500); color: var(--navy-950); font-weight: 800; cursor: pointer; }
+.ed-pagina-vazia button svg { width: 18px; height: 18px; }
+/* miniatura do formulário na galeria e nos modelos de página */
+.ed-mini-form { display: grid !important; grid-template-columns: 1fr 1fr; align-content: center; gap: 8px; padding: 14px 18px; background: #f5f3ef; }
+.ed-mini-form i { display: block; height: 12px; border: 1px solid #ccd3d8; background: white; }
+.ed-mini-form i:first-child, .ed-mini-form i:nth-child(4) { grid-column: 1 / -1; }
+.ed-mini-form b { grid-column: 1 / -1; display: block; height: 14px; background: var(--gold-500); }
+.ed-mini.ed-mini-form { height: 118px; }
+.ed-mini-form-grande { width: 1228px; height: 420px; gap: 26px; padding: 70px 120px 70px 640px; box-sizing: border-box; }
+.ed-mini-form-grande i { height: 44px; }
+.ed-mini-form-grande b { height: 52px; }
+.ed-mini-pagina { position: relative; display: block; overflow: hidden; background: white; }
+.ed-mini-pagina, .ed-mini-pagina * { pointer-events: none; }
+.ed-mini-pagina .tela-img-vazia { display: block !important; width: 100%; height: 100%; background: #dfe5e9 !important; border: 0 !important; }
+.ed-mini-pagina .tela-img-vazia span { display: none; }
+.ed-mini-pagina .tela-img[hidden] { display: none; }
+.ed-mini-pagina .ed-mini-escala { position: absolute; left: 0; }

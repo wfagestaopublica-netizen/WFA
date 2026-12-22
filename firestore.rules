@@ -23,7 +23,7 @@ service cloud.firestore {
     }
 
     function pedidoValido(d) {
-      return d.keys().hasOnly(['nome', 'telefone', 'email', 'municipio', 'interesse', 'mensagem', 'origem', 'status', 'criadoEm'])
+      return d.keys().hasOnly(['nome', 'telefone', 'email', 'municipio', 'interesse', 'mensagem', 'origem', 'pagina', 'status', 'criadoEm'])
         && d.nome is string && d.nome.size() >= 2 && d.nome.size() <= 120
         && textoOpcional(d, 'telefone', 40)
         && textoOpcional(d, 'email', 160)
@@ -31,7 +31,8 @@ service cloud.firestore {
         && textoOpcional(d, 'interesse', 80)
         && textoOpcional(d, 'mensagem', 2000)
         && (d.get('telefone', '').size() >= 8 || d.get('email', '').matches('^[^@ ]+@[^@ ]+[.][^@ ]+$'))
-        && d.origem in ['topo', 'contato']
+        && d.origem in ['topo', 'contato', 'pagina']
+        && (!('pagina' in d) || (d.pagina is string && d.pagina.matches('^[a-z0-9-]{1,60}$')))
         && d.status == 'novo'
         && d.criadoEm == request.time;
     }

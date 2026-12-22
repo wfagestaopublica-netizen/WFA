@@ -6,10 +6,21 @@
     (function () {
       'use strict';
       var DESTINO = { owner:'wfagestaopublica-netizen', repo:'WFA', branch:'main' };
-      var CMS_PATH = 'conteudo/home.json';
+      /* Página criada no sistema (Site > Páginas): o mesmo editor, com o conteúdo num
+         arquivo próprio (conteudo/paginas/<endereço>.json). Cabeçalho, rodapé, cores e
+         fontes continuam vindo da homepage, e por isso não se editam aqui.
+         null = homepage; '' = página sem endereço válido. */
+      var PAGINA = (function () {
+        var b = document.body;
+        if (!b || !b.hasAttribute('data-pagina')) return null;
+        var p = b.getAttribute('data-pagina') || new URLSearchParams(window.location.search).get('p') || '';
+        return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p) && p.length <= 60 ? p : '';
+      }());
+      if (PAGINA === '') return;
+      var CMS_PATH = PAGINA ? 'conteudo/paginas/' + PAGINA + '.json' : 'conteudo/home.json';
       var CMS_IMG_DIR = 'conteudo/img/';
       var TOKEN_KEY = 'wfaGithubToken';
-      var DRAFT_KEY = 'wfaHomeDraft';
+      var DRAFT_KEY = PAGINA ? 'wfaPaginaRascunho:' + PAGINA : 'wfaHomeDraft';
       var INLINE_OK = { EM:1, B:1, STRONG:1, I:1, SPAN:1, BR:1, SMALL:1, SUP:1, SUB:1, U:1 };
       var SCOPE_LABEL = { cabecalho:'Cabeçalho', inicio:'Topo do site', credentials:'Faixa de normas', empresa:'A empresa', servicos:'Soluções', noticias:'Notícias', municipios:'Atuação', metodo:'Método', contato:'Contato', rodape:'Rodapé', geral:'Outros' };
       var SCOPE_ORDER = ['cabecalho','inicio','credentials','empresa','servicos','municipios','metodo','contato','rodape','geral'];
@@ -33,6 +44,10 @@
       var layout = layoutVazio();
       function layoutVazio() { return { estilos:{}, listas:{}, secoes:{ ordem:[], ocultas:[], fundo:{}, espaco:{}, novas:{} }, fontes:{}, noticias:{} }; }
 
+      function confirmar(texto, titulo, rotuloOk) {
+        if (window.wfaConfirmar) return window.wfaConfirmar(texto, titulo, rotuloOk);
+        return Promise.resolve(window.confirm((titulo ? titulo + '\n\n' : '') + texto));
+      }
       function toast(texto) {
         var el = document.getElementById('appToast');
         if (!el) return;
@@ -158,6 +173,7 @@
          Antes o nome era recontado a cada carregamento, e qualquer mexida na
          página deslocava a numeração — o que estava publicado ia junto. */
       function editavel(el) {
+        if (PAGINA && el.closest('.utility-bar, .main-header, body > footer')) return false;
         return !el.closest('#wfaApp, .app-toast, .site-preview-bar, .cms-edit-bar, .construction-gate, .ed-ui');
       }
       function mapear() {
@@ -247,6 +263,7 @@
       }
       function totalAlteracoes() {
         // cor só conta quando difere da que já está no ar (antes uma cor publicada contava para sempre)
+        if (PAGINA) return Object.keys(alteracoes).length + Object.keys(imagensPendentes).length + mudancasDeLayout();
         var coresNoAr = (publicado && publicado.cores) || {};
         var coresMudadas = Object.keys(coresAtuais()).filter(function (k) { return String(coresAtuais()[k]).toLowerCase() !== String(coresNoAr[k] || '').toLowerCase(); }).length;
         Object.keys(coresNoAr).forEach(function (k) { if (!(k in coresAtuais())) coresMudadas += 1; });
@@ -297,7 +314,10 @@
           if (campo) blocos[chave] = { v:alteracoes[chave], o:campo.orig };
         });
         var areasSalvas = areaDiferenteDaPublicada() ? (function () { var a = {}; a[AREA] = areaModelo; return a; }()) : null;
-        try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ blocos:blocos, areas:areasSalvas, cores:coresAtuais(), emConstrucao:construcaoAtual(), estilos:layout.estilos, listas:layout.listas, secoes:layout.secoes, fontes:layout.fontes, noticias:layout.noticias, imagens:imagensCopiadas })); }
+        try {
+          localStorage.setItem(DRAFT_KEY, JSON.stringify(PAGINA ? { blocos:blocos, estilos:layout.estilos, listas:layout.listas, secoes:layout.secoes, imagens:imagensCopiadas } :
+            { blocos:blocos, areas:areasSalvas, cores:coresAtuais(), emConstrucao:construcaoAtual(), estilos:layout.estilos, listas:layout.listas, secoes:layout.secoes, fontes:layout.fontes, noticias:layout.noticias, imagens:imagensCopiadas }));
+        }
         catch (error) { /* sem espaço */ }
         atualizarBotoes();
         return blocos;
@@ -371,7 +391,7 @@
         var barraArea = document.getElementById('areaBarra');
         if (barraArea) barraArea.hidden = true;
         desenharArea();
-        if (voltarAoPainel !== false && !modoTesteLocal) document.body.classList.add('app-active');
+        if (voltarAoPainel !== false && !modoTesteLocal && !PAGINA) document.body.classList.add('app-active');
       }
 
       /* Trechos que o editor sabe salvar: os fixos da página e os campos dos
@@ -1166,7 +1186,7 @@
       function chaveSegura(k) { return typeof k === 'string' && k.length > 0 && k.length <= 160 && /^[\w.:|~\-]+$/.test(k); }
       function hrefSeguro(h) {
         h = typeof h === 'string' ? h.trim() : '';
-        return /^(#[\w-]*|https?:\/\/[^\s"'<>]+|mailto:[^\s"'<>]+|tel:[+\d\s().-]+)$/.test(h) ? h : '#contato';
+        return /^(#[\w-]*|\/(?!\/)[\w\-\/.]*(#[\w-]*)?|https?:\/\/[^\s"'<>]+|mailto:[^\s"'<>]+|tel:[+\d\s().-]+)$/.test(h) ? h : '#contato';
       }
       function escSel(v) { return window.CSS && CSS.escape ? CSS.escape(v) : String(v).replace(/["\\]/g, '\\$&'); }
       function pad2(n) { return String(n).padStart(2, '0'); }
@@ -1556,12 +1576,15 @@
           ['rotulo', 'Diferenciais', { span:3 }], ['titulo', 'Por que escolher a WFA.', { span:3 }],
           ['cartao', ['Primeiro ponto', 'Explique em poucas linhas.']], ['cartao', ['Segundo ponto', 'Explique em poucas linhas.']], ['cartao', ['Terceiro ponto', 'Explique em poucas linhas.']] ] },
         faixa: { nome:'Faixa de destaque', resumo:'Frase de impacto centralizada e botão', tema:'escuro', colunas:1, centralizar:true, blocos:[
-          ['titulo', 'Uma frase de impacto para a gestão pública.'], ['texto', 'Um complemento curto para a frase acima.'], ['botao', 'Fale com a WFA', { href:'#contato' }] ] }
+          ['titulo', 'Uma frase de impacto para a gestão pública.'], ['texto', 'Um complemento curto para a frase acima.'], ['botao', 'Fale com a WFA', { href:'#contato' }] ] },
+        formulario: { nome:'Formulário de contato', resumo:'Título e texto ao lado de um formulário; os pedidos chegam na aba Contatos do sistema', tema:'papel', colunas:2, blocos:[
+          ['titulo', 'Fale com a WFA.'], ['formulario', '', { linhas:3 }],
+          ['texto', 'Deixe seu nome e um telefone ou e-mail. A equipe da WFA retorna em até um dia útil.'], ['espaco', '', { altura:24 }] ] }
       };
       var TIPOS_BLOCO = {
         rotulo:{ nome:'Rótulo', padrao:'Rótulo' }, titulo:{ nome:'Título', padrao:'Novo título.' }, subtitulo:{ nome:'Subtítulo', padrao:'Subtítulo' },
         texto:{ nome:'Parágrafo', padrao:'Novo parágrafo. Clique para escrever.' }, imagem:{ nome:'Imagem' }, cartao:{ nome:'Cartão', padrao:['Título do cartão', 'Texto do cartão.'] },
-        botao:{ nome:'Botão', padrao:'Saiba mais' }, espaco:{ nome:'Espaço' }
+        botao:{ nome:'Botão', padrao:'Saiba mais' }, espaco:{ nome:'Espaço' }, formulario:{ nome:'Formulário de contato' }
       };
       var TEMAS = { claro:'Branco', papel:'Areia', cinza:'Cinza', escuro:'Azul escuro' };
       var NOMES_SECAO = { inicio:'Topo do site', credentials:'Faixa de normas', empresa:'A empresa', servicos:'Soluções', noticias:'Notícias', municipios:'Atuação', metodo:'Método', contato:'Contato' };
@@ -1663,7 +1686,19 @@
         else if (b.tipo === 'cartao') dentro = '<div class="sl-cartao-corpo"><h3 data-bloco="' + k + '|t"></h3><p data-bloco="' + k + '|p"></p></div>';
         else if (b.tipo === 'imagem') dentro = '<img data-imagem="' + k + '" alt="" hidden><div class="sl-img-vazia" data-cms-inline-img="' + k + '"><span>' + ic('image') + 'Escolher imagem</span></div>';
         else if (b.tipo === 'espaco') dentro = '<div class="sl-espaco" style="height:' + (b.altura || 48) + 'px"></div>';
+        else if (b.tipo === 'formulario') dentro = formularioHtml();
         return '<div class="sl-bloco sl-' + b.tipo + '" data-sl-bloco="' + escapeAttr(b.id) + '" style="grid-column: span ' + span + (b.linhas > 1 ? '; grid-row: span ' + b.linhas : '') + '">' + dentro + '</div>';
+      }
+      // mesmos campos dos formulários da homepage; contatos.js liga o envio
+      function formularioHtml() {
+        return '<form class="contact-form sl-form" data-origem="pagina" novalidate>' +
+          '<label>Nome<input name="nome" autocomplete="name" maxlength="120" placeholder="Seu nome"></label>' +
+          '<div class="sl-form-par"><label>Telefone<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40" placeholder="(31) 90000-0000"></label>' +
+          '<label>E-mail<input name="email" type="email" autocomplete="email" maxlength="160" placeholder="voce@exemplo.com.br"></label></div>' +
+          '<label>Motivo do contato<select name="interesse" data-motivos="Selecione o motivo" required><option value="">Selecione o motivo</option></select></label>' +
+          '<label>Mensagem<textarea name="mensagem" maxlength="2000" rows="3" placeholder="Conte em poucas linhas como podemos ajudar (opcional)"></textarea></label>' +
+          '<input class="campo-isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+          '<button type="submit">Enviar <span>↗</span></button><p class="form-aviso" role="status" hidden></p></form>';
       }
       function criarElementoSecao(id, sec) {
         var el = document.createElement('section');
@@ -1748,10 +1783,9 @@
           alteracoes[k + '|p'] = par[1];
         } else if (padrao) alteracoes[k] = texto || padrao;
       }
-      function criarSecao(modeloId, depoisDe) {
+      function novaSecaoDeModelo(modeloId) {
         var modelo = MODELOS[modeloId];
-        if (!modelo) return;
-        guardarDesfazer();
+        if (!modelo) return null;
         var id = proximoId(Object.keys(layout.secoes.novas), 'nova-');
         var sec = { modelo:modeloId, tema:modelo.tema, colunas:modelo.colunas, blocos:[] };
         modelo.blocos.forEach(function (m) {
@@ -1759,9 +1793,15 @@
           if (!b) return;
           sec.blocos.push(b);
           textoInicialDoBloco(id, b, m[1]);
-          if (modelo.centralizar && b.tipo !== 'imagem' && b.tipo !== 'espaco') layout.estilos[chaveDoBloco(id, b)] = { align:'center' };
+          if (modelo.centralizar && b.tipo !== 'imagem' && b.tipo !== 'espaco' && b.tipo !== 'formulario') layout.estilos[chaveDoBloco(id, b)] = { align:'center' };
         });
         layout.secoes.novas[id] = sec;
+        return id;
+      }
+      function criarSecao(modeloId, depoisDe) {
+        if (!MODELOS[modeloId]) return;
+        guardarDesfazer();
+        var id = novaSecaoDeModelo(modeloId);
         var ordem = ordemAtualDasSecoes();
         ordem.splice(depoisDe && ordem.indexOf(depoisDe) !== -1 ? ordem.indexOf(depoisDe) + 1 : ordem.length, 0, id);
         layout.secoes.ordem = ordem;
@@ -1806,7 +1846,7 @@
       }
       async function excluirSecao(secId) {
         if (!layout.secoes.novas[secId]) return;
-        if (!await window.wfaConfirmar('A seção e tudo o que foi escrito nela saem da página. Dá para voltar com Desfazer.', 'Excluir seção', 'Excluir')) return;
+        if (!await confirmar('A seção e tudo o que foi escrito nela saem da página. Dá para voltar com Desfazer.', 'Excluir seção', 'Excluir')) return;
         guardarDesfazer();
         delete layout.secoes.novas[secId];
         ['ordem', 'ocultas'].forEach(function (c) { layout.secoes[c] = layout.secoes[c].filter(function (k) { return k !== secId; }); });
@@ -2362,6 +2402,13 @@
           chip.querySelector('.ed-alca') && (chip.querySelector('.ed-alca')._alvo = sec);
           camada.appendChild(chip);
         });
+        // página nova ainda vazia: um convite no lugar das seções
+        var principal = document.querySelector('body > main');
+        if (PAGINA && principal && !secoesDaPagina().length) {
+          principal.appendChild(el('div', 'ed-ui ed-pagina-vazia',
+            '<p><b>Página em branco.</b> O cabeçalho e o rodapé são os do site. Escolha a primeira seção para começar.</p>' +
+            botao(ic('plus') + 'Adicionar seção', 'Escolher um modelo de seção', 'secao-nova', '', 'ed-mais')));
+        }
         LISTAS.forEach(function (cfg) {
           var info = listaOriginais[cfg.id];
           if (!info) return;
@@ -2416,6 +2463,7 @@
         });
         var c = document.getElementById('edCamada');
         if (c) { if (manterCamada) c.innerHTML = ''; else c.remove(); }
+        Array.prototype.forEach.call(document.querySelectorAll('.ed-pagina-vazia'), function (n) { n.remove(); });
         if (!manterCamada) camada = null;
         barraItem = null;
         menuModelos = null;
@@ -3232,6 +3280,105 @@
         });
         return r;
       }
+      // três colunas, duas linhas; no celular cada item fica inteiro (marca, título, texto)
+      function itensMarcados(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = 70 + (i % 3) * 370, y = 270 + Math.floor(i / 3) * 130;
+          r.push(fo(x, y, 44, 44, { bg:NAVY, r:4 }), icn('check', x + 11, y + 11, 22, { cor:'var(--gold-400)' }),
+            tx('subtitulo', x + 64, y + 2, 250, it[0], estS({ fs:19 })), tx('texto', x + 64, y + 34, 250, it[1], estP({ fs:14, lh:1.55 })));
+        });
+        return r;
+      }
+      // cada etapa num cartão: no celular o cartão vira um bloco com tudo dentro, na ordem
+      function etapasOuro(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = 70 + i * 265;
+          r.push(fo(x, 170, 245, 250, { bg:'rgba(255,255,255,.04)', bw:[1, 1, 1, 1], bc:'rgba(255,255,255,.12)' }), fo(x, 170, 245, 3, { bg:OURO }),
+            tx('titulo', x + 26, 200, 190, '0' + (i + 1), estT({ fs:64, lh:1, cor:'var(--gold-400)' })),
+            tx('subtitulo', x + 26, 292, 195, it[0], estS({ fs:20, cor:BRANCO })), tx('texto', x + 26, 328, 195, it[1], estP({ fs:14, lh:1.6, cor:CLARO })));
+        });
+        return r;
+      }
+      // duas colunas, duas linhas; a barra dourada mantém pergunta e resposta juntas no celular
+      function perguntasEmLista(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = i % 2 ? 610 : 70, y = 260 + Math.floor(i / 2) * 140;
+          r.push(fo(x, y, 3, 104, { bg:OURO }), tx('subtitulo', x + 22, y, 478, it[0], estS({ fs:20 })), tx('texto', x + 22, y + 36, 478, it[1], estP({ fs:15, lh:1.6 })));
+        });
+        return r;
+      }
+      function cartoesValor(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = i % 2 ? 800 : 480, y = i < 2 ? 80 : 300;
+          r.push(fo(x, y, 300, 190, { bg:'rgba(255,255,255,.05)', bw:[1, 1, 1, 1], bc:'rgba(255,255,255,.14)' }), fo(x, y, 300, 3, { bg:OURO }),
+            tx('subtitulo', x + 28, y + 34, 244, it[0], estS({ fs:28, cor:'var(--gold-400)' })), tx('texto', x + 28, y + 86, 244, it[1], estP({ fs:14, lh:1.6, cor:CLARO })));
+        });
+        return r;
+      }
+      // um cartão areia por número: no celular número e legenda ficam juntos
+      function numerosEmLinha(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = 70 + i * 265;
+          r.push(fo(x, 60, 245, 170, { bg:'var(--paper)', r:4 }),
+            tx('titulo', x + 26, 88, 200, it[0], estT({ fs:60, lh:1, cor:OURO })), tx('texto', x + 26, 164, 200, it[1], estP({ fs:15, lh:1.5, cor:NAVY })));
+        });
+        return r;
+      }
+      function cartoesIniciais(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = 70 + i * 268;
+          r.push(fo(x, 180, 240, 220, { bg:'var(--paper)', r:4 }), fo(x + 28, 208, 76, 76, { bg:NAVY, circ:true }),
+            tx('subtitulo', x + 28, 230, 76, it[0], estS({ fs:24, al:'center', cor:'var(--gold-400)', lh:1.3 })),
+            tx('subtitulo', x + 28, 308, 190, it[1], estS({ fs:19 })), tx('texto', x + 28, 340, 190, it[2], estP({ fs:14, lh:1.5 })));
+        });
+        return r;
+      }
+      // o fio vertical de cada marco mantém ano, título e texto juntos no celular
+      function marcos(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = 70 + i * 265;
+          r.push(fo(x - 7, 207, 16, 16, { bg:OURO, circ:true }), fo(x, 236, 2, 150, { bg:'rgba(195,154,87,.45)' }),
+            tx('titulo', x + 22, 240, 220, it[0], estT({ fs:30, cor:OURO, lh:1.1 })), tx('subtitulo', x + 22, 286, 220, it[1], estS({ fs:18 })),
+            tx('texto', x + 22, 316, 220, it[2], estP({ fs:14, lh:1.6 })));
+        });
+        return r;
+      }
+      function cartoesVantagem(itens) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var x = 70 + i * 355;
+          r.push(fo(x, 170, 330, 240, { bg:'var(--paper)', r:4 }), fo(x + 28, 198, 56, 56, { bg:NAVY, circ:true }), icn(it[0], x + 44, 214, 24, { cor:'var(--gold-400)' }),
+            tx('subtitulo', x + 28, 280, 274, it[1], estS({ fs:20 })), tx('texto', x + 28, 316, 274, it[2], estP({ fs:14, lh:1.6 })));
+        });
+        return r;
+      }
+      function cartoesRegiao(nomes) {
+        var r = [];
+        nomes.forEach(function (n, i) {
+          var x = 70 + (i % 3) * 355, y = 230 + Math.floor(i / 3) * 130;
+          r.push(fo(x, y, 330, 110, { bg:BRANCO, r:4, bw:[1, 1, 1, 1], bc:'var(--line)' }), tx('subtitulo', x + 26, y + 42, 200, n, estS({ fs:19 })),
+            tx('titulo', x + 226, y + 32, 78, '00', estT({ fs:34, lh:1.1, cor:OURO, al:'right' })));
+        });
+        return r;
+      }
+      function linhasDeContato(itens, x0, y0) {
+        var r = [];
+        itens.forEach(function (it, i) {
+          var y = y0 + i * 118;
+          r.push(fo(x0, y, 52, 52, { circ:true, bg:'transparent', bw:[1, 1, 1, 1], bc:'rgba(214,180,118,.5)' }), icn(it[0], x0 + 14, y + 14, 24, { cor:'var(--gold-400)' }),
+            tx('texto', x0 + 74, y + 2, 330, it[1], estP({ fs:12, lh:1.3, tt:'uppercase', ls:0.12, cor:CLARO })),
+            tx('subtitulo', x0 + 74, y + 22, 340, it[2], estS({ fs:19, cor:BRANCO })));
+          if (i < itens.length - 1) r.push(li(x0, y + 88, 410, { bg:'rgba(255,255,255,.12)' }));
+        });
+        return r;
+      }
       // na galeria: tela em branco primeiro, depois um bloco por categoria
       function modelosEmOrdem() {
         var ordemCat = Object.keys(CATEGORIAS);
@@ -3481,20 +3628,205 @@
           tx('rotulo', 240, 120, 520, 'Material gratuito', estR({ cor:'var(--gold-400)' })),
           tx('titulo', 240, 148, 540, 'Guia de obrigações fiscais 2027.', estT({ fs:34, cor:BRANCO })),
           tx('texto', 240, 232, 520, 'Calendário com os principais prazos do ano para prefeituras mineiras.', estP({ cor:CLARO, fs:15 })),
-          bt(830, 180, 240, 'Baixar o guia') ] }
+          bt(830, 180, 240, 'Baixar o guia') ] },
+        /* ----- seções feitas para os modelos de página (também ficam na galeria) ----- */
+        'capa-diagonal':{ nome:'Capa com foto em diagonal', resumo:'Fundo azul, título forte e a foto entrando em diagonal pela direita.', cat:'apresentacao', tema:'escuro', H:620, els:[
+          largo(Object.assign(comFoto(im(0, 0, 1180, 620, { clip:'polygon(60% 0%, 100% 0%, 100% 100%, 48% 100%)' }), 'assets/img/hero.jpg'), { mob:false })),
+          largo(Object.assign(fo(0, 0, 1180, 620, { bg:OURO, clip:'polygon(59.5% 0%, 60% 0%, 48% 100%, 47.5% 100%)' }), { mob:false })),
+          li(70, 150, 64),
+          tx('titulo', 70, 176, 600, 'Contabilidade pública sem sobressaltos.', estT({ cor:BRANCO, fs:52, lh:1.06 })),
+          tx('texto', 70, 330, 450, 'Escrituração, balancetes e demonstrativos entregues no prazo, com conferência técnica em cada etapa.', estP({ cor:CLARO, fs:18 })),
+          bt(70, 452, 250, 'Pedir uma proposta', null, '#formulario'),
+          bt(340, 452, 220, 'Ligar para a WFA', { bg:'transparent', bw:[1, 1, 1, 1], bc:'rgba(255,255,255,.55)', cor:BRANCO }, 'tel:+5534999258103') ] },
+        incluido:{ nome:'O que está incluído', resumo:'Título e convite no alto, seis itens com marcação dourada embaixo.', cat:'servicos', tema:'claro', H:540, els:[
+          tx('titulo', 70, 90, 700, 'O que está incluído.', estT({ fs:42 })),
+          tx('texto', 70, 158, 600, 'Um pacote completo para a rotina contábil, sem surpresas no fim do mês.', estP()),
+          bt(860, 148, 250, 'Pedir uma proposta', null, '#formulario')
+        ].concat(itensMarcados([
+          ['Escrituração contábil', 'Lançamentos conferidos e conciliados todo mês.'],
+          ['Balancetes mensais', 'Relatórios claros para acompanhar a execução.'],
+          ['Prestação de contas', 'Documentos organizados e enviados no prazo.'],
+          ['Relatórios fiscais', 'Anexos revisados antes de cada envio.'],
+          ['Alertas de prazo', 'Avisos com antecedência para nada ficar para trás.'],
+          ['Atendimento direto', 'Um especialista que conhece a sua rotina.']
+        ])) },
+        'etapas-ouro':{ nome:'Etapas com números grandes', resumo:'Fundo azul e quatro cartões com números dourados, um por etapa.', cat:'servicos', tema:'escuro', H:500, els:[
+          tx('titulo', 70, 80, 600, 'Como funciona.', estT({ fs:42, cor:BRANCO }))
+        ].concat(etapasOuro([
+          ['Diagnóstico', 'Levantamos rotinas, dados e prazos.'],
+          ['Plano de trabalho', 'Definimos entregas, responsáveis e calendário.'],
+          ['Execução', 'Rotina contábil feita e conferida mês a mês.'],
+          ['Acompanhamento', 'Relatórios e reuniões para decidir com segurança.']
+        ])) },
+        'duvidas-lado':{ nome:'Dúvidas em duas colunas', resumo:'Título e convite no alto, quatro perguntas com resposta em duas colunas.', cat:'informacao', tema:'papel', H:570, els:[
+          tx('titulo', 70, 90, 700, 'Dúvidas frequentes.', estT({ fs:42 })),
+          tx('texto', 70, 158, 600, 'Não encontrou o que procurava? Fale direto com a equipe.', estP()),
+          bt(860, 148, 250, 'Tirar uma dúvida', null, '#formulario')
+        ].concat(perguntasEmLista([
+          ['Quanto tempo leva para começar?', 'Depois da conversa inicial, o diagnóstico fica pronto em poucos dias e o trabalho começa em seguida.'],
+          ['Vocês atendem clientes de qualquer porte?', 'Sim. O atendimento é ajustado ao tamanho e à rotina de cada cliente.'],
+          ['Como acompanho o andamento?', 'Com relatórios mensais e contato direto com o responsável técnico.'],
+          ['Preciso trocar o sistema que já uso?', 'Não. Trabalhamos com o sistema que você já utiliza.']
+        ])) },
+        'faixa-ouro':{ nome:'Faixa dourada com chamada', resumo:'Fundo dourado, frase forte e botão escuro.', cat:'acao', tema:'claro', H:300, els:[
+          largo(fo(0, 0, 1180, 300, { bg:OURO })),
+          tx('titulo', 70, 92, 760, 'Vamos colocar as contas em ordem?', estT({ fs:40, cor:'var(--navy-950)' })),
+          tx('texto', 70, 160, 620, 'Uma conversa rápida para entender a sua necessidade.', estP({ cor:'var(--navy-900)', fs:17 })),
+          bt(860, 124, 250, 'Falar com a WFA', { bg:'var(--navy-950)', cor:BRANCO }, '#formulario') ] },
+        'capa-editorial':{ nome:'Capa editorial', resumo:'Título enorme em fundo areia, texto curto e foto à direita.', cat:'apresentacao', tema:'papel', H:690, els:[
+          li(70, 96, 80),
+          tx('titulo', 70, 124, 960, 'Contas públicas tratadas com rigor e proximidade.', estT({ fs:66, lh:1.04 })),
+          tx('texto', 70, 330, 480, 'Uma equipe dedicada à contabilidade e à gestão pública em Minas Gerais, com atendimento de perto e linguagem clara.', estP({ fs:18 })),
+          bt(70, 480, 240, 'Fale com a WFA', null, '#formulario'),
+          fo(700, 322, 410, 310, { bg:OURO }),
+          comFoto(im(680, 302, 410, 310, { pos:'right' }), 'assets/img/hero.jpg') ] },
+        'equipe-iniciais':{ nome:'Equipe com iniciais', resumo:'Quatro cartões com as iniciais em círculo, nome e cargo; não precisa de foto.', cat:'confianca', tema:'claro', H:470, els:[
+          tx('titulo', 70, 80, 700, 'Quem cuida do seu atendimento.', estT({ fs:40 }))
+        ].concat(cartoesIniciais([['AB', 'Nome da pessoa', 'Contador responsável'], ['CD', 'Nome da pessoa', 'Planejamento e orçamento'], ['EF', 'Nome da pessoa', 'Controle interno'], ['GH', 'Nome da pessoa', 'Atendimento']])) },
+        'valores-cartoes':{ nome:'Valores em cartões', resumo:'Fundo azul e quatro cartões, cada um com uma palavra em dourado.', cat:'confianca', tema:'escuro', H:570, els:[
+          tx('titulo', 70, 90, 340, 'No que acreditamos.', estT({ fs:44, cor:BRANCO })),
+          tx('texto', 70, 220, 320, 'Princípios que guiam cada entrega, do primeiro contato à prestação de contas.', estP({ cor:CLARO }))
+        ].concat(cartoesValor([
+          ['Rigor', 'Cada número conferido antes de sair daqui.'],
+          ['Clareza', 'Relatórios que qualquer gestor entende.'],
+          ['Proximidade', 'Atendimento de quem conhece a sua realidade.'],
+          ['Compromisso', 'Prazos cumpridos, do começo ao fim.']
+        ])) },
+        'numeros-linha':{ nome:'Números em cartões', resumo:'Fundo branco e quatro cartões areia com números dourados grandes.', cat:'numeros', tema:'claro', H:290, els:
+          numerosEmLinha([['853', 'municípios em Minas Gerais'], ['00', 'anos de experiência'], ['00', 'clientes atendidos'], ['100%', 'foco na gestão pública']]) },
+        'capa-vantagens':{ nome:'Capa com vantagens', resumo:'Fundo azul em degradê, frase forte, três vantagens e botão.', cat:'apresentacao', tema:'escuro', H:640, els:[
+          largo(fo(0, 0, 1180, 640, { grad:'linear-gradient(135deg, #0d3150 0%, #051521 72%)' })),
+          Object.assign(fo(690, -60, 640, 640, { circ:true, grad:'radial-gradient(circle, rgba(195,154,87,.32) 0%, rgba(195,154,87,0) 68%)' }), { mob:false }),
+          Object.assign(fo(790, 110, 400, 400, { circ:true, bg:'transparent', bw:[1, 1, 1, 1], bc:'rgba(214,180,118,.4)' }), { mob:false }),
+          Object.assign(fo(880, 200, 220, 220, { circ:true, bg:'transparent', bw:[1, 1, 1, 1], bc:'rgba(214,180,118,.25)' }), { mob:false }),
+          Object.assign(icn('escudo', 940, 260, 100, { cor:'var(--gold-400)' }), { mob:false }),
+          tx('titulo', 70, 110, 600, 'Sua prestação de contas aprovada, sem correria.', estT({ fs:56, lh:1.05, cor:BRANCO })),
+          icn('check', 70, 322, 22, { cor:'var(--gold-400)' }), tx('texto', 106, 318, 560, 'Diagnóstico da situação atual', estP({ fs:17, cor:BRANCO, lh:1.5 })),
+          icn('check', 70, 370, 22, { cor:'var(--gold-400)' }), tx('texto', 106, 366, 560, 'Equipe especializada em gestão pública', estP({ fs:17, cor:BRANCO, lh:1.5 })),
+          icn('check', 70, 418, 22, { cor:'var(--gold-400)' }), tx('texto', 106, 414, 560, 'Atendimento em todas as regiões de Minas', estP({ fs:17, cor:BRANCO, lh:1.5 })),
+          bt(70, 500, 260, 'Quero ser contatado', null, '#formulario') ] },
+        'depoimento-ouro':{ nome:'Depoimento em fundo dourado', resumo:'Uma frase grande de cliente sobre fundo dourado claro.', cat:'confianca', tema:'claro', H:380, els:[
+          largo(fo(0, 0, 1180, 380, { bg:'var(--gold-200)' })),
+          icn('aspas', 70, 86, 56, { cor:'var(--navy-900)' }),
+          tx('titulo', 160, 84, 900, '“Deixamos de correr atrás dos prazos. Hoje sabemos exatamente onde estamos.”', estT({ fs:36, lh:1.25, it:'italic', fw:'600' })),
+          li(160, 218, 60, { bg:'var(--navy-900)' }),
+          tx('subtitulo', 160, 244, 600, 'Nome da pessoa', estS({ fs:18 })),
+          tx('texto', 160, 274, 600, 'Cargo · Município (MG)', estP({ fs:14, cor:'var(--navy-800)' })) ] },
+        'artigo-abertura':{ nome:'Abertura de artigo', resumo:'Título centralizado, autoria e foto larga, para textos longos.', cat:'informacao', tema:'claro', H:820, els:[
+          tx('titulo', 150, 90, 880, 'Como se preparar para o fechamento do exercício.', estT({ fs:54, lh:1.08, al:'center' })),
+          li(560, 242, 60),
+          tx('texto', 190, 268, 800, 'Por Equipe WFA  ·  Leitura de 5 minutos', estP({ al:'center', fs:14 })),
+          comFoto(im(150, 340, 880, 420), 'assets/img/hero.jpg') ] },
+        'citacao-barra':{ nome:'Citação com barra dourada', resumo:'Frase em destaque com uma barra dourada à esquerda.', cat:'informacao', tema:'papel', H:320, els:[
+          fo(220, 80, 5, 160, { bg:OURO }),
+          tx('titulo', 260, 80, 700, '“Planejar o fechamento com antecedência evita retrabalho e apontamentos.”', estT({ fs:32, lh:1.3, it:'italic', fw:'500' })),
+          tx('texto', 260, 214, 700, 'Equipe WFA', estP({ fs:14 })) ] },
+        'contato-painel':{ nome:'Contato em painel azul', resumo:'Boas-vindas à esquerda e um painel azul com telefone, e-mail e região.', cat:'acao', tema:'claro', H:560, els:[
+          tx('titulo', 70, 110, 540, 'Vamos conversar.', estT({ fs:56, lh:1.05 })),
+          tx('texto', 70, 210, 420, 'Conte o que você precisa. Respondemos em até um dia útil, por telefone ou e-mail.', estP({ fs:18 })),
+          bt(70, 330, 250, 'Escrever mensagem', null, '#formulario'),
+          fo(620, 70, 490, 420, { bg:NAVY, sh:2 })
+        ].concat(linhasDeContato([['telefone', 'Telefone', '(34) 99925-8103'], ['email', 'E-mail', 'contato@wfagestaopublica.com.br'], ['local', 'Região', 'Minas Gerais · Brasil']], 660, 112)) },
+        'numero-azul':{ nome:'Número gigante em azul', resumo:'Um número enorme em dourado sobre azul, com frase e botão.', cat:'numeros', tema:'escuro', H:560, els:[
+          Object.assign(icn('mapa', 760, 110, 340, { cor:OURO, op:0.3 }), { mob:false }),
+          tx('titulo', 70, 90, 620, '853', estT({ fs:200, lh:0.9, cor:'var(--gold-400)' })),
+          tx('subtitulo', 70, 302, 560, 'municípios em Minas Gerais.', estS({ fs:30, cor:BRANCO })),
+          tx('texto', 70, 362, 520, 'Atendemos em todas as regiões do estado, presencialmente ou a distância.', estP({ cor:CLARO, fs:17 })),
+          bt(70, 460, 240, 'Fale com a WFA', null, '#formulario') ] },
+        trajetoria:{ nome:'Trajetória', resumo:'Linha do tempo com quatro marcos, ano em dourado e texto embaixo.', cat:'confianca', tema:'papel', H:460, els:[
+          tx('titulo', 70, 80, 700, 'Nossa trajetória.', estT({ fs:42 })),
+          li(70, 214, 1040, { bg:'var(--line)' })
+        ].concat(marcos([['20XX', 'Início das atividades', 'Conte como e por que a WFA começou.'], ['20XX', 'Um marco importante', 'Uma conquista, um novo serviço ou uma parceria.'],
+          ['20XX', 'Outro marco', 'Mais uma etapa que vale mostrar.'], ['Hoje', 'Onde estamos agora', 'O tamanho da equipe e quem a WFA atende.']])) },
+        beneficios:{ nome:'Vantagens em cartões', resumo:'Três cartões areia com ícone em círculo azul, título e texto.', cat:'apresentacao', tema:'claro', H:470, els:[
+          tx('titulo', 70, 80, 800, 'O que você ganha com a WFA.', estT({ fs:42 }))
+        ].concat(cartoesVantagem([['escudo', 'Segurança técnica', 'Rotinas conferidas e alinhadas às normas, com menos risco de apontamentos.'],
+          ['grafico', 'Decisão com dados', 'Relatórios claros para decidir com base nos números.'], ['pessoas', 'Atendimento próximo', 'Uma equipe que conhece a sua realidade e responde rápido.']])) },
+        'regioes-grade':{ nome:'Regiões em cartões', resumo:'Seis cartões com o nome da região e um número em dourado.', cat:'numeros', tema:'papel', H:540, els:[
+          tx('titulo', 70, 80, 700, 'Presença em todas as regiões.', estT({ fs:42 })),
+          tx('texto', 70, 148, 640, 'Municípios atendidos em cada região de Minas Gerais.', estP())
+        ].concat(cartoesRegiao(['Região Central', 'Zona da Mata', 'Sul de Minas', 'Norte de Minas', 'Triângulo Mineiro', 'Vale do Rio Doce'])) }
       };
 
       /* galeria: miniaturas desenhadas pelo mesmo motor da tela, em escala */
       var galeria = null, menuElementos = null;
+      /* ---------- modelos de página (Site > Páginas > Nova página) ----------
+         Cada um é uma sequência de seções da galeria; depois de criada, a página se
+         edita livremente como qualquer outra. Sem o rótulo pequeno acima dos títulos. */
+      var MODELOS_PAGINA = {
+        branco:{ nome:'Em branco', resumo:'Só o cabeçalho e o rodapé do site. Você escolhe cada seção.', secoes:[] },
+        servico:{ nome:'Serviço', resumo:'Capa com foto em diagonal, o que está incluído, etapas, dúvidas e faixa dourada.', secoes:['capa-diagonal', 'incluido', 'etapas-ouro', 'duvidas-lado', 'faixa-ouro'] },
+        institucional:{ nome:'Institucional', resumo:'Capa editorial, valores, números, trajetória e equipe.', secoes:['capa-editorial', 'valores-cartoes', 'numeros-linha', 'trajetoria', 'equipe-iniciais', 'faixa-ouro'] },
+        captacao:{ nome:'Captação', resumo:'Página de campanha: capa com vantagens, cartões, comparação, depoimento e formulário.', secoes:['capa-vantagens', 'beneficios', 'comparativo', 'depoimento-ouro', 'formulario'] },
+        artigo:{ nome:'Artigo ou orientação', resumo:'Abertura com foto, texto longo, citação e material para baixar.', secoes:['artigo-abertura', 'artigo', 'citacao-barra', 'material'] },
+        contato:{ nome:'Contato', resumo:'Boas-vindas, painel com telefone e e-mail, e formulário.', secoes:['contato-painel', 'formulario'] },
+        atuacao:{ nome:'Atuação', resumo:'Número gigante, regiões de Minas, municípios atendidos e chamada.', secoes:['numero-azul', 'regioes-grade', 'municipios', 'chamada'] }
+      };
+      // 'modelo:tema' troca o fundo da seção dentro do modelo de página (ex.: 'linha-tempo:papel')
+      function partesDoItem(item) { var p = String(item).split(':'); return { id:p[0], tema:TEMAS[p[1]] ? p[1] : '' }; }
+      // monta as seções do modelo de uma vez (página nova, antes da primeira edição)
+      function montarModeloDePagina(id) {
+        var mp = MODELOS_PAGINA[id];
+        if (!mp || !mp.secoes.length) return;
+        var feitas = {};
+        // o formulário nasce primeiro: os botões das outras seções passam a levar até ele
+        mp.secoes.forEach(function (item, i) { if (partesDoItem(item).id === 'formulario') feitas[i] = novaSecaoDeModelo('formulario'); });
+        mp.secoes.forEach(function (item, i) {
+          if (feitas[i]) return;
+          var it = partesDoItem(item);
+          var nova = novaTelaDeModelo(it.id, true);
+          if (!nova) return;
+          if (it.tema) layout.secoes.novas[nova].tema = it.tema;
+          feitas[i] = nova;
+        });
+        var criadas = mp.secoes.map(function (x, i) { return feitas[i]; }).filter(Boolean);
+        layout.secoes.ordem = ordemAtualDasSecoes().filter(function (k) { return criadas.indexOf(k) === -1; }).concat(criadas);
+        reconstruir();
+        criadas.forEach(function (k) { if (layout.secoes.novas[k].modelo === 'tela') medirTextosDaTela(k); });
+      }
+      // para a galeria de modelos de página do sistema
+      window.wfaModelosPagina = Object.keys(MODELOS_PAGINA).map(function (id) {
+        var m = MODELOS_PAGINA[id];
+        return { id:id, nome:m.nome, resumo:m.resumo, secoes:m.secoes.map(function (item) { var sid = partesDoItem(item).id; return sid === 'formulario' ? MODELOS.formulario.nome : MODELOS_TELA[sid].nome; }) };
+      });
+      // miniatura da página: as seções do modelo empilhadas, na largura pedida
+      window.wfaMiniaturaPagina = function (id, largura) {
+        var mp = MODELOS_PAGINA[id];
+        var caixa = document.createElement('span');
+        caixa.className = 'ed-mini-pagina';
+        if (!mp) return caixa;
+        var escala = (largura || 220) / 1228;
+        var altura = 0;
+        mp.secoes.forEach(function (item) {
+          var sid = partesDoItem(item).id;
+          var palco = document.createElement('span');
+          palco.className = 'ed-mini-escala';
+          palco.style.transform = 'scale(' + escala + ')';
+          palco.style.top = Math.round(altura) + 'px';
+          if (sid === 'formulario') {
+            var f = document.createElement('span');
+            f.className = 'ed-mini-form ed-mini-form-grande';
+            f.innerHTML = '<i></i><i></i><i></i><i></i><b></b>';
+            palco.appendChild(f);
+            altura += 420 * escala;
+          } else {
+            palco.appendChild(miniaturaDoModelo(sid, partesDoItem(item).tema));
+            altura += MODELOS_TELA[sid].H * escala;
+          }
+          caixa.appendChild(palco);
+        });
+        caixa.style.height = Math.max(Math.round(altura), 60) + 'px';
+        return caixa;
+      };
       function fecharMenus() {
         if (menuModelos) { menuModelos.remove(); menuModelos = null; }
         if (menuElementos) { menuElementos.remove(); menuElementos = null; }
         fecharArranjo();
         if (galeria) { galeria.remove(); galeria = null; }
       }
-      function miniaturaDoModelo(id) {
+      function miniaturaDoModelo(id, tema) {
         var m = MODELOS_TELA[id];
-        var sec = { modelo:'tela', tema:m.tema, W:1180, H:m.H, els:m.els.map(function (d, i) { var e = normalizarElTela(Object.assign({}, d, { id:'k' + (i + 1) })); if (e) e.texto = d.texto; return e; }).filter(Boolean) };
+        var sec = { modelo:'tela', tema:tema || m.tema, W:1180, H:m.H, els:m.els.map(function (d, i) { var e = normalizarElTela(Object.assign({}, d, { id:'k' + (i + 1) })); if (e) e.texto = d.texto; return e; }).filter(Boolean) };
         var secEl = criarElementoTela('mini', sec);
         secEl.removeAttribute('data-secao-livre');
         secEl.removeAttribute('aria-label');
@@ -3527,7 +3859,10 @@
             var m = MODELOS_TELA[id];
             return '<button type="button" class="ed-modelo" data-cat="' + m.cat + '" data-ed-acao="galeria-usar" data-ed-arg="' + id + '|' + escapeAttr(depoisDe || '') + '">' +
               '<span class="ed-mini" data-mini="' + id + '"></span><b>' + m.nome + '</b><small>' + m.resumo + '</small></button>';
-          }).join('') + '</div></div>');
+          }).join('') +
+          '<button type="button" class="ed-modelo" data-cat="acao" data-ed-acao="modelo" data-ed-arg="formulario|' + escapeAttr(depoisDe || '') + '">' +
+            '<span class="ed-mini ed-mini-form" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></span><b>' + MODELOS.formulario.nome + '</b><small>Título e texto ao lado de um formulário. Os pedidos chegam na aba Contatos do sistema.</small></button>' +
+          '</div></div>');
         document.body.appendChild(galeria);
         Array.prototype.forEach.call(galeria.querySelectorAll('[data-mini]'), function (caixa) {
           var id = caixa.getAttribute('data-mini');
@@ -3550,20 +3885,34 @@
           if (evento.target === galeria) fecharMenus();
         });
       }
-      function criarTelaDeModelo(modeloId, depoisDe) {
+      // cria a seção a partir do modelo (sem rolar, selecionar nem avisar); semRotulo tira
+      // o rótulo pequeno de cima do título, que as páginas novas não usam
+      function novaTelaDeModelo(modeloId, semRotulo) {
         var m = MODELOS_TELA[modeloId];
-        if (!m) return;
-        guardarDesfazer();
+        if (!m) return null;
         var secId = proximoId(Object.keys(layout.secoes.novas), 'nova-');
         var sec = { modelo:'tela', tema:m.tema, W:1180, H:m.H, els:[] };
         m.els.forEach(function (d, i) {
+          if (semRotulo && d.t === 'rotulo') return;
           var e = normalizarElTela(Object.assign({}, d, { id:'k' + (i + 1) }));
           if (!e) return;
+          // numa página nova o formulário do fim da homepage fica em outro endereço
+          if (PAGINA && e.href === '#contato') e.href = '/#contato';
+          if (e.href === '#formulario') {
+            var form = PAGINA ? Object.keys(layout.secoes.novas).filter(function (k) { return layout.secoes.novas[k].modelo === 'formulario'; })[0] : null;
+            e.href = form ? '#' + form : PAGINA ? '/#contato' : '#contato';
+          }
           sec.els.push(e);
           if (TIPOS_DE_TEXTO[e.t]) alteracoes['sec:' + secId + '|' + e.id] = d.texto || TIPOS_TELA[e.t].texto;
           if (e.t === 'imagem' && d.src) imagensCopiadas['sec:' + secId + '|' + e.id] = d.src;
         });
         layout.secoes.novas[secId] = sec;
+        return secId;
+      }
+      function criarTelaDeModelo(modeloId, depoisDe) {
+        if (!MODELOS_TELA[modeloId]) return;
+        guardarDesfazer();
+        var secId = novaTelaDeModelo(modeloId, Boolean(PAGINA));
         var ordem = ordemAtualDasSecoes();
         ordem.splice(depoisDe && ordem.indexOf(depoisDe) !== -1 ? ordem.indexOf(depoisDe) + 1 : ordem.length, 0, secId);
         layout.secoes.ordem = ordem;
@@ -3902,7 +4251,7 @@
         var secEl = secaoPorChave(k);
         if (!secEl || layout.secoes.novas[k] || telaQueSubstitui(k) || SEM_TELA_LIVRE[k]) return;
         if (window.innerWidth < 1000) { toast('Para converter, use uma janela mais larga, de computador.'); return; }
-        if (!await window.wfaConfirmar('Cada texto, imagem e caixa da seção «' + nomeDaSecao(k) + '» passa a mover e mudar de tamanho livremente. A versão original fica guardada: o botão «Original» volta para ela.', 'Tornar a seção livre', 'Converter')) return;
+        if (!await confirmar('Cada texto, imagem e caixa da seção «' + nomeDaSecao(k) + '» passa a mover e mudar de tamanho livremente. A versão original fica guardada: o botão «Original» volta para ela.', 'Tornar a seção livre', 'Converter')) return;
         if (edicaoTexto) terminarEdicaoTexto();
         selecionar(null);
         guardarDesfazer();
@@ -3933,7 +4282,7 @@
       async function voltarAoOriginal(k) {
         var sec = layout.secoes.novas[k];
         if (!sec || !sec.base) return;
-        if (!await window.wfaConfirmar('A versão livre desta seção sai e a original volta ao lugar. Dá para recuperar com Desfazer.', 'Voltar ao original', 'Voltar ao original')) return;
+        if (!await confirmar('A versão livre desta seção sai e a original volta ao lugar. Dá para recuperar com Desfazer.', 'Voltar ao original', 'Voltar ao original')) return;
         if (edicaoTexto) terminarEdicaoTexto();
         guardarDesfazer();
         delete layout.secoes.novas[k];
@@ -4428,7 +4777,7 @@
         if (acao === 'galeria-usar') { fecharMenus(); criarTelaDeModelo(p[0], p.slice(1).join('|')); return; }
         if (acao === 'secao-excluir') { excluirSecao(arg); return; }
         if (acao === 'menu-fechar') { if (menuModelos) { menuModelos.remove(); menuModelos = null; } return; }
-        if (acao === 'modelo') { if (menuModelos) { menuModelos.remove(); menuModelos = null; } criarSecao(p[0], p.slice(1).join('|')); return; }
+        if (acao === 'modelo') { if (menuModelos) { menuModelos.remove(); menuModelos = null; } fecharMenus(); criarSecao(p[0], p.slice(1).join('|')); return; }
         if (acao === 'bloco-novo') { adicionarBloco(p[0], p[1]); return; }
         if (acao === 'bloco-duplicar') { duplicarBloco(p[0], p[1]); return; }
         if (acao === 'bloco-remover') { removerBloco(p[0], p[1]); return; }
@@ -4600,7 +4949,16 @@
         toast('Salvando as alterações…');
         var blocos = gravarRascunho();
         var limpo = normalizarLayout(layout);
-        var conteudo = {
+        var conteudo = PAGINA ? {
+          v: 3,
+          pagina: PAGINA,
+          atualizadoEm: new Date().toISOString(),
+          blocos: soVivas(Object.assign({}, (publicado && publicado.blocos) || {}, blocos)),
+          imagens: soVivas(Object.assign({}, (publicado && publicado.imagens) || {}, imagensCopiadas)),
+          estilos: soVivas(limpo.estilos),
+          listas: limpo.listas,
+          secoes: limpo.secoes
+        } : {
           v: 3,
           atualizadoEm: new Date().toISOString(),
           // trechos de itens e seções que foram apagados não vão mais ao ar
@@ -4621,14 +4979,14 @@
             setStatus('Enviando imagem…', '');
             return imagensPendentes[chave].blob.arrayBuffer().then(function (buffer) {
               var caminho = CMS_IMG_DIR + chave.replace(/[^\w.-]/g, '-') + '-' + Date.now() + '.' + imagensPendentes[chave].extensao;
-              return gravar(caminho, bytesParaBase64(new Uint8Array(buffer)), 'Atualiza imagem da homepage')
+              return gravar(caminho, bytesParaBase64(new Uint8Array(buffer)), PAGINA ? 'Atualiza imagem da página ' + PAGINA : 'Atualiza imagem da homepage')
                 .then(function () { conteudo.imagens[chave] = caminho; });
             });
           });
         });
         fila.then(function () {
           setStatus('Aplicando as alterações…', '');
-          return gravar(CMS_PATH, bytesParaBase64(new TextEncoder().encode(JSON.stringify(conteudo, null, 2))), 'Atualiza o conteúdo da homepage');
+          return gravar(CMS_PATH, bytesParaBase64(new TextEncoder().encode(JSON.stringify(conteudo, null, 2))), PAGINA ? 'Atualiza a página ' + PAGINA : 'Atualiza o conteúdo da homepage');
         }).then(function () {
           publicado = conteudo;
           imagensPendentes = {};
@@ -4646,7 +5004,7 @@
         });
       }
       async function descartar() {
-        if (!await window.wfaConfirmar('Todas as alterações que ainda não foram publicadas serão perdidas.', 'Descartar alterações', 'Descartar')) return;
+        if (!await confirmar('Todas as alterações que ainda não foram publicadas serão perdidas.', 'Descartar alterações', 'Descartar')) return;
         localStorage.removeItem(DRAFT_KEY);
         alteracoes = {};
         imagensPendentes = {};
@@ -4958,29 +5316,34 @@
       }
 
       /* ---------------- interface ---------------- */
+      function ao(id, evento, fn) { var alvo = document.getElementById(id); if (alvo) alvo.addEventListener(evento, fn); }
       function ligarInterface() {
         var entradaToken = document.getElementById('cmsToken');
-        if (!entradaToken) return;
-        if (token()) { entradaToken.value = '••••••••••••'; setStatus('Token de publicação configurado neste navegador.', 'ok'); }
+        if (!entradaToken && !PAGINA) return;
+        if (!entradaToken) { /* página nova: sem o cartão do sistema */ }
+        else if (token()) { entradaToken.value = '••••••••••••'; setStatus('Token de publicação configurado neste navegador.', 'ok'); }
         else setStatus('Sem o token de publicação, as alterações ficam apenas neste navegador.', '');
 
-        document.getElementById('cmsTokenSave').addEventListener('click', function () {
+        ao('cmsTokenSave', 'click', function () {
           var valor = entradaToken.value.trim();
           if (!valor || /^•+$/.test(valor)) { setStatus('Cole o token de publicação no campo acima.', 'erro'); return; }
           localStorage.setItem(TOKEN_KEY, valor);
           entradaToken.value = '••••••••••••';
           setStatus('Token salvo neste navegador.', 'ok');
         });
-        document.getElementById('cmsTokenClear').addEventListener('click', function () {
+        ao('cmsTokenClear', 'click', function () {
           localStorage.removeItem(TOKEN_KEY);
           entradaToken.value = '';
           setStatus('Token removido deste navegador.', '');
         });
-        document.getElementById('cmsInline').addEventListener('click', entrarEdicao);
-        document.getElementById('cmsBarExit').addEventListener('click', async function () {
-          if (totalAlteracoes() && !await window.wfaConfirmar('As alterações ficam guardadas neste navegador e você pode publicar depois.', 'Sair sem publicar', 'Sair assim mesmo')) return;
+        ao('cmsInline', 'click', entrarEdicao);
+        ao('cmsBarExit', 'click', async function () {
+          if (totalAlteracoes() && !await confirmar('As alterações ficam guardadas neste navegador e você pode publicar depois.', 'Sair sem publicar', 'Sair assim mesmo')) return;
+          // página nova: volta para a lista de páginas no sistema
+          if (PAGINA) { editando = false; window.location.href = '/?rota=' + encodeURIComponent('/sistema/site'); return; }
           sairEdicao(true);
         });
+        if (PAGINA) { var bc = document.getElementById('cmsBarColors'); if (bc) bc.style.display = 'none'; }
         var botaoDesfazer = document.getElementById('cmsBarUndo');
         if (botaoDesfazer) botaoDesfazer.addEventListener('click', desfazer);
         var avisoTeste = document.getElementById('cmsBarTeste');
@@ -5013,17 +5376,17 @@
             posicionarCamada();
           });
         });
-        document.getElementById('cmsBarPublish').addEventListener('click', publicar);
-        document.getElementById('cmsBarDiscard').addEventListener('click', descartar);
-        document.getElementById('cmsBarColors').addEventListener('click', function () {
+        ao('cmsBarPublish', 'click', publicar);
+        ao('cmsBarDiscard', 'click', descartar);
+        ao('cmsBarColors', 'click', function () {
           var painel = document.getElementById('cmsColorPanel');
           painel.hidden = !painel.hidden;
           this.classList.toggle('ativo', !painel.hidden);
         });
-        document.getElementById('cmsFormatOn').addEventListener('mousedown', function (e) { e.preventDefault(); aplicarDestaque(); });
-        document.getElementById('cmsFormatOff').addEventListener('mousedown', function (e) { e.preventDefault(); limparFormatacao(); });
-        document.getElementById('cmsFmtBold').addEventListener('mousedown', function (e) { e.preventDefault(); alternarMarcacao('bold'); });
-        document.getElementById('cmsFmtItalic').addEventListener('mousedown', function (e) { e.preventDefault(); alternarMarcacao('italic'); });
+        ao('cmsFormatOn', 'mousedown', function (e) { e.preventDefault(); aplicarDestaque(); });
+        ao('cmsFormatOff', 'mousedown', function (e) { e.preventDefault(); limparFormatacao(); });
+        ao('cmsFmtBold', 'mousedown', function (e) { e.preventDefault(); alternarMarcacao('bold'); });
+        ao('cmsFmtItalic', 'mousedown', function (e) { e.preventDefault(); alternarMarcacao('italic'); });
         // só os quadradinhos de cor fixa: o botão da cor livre também vive aqui dentro
         document.querySelectorAll('.cms-cores button[data-cor]').forEach(function (botao) {
           botao.addEventListener('mousedown', function (e) { e.preventDefault(); envolverSelecao('span', botao.dataset.cor); });
@@ -5083,21 +5446,21 @@
           agendarOcultarBotaoImagem();
         });
         window.addEventListener('scroll', function () { if (editando) botaoImagem.hidden = true; }, { passive:true });
-        document.getElementById('cmsPublish').addEventListener('click', publicar);
-        document.getElementById('cmsDiscard').addEventListener('click', descartar);
+        ao('cmsPublish', 'click', publicar);
+        ao('cmsDiscard', 'click', descartar);
         document.querySelectorAll('[data-cms-var]').forEach(function (entrada) {
           entrada.addEventListener('input', function () {
             document.documentElement.style.setProperty(entrada.dataset.cmsVar, entrada.value);
             gravarRascunho();
           });
         });
-        document.getElementById('cmsResetCores').addEventListener('click', function () {
+        ao('cmsResetCores', 'click', function () {
           aplicarCores(null);
           gravarRascunho();
           toast('Cores originais restauradas. Publique para valer no site.');
         });
         var construcao = document.getElementById('cmsConstrucao');
-        construcao.addEventListener('change', function () {
+        if (construcao) construcao.addEventListener('change', function () {
           document.body.dataset.construcao = construcao.checked ? 'on' : 'off';
           gravarRascunho();
           setStatus(construcao.checked ? 'Ao publicar, os visitantes continuarão vendo o aviso de construção.' : 'Ao publicar, o site ficará aberto ao público.', '');
@@ -5106,6 +5469,31 @@
       }
 
       var modoTesteLocal = false;
+      function lerJson(url) {
+        return fetch(url + '?v=' + Date.now(), { cache:'no-store' })
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .catch(function () { return null; });
+      }
+      /* página nova: cabeçalho, rodapé, cores, fontes e o aviso de construção são os
+         da homepage (o que se publica lá vale aqui) */
+      function aplicarGlobais(home) {
+        if (!home) return;
+        var blocos = home.blocos || {};
+        Array.prototype.forEach.call(document.querySelectorAll('.utility-bar [data-bloco], .main-header [data-bloco], body > footer [data-bloco]'), function (el) {
+          var k = el.getAttribute('data-bloco');
+          if (blocos[k] && typeof blocos[k].v === 'string') el.innerHTML = sanitizar(blocos[k].v);
+          var e = home.estilos && home.estilos[k] ? limparEstilo(home.estilos[k]) : null;
+          if (e && Object.keys(e).length) aplicarEstiloEl(el, e);
+        });
+        if (home.cores) aplicarCores(home.cores.destaque ? { '--gold-500': home.cores.destaque } : home.cores);
+        layout.fontes = normalizarLayout({ fontes:home.fontes }).fontes;
+        aplicarFontes();
+        if (typeof home.emConstrucao === 'boolean') {
+          document.body.dataset.construcao = home.emConstrucao ? 'on' : 'off';
+          var liberado = document.body.classList.contains('previa-ativa');
+          document.body.classList.toggle('em-construcao', home.emConstrucao && !liberado);
+        }
+      }
       function iniciar() {
         colocarIcones();
         // antes de qualquer conteúdo publicado: é daqui que saem os originais
@@ -5114,15 +5502,24 @@
         ordemPadrao = ordemAtualDasSecoes();
         mapa = mapear();
         textosOriginaisDaArea = textosDaArea(modeloDaTela());
-        fetch('/' + CMS_PATH + '?v=' + Date.now(), { cache:'no-store' })
-          .then(function (res) { return res.ok ? res.json() : null; })
-          .catch(function () { return null; })
-          .then(function (dados) {
+        var doSite = PAGINA ? Promise.all([lerJson('/conteudo/home.json'), window.wfaSitePronto || Promise.resolve(null)]) : Promise.resolve([null, null]);
+        Promise.all([lerJson('/' + CMS_PATH), doSite])
+          .then(function (lidos) {
+            var dados = lidos[0], home = lidos[1][0], site = lidos[1][1];
+            if (PAGINA) aplicarGlobais(home);
             publicado = dados;
             aplicarConteudo(dados);
             if (!dados) desenharNoticias();
             alteracoes = {};
             var rascunho = lerRascunho();
+            // página nova sem nada publicado nem rascunho: começa pelo modelo escolhido ao criá-la
+            if (PAGINA && !dados && !rascunho) {
+              var info = site && Array.isArray(site.paginas) ? site.paginas.find(function (pg) { return pg.slug === PAGINA; }) : null;
+              // logo depois de criada, o modelo vem no endereço (a lista do site ainda está a caminho)
+              var doEndereco = new URLSearchParams(window.location.search).get('modelo');
+              var modelo = info && info.modelo ? info.modelo : doEndereco;
+              if (modelo && Object.prototype.hasOwnProperty.call(MODELOS_PAGINA, modelo)) montarModeloDePagina(modelo);
+            }
             if (rascunho && rascunho.imagens && typeof rascunho.imagens === 'object') {
               Object.keys(rascunho.imagens).forEach(function (k) {
                 var u = rascunho.imagens[k];
@@ -5148,6 +5545,13 @@
               document.body.classList.remove('em-construcao');
               document.body.classList.add('previa-ativa');
               entrarEdicao();
+            } else if (PAGINA && /(^|[?&])editar(=|&|$)/.test(window.location.search)) {
+              // página nova no ar: quem tem o token de publicação neste navegador edita
+              if (token()) {
+                document.body.classList.remove('em-construcao');
+                document.body.classList.add('previa-ativa');
+                entrarEdicao();
+              } else toast('Para editar esta página, entre no sistema e salve o token de publicação em Site > Configurações.');
             }
           });
       }

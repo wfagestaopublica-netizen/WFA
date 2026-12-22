@@ -8,7 +8,7 @@
   'use strict';
 
   var COLECAO = 'contatos';
-  var ORIGENS = { topo: 'Formulário do topo', contato: 'Formulário de contato' };
+  var ORIGENS = { topo: 'Formulário do topo', contato: 'Formulário de contato', pagina: 'Página do site' };
   var abertoEm = Date.now();
 
   function config() { return window.WFA_FIREBASE_CONFIG || {}; }
@@ -26,12 +26,17 @@
   /* ============ Motivo do contato ============
      As opções vêm de um trecho editável na personalização (uma por linha).
      Os dois formulários usam a mesma lista. */
+  // fora da homepage (páginas criadas no sistema) a lista vem do conteúdo publicado dela
+  var MOTIVOS_PADRAO = 'Assessoria contábil<br>Contabilidade pública<br>Planejamento orçamentário (PPA, LDO e LOA)<br>Prestação de contas e SICOM<br>Responsabilidade fiscal<br>Transparência e controle interno<br>Consultoria gerencial<br>Proposta ou orçamento<br>Parcerias<br>Outro assunto';
+  var motivosDaHome = null;
   function lerMotivos() {
     var fonte = document.querySelector('.motivos-lista');
-    if (!fonte) return [];
+    return separarMotivos(fonte ? fonte.innerHTML : (motivosDaHome || MOTIVOS_PADRAO));
+  }
+  function separarMotivos(html) {
     var caixa = document.createElement('textarea');
     var vistos = {};
-    return fonte.innerHTML.split(/<br\s*\/?>|<\/div>|<\/p>|\n/i).map(function (pedaco) {
+    return String(html).split(/<br\s*\/?>|<\/div>|<\/p>|\n/i).map(function (pedaco) {
       caixa.innerHTML = pedaco.replace(/<[^>]*>/g, '');
       return limpo(caixa.value).slice(0, 80);
     }).filter(function (texto) {
@@ -55,6 +60,14 @@
   function vigiarMotivos() {
     var fonte = document.querySelector('.motivos-lista');
     montarMotivos();
+    if (!fonte) {
+      fetch('/conteudo/home.json?v=' + Math.floor(Date.now() / 6e4), { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (home) {
+          var b = home && home.blocos && home.blocos['inicio.b18'];
+          if (b && typeof b.v === 'string' && b.v.trim()) { motivosDaHome = b.v; montarMotivos(); }
+        }).catch(function () { /* fica a lista padrão */ });
+    }
     if (!fonte || !window.MutationObserver) return;
     var espera = null;
     new MutationObserver(function () { clearTimeout(espera); espera = setTimeout(montarMotivos, 150); })
@@ -90,13 +103,20 @@
   }
 
   function ligarFormulario(form) {
-    if (!form) return;
+    if (!form || form.hasAttribute('data-ligado')) return;
+    form.setAttribute('data-ligado', '');
     var botao = form.querySelector('button[type="submit"]');
     form.addEventListener('submit', function (evento) {
       evento.preventDefault();
+      if (document.body.classList.contains('cms-editando')) { avisar(form, 'No modo de edição o formulário não envia. Saia da edição para testar.', true); return; }
       var el = form.elements;
       var valor = function (nome) { return el[nome] ? limpo(el[nome].value) : ''; };
       var dados = { origem: form.getAttribute('data-origem') || 'contato', status: 'novo', nome: valor('nome'), telefone: valor('telefone'), email: valor('email') };
+      // formulário numa página criada no sistema: guarda de qual página veio
+      if (dados.origem === 'pagina') {
+        var pg = document.body.getAttribute('data-pagina') || new URLSearchParams(window.location.search).get('p') || '';
+        if (/^[a-z0-9-]{1,60}$/.test(pg)) dados.pagina = pg;
+      }
       ['municipio', 'interesse', 'mensagem'].forEach(function (nome) { if (el[nome]) dados[nome] = nome === 'mensagem' ? String(el[nome].value || '').trim() : valor(nome); });
 
       if (dados.nome.length < 2) { avisar(form, 'Informe o seu nome.', true); el.nome.focus(); return; }
@@ -162,7 +182,7 @@
       id: doc.name.split('/').pop(),
       nome: texto('nome'), telefone: texto('telefone'), email: texto('email'),
       municipio: texto('municipio'), interesse: texto('interesse'), mensagem: texto('mensagem'),
-      origem: texto('origem'), status: texto('status') || 'novo',
+      origem: texto('origem'), pagina: texto('pagina'), status: texto('status') || 'novo',
       criadoEm: f.criadoEm && f.criadoEm.timestampValue ? new Date(f.criadoEm.timestampValue) : null
     };
   }
@@ -212,7 +232,7 @@
     if (c.interesse) dados += '<div><dt>Motivo</dt><dd>' + escapar(c.interesse) + '</dd></div>';
     var respondido = c.status === 'respondido';
     return '<article class="contato-item' + (respondido ? ' respondido' : '') + '" data-id="' + escapar(c.id) + '">' +
-      '<header><div><h3>' + escapar(c.nome || 'Sem nome') + '</h3><p>' + escapar(quando(c.criadoEm)) + (c.origem ? ' · ' + escapar(ORIGENS[c.origem] || c.origem) : '') + '</p></div>' +
+      '<header><div><h3>' + escapar(c.nome || 'Sem nome') + '</h3><p>' + escapar(quando(c.criadoEm)) + (c.origem ? ' · ' + escapar(ORIGENS[c.origem] || c.origem) + (c.pagina ? ' /' + escapar(c.pagina) + '/' : '') : '') + '</p></div>' +
       '<span class="contato-selo">' + (respondido ? 'Respondido' : 'Novo') + '</span></header>' +
       (dados ? '<dl>' + dados + '</dl>' : '') +
       (c.mensagem ? '<p class="contato-mensagem">' + escapar(c.mensagem) + '</p>' : '') +
@@ -298,10 +318,23 @@
     }
   };
 
+  // formulários que aparecem depois (seção de formulário nas páginas criadas no sistema)
+  function ligarNovos() {
+    var novos = document.querySelectorAll('form[data-origem]:not([data-ligado])');
+    if (!novos.length) return;
+    novos.forEach(ligarFormulario);
+    montarMotivos();
+  }
   function iniciar() {
     vigiarMotivos();
     ligarFormulario(document.getElementById('heroContato'));
     ligarFormulario(document.getElementById('contactForm'));
+    ligarNovos();
+    if (window.MutationObserver) {
+      var espera = null;
+      new MutationObserver(function () { clearTimeout(espera); espera = setTimeout(ligarNovos, 120); })
+        .observe(document.body, { childList: true, subtree: true });
+    }
     ligarAba();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);

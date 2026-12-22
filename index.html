@@ -6,8 +6,8 @@
   <meta name="description" content="WFA Gestão Pública — assessoria contábil, orçamentária e fiscal para municípios de Minas Gerais.">
   <meta name="theme-color" content="#071b2b">
   <title>WFA Gestão Pública | Assessoria Contábil em Minas Gerais</title>
-  <link rel="stylesheet" href="/assets/css/site.css?v=20261221c">
-  <link rel="stylesheet" href="/assets/css/editor.css?v=20261218h">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261221e">
+  <link rel="stylesheet" href="/assets/css/editor.css?v=20261221b">
   <link rel="stylesheet" href="/assets/css/webmail.css?v=20261219a">
 </head>
 <body class="em-construcao" data-construcao="on">
@@ -247,7 +247,7 @@
       <nav class="app-nav sidebar-admin-nav" aria-label="Preferências">
         <button class="active" type="button" data-app-view="workspace" title="Central de documentos"><span class="app-nav-icon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 6.5a1 1 0 0 1 1-1h3.2l1.3 1.7h6.5a1 1 0 0 1 1 1v6.3a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1z"/></svg></span><span class="app-nav-texto">Central de documentos</span></button>
         <button type="button" data-app-view="scripts" title="Scripts"><span class="app-nav-icon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7.5 6 4 10l3.5 4M12.5 6 16 10l-3.5 4"/></svg></span><span class="app-nav-texto">Scripts</span></button>
-        <button type="button" data-app-view="personalizar" title="Personalizar"><span class="app-nav-icon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 6.5h12M4 10h12M4 13.5h12"/><circle cx="8" cy="6.5" r="1.6"/><circle cx="13" cy="10" r="1.6"/><circle cx="7" cy="13.5" r="1.6"/></svg></span><span class="app-nav-texto">Personalizar</span></button>
+        <button type="button" data-app-view="personalizar" title="Site: páginas, menu e publicação"><span class="app-nav-icon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 6.5h12M4 10h12M4 13.5h12"/><circle cx="8" cy="6.5" r="1.6"/><circle cx="13" cy="10" r="1.6"/><circle cx="7" cy="13.5" r="1.6"/></svg></span><span class="app-nav-texto">Site</span></button>
         <button type="button" data-app-view="configuracoes" title="Configurações"><span class="app-nav-icon"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="2.4"/><path d="M10 3.6v1.8M10 14.6v1.8M16.4 10h-1.8M5.4 10H3.6M14.5 5.5l-1.3 1.3M6.8 13.2l-1.3 1.3M14.5 14.5l-1.3-1.3M6.8 6.8 5.5 5.5"/></svg></span><span class="app-nav-texto">Configurações</span></button>
       </nav>
       <div class="app-sidebar-bottom"><div class="app-user-mini"><span class="app-avatar">AD</span><span><strong>Administrador</strong><small id="appUserEmail">Usuário autenticado</small></span></div><button class="app-view-site" id="appViewSite" type="button" title="Ver a homepage"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M11.5 4.5H16v4.5M16 4.5l-6 6"/><path d="M14 12v3.5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3.5"/></svg><span class="app-nav-texto">Ver a homepage</span></button><button class="app-logout" id="appLogout" type="button" title="Sair do sistema"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M8.2 16.5H5a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h3.2"/><path d="M12.8 13.2 16 10l-3.2-3.2M16 10H8.2"/></svg><span class="app-nav-texto">Sair do sistema</span></button></div>
@@ -395,12 +395,31 @@
             </div>
           </details>
         </section>
-        <section class="app-view" data-view-panel="personalizar">
-          <div class="view-heading"><div><p>Identidade do ambiente</p><h2>Personalizar página</h2></div></div>
+        <section class="app-view site-view" data-view-panel="personalizar" id="siteView">
+          <div class="view-heading"><div><p>Páginas, menu e publicação</p><h2>Site</h2></div><div class="view-heading-actions"><button type="button" id="siteNovaPagina">+ Nova página</button></div></div>
+          <p class="site-aviso-teste" id="siteAvisoTeste" hidden><b>Cópia de teste.</b> O que você cria ou muda aqui fica só neste navegador e não vai para o site.</p>
+          <div class="site-abas" role="tablist" aria-label="Partes da área Site">
+            <button type="button" role="tab" class="active" aria-selected="true" data-site-aba="paginas">Páginas</button>
+            <button type="button" role="tab" aria-selected="false" data-site-aba="menu">Menu</button>
+            <button type="button" role="tab" aria-selected="false" data-site-aba="config">Publicação</button>
+          </div>
+          <div class="site-painel" data-site-painel="paginas">
+            <div class="site-paginas" id="sitePaginas"><p class="site-carregando">Carregando as páginas…</p></div>
+          </div>
+          <div class="site-painel" data-site-painel="menu" hidden>
+            <div class="site-menu-card">
+              <header><div><h3>Menu do site</h3><p>Vale para a página inicial, o Atualize-se e todas as páginas criadas aqui. Arraste pela alça para mudar a ordem.</p></div><span class="site-menu-estado" id="siteMenuEstado"></span></header>
+              <div class="site-menu-previa" id="siteMenuPrevia" aria-hidden="true"></div>
+              <ol class="site-menu-lista" id="siteMenuLista"></ol>
+              <button type="button" class="site-menu-add" id="siteMenuAdicionar">+ Adicionar item</button>
+              <footer><button type="button" class="site-link-btn" id="siteMenuOriginal">Voltar ao menu original</button><span class="site-espaco"></span><button type="button" id="siteMenuDescartar">Descartar</button><button type="button" class="principal" id="siteMenuSalvar" disabled>Salvar menu</button></footer>
+            </div>
+          </div>
+          <div class="site-painel" data-site-painel="config" hidden>
           <div class="custom-grid">
           <div class="cms-card" id="cmsCard">
-            <h3>Editor da homepage <span class="cms-tag">publicação global</span></h3>
-            <p>O que você altera aqui é salvo no servidor e passa a valer para todos os visitantes do site, cerca de um minuto depois.</p>
+            <h3>Publicação <span class="cms-tag">vale para o site todo</span></h3>
+            <p>Com o token salvo, o que você muda no editor e nesta área vai para o servidor e passa a valer para todos os visitantes, cerca de um minuto depois.</p>
             <label class="cms-token">Token de publicação <small>necessário para salvar as alterações no servidor. Fica guardado apenas neste navegador.</small><input id="cmsToken" type="password" autocomplete="off" spellcheck="false" placeholder="Cole o token aqui"></label>
             <div class="cms-actions">
               <button type="button" id="cmsTokenSave">Salvar token neste navegador</button>
@@ -414,6 +433,8 @@
               <button type="button" id="cmsDiscard" hidden>Descartar alterações</button>
             </div>
               <label class="cms-switch"><input id="cmsConstrucao" type="checkbox" checked><span><b>Manter a página "Site em construção" para os visitantes</b><small>Enquanto estiver marcado, quem abrir o endereço vê apenas o aviso de construção. Você continua entrando normalmente pelo botão Acesso restrito. Desmarque e publique quando quiser abrir o site ao público.</small></span></label>
+          </div>
+          </div>
           </div>
         </section>
 
@@ -549,11 +570,13 @@
   </div>
 
   <script src="/assets/js/webmail.js?v=20261219a" defer></script>
-  <script src="/assets/js/sistema.js?v=20261220b" defer></script>
-  <script src="/assets/js/contatos.js?v=20261220b" defer></script>
+  <script src="/assets/js/sistema.js?v=20261221a" defer></script>
+  <script src="/assets/js/contatos.js?v=20261221a" defer></script>
 
   <script src="/assets/js/firebase-config.js" defer></script>
   <script src="/assets/js/firebase-auth.js?v=20261220a" type="module"></script>
-  <script src="/assets/js/editor-homepage.js?v=20261219a" defer></script>
+  <script src="/assets/js/site-menu.js?v=20261221a" defer></script>
+  <script src="/assets/js/editor-homepage.js?v=20261221e" defer></script>
+  <script src="/assets/js/site-admin.js?v=20261221b" defer></script>
 </body>
 </html>

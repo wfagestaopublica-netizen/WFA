@@ -147,7 +147,7 @@
       });
       document.getElementById('appLogout').addEventListener('click', async function () { if (authAdapter) await authAdapter.signOut(); leaveApp(); });
 
-      const viewTitles = { workspace:'Central de documentos', 'comparador-fontes':'Área de trabalho', scripts:'Scripts', personalizar:'Personalizar página', configuracoes:'Configurações' };
+      const viewTitles = { workspace:'Central de documentos', 'comparador-fontes':'Área de trabalho', scripts:'Scripts', personalizar:'Site', configuracoes:'Configurações' };
       /* ============ Planilhas e automações ============
          A planilha nasce vazia e é sua. As automações são acionadas de dentro
          dela e a preenchem com os documentos marcados na barra lateral.      */
@@ -632,8 +632,9 @@
       /* ============ Endereços das telas ============
          Cada tela tem um endereço próprio, para poder ser guardada, compartilhada
          e navegada com os botões voltar e avançar do navegador.               */
-      var ROTAS = { contatos:'contatos', email:'email', workspace:'documentos', 'comparador-fontes':'planilhas', scripts:'scripts', personalizar:'personalizar', configuracoes:'configuracoes' };
+      var ROTAS = { contatos:'contatos', email:'email', workspace:'documentos', 'comparador-fontes':'planilhas', scripts:'scripts', personalizar:'site', configuracoes:'configuracoes' };
       var TELAS_POR_ROTA = Object.keys(ROTAS).reduce(function (mapa, tela) { mapa[ROTAS[tela]] = tela; return mapa; }, {});
+      TELAS_POR_ROTA.personalizar = 'personalizar'; // endereço antigo da área Site
       var navegandoPelaRota = false;
 
       function caminhoDaTela(view) { return '/sistema/' + (ROTAS[view] || 'documentos'); }
@@ -682,6 +683,7 @@
         if (typeof closeCompareFilesSheet === 'function') closeCompareFilesSheet();
         document.querySelector('.app-main').scrollTo({ top: 0, behavior: 'smooth' });
         if (view === 'contatos' && window.wfaContatos) window.wfaContatos.abrir();
+        if (view === 'personalizar' && window.wfaSiteAdmin) window.wfaSiteAdmin.abrir();
         persistWfaLater();
       }
       document.querySelectorAll('[data-app-view]').forEach(function (button) { button.addEventListener('click', function () { selectView(button.dataset.appView); }); });
@@ -4005,7 +4007,8 @@
           const base = [
             { icone:'▦', titulo:'Área de trabalho', detalhe:'planilhas e automações', grupo:'Área', acao:function () { selectView('comparador-fontes'); } },
             { icone:'▤', titulo:'Central de documentos', detalhe:workspaceState.files.length + ' arquivos', grupo:'Área', acao:function () { selectView('workspace'); } },
-            { icone:'Aa', titulo:'Personalizar página', detalhe:'editor da homepage e cores', grupo:'Área', acao:function () { selectView('personalizar'); } },
+            { icone:'Aa', titulo:'Site', detalhe:'páginas, menu e publicação', grupo:'Área', acao:function () { selectView('personalizar'); } },
+            { icone:'＋', titulo:'Nova página do site', detalhe:'criar a partir de um modelo', grupo:'Ação', acao:function () { selectView('personalizar'); setTimeout(function () { var b = document.getElementById('siteNovaPagina'); if (b) b.click(); }, 150); } },
             { icone:'⚙', titulo:'Configurações', detalhe:'acesso e dados salvos', grupo:'Área', acao:function () { selectView('configuracoes'); } },
             { icone:'↥', titulo:'Carregar documentos', detalhe:'selecionar PDFs do computador', grupo:'Ação', acao:function () { workspaceDom.upload.click(); } }
           ];
