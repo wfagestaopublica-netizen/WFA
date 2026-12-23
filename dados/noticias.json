@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-22T21:30:31.988Z",
+ "atualizadoEm": "2026-12-23T02:25:21.461Z",
  "fontes": [
   {
    "id": "tcu",
@@ -88,6 +88,47 @@
   }
  ],
  "itens": [
+  {
+   "titulo": "IPVA 2027: veja como acumular 6% de desconto e as datas para pagar",
+   "link": "https://www.em.com.br/economia/2026/12/7558552-ipva-2027-veja-como-acumular-6-de-desconto-e-as-datas-para-pagar.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-22T21:16:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTlRRGRTNDY0bXh5eGxtYWdiOTZ4ZlRldUhDdU54aW00bXc4OVlYWE5MdTRlSm5BX1JOcEgxYm5CT0VSd1cyejd6QmhOWThSMG5JejlQWHJBYXdxRDhWQjhJZ19ueXlneFVGWXN5ZDVyTi1kRXg4SGc0elVIX21leG41QzZQbE1PZ2swelJrOC12RGEyZTVNZHVzTjlkRDkyU2MwNTltUVk5eXpVYXhpNTlhdnFqd3fSAbwBQVVfeXFMTmFuR1dha01SS1VQV2hpcjUtX001WUdRaks4X2hsRDhCWWx4dUhnWnF5WDlkVkkyZ2RiRkpPVkM4RmhmWjd6WlBKbTF2aUs4RUpHb250R0JPM01HamdHdW5lRE9JaURHVkdTazdpLVI3dDlJZVBKTzMzVnJJODhNTnR0M3l5ZUI0ejYxeE9JVTh6RG0wbE5WTk9rSHJJby03UE01blpwYTV4X1hPTUVjV2s0RHJlZ1o5Z3hzeC0?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Carlos Gago, da Trinity, defende parceria do contador com tributaristas",
+   "link": "https://www.em.com.br/networking-e-negocios/2026/12/7558385-carlos-gago-da-trinity-defende-parceria-do-contador-com-tributaristas.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-22T16:38:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbl9nX2pGYVB4cVpuRG5jNWE2WnZxRWRENllFbERKakZqR1NRRmhXMlpGOFNuVWhNaUJGMlg3S1liZU1SallTMXJ3c0ZMZkl3Z0NJRGx4bTh3aUE2UDVuWVJtSU5IbXY3YmtLeDNmLTNXU0R0dy1hbnBQR0FMNGU5eEZDQ2laWWEzUzVsMEFrUnlJVXBBQnBSZkt5WGwtdmtvLWpyamctX1poa3VWenkxTmdSWUNBMEdmTklXQ00tYTFOSXZOb18yU1k3eUVRQjTSAdQBQVVfeXFMTjN0Yl9mOWRGMjdEZXk0OVN4V1pNcWt0UXdpTjl2bWMyMnpPblhaOVVqVVNpd0pMMk9vcm05elFES0w5bGptS0RRdWd4NE05UXFkMldlZmRPeDBNRjJXUmhNOVBPX3hkLWhYVmNfdnRBb3Qtanh2a29TYjlkOUJaZ1RLWnFiemg3cFFqOG5NVzltTVdKeERaamhDY3c5enZjRC13ZVdreVExNHB2TjlkbC1IT0sxSjdtd3BQZ1NHR210V3EyQXBGaTRnMDFjZVlwYlFQWFk?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Royalties da mineração: tese de inconstitucionalidade não trava auditoria",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/royalties-da-mineracao-tese-de-inconstitucionalidade-nao-trava-auditoria",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-22T15:26:17.000Z",
+   "resumo": "Estudo publicado na Revista do TCU analisa como o TCE-MG afastou alegação contra a lei da CFEM e manteve a fiscalização",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/22/6b032cfe-4393-42ec-8941-873abbf82616.png",
+   "tema": "Controle externo",
+   "linha": "Estudo publicado na Revista do TCU analisa como o TCE-MG afastou alegação contra a lei da CFEM e manteve a fiscalização",
+   "trecho": [
+    "Quem garante que o dinheiro pago pelas mineradoras para compensar os impactos da atividade está sendo bem usado pelos municípios? E o que acontece quando, no meio da auditoria, alguém alega que a própria lei que criou essa compensação é inconstitucional? As duas perguntas estão no centro de um artigo publicado na Revista do Tribunal de Contas da União (RTCU), que analisa como os tribunais de contas podem lidar com a Constituição sem paralisar a fiscalização.",
+    "Assinado pelos pesquisadores Túlio Macedo Rosa e Silva, da Universidade Estadual de Goiás (UEG), e Lázaro Apopi Ferreira da Silva de Queiroz, da Universidade do Estado do Amazonas (UEA), o estudo \"Controle incidental de constitucionalidade nos tribunais de contas como mecanismo de proteção ambiental\" parte de um caso concreto. Trata-se da auditoria de conformidade do Tribunal de Contas do Estado de Minas Gerais (TCE-MG) sobre os recursos da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) recebidos pelo município de São Gonçalo do Rio Abaixo em 2013."
+   ]
+  },
   {
    "titulo": "Gestão fiscal exemplar em Colombo garante equilíbrio financeiro e contas no azul",
    "link": "https://paranahoje.com.br/gestao-fiscal-exemplar-em-colombo-garante-equilibrio-financeiro-e-contas-no-azul/",
@@ -224,6 +265,32 @@
    ]
   },
   {
+   "titulo": "Curso de pães nutritivos do Sebrae-SP conquista participantes e abre portas para o empreendedorismo em Itapeva",
+   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-paes-nutritivos-do-sebrae-sp-conquista-participantes-e-abre-portas-para-o-empreendedorismo-em-itapeva/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T23:24:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWng0YUJ2RFRXTTVyZ1ZLTDJlNEFRNzFXWkVNTHltSWx2dEtWc19UOVF6MlQxeWZpM0VJR0dYOUZheXAxRG9WZ05heFB1Z3pYTFE4R0oxWEZDMDlpQ3IyZXBBUDJlRlhMWGFVRXZZZUNyZG91bThLZ0VqMHQ3M2VBVXpQak03X25HMV9nMHViUS1GeXZJaVRNQ0tHSUtJOWRtT19aVldCQ2FsQS1xUTFpNGJKaWdzeXZCVDVjaHhKbmRxOG9KZ2lnbkxQenBiR1VLQ3BlS0g5MnN0WVp5ZDRvb2twb2g1aU1QQzRwYU1YWDVzYTltVDB2SQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T22:37:36.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU1NLMlY5U1VfRU8zd3NOS29SX0NiNEY0emJ5b2RBNDNmRVJEY3FmN0RYV2RBZXFvREhIYkJHdy0zcHRqS2NGdmVWcGNNVnFkVUVnU2ZxYWhOaDdWdk9QaDlJMGlFYlBrMjY3bXdua1RxQVh6NktKYUZjRnpIdGRrQ0JrN0pYX0lRZjMySVB6UC1wZjN4QTJfVzFxX2VsaVpTb2Jmakc5U3lhdUo5WFNzbHctazdBTG9VSl9lWXpBVFZrQVc4QXk4VHdoOTJnYUJ2QzdqcU1CcTR2TjkyVWVwOQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Planejamento e pés no chão: empreendedora aposta em estoque estratégico e capital próprio no primeiro Natal da loja",
    "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/planejamento-e-pes-no-chao-empreendedora-aposta-em-estoque-estrategico-e-capital-proprio-no-primeiro-natal-da-loja/",
    "fonte": "Agência Sebrae",
@@ -311,19 +378,6 @@
     "O CFC orienta os profissionais a verificarem previamente as atividades registradas no sistema e a organizarem os documentos comprobatórios necessários. A recomendação é que a prestação de contas seja realizada com antecedência, a fim de evitar eventuais contratempos nos últimos dias do prazo.",
     "O PEPC tem como objetivo promover o desenvolvimento permanente das competências dos profissionais da contabilidade, contribuindo para a atualização dos conhecimentos técnicos, o aprimoramento da qualidade dos serviços prestados e o fortalecimento da confiança da sociedade na profissão contábil."
    ]
-  },
-  {
-   "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T15:41:42.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU1NLMlY5U1VfRU8zd3NOS29SX0NiNEY0emJ5b2RBNDNmRVJEY3FmN0RYV2RBZXFvREhIYkJHdy0zcHRqS2NGdmVWcGNNVnFkVUVnU2ZxYWhOaDdWdk9QaDlJMGlFYlBrMjY3bXdua1RxQVh6NktKYUZjRnpIdGRrQ0JrN0pYX0lRZjMySVB6UC1wZjN4QTJfVzFxX2VsaVpTb2Jmakc5U3lhdUo5WFNzbHctazdBTG9VSl9lWXpBVFZrQVc4QXk4VHdoOTJnYUJ2QzdqcU1CcTR2TjkyVWVwOQ?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
@@ -740,19 +794,6 @@
    ]
   },
   {
-   "titulo": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/do-maior-reveillon-do-mundo-a-posse-presidencial-pequenos-negocios-se-preparam-para-ampliar-faturamento/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-17T12:45:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdUkzRW8tT1ZTSE9oWWhEek1JS1RyNGFGTnRXVUo4QzlkLUh3M1J5cDVsYnFySmxaQ0NxeDI5aHpJdHZQamhVRmNmRjdWbERwcVp2TnVfUU5TTzFLRzBjMGJUWWIxZXoxT3RzRXVDSDFpRGp2NzZDMVNNQ1V4MlZER25xUHBzWUI2SVlsQzlLeFhYc1RvblppOGZlaUhBSzlsMlFwdjEwYmFaM3hrTkZuMXA5S05tOGJ5WXozRGFyZjVOUjNWY3hHZGZWbTBTNjdLcHN2TFVMcW9EeGdtZEpWR0gwUEFnTVhQZ3Bn?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Tribunal de Contas emite três alertas sobre a gestão fiscal de Andradina",
    "link": "https://www.hojemais.com.br/andradina/noticia/politica/tribunal-de-contas-emite-tres-alertas-sobre-a-gestao-fiscal-de-andradina",
    "fonte": "Hojemais.com.br",
@@ -873,19 +914,6 @@
     "O seminário contou com seis horas de programação, transmitidas pelo canal do TCU no YouTube, e reuniu auditores, gestores públicos, dirigentes hospitalares e profissionais de saúde.",
     "A iniciativa faz parte da estratégia do TCU de melhorar o desempenho dos hospitais no Sistema Único de Saúde (SUS), considerando que uma contratualização bem estruturada pode ampliar o acesso aos serviços, melhorar a qualidade da assistência e tornar o uso dos recursos públicos mais eficiente."
    ]
-  },
-  {
-   "titulo": "IPVA 2027: veja o calendário e os descontos em Minas Gerais",
-   "link": "https://www.em.com.br/gerais/2026/12/7554978-ipva-2027-veja-o-calendario-e-os-descontos-em-minas-gerais.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-15T21:31:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb2NGbzFLc0x3Mjc1c3pTekw4em5jY09WbVNRZzZpajFYRGJHeUpzZE5wUG5SNGdBUG05QlZXalFBWFZDckU3X19CODZlU3hCWUpwbUl4SWhveGpNVThrTFdlZmZDTnljVDRkUnRhNVhwMFRrMk9saTZNUThDX0dFVkE2a2JkTW0xQV9wQTlJT2xVcC0tXzVoUWNab2RYRXVTYkFwNDcyWlpxQ3lQ0gGyAUFVX3lxTFAzcFg3aEdxMXdOU1VfRldJRlk0OGE4V1NGbjNLVFp1dm50TW5VTy1wd1FvSmVzQlZtNFhxTDZaQ29lV2JoTl9SNWZsdDEtQy1lLTR4SU5xMmhkS1dsSnAxZ01neDBHZlJ4R0F3RFBrMmVXWXlCUUd4M1d6c0lkV3ZlM2laSkp3dy1faFdoeG5lZWxYRlpiTGlRT2lPc09HTWRwZ1NPcWJ3T2lsdWtnY3BDdUE?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Primeiro leilão para contratar energia em baterias é analisado pelo TCU",
@@ -1478,22 +1506,6 @@
    ]
   },
   {
-   "titulo": "PNTP reconhece instituições de destaque no acesso à informação",
-   "link": "https://portal.tcu.gov.br/imprensa/noticias/pntp-reconhece-instituicoes-de-destaque-no-acesso-a-informacao",
-   "fonte": "TCU",
-   "fonteId": "tcu",
-   "data": "2026-12-03T17:09:50.000Z",
-   "resumo": "Premiação é idealizada pela Atricon e segue critérios de avaliação que ajudam a medir o grau de transparência das organizações federais",
-   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/03/PNTP_3.jpg",
-   "tema": "Transparência",
-   "linha": "Premiação é idealizada pela Atricon e segue critérios de avaliação que ajudam a medir o grau de transparência das organizações federais",
-   "trecho": [
-    "O Tribunal de Contas da União (TCU) realizou, nesta terça-feira (1/12), cerimônia de entrega do Prêmio Nacional de Transparência Pública (PNTP) de 2026. A iniciativa reconhece órgãos públicos e empresas estatais que se destacam na ampliação do acesso à informação, na clareza dos portais institucionais e no fortalecimento da transparência ativa. A premiação é idealizada pela Associação dos Membros dos Tribunais de Contas do Brasil (Atricon).",
-    "A metodologia utilizada pela associação se baseia em mais de 130 critérios de avaliação, que ajudam a medir o grau de transparência das entidades públicas e gerar indicadores de melhoria.",
-    "Durante o evento, o presidente do TCU, ministro Vital do Rêgo, destacou a importância da transparência pública para o exercício da cidadania. \" A transparência deixou de ser um gesto de boa vontade de gestor e passou a ser um dever, ao mesmo tempo, técnico e jurídico. É ela que aproxima a sociedade das instituições, porque permite a qualquer pessoa entender onde o dinheiro público está sendo aplicado e que resultados está produzindo\", avaliou."
-   ]
-  },
-  {
    "titulo": "Nova regra da LRF exigirá mais controle de despesa para os municípios",
    "link": "https://portalamm.org.br/noticias/nova-regra-da-lrf-exigira-mais-controle-de-despesa-para-os-municipios",
    "fonte": "AMM",
@@ -1816,23 +1828,6 @@
    ]
   },
   {
-   "titulo": "Fiscalização preventiva e segurança jurídica selam Encontro de Gestores em Alfenas",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629332",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-12T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629332.png",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUTZjNXdEekxCX3RqQlhWWEw4ekxkdGU0N1M2MTI4VWwwNm90VnpHZ191U21YV2VBTVBDNGRJNnd1V1RESVU1VzRLMWxCVnZRUUZNalozQ2oydll4Ny02Zl9VazNzckctYjcyeHQzR1k4WWdOanE5dTUtVEViR0gybzdvT01ldWhZdjZjeWNVLTN6UHFaUWRicFhydVI1NTZ6YXVnbEtZc0VSZ3YtRlJCOW51UU1UR19pdjNVSGV4QVZFa1VNMWRsSVh4bEg?oc=5",
-   "linha": "",
-   "trecho": [
-    "A identificação de irregularidades antes das contratações, o planejamento das licitações e a segurança jurídica dos gestores/as marcaram o segundo e último dia do Encontro Técnico de Gestores Municipais, nesta quinta-feira (12/11/2026), em Alfenas, no Sul de Minas. A programação também abordou a fiscalização de contratos e a transparência das emendas parlamentares.",
-    "Um dos destaques foi a apresentação da auditora de controle externo Carolina Maciel sobre o Solaris, ferramenta desenvolvida pelo Tribunal de Contas do Estado de Minas Gerais (TCEMG) para analisar editais e identificar possíveis irregularidades.",
-    "Entre os casos apresentados, uma licitação de consórcio previa computadores de aproximadamente R$ 18 mil por unidade para atividades administrativas. Após a atuação preventiva do Tribunal, as especificações foram revistas e o valor caiu para cerca de R$ 5 mil por equipamento, segundo a auditora."
-   ]
-  },
-  {
    "titulo": "Transparência em destaque: TCEMG recebe o Selo Diamante do PNTP",
    "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629326",
    "fonte": "TCE-MG",
@@ -2047,6 +2042,27 @@
    "trecho": []
   },
   {
+   "titulo": "Encontro Estadual da Mulher Contabilista > REFORMA TRIBUTÁRIA > OPORTUNIDADES > PROTAGONISMO > LIDERANÇA",
+   "link": "https://cfc.org.br/eventoscfc/encontro-estadual-da-mulher-contabilista-reforma-tributaria-oportunidades-protagonismo-lideranca/",
+   "fonte": "CFC",
+   "fonteId": "agenda",
+   "data": "2026-11-28T08:00:00.000Z",
+   "resumo": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: Das 8h às 9h Credenciamento com café de boas vindas Abertura: C o n h e c i m e n t o para entender a…",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVEFMRWJMa3AxeXJPNVp5V05SM2I3M1YzYlpmZFRDbHRJS2gwMjJHRVdEVXdhZ2JmVlhMU2FBVWRFeXVRM2JKTUwzbnB0OEpCQjBKTVRPazdfWmxUWEtXNkp4b0d0N3ViVHBERUpUWlZrNThycWpwTXFoS2FEUEVDczFBSTk3blA1YTI4NTg0OFpBaTFTQjlVaDhkbDF6TUtpak93N19veE11T3FBVHZiRFBtQVBwcnlRZkN3U3RNRVZrUV9FOFE?oc=5",
+   "linha": "Capacitadora: CRCSP - CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SAO PAULO Programa: Das 8h às 9h Credenciamento com café de boas vindas Abertura: C o n h e c i m e n t o para entender a mudança. P r o t a g o n i s m…",
+   "trecho": [
+    "Das 8h às 9h Credenciamento com café de boas vindas Abertura: C o n h e c i m e n t o para entender a mudança. P r o t a g o n i s m o para liderar o que vem pela frente",
+    "Liderança que Abre Caminhos: Mulheres que Decidem, Influenciam e Transformam - Presidente Talks Palestrante: Heloísa de Castro Convidadas: Flávia Augusto, Suely Gualano Bossa Serrati e Angela Zechinelli Alonso",
+    "Reforma Tributária: 2027 Está Logo Aí! Prepare seus clientes e amplie seus negócios. Com Lieda Amaral.",
+    "F5 CRCSP Atualiza – Reforma Tributária e Novas Oportunidades de Negócios",
+    "ELAS FAZEM ACONTECER: A Próxima Grande Virada Começa em Você! – Palestra com Leila Navarro.",
+    "Encerramento Especial – Mensagens finais, agradecimentos e sorteios com os patrocinadores.",
+    "Show Musical – Happy Hour comCelebração, integração, networking e muitas conexões"
+   ]
+  },
+  {
    "titulo": "Exposição Renoir inaugura novo ciclo de oficinas gratuitas no Centro Cultural TCU",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/exposicao-renoir-inaugura-novo-ciclo-de-oficinas-gratuitas-no-centro-cultural-tcu",
    "fonte": "TCU",
@@ -2061,6 +2077,45 @@
     "A chegada da exposição Renoir ao Centro Cultural TCU renova a programação do Espaço Aberto, ciclo de oficinas gratuitas e educativas realizado aos sábados e domingos. Conduzidas pelo Programa Educativo, as atividades dialogam com a mostra e convidam pessoas de todas as idades a experimentar, criar e explorar diferentes linguagens artísticas.",
     "No sábado (28/11), será realizada a oficina Pintura de observação, que propõe um exercício inspirado nos estudos de Renoir para o desenvolvimento de suas técnicas. A partir da observação de um objeto, cada participante poderá representá-lo por meio da pintura, explorando formas, dimensões e tonalidades. A atividade deste dia conta com tradução em Libras.",
     "Já no domingo (29/11), a oficina Desenho de observação também parte da percepção do que está diante dos olhos, mas com foco no exercício do traço, no reconhecimento das formas e no domínio das linhas."
+   ]
+  },
+  {
+   "titulo": "Próximos Eventos Seminário de Contabilidade Aplicada ao Terceiro Setor",
+   "link": "https://cfc.org.br/eventoscfc/seminario-de-contabilidade-aplicada-ao-terceiro-setor/",
+   "fonte": "CFC",
+   "fonteId": "agenda",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWRSVU1XQlRLbkxVSUFVSm9fYjg1SEdhOGpNR1RUUHlGTXVRc0I5bklfMnFfY1VScHVwSnkxeWhfWnNtbTF0X29VZTNsU2hnc3pJMTdwc1oxVllkQmhVNExIaERuX2NvUV9Wend5OTk2dTB1ZWo4MWhXdlFhODd6bnk3Y2RRWTlLaU01Qg?oc=5",
+   "linha": "",
+   "trecho": [
+    "Eles contêm informações sobre a sua navegação em nossa página e retêm apenas informações relacionadas à suas preferências.",
+    "Assim, essa página consegue armazenar e recuperar os dados sobre os seus hábitos de navegação, de forma a melhorar a experiência de uso, por exemplo. É importante frisar que eles não contêm informações pessoais específicas, como dados sensíveis ou bancários.",
+    "Estabelecer controle de idioma e segurança ao tempo da sessão.",
+    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site.",
+    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análise e melhorar as funções do site."
+   ]
+  },
+  {
+   "titulo": "Programa Trilha de Aprendizagem: Aplicação Prática da Reforma Tributária “Módulo 5 – Impactos da Reforma Tributária para as PMEs e os Desafios na Formação de Novos Profissionais”",
+   "link": "https://cfc.org.br/eventoscfc/programa-trilha-de-aprendizagem-aplicacao-pratica-da-reforma-tributaria-modulo-5-impactos-da-reforma-tributaria-para-as-pmes-e-os-desafios-na-formacao-de-novos-profissionais/",
+   "fonte": "CFC",
+   "fonteId": "agenda",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "🚀 A Reforma Tributária está mudando o cenário dos negócios. A sua atuação profissional está acompanhando essa transformação? Para discutir os impactos e os caminhos para enfrentar essas mudanças, o…",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNZHlrcl9FX1gtaEt2cjdhLUlfbklXOUZUTnZLUkd5azdCRG5yZnhkbE8yT0k4ZlJzLTFvUWFzMEJjYmcwNDk2WF9yRnVXZU9MamktQXFaX0FOWW5YR2JrdDhPdEhIYjRWa2xGaDJsUXEyNkNjQ1FfOTh4WWZkSXRiYm5SdDhMeG5oWkNhNzV6UmNjazM3YXNPUHE5NlplTHp2MVNvWS1IME9nZGxLMDdHVTlsLURxT04tWWpmRWYzWmxKcDZaMjlNYVY5bVB2Tmt1QWNRYjh1X3ZIejVDQkFtM3AwMzNOcWtLekdqNTk3ZXYtRVh2YldCVXg5N195M0lJUGJuaTEtNW8zTjlXbFd4R1B0ejhEQmpkTl9ZUkU2c2FWMzMwajJWWnJ6Rkg?oc=5",
+   "linha": "🚀 A Reforma Tributária está mudando o cenário dos negócios. A sua atuação profissional está acompanhando essa transformação? Para discutir os impactos e os caminhos para enfrentar essas mudanças, o CRCSC promove o Módulo 5 da Trilha de Aprendizagem com o tema \"Impactos da Reforma Tributária para as PMEs e…",
+   "trecho": [
+    "Para discutir os impactos e os caminhos para enfrentar essas mudanças, o CRCSC promove o Módulo 5 da Trilha de Aprendizagem com o tema \"Impactos da Reforma Tributária para as PMEs e os Desafios na Formação de Novos Profissionais\"",
+    "O encontro será dia 24 de novembro (terça-feira), às 14h, ao vivo pelo canal oficial do CRCSC no YouTube.",
+    "Eles contêm informações sobre a sua navegação em nossa página e retêm apenas informações relacionadas à suas preferências.",
+    "Assim, essa página consegue armazenar e recuperar os dados sobre os seus hábitos de navegação, de forma a melhorar a experiência de uso, por exemplo. É importante frisar que eles não contêm informações pessoais específicas, como dados sensíveis ou bancários.",
+    "Estabelecer controle de idioma e segurança ao tempo da sessão.",
+    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site."
    ]
   },
   {
@@ -2091,6 +2146,23 @@
     "Servidores públicos municipais e estaduais de Minas Gerais poderão se inscrever, entre os dias 16 e 30 de novembro, no processo seletivo para o Curso de Pós-Graduação Lato Sensu em Finanças Públicas, na modalidade de educação a distância (EaD), oferecido pela Escola de Contas e Capacitação Professor Pedro Aleixo do Tribunal de Contas do Estado de Minas Gerais (TCEMG).",
     "Ao todo, serão disponibilizadas 120 vagas. O curso é voltado exclusivamente para servidores da administração pública direta municipal e estadual e tem como objetivo capacitar os participantes para atuar no planejamento e na execução da atividade financeira estatal.",
     "Com carga horária total de 360 horas-aula, a especialização terá início em 22 de fevereiro de 2027 e previsão de término em dezembro do mesmo ano. As atividades serão realizadas principalmente no Ambiente Virtual de Aprendizagem (AVA) da Escola de Contas, mas também contarão com encontros presenciais em Belo Horizonte, incluindo a disciplina introdutória e a apresentação do Trabalho de Conclusão de Curso (TCC)."
+   ]
+  },
+  {
+   "titulo": "CFC e Fenacon promovem seminário sobre Reforma Tributária em Minas Gerais",
+   "link": "https://crcmg.org.br/noticias/cfc-e-fenacon-promovem-seminario-sobre-reforma-tributaria-em-minas-gerais-2/",
+   "fonte": "CRCMG",
+   "fonteId": "agenda",
+   "data": "2026-11-13T08:00:00.000Z",
+   "resumo": "Por Comunicação CFC Profissionais da contabilidade terão a oportunidade de aprofundar conhecimentos sobre as novas regras tributárias e os desafios da transição para 2027. O Conselho Federal de…",
+   "imagem": "https://crcmg.org.br/wp-content/uploads/2022/05/CRCMG-icon-square.png",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTlDYnFsaDlyTHMzYWxiQnMzek53QXFqbmhDMDBFR3hGcVhKOGdFTlJBY2h6SldsRlJELVZHbDhhZ2FmZlJ3amVVaXBVLVVQSU1INnViR1V0N3plYjRXZ25GTkJvSWtZNF9nRVc0MXNCT0N4M05kbVl4X1EzRlJiUktCdmdrN2JTQ3l1ZVNHT2JKVWJFeEk3ME9HQzRHbFM3UnRlRGwycWxPQQ?oc=5",
+   "linha": "Por Comunicação CFC Profissionais da contabilidade terão a oportunidade de aprofundar conhecimentos sobre as novas regras tributárias e os desafios da transição para 2027. O Conselho Federal de Contabilidade (CFC), […]",
+   "trecho": [
+    "Profissionais da contabilidade terão a oportunidade de aprofundar conhecimentos sobre as novas regras tributárias e os desafios da transição para 2027.",
+    "O Conselho Federal de Contabilidade (CFC), em parceria com a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon), promove, no dia 3 de dezembro, mais uma edição do seminário Reforma Tributária pelo Brasil. O encontro será realizado no auditório da Fecomércio MG, a partir das 9h, com palestras de especialistas e representantes da classe contábil.",
+    "A iniciativa busca ampliar o acesso à informação técnica e preparar os profissionais da contabilidade para as mudanças no sistema tributário brasileiro. Ao longo do dia, cinco palestras abordarão temas como Reforma Tributária do Consumo, Reforma Tributária na prática, o que muda e como se preparar diante da reforma e Ecossistema Tributário."
    ]
   },
   {
