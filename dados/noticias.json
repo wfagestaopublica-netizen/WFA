@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-23T19:02:25.226Z",
+ "atualizadoEm": "2026-12-24T00:25:48.785Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,78 +89,92 @@
  ],
  "itens": [
   {
+   "titulo": "TCE-MG barra licitação para modernizar semáforos em Belo Horizonte",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZG1CTWZFeW43QjJHVHhCaWFqYm1ROGhpZXduVHZ1Y1VScktyTllMUWk4eDJ0ZWdFSUdPcG0zbUxKZ0VEM3VJX2p5eHFzdHltR2xZZ0JaN3BndGtac0N3REgxMkpPajctcDZEMVQ2aDRfYjJLaFlsdUN1Tkx6TFpDdlYtNnFMcTdPM2FsMG9IUE5qSHBUemN3MVRPY3QxWWdOLVptNVhEdmMxd3VVOFNyN3ZIOEtrMlHSAbwBQVVfeXFMT2Y4c1BoNzRObTdtN1NBWWJIdHFTLUsyOFRhM1VzRHhDTUwxWDNMU24tLWNtMkE1NEd0SWllemVWa3pJOVk4NHJZdTFBaWhkbHN4N2FmOXBUVkZ4ZG9UUGo2d1Qta1hKaFpFQjM3TzNzMTJ3ZDJicFY1Z3NIMVJWbG0xbkdVa3Z2eTdPVFB1QlR3QXAxcEJMTEtwWFExVW5zb3NiTjhEQVpzSVRkYnVaWUJiaV81VFhWeUc1ZW8?oc=5",
+   "fonte": "Estado de Minas",
+   "fonteId": "imprensa",
+   "data": "2026-12-23T20:09:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo"
+  },
+  {
    "titulo": "PBH suspende licitação de semáforos por ordem do TCE-MG; Prodabel responde",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVlFajZndkRrN2JiRlBFOGdSZmp5Z3dsU1ItTmhoYWlFTXVUUzJGRVd1QUxCZU9nNmowZVZYZjUwVzl4ZUpzdGdFanpTNEFGTGtxTWxxSWtTUG13M1dlZDVvVi1xbEo4V3RMbzJxWkZPVzhSNnNhcXEtVDVsOHA5cTA0MHdSdVgzcUNhbkFqNjlMWHRVT1pZZkF5UnM?oc=5",
+   "link": "https://tmc.com.br/brasil/pbh-suspende-licitacao-semaforos-tce-mg-prodabel-defende-regularidade/",
    "fonte": "tmc.com.br",
    "fonteId": "imprensa",
    "data": "2026-12-23T18:24:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
-  },
-  {
-   "titulo": "IRPFM: minuta prevê novas regras para altas rendas",
-   "link": "https://www.contabeis.com.br/artigos/81619/irpfm-minuta-preve-novas-regras-para-altas-rendas/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-23T16:30:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEItMm5nd1IxRy1qalljVFliRmp2ZU9GTmdNU1R0VDAtZmRBUVY5VVlyZkttblJzUEd5M2NDVml1dTA3SGdsSWZyV290R1FHSlBNYmhEOFFQa1drVVZMSGVadFphbWVpYjNXcU05TEhfWmVOWVMwRUxSZVRaLWhHNzB2cDN2a3B1aEFFdU96dVFhSTJYN3FKVg?oc=5",
-   "linha": "",
-   "trecho": []
+   "resumo": "PBH suspende Pregão Eletrônico nº 90.039/2026 para modernização de semáforos após ordem do TCE-MG. Em nota, Prodabel reafirma regularidade e diz já ter esclarecido tribunal.",
+   "imagem": "https://tmc.com.br/wp-content/uploads/2026/12/SEMAFORO.jpg.optimal.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONVlFajZndkRrN2JiRlBFOGdSZmp5Z3dsU1ItTmhoYWlFTXVUUzJGRVd1QUxCZU9nNmowZVZYZjUwVzl4ZUpzdGdFanpTNEFGTGtxTWxxSWtTUG13M1dlZDVvVi1xbEo4V3RMbzJxWkZPVzhSNnNhcXEtVDVsOHA5cTA0MHdSdVgzcUNhbkFqNjlMWHRVT1pZZkF5UnM?oc=5",
+   "linha": "PBH suspende Pregão Eletrônico nº 90.039/2026 para modernização de semáforos após ordem do TCE-MG. Em nota, Prodabel reafirma regularidade e diz já ter esclarecido tribunal.",
+   "trecho": [
+    "A Prefeitura de Belo Horizonte (PBH) suspendeu o processo licitatório voltado à modernização do sistema semafórico da capital mineira após determinação do Tribunal de Contas do Estado de Minas Gerais (TCE-MG). A oficialização da medida foi publicada nesta quarta-feira (23 de dezembro) no Diário Oficial do Município (DOM). Em nota oficial, a Empresa de Informática e Informação do Município (Prodabel) reafirmou a regularidade do edital."
+   ]
   },
   {
    "titulo": "TCE-MG determina suspensão de licitação de semáforos em BH",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTllZnlYODgtZmtqWWZ0UVQ0dDdkVWFDV3BfV3VnWkczclluWmRsajB2QjgxSXZ0Ymw4bGN6YnRQeVkxbTFpVkswSHROSGotQUMtZzloYkdrZzJBclBLS1V4MXMyV3luVTU0VTZobUp0emg0NUtBNzRXRGd1RDRpV0RBSnQ?oc=5",
+   "link": "https://www.n3news.com.br/2026/12/tce-mg-suspende-licitacao-de-semaforos-em-bh",
    "fonte": "n3news.com.br",
    "fonteId": "imprensa",
    "data": "2026-12-23T15:47:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
-  },
-  {
-   "titulo": "TCE-MG suspende licitação para modernizar semáforos de BH após suspeita de irregularidade",
-   "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/23/tce-mg-suspende-licitacao-para-modernizar-semaforos-de-bh-apos-suspeita-de-irregularidade.ghtml",
-   "fonte": "G1",
-   "fonteId": "imprensa",
-   "data": "2026-12-23T15:13:32.000Z",
-   "resumo": "Decisão foi publicada nesta quarta-feira (23), no Diário Oficial do Município (DOM), após suposta irregularidade. Caso tramita sob sigilo.",
-   "imagem": "https://s2-g1.glbimg.com/JUtvlOorhrTnwZmMBzJkMC-5BjU=/1240x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/X/Tv5GbVQterzkpokGpCGA/captura-de-tela-2026-12-23-120626.png",
+   "resumo": "Tribunal de Contas de MG determinou a suspensão após denúncia de irregularidades no pregão conduzido pela Prodabel",
+   "imagem": "https://cdn.n3news.com.br/cdn/articles/2026/12/d2gx7j-d2gx7j.png",
    "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX3FZb1VmQ0VMR0hHdExDUWdaTjBtM0JRSHFyQVUyTS1FUllqUVFtZV9LYmVYUVFVblhMUU10UDJSYmdaVlRIUnZ6ZXpIdkUyQzlhQWdOSWJhaG5UZ1JqWjgyZDM5Q0YyMnNCYk84Qk9MbmlRd3dLSEVEcURBNE9iUkhkMVpzNFVBeTNwUnR6SnpxWlg2bWo0X2xEX0hUcHlLN082WllzSmxXX0hnaXh6bDBOVjZLNFFaYUo0REJyZUFacXdBN2phY1hxMEpSdlZBcXlnSTZ3SlU1NDc0bzIwcjZXSHVad9IB9AFBVV95cUxNUHlPOTktbF9uZlpobG5LWFFiTHhwN2VsQnBWYW1TR1dPbzEyR1hNd3hPdWYya2puUlNhbXlJWU00dzJUN25sbmRPd25xamVXLU50VXhCWFQ0SU1fdzRrS2dWT21oV1BvbTBGYXMyNVl0R1hKTC1LOUZHSzllV3d2bEdZSmhJTmJUWmQzUFp5a0QtRnJ0ek5LLUM1OE1tWHlOQkluVkNLRFZGWnZqMzBDWmZjMWdNd09LanRZZ1ZQRXoxZkppRlFXRDJDcG13WFJhSmVYYUFudW1WTkZla21POENDYVJXYldsdGwzLUJvN293SklD?oc=5",
-   "linha": "Decisão foi publicada nesta quarta-feira (23), no Diário Oficial do Município (DOM), após suposta irregularidade. Caso tramita sob sigilo.",
+   "g": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTllZnlYODgtZmtqWWZ0UVQ0dDdkVWFDV3BfV3VnWkczclluWmRsajB2QjgxSXZ0Ymw4bGN6YnRQeVkxbTFpVkswSHROSGotQUMtZzloYkdrZzJBclBLS1V4MXMyV3luVTU0VTZobUp0emg0NUtBNzRXRGd1RDRpV0RBSnQ?oc=5",
+   "linha": "Tribunal de Contas de MG determinou a suspensão após denúncia de irregularidades no pregão conduzido pela Prodabel",
    "trecho": [
-    "A Prefeitura de Belo Horizonte suspendeu a licitação para modernizar os semáforos da capital por determinação do TCE-MG. A decisão foi publicada nesta quarta-feira (23).",
-    "O processo é conduzido pela Prodabel. A iniciativa prevê a contratação de uma solução para modernizar o sistema semafórico municipal.",
-    "O edital estabelecia um registro de preços com validade de 12 meses. O período pode ser prorrogado por igual tempo.",
-    "A medida atende a determinação do TCE-MG após denúncia de supostas irregularidades. O processo seguirá suspenso até nova manifestação do tribunal."
+    "A Prefeitura de Belo Horizonte suspendeu uma licitação destinada à modernização dos semáforos da capital mineira após determinação do Tribunal de Contas do Estado de Minas Gerais (TCE-MG).",
+    "A decisão foi publicada na quarta-feira (23) no Diário Oficial do Município (DOM).",
+    "O processo licitatório era conduzido pela Empresa de Informática e Informação do Município (Prodabel) e previa a contratação de uma solução para modernizar o sistema semafórico de Belo Horizonte."
    ]
   },
   {
    "titulo": "Novo salário mínimo 2027: saiba valor e a partir de quando será aplicado",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmZ6dWtSclBDeER0T05vRXhYWURHU3VHbjVVNHhNWjZMaFZZRzIyS2FCS1Mwb0xNdTdlMTJ2WGFSakppOTRuc0JHdXFJLTFVUUk4SXFPbnh3OWpNZDJJdlNqc0t3ellZZFg3M3hmMzNHMEE3UjRMTW9YWVVBUzFnV0V6SGphNVc2ZVNuNk15Smp2VlMxWWY1dWo1WGRPTW9TdDRiUHdaTXBXTUZQb2NKa2xrRzZhWUZr?oc=5",
+   "link": "https://www.otempo.com.br/content/gruposada/sempreeditora/otempo/editorias/economia/2026/12/23/novo-salario-minimo-2027-saiba-valor-e-a-partir-de-quando-sera-aplicado.html",
    "fonte": "O Tempo",
    "fonteId": "otempo",
    "data": "2026-12-23T14:55:29.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos"
-  },
-  {
-   "titulo": "Prévia da inflação acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022",
-   "link": "https://www.otempo.com.br/economia/2026/12/23/previa-da-inflacao-acelera-em-dezembro-e-fecha-2026-com-alta-de-5-08-a-maior-desde-2022",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-23T14:31:00.000Z",
-   "resumo": "",
-   "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjJBVVpEYkhuRUV6Z3pabDdfRGp3VEJVaTBTN1VlclVBZzFvTmJ4Z2pwZExQdWE2ZXBQU2xXTzdTdTEyZzVzeDU5V2k3RlZjUWkzampDSUJyZHNfZ3diMW9EeVZqZGI5cHJyTlNiZjl2a1A0aWRreUJySGNtQ1NqZFpMR0tRbTBLZG8xc3FZXzJCVGVVRXJFbmV2UDlxVURzOThJVVlQV2Z2cV9wWGZtcFVhbmpicTlmYTQ3X1hOSlNERG5XUzZyb0hpOFZBUQ?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOU0drRDZ1N25kNFpacFNLWEdnZmJNZFhYdU90Y0hHM0tyRURGd211b2NnZm4wV3VabzNNUU1LczBGQlhZbzFFQ21qZTZyOVgtLU9fUG5QQTItUFNlVnlEdWZrOXhTTl94aFhLNVI0TndNaHBfYzU0QmVMc0hERnFhN2FmU0NNa0VyMlVBR0k2VVhWelNHelY0aWdjeXFHT3VHX2U1NDJGTVFLblNrZTJaU29MemxDRUwyWEpLWkFuM2xYLXlJT3VOZVh5N09GY0ItTGZDZHo1eDZ0ZWo0QUlxQVphNUw1a29CT3VvTDE0RFJPX1NOb0dNSHZpTWVIWjFX?oc=5",
    "linha": "",
    "trecho": []
+  },
+  {
+   "titulo": "IBGE: prévia da inflação fica em 0,67% em dezembro",
+   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ibge-previa-da-inflacao-fica-em-067-em-dezembro",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-23T14:43:00.000Z",
+   "resumo": "",
+   "imagem": "https://imagens.ebc.com.br/MiwCXKe3onh83GFYfido4E-4psk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/economia_ilustracao-2.jpg?itok=6PhQkWkC",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOEJnNFliWGtqZy1HRnRBdVJJRmQwWjh6T0pLLUxDRi1qdnRCYU9RQWZaMU90Mm1MUGlvd3NBNzJ5aHY4NjUwVlJxR1N3ank4MFZzT1VvZWJ5Z3FUN09CSmczTE4tWXI3ck52Q2QtSUs2bFkyS05yVXpJSFVZaXEyVGk0VE91RkdDbDNZVGFERkU3cDFVZ3Z2Ukt6cDE5WEcyVW85QzA2TFV4RmN3QlBaZnhSdUtUM0U4a1hsQ0RkYlBfOWM?oc=5",
+   "linha": "",
+   "trecho": [
+    "A prévia da inflação de dezembro ficou em 0,67%, bem acima da taxa de novembro, de 0,22% e daquela verificada em igual mês do ano passado, de 0,25%.",
+    "Com esse resultado o IPCA-15, o Índice de Preços ao Consumidor-15, fechou 2026 com alta de 5,08%, também acima de 2025, que foi de 4,41%.",
+    "Os dados divulgados nesta quarta-feira (23) pelo IBGE, o Instituto Brasileiro de Geografia e Estatística, mostram que, dentre os produtos e serviços pesquisados para o cálculo do índice, os preços ou tarifas que mais subiram foram das passagens aéreas, tomate…"
+   ]
+  },
+  {
+   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-23T14:40:00.000Z",
+   "resumo": "Saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil.",
+   "imagem": "https://imagens.ebc.com.br/4jOPwOd9EYTy4csAQBg294lvmos=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/30/_mg_7630.jpg?itok=rOM35hnl",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkxna0tFTjQ2QlVDMHp3ODVCYUJiZDRURklUZUFOUlVjUFFnRl9WckpmMzQzNUpyM2J6alVocmExWEYyVWlGZy1CX0NQa2s5a1BadV9saWZ6VnFPcnprdTVCNW9ON2tMQklyZmk4Rjk3azVKaGhVdDZLRkNFNWpaVG1EWk1qMm5MRnQyVWNGRzVBZ2IycG5iZjA1QnRtSEpwYklReFRZSUNTanRlLTd3MXVKT19ZZ0xEOHJyVA?oc=5",
+   "linha": "Saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil.",
+   "trecho": [
+    "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões.",
+    "Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil."
+   ]
   },
   {
    "titulo": "CGU lança Referencial Técnico para consolidar atuação das Assessorias Especiais de Controle Interno nos ministérios",
@@ -205,28 +219,15 @@
    "trecho": []
   },
   {
-   "titulo": "IRPF 2026: Receita abre consulta a 141.594 restituições em 22 de dezembro",
-   "link": "https://www.contabeis.com.br/noticias/81960/irpf-2026-receita-abre-consulta-a-141-594-restituicoes-em-22-de-dezembro/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-23T11:23:22.000Z",
+   "titulo": "FGTS e Previdência de quem é transferido para o exterior: o que diz a lei",
+   "link": "https://www.em.com.br/networking-e-negocios/2026/12/7558674-fgts-e-previdencia-de-quem-e-transferido-para-o-exterior-o-que-diz-a-lei.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-23T11:02:00.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSTRPVWVjT25XN1FkWldQdHdDSzhBN0tnMVlfNzlUdUIzUS10dy1MdnFzUTNwSndROXFFR3JTdVNkcVhqdUJSVHNvRElaM0ZsOU8yV0wtQlpObDMtc1ZRU0kwT0ZOM2Q2V2ZzUUFFa0I2N0xXcVZZTnRKX3RWS0FGWUJDaG8ydGgzYnQ5OUhsalhGY0hqWV9JdWdUSUZmWWVObU5CeGpUTGFhWXNOU0J3UlNfTjhldHFZ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "O salário mínimo de 2027 muda quem cabe no CadÚnico, mas uma linha de renda não sobe nem um centavo",
-   "link": "https://www.otempo.com.br/economia/2026/12/22/o-salario-minimo-de-2027-muda-quem-cabe-no-cadunico-mas-uma-linha-de-renda-nao-sobe-nem",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-23T00:47:07.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzhFZ2tiWWd3c3FscjBqYl94RHVwM00xeEx4RDRVV3FQZGlCc19uREx5bGxoNmtWazVkVmlhWVVYWFA0WnRHVUliM1hTeXltUWlib2NOOXJiRjFzM1QyS2h4QkN0OVRIa0RLdER5dVRsVV9sQmh0TElhYXZXNmh4T1l0OGJHbHFMUnA3M24xLTRheGQ0UFQ2ZEt0NTV3OXhFaUJTNk1HV010U3A3Q2xvZGhNcjZuNy1vLVdWQ3ladF9fdWUtMU1vTkxra2Vpdw?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGVNTUNzTUxvQXNLcHJQeUdfUzFCcnhCVTRnU2VsYkN2anVIS3RqQThaTlUxRXlpRXo4UnNPUndTblBEY3Q2MHN6bEE5bzFaM0U4WW1xSVRLanpQOTdVVXVGY3lnZWNWSG5qZFJhRFpxMnVSZU93UkdwZ1Fja0d5clZnQkZ6VEQ5R0N0MGY5bVdGYjRFeHNrNmdhTnY4T0JVZm5ZbUc0SnFMUlcyYXpyLThSMUxfX3NtUWNSQTFyaGVkd1NLcHNwNkpWRm0tSmV3anQ40gHYAUFVX3lxTE5EYTRVZjNxaFNXWlNXZm8xNTNBTHpxM1FWU09TSUNxc01zRm44eHJNYnM1cW0yeUpseDBhMWhXOGhmRlIwV2pnclB0ajI0dHZUSTJBTmN4dG1SVkdkbW92STJ5T0RiVDEtYlY2a1N6cGZjNUR1Y04ySjdBMnlHYkxSdUZxX0lZbno4RTJHZElMNW10eW1DV0RDM2tqMmV2dHVSRDJPMlFSWUJjZ3gteFUtMEROdWhtcVZ0czdjR0F2cFJBbmhBaHJSUXEzNGNyRF9xY3VHb0xnSg?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -239,7 +240,7 @@
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTlRRGRTNDY0bXh5eGxtYWdiOTZ4ZlRldUhDdU54aW00bXc4OVlYWE5MdTRlSm5BX1JOcEgxYm5CT0VSd1cyejd6QmhOWThSMG5JejlQWHJBYXdxRDhWQjhJZ19ueXlneFVGWXN5ZDVyTi1kRXg4SGc0elVIX21leG41QzZQbE1PZ2swelJrOC12RGEyZTVNZHVzTjlkRDkyU2MwNTltUVk5eXpVYXhpNTlhdnFqd3fSAbwBQVVfeXFMTmFuR1dha01SS1VQV2hpcjUtX001WUdRaks4X2hsRDhCWWx4dUhnWnF5WDlkVkkyZ2RiRkpPVkM4RmhmWjd6WlBKbTF2aUs4RUpHb250R0JPM01HamdHdW5lRE9JaURHVkdTazdpLVI3dDlJZVBKTzMzVnJJODhNTnR0M3l5ZUI0ejYxeE9JVTh6RG0wbE5WTk9rSHJJby03UE01blpwYTV4X1hPTUVjV2s0RHJlZ1o5Z3hzeC0?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTlRRGRTNDY0bXh5eGxtYWdiOTZ4ZlRldUhDdU54aW00bXc4OVlYWE5MdTRlSm5BX1JOcEgxYm5CT0VSd1cyejd6QmhOWThSMG5JejlQWHJBYXdxRDhWQjhJZ19ueXlneFVGWXN5ZDVyTi1kRXg4SGc0elVIX21leG41QzZQbE1PZ2swelJrOC12RGEyZTVNZHVzTjlkRDkyU2MwNTltUVk5eXpVYXhpNTlhdnFqd3c?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -272,21 +273,6 @@
    ]
   },
   {
-   "titulo": "Gestão fiscal exemplar em Colombo garante equilíbrio financeiro e contas no azul",
-   "link": "https://paranahoje.com.br/gestao-fiscal-exemplar-em-colombo-garante-equilibrio-financeiro-e-contas-no-azul/",
-   "fonte": "paranahoje.com.br",
-   "fonteId": "contabilidade",
-   "data": "2026-12-22T15:11:42.000Z",
-   "resumo": "Enquanto quase um quarto das prefeituras brasileiras se prepara para encerrar o ano no vermelho, o município de Colombo, localizado no estado do Paraná, destaca",
-   "imagem": "https://paranahoje.com.br/wp-content/uploads/2026/12/ffe5d569-0b10-472a-aec4-342cc807fcd1.jpg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFlLX2NPSzVvY3dJWTJoZXRINkN0anZGblRzRnJaS2VUbVh0TDBQQkxEUmlaODNiWnJkclVpV3lrOE91OWZTbWh5dHF6ZXN2dXd6ZGF3S3BCcnE2TThzai1aSEdWbmxiemhUd2U5SEZlbl9FMHhUZndTX3FxYnVRd2lsenFoYUJCZHFvbC1GUzF3eWt6MmhCZTJRM2U4QzZHd2o1VVpVcVZnQUE?oc=5",
-   "linha": "Enquanto quase um quarto das prefeituras brasileiras se prepara para encerrar o ano no vermelho, o município de Colombo, localizado no estado do Paraná, destaca",
-   "trecho": [
-    "Enquanto quase um quarto das prefeituras brasileiras se prepara para encerrar o ano no vermelho, o município de Colombo, localizado no estado do Paraná, destaca-se no cenário nacional por manter indicadores sólidos de saúde fiscal. A administração municipal tem conseguido antecipar pagamentos de servidores e fornecedores, além de preservar sua capacidade de investimento em meio a um panorama de dificuldades financeiras enfrentadas por diversas gestões pelo país."
-   ]
-  },
-  {
    "titulo": "CFC divulga resultado final da 2ª edição do Exame de Qualificação Técnica de 2026",
    "link": "https://cfc.org.br/noticias/cfc-divulga-resultado-final-da-2a-edicao-do-exame-de-qualificacao-tecnica-de-2026/",
    "fonte": "CFC",
@@ -300,6 +286,24 @@
     "Os profissionais da contabilidade que participaram da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 já podem consultar a lista final de aprovados. O extrato do resultado foi publicado nesta terça-feira (22) na Seção 3 do Diário Oficial da União (DOU).",
     "A consulta pode ser feita na página da Fundação Getulio Vargas (FGV), que também reúne o resultado definitivo da prova discursiva, a consulta individual ao desempenho nessa etapa e as respostas aos recursos contra o resultado preliminar da prova discursiva.",
     "O EQT é uma etapa para o registro no Cadastro Nacional de Auditores Independentes (CNAI) e no Cadastro Nacional de Peritos Contábeis (CNPC). Esta edição reuniu o 31º exame voltado à auditoria independente e o 14º destinado à perícia contábil. Na área de auditoria, além da prova de Qualificação Técnica Geral (QTG), o edital previu provas específicas para a atuação em instituições reguladas ou supervisionadas pela Comissão de Valores Mobiliários (CVM), pelo Banco Central do Brasil (BCB), pela Superintendência de Seguros Privados (Susep) e pela Superintendência Nacional de…"
+   ]
+  },
+  {
+   "titulo": "Receita abre consulta ao lote residual de restituição do IR",
+   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/receita-abre-consulta-ao-lote-residual-de-restituicao-do-ir",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-22T14:25:30.000Z",
+   "resumo": "A Receita Federal liberou, nesta terça-feira (22), a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física referente a dezembro. O lote reúne restituições de declarações de 2026…",
+   "imagem": "https://imagens.ebc.com.br/3AqdyueG0EXRdkxNyN5ASx15IfM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcam20022020-2.jpg?itok=Ez1uyv94",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHptRm8zTUx6djFmaXFCR0xucWVHR0hJSGFjbXh0ZEVjOTRob0ZFM2RlZnp3a2MzdDlUdGo2SnZ3M3J6Q3lUanpjOW1OcVREU21BMFFBcDFxZmRDcWN6cVlwbVA5MnBMSzhETWJLSDlHV1hfRGdkaVp2UU40aWp4Mng1X0Q1NnRndDdkTW1iMUR3M1lsbGtXYjFaazBMcWpVU1pDRUpOekpyQi16Tm1nT0xNWE9YaUpERjlodmpiUGJEM3V0eE56TUlkNHhycjFPbF9z?oc=5",
+   "linha": "A Receita Federal liberou, nesta terça-feira (22), a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física referente a dezembro. O lote reúne restituições de declarações de 2026 transmitidas fora do prazo e com pendências solucionadas pelos contribuintes, e restituições residuais de exercícios…",
+   "trecho": [
+    "São mais de 14,5 mil restituições, destinadas a contribuintes prioritários e não prioritários. O valor total é de R$ 498,5 milhões.",
+    "O pagamento na conta está previsto para o dia 30 de dezembro.",
+    "Para saber se a restituição está disponível, o contribuinte deve acessar a página “Meu Imposto de Renda” e clicar em “Consultar minha restituição”.",
+    "Também é possível consultar pelo aplicativo da Receita Federal para celulares e tablets, que permite verificar a liberação das restituições e a situação cadastral do CPF."
    ]
   },
   {
@@ -513,49 +517,21 @@
    "trecho": []
   },
   {
-   "titulo": "Boletim Focus: mercado eleva projeção da inflação para 2027",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/boletim-focus-mercado-eleva-projecao-da-inflacao-para-2027",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-21T13:56:00.000Z",
-   "resumo": "O mercado financeiro elevou para 2027 a projeção de inflação, cortou a estimativa de PIB, o Produto Interno Bruto e a taxa básica de juros tem expectativa de redução maior que a semana anterior. Os…",
-   "imagem": "https://imagens.ebc.com.br/MiwCXKe3onh83GFYfido4E-4psk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/economia_ilustracao-2.jpg?itok=6PhQkWkC",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcUhEM3BEdVdjcXdXNE1zUmxfb3NxNVBxQTZYRnA0MjI1aVF0Q1IzMnVaSUhBVjlkeHpIaWNKR19QRWRYc2x2N2l1U0NGMHByWTBERzlMRFlPREU0SGlZQnI3Z1gwN3FtdW5jX0F2TndVTEF1QkJ1ZzA5QTJJSzlGUzVoVXhJdjlQaHg4bW1oZHY4dVQ4SndUNjg3ODNQd3k4Q0J2d3FsWXhyTTBMTDhVeWxxaU96dEduWEVzYU14RTFRZTNKZ0pBbFNTZUFZbWZFZkE?oc=5",
-   "linha": "O mercado financeiro elevou para 2027 a projeção de inflação, cortou a estimativa de PIB, o Produto Interno Bruto e a taxa básica de juros tem expectativa de redução maior que a semana anterior. Os números são do Boletim Focus do Banco Central, divulgado nesta segunda-feira (21). O IPCA, o Índice Nacional de Preços ao…",
-   "trecho": [
-    "Os números são do Boletim Focus do Banco Central, divulgado nesta segunda-feira (21).",
-    "O IPCA, o Índice Nacional de Preços ao Consumidor Amplo, utilizado como o indicador oficial de inflação do Brasil, subiu de 5,32% para 5,38%.",
-    "Já a atividade econômica recuou de 0,70% para 0,60%, completando dez semanas seguidas de queda.",
-    "A expectativa para a taxa Selic em 2027 caiu de 13% para 12,75% ao ano.",
-    "Já o dólar para o fim do ano que vem avançou de R$ 5,50 para R$ 5,55."
-   ]
-  },
-  {
-   "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-21T13:45:00.000Z",
-   "resumo": "Expectativa do mercado para o IPCA em 2027 passou de 5,32%, na semana passada, para 5,38%. Previsão para Selic foi reduzida de 13% para 12,75%.",
-   "imagem": "https://imagens.ebc.com.br/3VXrOhYg0p-Bt2kaFhwd1s2UePI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_central_economia_0413202009.jpg?itok=FonBpLQc",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2NtU1gyeGhSRmx2OC1DSGJaanlkMmtkMmZfYXFyaGRaSUdIcWt2Nm5udlExTTNBQ3NSQkZtNnM2Y1JQWVVpZFIwUm9TaHdXRGVKVlhNRzNvVC11blBtM2I5am9TYk95Yjk4bmw3ZXk4ZEUyZmJmV0lqNGZtVGxUQS1McXZUcnBScWJMMlFkSnBveFNtNExfTXN0VnJzUEs2X3BaVEY5WjA4YWI0Nnlvb05obkNPbGNHRVdOdXQxaWd5QQ?oc=5",
-   "linha": "Expectativa do mercado para o IPCA em 2027 passou de 5,32%, na semana passada, para 5,38%. Previsão para Selic foi reduzida de 13% para 12,75%.",
-   "trecho": [
-    "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros.",
-    "As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores econômicos do país, que o Banco Central (BC) faz semanalmente com agentes do mercado financeiro, como bancos, gestoras de recursos e corretoras."
-   ]
-  },
-  {
    "titulo": "Brasil: Senado autoriza empréstimo de US$ 278 milhões com o BID para modernizar a gestão fiscal",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZXlRN0JqWjhKRU5sdlU1Q0FrejJOVFczVlk2djRwd2xHamdxUFNvS0hHVU10YVk2ekoyNGdHWEtLTkdPODVWcHdCYTRrQVBHYmp0UTE5YW02elFKQWhibzd6TDhxZk03R182U05PbVlBSEVwUGVIcExFc3ZnOVBSQzE4Y2x2V2xNWjlyTl9MMzA3Ylh3ZU9BVHJBaUVrdUZ2SGZxamI5LTZrT01yU1lQZm1kMVBiRmtYYUdNXzh4dWhNOE5ScndLRUJ2bTM?oc=5",
+   "link": "https://prensamercosur.org/2026/12/21/brasil-senado-autoriza-emprestimo-de-us-278-milhoes-com-o-bid-para-modernizar-a-gestao-fiscal/",
    "fonte": "Prensa Mercosur",
    "fonteId": "contabilidade",
    "data": "2026-12-21T13:28:26.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "O Senado autorizou, em 15 de dezembro, que o governo federal contrate um empréstimo de US$ 278 milhões junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos vão custear um programa de…",
+   "imagem": "https://prensamercosur.org/wp-content/uploads/2026/12/brasil-senado-autoriza-emprestimo-de-us-278-milhoes-com-o-bid-para-modernizar-a-gestao-fiscal.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZXlRN0JqWjhKRU5sdlU1Q0FrejJOVFczVlk2djRwd2xHamdxUFNvS0hHVU10YVk2ekoyNGdHWEtLTkdPODVWcHdCYTRrQVBHYmp0UTE5YW02elFKQWhibzd6TDhxZk03R182U05PbVlBSEVwUGVIcExFc3ZnOVBSQzE4Y2x2V2xNWjlyTl9MMzA3Ylh3ZU9BVHJBaUVrdUZ2SGZxamI5LTZrT01yU1lQZm1kMVBiRmtYYUdNXzh4dWhNOE5ScndLRUJ2bTM?oc=5",
+   "linha": "O Senado autorizou, em 15 de dezembro, que o governo federal contrate um empréstimo de US$ 278 milhões junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos vão custear um programa de modernização da gestão…",
+   "trecho": [
+    "O Senado autorizou, em 15 de dezembro, que o governo federal contrate um empréstimo de US$ 278 milhões junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos vão custear um programa de modernização da gestão fiscal conduzido pelo Ministério da Fazenda.",
+    "A iniciativa prevê unificar bases de dados, atualizar os sistemas de informação e reforçar o planejamento e o controle das contas públicas.",
+    "Parte do montante será destinada à capacitação das equipes dos órgãos responsáveis pela administração fiscal."
+   ]
   },
   {
    "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
@@ -748,28 +724,15 @@
    ]
   },
   {
-   "titulo": "13º salário: segunda parcela cai hoje; veja o que fazer se não receber",
-   "link": "https://www.em.com.br/economia/2026/12/7556635-13-salario-segunda-parcela-cai-hoje-veja-o-que-fazer-se-nao-receber.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-18T14:11:00.000Z",
+   "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
+   "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-18T12:23:00.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHBRS3B1RGdFOXU4Zm9uM05tTnBzTUpvd2NsVEVzOWJiUzgxMkR3bURXbFJxenBva0ZBTGNmWFpBWlE5eHpvR05uLUl6Q1BLMHplOVpZT2U1RmRWdUZtOC11ZWdmUFFyeEtUQU9NTFloVXoxWmpTZy1WdHFJMjZSYWx1TUZySXpXeEpiOU5XSC1NVE5KcjQ4eDk0d1VsR0hsSHoySXdfdmVRYXRaRUh3VG5NYU5HZGRld1d30gHAAUFVX3lxTE5sbF8yeVR2SXgwREZycWJPZHBkVUdKbGpmXy05eG9kUEhPVmNaVGN3Z2dKTmN0TEFtVmVoYlFnNjd0WWlJUkx4ZTBubGpsV1JSMDBwNFZGcVBub21LM2ZWYk1tb0dfV0lsRVVhcVJra3FBMWJBQi1oSDZvUTUyRnlicjFPellFOEdKLVI2UTJZWERTZl9UclRlbUplNkpfemdvYUF2eF9sbjAtblB0QV9NYW55endNYWlqMzJYRFV5bg?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "LCI e LCA vão pagar imposto de renda? Renato Junqueira explica a regra de 2027",
-   "link": "https://www.em.com.br/networking-e-negocios/2026/12/7556534-lci-e-lca-vao-pagar-imposto-de-renda-renato-junqueira-explica-a-regra-de-2027.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-18T11:02:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaTZjUGZHWHI0ZG1XT2wza1BwQXczaEQzeFMwU25ST2h6S3ZlUUJ4Q0UxQmg5RS1lcVQ0X2RoVDVJMW1KRkVlLXk3c1ZKYkVwblBYMUkwU09KaWJxRWN6ZVdzeXpCc081aEFFTl9MVTZDSEtGQ0lJY04xeE1yRk9zdVNHSTBScGVvc09jaDB1QjZCaUZxbGk2aVQ2cnZSa1hrVnVSTjBBRVZnTTB5OElKZ0VuTV9fUHBxa3VQYWdvTEpfdVdfWXZoWEV1dXR1aUQ3ajZPOXdJTHZkZ9IB3wFBVV95cUxPeWt1UWFxT0otVUlVTjk4bU9WNkkwaXVtRkc1ZkVPaEI3VGM2V1RBOUNpME95Q1Jlc2Z2anlqb3dWalhhRll2OXZxb0xuMmZxbk9mVGRxcXZXRnlJcm9ad01aNnYzR3c5YVU1NWRRRXFGWVQ2bzAxdmtQMGJnYVM0aFFnbFBfbGt0eE00TVZJbXlNVUlyVUdwb0NpRnI3R3NkRlNWbUFmMXQzdnBHb19ZU3RLOVJNUGloakdlTENKZGwzTGtfZmJ3VVZDR2pJcUFJTE9DUDNXZUVaNFhneVVZ?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEc1ODBDY1RTSzhreDB2MlB6d1JiWnZQS3ZnMHk4SWR0cFBudlRNd09DclJLcGJOandFVVlJVGRoVDZWV1JrRU8xQldUR3Brb3VBVDRyanVBVllLekZ3TVBtbTdvMHlRX2cwQ1BodFhBSlZnVFpqdndvNVNDX1IyN2xnR0pBdmQtMWU0eWVWNUpVVW9ZZW15bVp4VUFGblpzWnowVjRxQlpRQ3Q2c3VNSTNtUnZ6UQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -787,19 +750,6 @@
    "trecho": [
     "O Governo de Minas e o Ministério da Educação (MEC) firmaram, nesta quinta-feira (17/12), acordo em audiência de conciliação no Supremo Tribunal Federal (STF) sobre os procedimentos para a comprovação do cumprimento das metas do programa Juros por Educação, no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag). O acordo será submetido à homologação do ministro Gilmar Mendes, relator da ação no STF. O entendimento estabelece que Minas Gerais tem até 31 de março de 2027 para concluir os registros de frequência dos estudantes no Sistema Nacional de Informações da Educação Profissional e Tecnológica (Sistec) e apresentar o relatório de comprovação do cumprimento das metas referentes a 2026. Das 112,9 mil matrículas com as respectivas frequências que precisam ser registradas, mais de 100 mil já foram contabilizadas pelo Estado no sistema do MEC. Durante a audiência, ficou reconhecido que, uma vez comprovada a frequência mínima exigida dos estudantes, Minas Gerais superará as metas estabelecidas pelo programa para 2026."
    ]
-  },
-  {
-   "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-17T19:55:17.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa0Z2aFM5N0JFZjdUUlNoVElkX1F0TlRzQUk4ZGdKZkZuREZBM1NNWmh2U2dSRktQX3d6WWNuX1lDMjlxX195SEpIbTlwUEg2cGZJX05UdTl6WE9uVUIyVkU3emFjdExGdUlhUlpST1EyVlV3V1Z3eHg1TG9VNWxQNWJZcGxlUkpYc0JTc0Y2UXB0Wl8tclZzRENCa3kxMWM4dmtBaW1QcDBvcW1iaUJxU3VqaHp5cDZwaDRfRjZxX0NTM3NsYlpuUEd6bVRJZlRWS01VeDlTdDdod1FU?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
@@ -1400,6 +1350,19 @@
    "trecho": []
   },
   {
+   "titulo": "Vai a Plenário empréstimo de US$ 90 mi para Goiás modernizar gestão fiscal",
+   "link": "https://www.saogoncaloagora.com.br/noticia/252522/vai-a-plenario-emprestimo-de-us-90-mi-para-goias-modernizar-gestao-fiscal",
+   "fonte": "São Gonçalo Agora",
+   "fonteId": "contabilidade",
+   "data": "2026-12-08T23:04:04.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3lSanlMV1QzRDhPSDZtbF9SVF9QMzkyZW5KZkxhdk5JeVUta3lhWDM3WFIwc1RsMkRiQjBzZGhpUWpTbmlZWTdrXy1FODBubG9DTGFybHFUeGhPN3RiN09acmtVTTE1X2F4X2VIdWlfVkk4UGxQd1lUOEdkX1VRYm9YYzQtRVJuNlFmNXk3Tk8tcGZKZzlMRDJPbmRpdWM1V3ZlMkNKNjN6NjFwSzJheEl4cmNRODdTNDZ0N19rUU8?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Novo ajuste fiscal do governo terá impacto no FPM, na educação e em repasse direto aos Municípios",
    "link": "https://cnm.org.br/comunicacao/noticias/novo-ajuste-fiscal-do-governo-tera-impacto-no-fpm-na-educacao-e-em-repasse-direto-aos-municipios",
    "fonte": "CNM",
@@ -1680,16 +1643,6 @@
    ]
   },
   {
-   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-11-30T16:58:25.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
-  },
-  {
    "titulo": "Municípios podem consultar resultados da Complementação-VAAR do Fundeb",
    "link": "https://portalamm.org.br/noticias/municipios-podem-consultar-resultados-da-complementacao-vaar-do-fundeb",
    "fonte": "AMM",
@@ -1729,6 +1682,19 @@
    "imagem": "",
    "tema": "Auditoria",
    "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ0cyNzU0NXp6aHpyV25ueVZjVDY5RkliWU9RZ0c3RTZnTDUwS2RfeWNqMkFwWlo4R1BUNHZXdzN0VDI2RWN2aWRKQVlSN0xqZXlSWWhJM2g0bXkyZC1KNktMRGtaZWU5aU5iS2tCaUktVmVLU2ZBb0ZhazRkTjFUUmtaMmpHcms2cDZ5LVkwQjlTN2hqSHBRazBnakQ1LXNJb2lRODNfSmhzMS1YWElkQWFHYVpmRG9zUkxGdlNQa09WbGVOOXRzVkVGV2pWME9W?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Além dos números: controle externo debate como medir o impacto efetivo das políticas públicas",
+   "link": "https://atricon.org.br/blog/alem-dos-numeros-controle-externo-debate-como-medir-o-impacto-efetivo-das-politicas-publicas/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-11-24T20:06:56.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUJva0ZoVzBua1drN3BGWXVqMTlLWUdIUkp3bFRfakpFMkw0WVNnX2ROQkU0Umt4MXVab1ZHeDFBS2Ryd2owX0thZlotNWRIdWk3RUlPdU5GcWw5WmROSFVaRXhfRk1wWmpFVXZXNklrR2NOY2tZME1XVXNLdURjY2VwZFdnTWF1MkhWQWpKOW1OTkI2UzNKelJ0VUlrUHhaUHdmSllTb09vV2tFWV9EV0R2d0VTb2JUUmdxcFVB?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -1861,6 +1827,82 @@
     "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
     "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
    ]
+  },
+  {
+   "titulo": "TCEMG revoga suspensão de licitação do transporte coletivo de Juiz de Fora",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629327",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-11T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629327.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlpaSWJCSFd0ZlIxWE0wZWJGa29WVXg1LVVhQ1B5U1RTWVlqX3NaaGlXZjBELWlpQVZuZGdvQ3ZsMDZRRThWT3FhRlQ4a3FfazhwUHBaMjdwN2lnMno1SHJWdV9PWkJkSTNkY1lpWklGV2h5b0VIOFVjQU15R3Z6NU5aZUd4VnpMNWdUVUtncnVxY21PU3MyaFV1eTJxblhSVE9BVEZXZEp0N0JMbGgxbFdNZkE2dDhnV0xWZlNrRVpzQQ?oc=5",
+   "linha": "",
+   "trecho": [
+    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
+    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
+    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
+    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
+    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
+    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
+    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
+   ]
+  },
+  {
+   "titulo": "Operação Rota Segura divulga primeiro raio X da fiscalização no transporte escolar em municípios mineiros",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629322",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-11T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629322.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ09aeWU1RzJ5S3h6V2Q4NlBJaWxrck5yaUZ1ek9aY2NvOUdyeU9RemlIZEVuT2lCSHJFaUFUYmMyNGY2dFJIY0pXS1N0djhwMGdJM0hqM1BXQ1hLNTRVNHFTUjRfRl9WaFdkS2k2Ymdva1VRQXh4MHVGbkxjOWRzNWpSbjNrSlMxNkFyX1JMT1F0eXdTRGpPNlhrVUdyZkxzZXA0dVJ3YmlyUkJrbXNkazRyU3lzNmozVzJpUkFhbloyWUdkUEtzZnBDQjF5bkd5Mno5ZkxLOHN0bDAtSzJfM2FfdmxRRVJROXhZ?oc=5",
+   "linha": "",
+   "trecho": [
+    "Às 16h desta quarta-feira (11/11) o Tribunal de Contas do Estado de Minas Gerais (TCEMG) divulgou os resultados iniciais de dois dias da operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar em Minas Gerais, a mais recente auditoria do Tribunal mobilizou mais de 50 auditores e já fiscalizou 20 municípios distintos, geograficamente distribuídos por todas as mesorregiões do estado.",
+    "Os municípios visitados pelas auditoras e auditores foram Água Boa, Arinos, Bonito de Minas, Caldas, Caraí, Conceição do Pará, Itamarandiba, Januária, Manhuaçu, Minas Novas, Muzambinho, Novo Cruzeiro, Paracatu, Piranga, Porteirinha, Prata, Rio Pardo de Minas, Rio Vermelho, São Francisco e Teófilo Otoni. A partir desta quarta-feira, as equipes iniciam o deslocamento para outras 20 cidades mineiras.",
+    "Após 40 horas - as fiscalizações começaram simultaneamente às 8 da manhã da terça-feira (10/11) nos 20 municípios - foram identificadas 2.732 irregularidades, classificadas pela equipe de coordenação da Operação em três categorias: falhas de gestão (12,11%)…"
+   ]
+  },
+  {
+   "titulo": "Evento no TCEMG debate o papel das instituições no desenvolvimento e na garantia de direitos da sociedade",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629320",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629320.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUENlYkhGVmpmeXdxMHJ0OFZ1UXNFU3l5MDJfZ3VSelI5dGE1aVFrblM2RDNOczNFSldBaktFcy1ZUE5oRVpzUVowbHNSWi1VUlNveFF1WllvckVyMjJVY3NKb0R0amRjemp4V1EzNlJYTVNmNkYxRnI4WjBtVUZfR3V5TnJKOHNJZUlrVGRTVjAyTzBZeTZZVkp2dlp5Zk5uT1FhUnotNGpkMGRZSklabExBbFRuSFg3SkpHN09FWlpsQmRBWms5M3NRS2RSWXdMU1o1UDhfTDhDdkNkWFVGNEpZM3hfUHpmNlpN?oc=5",
+   "linha": "",
+   "trecho": [
+    "Com foco no papel das instituições para a promoção da cidadania e a garantia de direitos, a sede do Tribunal de Contas do Estado de Minas Gerais (TCEMG) sediou, nesta segunda-feira, o II Colóquio Internacional de Controle Externo: Instituições, Desenvolvimento e Efetividade das Políticas Públicas.",
+    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
+    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
+    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
+    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
+    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
+   ]
+  },
+  {
+   "titulo": "TCEMG coloca lupa sobre o transporte escolar: dos documentos às condições reais dos veículos",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629317",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629317.JPG",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVXRWY1NPakJLaWpKNWhUcVQwNVEyVUpQSzRrMlV0M25GdnYtZ0lXQ0lMd1hGbkp3MVZlRHJVcWRkUHRmNFJiVk4tQ0dKb01FQTRBZXJsZU40eUNPX3Jad3h0aHFibnFESlJRcUhlX1NoVW5RM3Y5d01MeUtRdDd2Q2hhV1p4ektGRm1MT2FlRTdJNTFSNFdzZV9BbFV3bVAtenhLNHBoVnZ5TEtUdU1Edm05NGo1Q1FBV3JBZ2FiX2dWQlhsb2JZRW9YLWd4LW5JZFVqQWFJRzBkdw?oc=5",
+   "linha": "",
+   "trecho": [
+    "Denominada Rota Segura, a operação vai avaliar contratos, situação dos veículos e habilitação dos condutores, percorrendo todas as regiões do estado",
+    "Nesta terça-feira (10/11), o Tribunal de Contas de Minas Gerais dá início, a partir das 8 horas, à Operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar destinado a estudantes das escolas públicas em Minas Gerais, a mais recente auditoria do TCEMG mobiliza mais de 50 auditores e vai visitar, neste momento, 20 cidades mineiras em todas as regiões do estado.",
+    "Juntos, os municípios fiscalizados transportam diariamente mais de 50 mil estudantes e receberam, em 2025, mais de R$ 200 milhões em repasses do governo do Estado para prestação do serviço de transporte escolar público.",
+    "Auditores e auditoras colocam a lupa em contratos e repasses financeiros. Também entram no radar do Tribunal as rotas, os diários de bordo e informações sobre consumo de combustíveis e manutenção dos veículos."
+   ]
   }
  ],
  "agenda": [
@@ -1924,21 +1966,17 @@
    ]
   },
   {
-   "titulo": "Espaço Aberto do Centro Cultural TCU oferece oficinas de arte neste fim de semana",
-   "link": "https://portal.tcu.gov.br/imprensa/noticias/espaco-aberto-do-centro-cultural-tcu-oferece-oficinas-de-arte-neste-fim-de-semana",
-   "fonte": "TCU",
+   "titulo": "Pronunciamento em seminário nacional sobre gestão pública",
+   "link": "https://atricon.org.br/blog/pronunciamento-em-seminario-nacional-sobre-gestao-publica/",
+   "fonte": "Atricon",
    "fonteId": "agenda",
-   "data": "2026-12-04T08:00:00.000Z",
-   "resumo": "Com atividades inspiradas no impressionismo, programação educativa de dezembro propõe aos visitantes intervenções artísticas com canetas acrílicas e criação de cadernos de bolso",
-   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/isc.png",
+   "data": "2026-12-04T17:05:10.000Z",
+   "resumo": "",
+   "imagem": "",
    "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMEdJRkVpOF9uTEdJczhOT1VULS1IZ09KNXhqc01Pa2xEaHVVTzItbkhNbGVMM2JfazA5WUYtNF9CYnh6T3JCZmx0TGNoeVR6a3RrVlZVNm5qTjNRa3c3UDc2eHZoME9yX3A3WWRJcDFFc2dteWl4aFJVNmJ5a0R1eUdubXJZY3IxMDdGal90QWxBVjNWbEhMckNPR19CYUgxdy1xWHdmWTBGWHdXV1l1X0JyRjJzYW9WM0taNkZ6RmtaaXM?oc=5",
-   "linha": "Com atividades inspiradas no impressionismo, programação educativa de dezembro propõe aos visitantes intervenções artísticas com canetas acrílicas e criação de cadernos de bolso",
-   "trecho": [
-    "Da experimentação com cores à criação de um caderno para guardar ideias e desenhos, o Espaço Aberto oferece duas experiências artísticas neste fim de semana, no Centro Cultural TCU. Promovidas pelo Programa Educativo aos sábados e domingos, as oficinas dialogam com a exposição \"Renoir\", em cartaz até 14 de fevereiro de 2027, que reúne 11 obras do pintor impressionista francês.",
-    "No sábado (5/12), será realizada a oficina Vanguard. A partir de obras consagradas da história da arte, os participantes serão convidados a fazer intervenções artísticas com canetas acrílicas, reinterpretando as imagens por meio de referências à estética impressionista. A proposta é experimentar novas possibilidades de composição e conhecer características desse movimento artístico. Neste dia, a atividade contará com tradução em Libras.",
-    "Já no domingo (6/12), a oficina Ateliê de Bolso convida o público a criar seu próprio caderno portátil. A ideia é produzir um pequeno ateliê que possa acompanhar os participantes em seus passeios e servir de suporte para registrar, por meio de desenhos, cenas, ideias e momentos…"
-   ]
+   "g": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWg0Q0tqWEgwSzhjV2ZZWGQ4T2U5THcwclJ5a2dKVW82d2dnWW9PbXdWd01UNmtkWjQ1OTVCaVFOazJrVlJtVk13Z2lQaVZJS1RVVzBxWjZRSHZWZERWbjN1d3FTZF90N283d29jVW1tejVBX0tCT01wYm8yTEZiTDY2a0Z1cU8xNUxGRkVpbw?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Abertas inscrições para o Imóveis Públicos Summit",
@@ -1990,6 +2028,19 @@
     "Mestrado Profissional em Ensino de Ciências abre seleção para turma de 2027",
     "A Coordenação do Programa de Pós-Graduação em Ensino de Ciências – nível mestrado profissional (Mpec) publica edital para ingresso na..."
    ]
+  },
+  {
+   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
+   "link": "https://atricon.org.br/blog/uniao-e-fortalecimento-do-controle-externo-marcam-encerramento-do-x-encontro-nacional-dos-tribunais-de-contas/",
+   "fonte": "Atricon",
+   "fonteId": "agenda",
+   "data": "2026-11-30T16:58:25.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Encontro Estadual da Mulher Contabilista > REFORMA TRIBUTÁRIA > OPORTUNIDADES > PROTAGONISMO > LIDERANÇA",
