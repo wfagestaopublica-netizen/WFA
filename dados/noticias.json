@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T00:25:48.785Z",
+ "atualizadoEm": "2026-12-24T08:55:16.991Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,14 +89,33 @@
  ],
  "itens": [
   {
+   "titulo": "TCE-MG suspende licitação para modernização de semáforos em BH",
+   "link": "https://conexao424.com.br/tce-mg-suspende-licitacao-para-modernizar-semaforos-de-bh-apos-suspeita-de-irregularidade/",
+   "fonte": "Conexão 424",
+   "fonteId": "imprensa",
+   "data": "2026-12-24T02:48:52.000Z",
+   "resumo": "Tribunal de Contas suspende licitação para modernização de semáforos em BH por suspeitas de irregularidades, sem previsão de retorno.",
+   "imagem": "https://conexao424.com.br/wp-content/uploads/2026/12/tce-mg-suspende-licitacao-para-modernizar-semaforos-de-bh-apos-suspeita-de-irregularidade-1798080526.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHd0SXB4Z1VXdkRVUlc5TEJ6TlAwMzdMWUxFQjExYTNNOW5uMXJUaFdXcFMwYVBiM1hkMXpMbDJKMVZDTEVrb1JYbEkyNFMwaTFwUlROQk1QZFlNRDlrQ3NvdndQRE9oWjJ4YVJrQzNHRjBEQUFSQW00eDZkZHBLaGEwX2xYSElZSGh2ckZPWFJSMTd1YVRvZzZ3ZVQ5R2JlcVZzOW5hdmM1YmhUbUdxR0MwQlFJcG8?oc=5",
+   "linha": "Tribunal de Contas suspende licitação para modernização de semáforos em BH por suspeitas de irregularidades, sem previsão de retorno.",
+   "trecho": [
+    "A Prefeitura de Belo Horizonte (PBH) suspendeu uma licitação para modernizar os semáforos da capital, após determinação do Tribunal de Contas do Estado de Minas Gerais (TCE-MG). A decisão foi publicada nesta quarta-feira (23), no Diário Oficial do Município (DOM).",
+    "O processo, conduzido pela Empresa de Informática e Informação do Município (Prodabel), previa a contratação de uma solução para modernizar o sistema semafórico da cidade. O edital estabelecia um registro de preços com validade de 12 meses, prorrogável pelo mesmo período."
+   ]
+  },
+  {
    "titulo": "TCE-MG barra licitação para modernizar semáforos em Belo Horizonte",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZG1CTWZFeW43QjJHVHhCaWFqYm1ROGhpZXduVHZ1Y1VScktyTllMUWk4eDJ0ZWdFSUdPcG0zbUxKZ0VEM3VJX2p5eHFzdHltR2xZZ0JaN3BndGtac0N3REgxMkpPajctcDZEMVQ2aDRfYjJLaFlsdUN1Tkx6TFpDdlYtNnFMcTdPM2FsMG9IUE5qSHBUemN3MVRPY3QxWWdOLVptNVhEdmMxd3VVOFNyN3ZIOEtrMlHSAbwBQVVfeXFMT2Y4c1BoNzRObTdtN1NBWWJIdHFTLUsyOFRhM1VzRHhDTUwxWDNMU24tLWNtMkE1NEd0SWllemVWa3pJOVk4NHJZdTFBaWhkbHN4N2FmOXBUVkZ4ZG9UUGo2d1Qta1hKaFpFQjM3TzNzMTJ3ZDJicFY1Z3NIMVJWbG0xbkdVa3Z2eTdPVFB1QlR3QXAxcEJMTEtwWFExVW5zb3NiTjhEQVpzSVRkYnVaWUJiaV81VFhWeUc1ZW8?oc=5",
+   "link": "https://www.em.com.br/gerais/2026/12/7559016-tce-mg-barra-licitacao-para-modernizar-semaforos-em-belo-horizonte.html",
    "fonte": "Estado de Minas",
    "fonteId": "imprensa",
    "data": "2026-12-23T20:09:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo"
+   "resumo": "Decisão ocorreu após denúncias de irregularidades no processo; Probabel afirma em nota que seguiu todas as regras de forma legal",
+   "imagem": "https://midias.em.com.br/_midias/jpg/2026/08/31/1000x1000/1_whatsapp-image-2026-08-31-at-08-30-53-67558692.jpeg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZG1CTWZFeW43QjJHVHhCaWFqYm1ROGhpZXduVHZ1Y1VScktyTllMUWk4eDJ0ZWdFSUdPcG0zbUxKZ0VEM3VJX2p5eHFzdHltR2xZZ0JaN3BndGtac0N3REgxMkpPajctcDZEMVQ2aDRfYjJLaFlsdUN1Tkx6TFpDdlYtNnFMcTdPM2FsMG9IUE5qSHBUemN3MVRPY3QxWWdOLVptNVhEdmMxd3VVOFNyN3ZIOEtrMlHSAbwBQVVfeXFMT2Y4c1BoNzRObTdtN1NBWWJIdHFTLUsyOFRhM1VzRHhDTUwxWDNMU24tLWNtMkE1NEd0SWllemVWa3pJOVk4NHJZdTFBaWhkbHN4N2FmOXBUVkZ4ZG9UUGo2d1Qta1hKaFpFQjM3TzNzMTJ3ZDJicFY1Z3NIMVJWbG0xbkdVa3Z2eTdPVFB1QlR3QXAxcEJMTEtwWFExVW5zb3NiTjhEQVpzSVRkYnVaWUJiaV81VFhWeUc1ZW8?oc=5",
+   "linha": "Decisão ocorreu após denúncias de irregularidades no processo; Probabel afirma em nota que seguiu todas as regras de forma legal",
+   "trecho": []
   },
   {
    "titulo": "PBH suspende licitação de semáforos por ordem do TCE-MG; Prodabel responde",
@@ -112,6 +131,19 @@
    "trecho": [
     "A Prefeitura de Belo Horizonte (PBH) suspendeu o processo licitatório voltado à modernização do sistema semafórico da capital mineira após determinação do Tribunal de Contas do Estado de Minas Gerais (TCE-MG). A oficialização da medida foi publicada nesta quarta-feira (23 de dezembro) no Diário Oficial do Município (DOM). Em nota oficial, a Empresa de Informática e Informação do Município (Prodabel) reafirmou a regularidade do edital."
    ]
+  },
+  {
+   "titulo": "IRPFM: minuta prevê novas regras para altas rendas",
+   "link": "https://www.contabeis.com.br/artigos/81619/irpfm-minuta-preve-novas-regras-para-altas-rendas/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-23T16:30:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEItMm5nd1IxRy1qalljVFliRmp2ZU9GTmdNU1R0VDAtZmRBUVY5VVlyZkttblJzUEd5M2NDVml1dTA3SGdsSWZyV290R1FHSlBNYmhEOFFQa1drVVZMSGVadFphbWVpYjNXcU05TEhfWmVOWVMwRUxSZVRaLWhHNzB2cDN2a3B1aEFFdU96dVFhSTJYN3FKVg?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "TCE-MG determina suspensão de licitação de semáforos em BH",
@@ -320,6 +352,32 @@
    "trecho": []
   },
   {
+   "titulo": "Fechamento contábil de 2026: checklist para contadores",
+   "link": "https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-22T14:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUkl0TThsZ01xSUU4RDgxWGRETEhDSnJDTEIyVVZkZUYxX0gyR0xqMjI4OFhQR0R6Rjk4aG9xVlVfT1NPbEljbG9TR2QxY1F5SGl2aHdld2xMajlYWlg3LWtBRDY2WXl4SWZDb2dpQ0thczE1Wm8yTG1GcThDTHNsZU44cUJzYTdZai16NE1McG10UDRRY2xRV2ZYLTRWSE0?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-22T13:47:38.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUNLZlNjeHhVYW1uLU9jeVA3RWJ3eHd1R1pqcW1BWkF2WmFJbGhuRURnSjc4dkN6SUxhdDhmYjNNUXRwRXp1dW43S3V4eFAxLVNKQTNxanlKODZmS0FDYTBZV0ZEQlY2Ykl2VkhYd1FNbTRzMmdBVHhFRTFWbWlPUmpDclNxM2R1OGJ1Q0llZkRCd19oSUFtM3pTdnJ3Wl8xQ25xeHpacjQ4Qll6RXJEV0Z4TklrQzBEeUhJUzFmNXVNMTVvVngw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "GloboNews: Vice-presidente do TCE-SP fala sobre fiscalização de emendas parlamentares",
    "link": "https://atricon.org.br/blog/globonews-diretor-marco-aurelio-bertaiolli-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
    "fonte": "Atricon e IRB",
@@ -393,28 +451,15 @@
    ]
   },
   {
-   "titulo": "Curso de pães nutritivos do Sebrae-SP conquista participantes e abre portas para o empreendedorismo em Itapeva",
-   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-paes-nutritivos-do-sebrae-sp-conquista-participantes-e-abre-portas-para-o-empreendedorismo-em-itapeva/",
+   "titulo": "Curso de instalações elétricas do Sebrae-SP abre oportunidades de trabalho e empreendedorismo em Itararé",
+   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-instalacoes-eletricas-do-sebrae-sp-abre-oportunidades-de-trabalho-e-empreendedorismo-em-itarare/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-21T23:24:01.000Z",
+   "data": "2026-12-21T23:24:02.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWng0YUJ2RFRXTTVyZ1ZLTDJlNEFRNzFXWkVNTHltSWx2dEtWc19UOVF6MlQxeWZpM0VJR0dYOUZheXAxRG9WZ05heFB1Z3pYTFE4R0oxWEZDMDlpQ3IyZXBBUDJlRlhMWGFVRXZZZUNyZG91bThLZ0VqMHQ3M2VBVXpQak03X25HMV9nMHViUS1GeXZJaVRNQ0tHSUtJOWRtT19aVldCQ2FsQS1xUTFpNGJKaWdzeXZCVDVjaHhKbmRxOG9KZ2lnbkxQenBiR1VLQ3BlS0g5MnN0WVp5ZDRvb2twb2g1aU1QQzRwYU1YWDVzYTltVDB2SQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T22:37:36.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU1NLMlY5U1VfRU8zd3NOS29SX0NiNEY0emJ5b2RBNDNmRVJEY3FmN0RYV2RBZXFvREhIYkJHdy0zcHRqS2NGdmVWcGNNVnFkVUVnU2ZxYWhOaDdWdk9QaDlJMGlFYlBrMjY3bXdua1RxQVh6NktKYUZjRnpIdGRrQ0JrN0pYX0lRZjMySVB6UC1wZjN4QTJfVzFxX2VsaVpTb2Jmakc5U3lhdUo5WFNzbHctazdBTG9VSl9lWXpBVFZrQVc4QXk4VHdoOTJnYUJ2QzdqcU1CcTR2TjkyVWVwOQ?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOVRWejJmM0lnNXhKTzBYQkx2b1lDSWhYNmNkS1JhbVZ1dEpOS250c0Iya29HaFM1ejgzN0JPeVpiN1dGeC1xNllfMGFETG1DOHBuZ25SbnA4YkQzMmZtTjB1ZE1ZN3FrWnVrcWZHVFk0dW03T0x2amhSUE80dm5aMnh5MjAxRWZTbmJRUk5mMzZoYURfdmxOVmJhUUNrQjFud3RfWFQyVjFJZDhxWXY3VG1zY2paUXp4MFdjQzM2VTBua3hWRVN6VXNibjRxLTA3ckhlZVFIWWl1MHBJdXVFMlEwbTdJRVY0LXpQblluYzM?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -517,23 +562,6 @@
    "trecho": []
   },
   {
-   "titulo": "Brasil: Senado autoriza empréstimo de US$ 278 milhões com o BID para modernizar a gestão fiscal",
-   "link": "https://prensamercosur.org/2026/12/21/brasil-senado-autoriza-emprestimo-de-us-278-milhoes-com-o-bid-para-modernizar-a-gestao-fiscal/",
-   "fonte": "Prensa Mercosur",
-   "fonteId": "contabilidade",
-   "data": "2026-12-21T13:28:26.000Z",
-   "resumo": "O Senado autorizou, em 15 de dezembro, que o governo federal contrate um empréstimo de US$ 278 milhões junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos vão custear um programa de…",
-   "imagem": "https://prensamercosur.org/wp-content/uploads/2026/12/brasil-senado-autoriza-emprestimo-de-us-278-milhoes-com-o-bid-para-modernizar-a-gestao-fiscal.jpg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZXlRN0JqWjhKRU5sdlU1Q0FrejJOVFczVlk2djRwd2xHamdxUFNvS0hHVU10YVk2ekoyNGdHWEtLTkdPODVWcHdCYTRrQVBHYmp0UTE5YW02elFKQWhibzd6TDhxZk03R182U05PbVlBSEVwUGVIcExFc3ZnOVBSQzE4Y2x2V2xNWjlyTl9MMzA3Ylh3ZU9BVHJBaUVrdUZ2SGZxamI5LTZrT01yU1lQZm1kMVBiRmtYYUdNXzh4dWhNOE5ScndLRUJ2bTM?oc=5",
-   "linha": "O Senado autorizou, em 15 de dezembro, que o governo federal contrate um empréstimo de US$ 278 milhões junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos vão custear um programa de modernização da gestão…",
-   "trecho": [
-    "O Senado autorizou, em 15 de dezembro, que o governo federal contrate um empréstimo de US$ 278 milhões junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos vão custear um programa de modernização da gestão fiscal conduzido pelo Ministério da Fazenda.",
-    "A iniciativa prevê unificar bases de dados, atualizar os sistemas de informação e reforçar o planejamento e o controle das contas públicas.",
-    "Parte do montante será destinada à capacitação das equipes dos órgãos responsáveis pela administração fiscal."
-   ]
-  },
-  {
    "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
    "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/21/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico.html",
    "fonte": "Contadores.cnt.br",
@@ -545,6 +573,22 @@
    "g": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa3dncFpDZFJCLTJXbkR1czFrZkVlUWNXcU1WS2ItV1VOcTJ1M2JqanVJb0VGUnhFeF9YUjlkNm5KcHRtODB4ek9SWFJBV0hkbEhlLUpqWTNkSXV2eWJqNnJkaWJwbXFqWWQ4d3hYWG1RZC1icEdzNF9WUktsQTFYWVRuNVB0bXNzWXZ0RXJFaEszQ2dkaFdGOC1QRC16VW9PZHJ2c2FNTkUxU0hMSlp6cDdycFc1cG9CT3UzTFNXUzJ3OU1ncHkxbU4wUnUyWFE0YWlEWDZRYTZiZXM5aE5MenVjRWlpeVJwRXc?oc=5",
    "linha": "",
    "trecho": []
+  },
+  {
+   "titulo": "Senado autoriza crédito de US$ 278 milhões para gestão fiscal",
+   "link": "https://veronoticias.com/politica/senado-autoriza-credito-de-us-278-milhoes-para-gestao-fiscal/",
+   "fonte": "Vero Notícias",
+   "fonteId": "contabilidade",
+   "data": "2026-12-21T12:38:44.000Z",
+   "resumo": "O Senado autorizou, em 15 de dezembro, a contratação de um empréstimo de US$ 278 milhões pelo governo federal junto ao BID.",
+   "imagem": "https://veronoticias.com/wp-content/uploads/2024/08/53923700020_d55e519cd6_o-scaled.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDVYRVpLR0Nza0w4anJIZzlEdEJmVDUtUGRvRi03X2Q3S1FwYTQwRWlZMjlNTFhNWEVkTFNuSlE3WWRFNEVRUGlOWURremduVVNLWjB4bVJ4QkpxYWcyd2tpSFBVQzJva2JTNmlsTkEtN2J2aWtKRGpuMTVRNkY2YzMtdk12NVhTelZ6LWRweWd6dEJkeVM4?oc=5",
+   "linha": "O Senado autorizou, em 15 de dezembro, a contratação de um empréstimo de US$ 278 milhões pelo governo federal junto ao BID.",
+   "trecho": [
+    "O Senado autorizou, em 15 de dezembro, a contratação de um empréstimo de US$ 278 milhões pelo governo federal junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos financiarão um programa de modernização da gestão fiscal do Ministério da Fazenda.",
+    "O programa prevê integrar bases de dados, atualizar sistemas de informação e aprimorar o planejamento e a fiscalização das contas públicas. Parte dos recursos será usada para capacitar equipes dos órgãos de administração fiscal."
+   ]
   },
   {
    "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
@@ -614,19 +658,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMV82RXNMRzNhcDZsMEkwNWhlRUJWWlJtVm5HSmM3d25CTEI3OHRfTlBVTDhlWTNhQkMwYV9nazhReVdWTWtKUjBoWTk2RExETkwwa0VhQjlGTmJ0RXl5eTJsUTcwSFR3cWFWZjM1dDFHbTc1YjFJd1ptRFhGRHNCLXpibDJuNnA2eDJUcGo1dTItNUh6RlNzYUtvODJOZVVWMnB0a1M5cHBYZw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "13º salário: empresas podem pagar depois do dia 20 de dezembro?",
-   "link": "https://www.contabeis.com.br/noticias/80406/13o-salario-empresas-podem-pagar-depois-do-dia-20-de-dezembro/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-20T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeE1qOWx0ekFpLVpaOFN3UDlMZW5seEF1QzBZanJkRS1RWkp0S1ZXTG5Ed1oycXpfSjNEQ0ZWc2NTTzVMb01raUhBcVVyM0NsSjRNOWtUUVotWWxyQ1VRdTNpT3dJdFh3NHlmMTY1ZXo1OUtodGN0TjlUN0YtcFVYZG1lM2dkSmlqQlVuSUtQVERIT1g3TGtlbXlvSGtSTGlhRnJRZ3JmQ2lIZw?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -722,19 +753,6 @@
     "A medida busca conciliar a autonomia das unidades do Tribunal no desenvolvimento de soluções digitais com a necessidade de garantir a segurança da informação, a proteção de dados pessoais e o uso eficiente dos recursos institucionais.",
     "Criar tecnologia ficou muito mais fácil. Hoje existem ferramentas que permitem montar sistemas e automações quase sem programar, chamadas de plataformas de baixo código ou sem código. Há programas usados pela internet mediante assinatura, sem instalação. Existem ainda ferramentas de inteligência artificial capazes de gerar textos, analisar documentos e executar tarefas."
    ]
-  },
-  {
-   "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
-   "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-18T12:23:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEc1ODBDY1RTSzhreDB2MlB6d1JiWnZQS3ZnMHk4SWR0cFBudlRNd09DclJLcGJOandFVVlJVGRoVDZWV1JrRU8xQldUR3Brb3VBVDRyanVBVllLekZ3TVBtbTdvMHlRX2cwQ1BodFhBSlZnVFpqdndvNVNDX1IyN2xnR0pBdmQtMWU0eWVWNUpVVW9ZZW15bVp4VUFGblpzWnowVjRxQlpRQ3Q2c3VNSTNtUnZ6UQ?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Governo de Minas e MEC firmam acordo no STF sobre cumprimento das metas do Juros por Educação",
@@ -863,6 +881,25 @@
    ]
   },
   {
+   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-16T19:08:09.000Z",
+   "resumo": "Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos.",
+   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro/simples-site.png/@@images/fbf4869c-937d-4804-828b-6fb19bacf313.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2h5SFpyVTkxZEpIS3ZuUzJpQ0ZkMF96T3pla2pySUpCS0dfNTVEYjdoNHZndEk1RTZHeFZmTHl6RXM0RWxIVzUyVzNBSkF2RU5BREptXzRRNUJJb0YtZE9zV2hMSmJxQzdEUjRiV2J1Mi1lV082MjltX3VFWGpDNjZCVGcyRTJERVhuSURQTF9leXlpN0h2azFjc3ROSmVfNFFKaWxKQTB2ejJRcVlVSnhTMFVWVVl3UFVqMHE1VnFaQ0c0SVZxUWl0U2V4b1YzcEpKaEJTV3c3ekxXZU1tOVpMeFR4cjhKRW1XX3JwTDFhcVZDbUt6SFZSX3dmQkU?oc=5",
+   "linha": "Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos.",
+   "trecho": [
+    "A Receita Federal alerta as empresas que passarão a recolher tributos pelo Simples Nacional a partir de 1º de janeiro de 2027 e estão obrigadas a preencher o módulo “Receitas Anteriores à Opção” do Programa Gerador do Documento de Arrecadação do Simples Nacional – Declaratório (PGDAS-D) sobre a proximidade do prazo para prestação das informações.",
+    "Os contribuintes devem conferir, corrigir ou complementar, quando necessário, os dados de receita bruta e folha de salários, observando os seguintes prazos:",
+    "Essas informações são necessárias para o cálculo da alíquota efetiva do Simples Nacional, inclusive daquela que será disponibilizada aos emissores de documentos fiscais a partir de janeiro de 2027, no contexto da Reforma Tributária do Consumo.",
+    "A obrigação alcança as empresas que ingressarão no Simples Nacional em 1º de janeiro de 2027 e que, durante 2026:",
+    "Estão dispensadas do preenchimento as empresas que iniciaram suas atividades em 2026 e permaneceram no Simples Nacional desde a inscrição no CNPJ até 31 de dezembro de 2026."
+   ]
+  },
+  {
    "titulo": "Sumário Executivo traz análise sobre Custo Brasil no setor de telecomunicações",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/sumario-executivo-traz-analise-sobre-custo-brasil-no-setor-de-telecomunicacoes",
    "fonte": "TCU",
@@ -876,21 +913,6 @@
     "O Tribunal de Contas da União (TCU) publicou o sumário executivo Custo Brasil no Setor de Telecomunicações. O documento apresenta, de modo resumido, os pontos mais relevantes encontrados na auditoria realizada para avaliar as principais barreiras que compõem o Custo Brasil no setor de telecomunicações e seus impactos sobre os pequenos provedores de internet.",
     "A publicação, além de conter os dados da fiscalização, contextualiza o cenário atual dos pequenos provedores e apresenta as conclusões do relatório que serviram de base para as decisões proferidas no Acórdão 2553/2026 - Plenário, sob relatoria do ministro Antonio Anastasia.",
     "O foco da auditoria se concentrou nas barreiras e políticas públicas que afetam os pequenos provedores de internet e seu ambiente de negócios. Grande parte dos acessos à internet banda larga é resultado do esforço dessas prestadoras, principalmente nas regiões mais remotas ou sem atratividade econômica."
-   ]
-  },
-  {
-   "titulo": "Senado autoriza crédito para programa de gestão fiscal do Ministério da Fazenda — Rádio Senado",
-   "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-autoriza-credito-para-programa-de-gestao-fiscal-do-ministerio-da-fazenda",
-   "fonte": "Senado Federal",
-   "fonteId": "contabilidade",
-   "data": "2026-12-16T17:57:00.000Z",
-   "resumo": "",
-   "imagem": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-autoriza-credito-para-programa-de-gestao-fiscal-do-ministerio-da-fazenda/@@images/b4fc3576-1903-4c12-b05e-b119005699b3.jpeg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdWtlMmxHT0pteFdpaG1WQVBiZkVXQi1EbjZabFU0ejBHRUY0WHg2UDBJeDhFOEJ6bkZxWkVDY0FqUkVKVnloc05aVzBVZHk0Zlk1ekw4SnV1dFJqbHN1cTU0bGY0d1M0RXYwY1V0clFuMkVBMnYzWkZwMWpWTWMxbWRsWld1NUhpcWtrb21TX0RxLS0wU2FkUmx0SUlTZERkU1F6WlhfQVdKLU11MXcwMm5ablpPd25SYVRkclI1bW5BSmhJenlxUGhRTGFNRWM?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Senado aprovou um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID) (PRS 80/2026). Os recursos serão usados para financiar o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda. O texto vai à promulgação."
    ]
   },
   {
@@ -1048,21 +1070,6 @@
    ]
   },
   {
-   "titulo": "TCE-PR e Secretaria da Fazenda firmam acordo para aprimorar gestão fiscal e contabilidade pública",
-   "link": "https://aerp.org.br/redeaerp/tce-pr-e-secretaria-da-fazenda-firmam-acordo-para-aprimorar-gestao-fiscal-e-contabilidade-publica/",
-   "fonte": "Associação das Emissoras de Radiodifusão",
-   "fonteId": "contabilidade",
-   "data": "2026-12-14T23:57:19.000Z",
-   "resumo": "O TCE-PR e a Secretaria da Fazenda do Paraná firmaram acordo para desenvolver estudos e soluções tecnológicas voltados à convergência das normas",
-   "imagem": "https://aerp.org.br/wp-content/uploads/2025/09/Tribunal-de-Contas.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdnBjQnNOVWJpa3plN1Rxc253Nm12M1psVGhLUl9FUzg5TWMxNVRTdkktZjhJTlhjd1BGdkk3MFZTY2FsRkx5REFLM0FVeTNjTDIyWngxSmFVSXZRRm5ocHpQZlNmaUJ5YVlJLWpleUhydHRiVzlacDRwNjRjZzhkNTV1bldOSEt0YVVBUmNINmRJS1FfR2FrS1lVYnZtWU9jQXBZcGlzQ2tyVy1ucjBJeFNiRjlwdGVOQ1JqRzFpWWt4bEk3WVE?oc=5",
-   "linha": "O TCE-PR e a Secretaria da Fazenda do Paraná firmaram acordo para desenvolver estudos e soluções tecnológicas voltados à convergência das normas",
-   "trecho": [
-    "O TCE-PR e a Secretaria da Fazenda do Paraná firmaram acordo para desenvolver estudos e soluções tecnológicas voltados à convergência das normas contábeis, ao aprimoramento da fiscalização da receita pública e à melhoria da previsibilidade da arrecadação tributária municipal."
-   ]
-  },
-  {
    "titulo": "TCM-BA e Atricon premiam prefeituras e câmaras por transparência",
    "link": "https://atricon.org.br/blog/tcm-ba-e-atricon-premiam-prefeituras-e-camaras-por-transparencia/",
    "fonte": "Atricon e IRB",
@@ -1172,6 +1179,21 @@
    ]
   },
   {
+   "titulo": "TCEMG suspende municipalização da Casa de Saúde Padre Damião e determina manutenção do apoio financeiro do Estado",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629388",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-10T20:23:34.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629388.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTDN2VXFMZTJ4MVlnTnFiSEtBSDFfb3FRbTkxNk16TkhULUhNV3BWUzJFdnhXR2tSZmdnUmxXOElEb0NsQWNWcEhHNGV1T2JId25xWF8wTUFsYU93UGZQbk51dXhrakRIS2V1Rk1RNHdtT0tpNy04aHdrZTdaZnpUSVdtUE5fWGtQaURXTkFRUXU3S0tpLVYtdG9NN0MzVkJRZFQ5Qlh5cmhxME1sWC1seTNVTHRZLThTMlRSelpadndxT0VhZVg1NTZvcWNCbnZ5VTU3S0NTaVlHMVVVdWZIVDAyd2ZaQ1JaRTllTE1IUzFfbzNHeGc?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) suspendeu a conclusão do processo de municipalização da Casa de Saúde Padre Damião, em Ubá, na Zona da Mata, e determinou que o Governo de Minas, por meio da Secretaria de Estado de Saúde (SES-MG) e da Fundação Hospitalar do Estado de Minas Gerais (Fhemig), mantenha o suporte financeiro, administrativo, operacional e assistencial à unidade. A decisão preventiva, referendada pelo Tribunal Pleno em sessão desta quinta-feira (10/12), busca evitar a interrupção dos serviços de saúde prestados à população enquanto são esclarecidas as condições necessárias para a transferência definitiva da gestão ao município. O processo, de número 1.221.333, tem como relator o conselheiro em exercício Hamilton Coelho e reúne duas representações: uma apresentada pelo deputado estadual Lucas Lasmar e outra pelo prefeito de Ubá, José Damato Neto."
+   ]
+  },
+  {
    "titulo": "Municípios mineiros recebem R$1,35bi do repasse de 1% do FPM hoje (10)",
    "link": "https://portalamm.org.br/noticias/municipios-mineiros-recebem-r135bi-do-repasse-de-1-do-fpm-hoje-10",
    "fonte": "AMM",
@@ -1261,22 +1283,6 @@
    ]
   },
   {
-   "titulo": "Senado aprova empréstimos para mobilidade e gestão fiscal",
-   "link": "https://www.tribunadoagreste.com.br/politica/2026/12/09/1041106-senado-aprova-emprestimos-para-mobilidade-e-gestao-fiscal",
-   "fonte": "Tribuna do Agreste",
-   "fonteId": "contabilidade",
-   "data": "2026-12-09T21:47:00.000Z",
-   "resumo": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
-   "imagem": "https://img.dhost.cloud/ls9HpWIc_oceUKxgY2EbgNcNY-c=/1200x630/smart/https://tdan.nyc3.digitaloceanspaces.com/images/607cb/f1a0065901b59c58c5719aaa1d3c39d7423.jfif?name=plenario-do-senado.jfif",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzYtZFhlQnlmR2E2UDNDZ203R0d5bzBSMnZ1NnFCZXFFcWZ1by14TlYtMW8ySTVvZzA1Tzc2dWpWZkpwaTdJa0poQUtqeWFKUUNjTEtXc0NUdnU4UklwYmFSbFd3V2F4bXpwcTNVbUFEb1JZdUNBckdZdjVSZnJpdmlGZVJjQW9FS1ctRDNJT0twSFdyYjRkYUJCRkNzMEVKdEwxUGxWek5JcFdNdXNvT2JueE4tVFpkYklwVG9R?oc=5",
-   "linha": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
-   "trecho": [
-    "O Senado aprovou nesta quarta-feira (9) projetos de resolução que autorizam operações de crédito externo com garantia da União. Também foi autorizada a renegociação de uma dívida de Gana com o Brasil.",
-    "As propostas abrangem investimentos em mobilidade urbana sustentável, modernização da administração fiscal de Goiás e Maranhão e reescalonamento de compromissos financeiros do país africano com o governo brasileiro."
-   ]
-  },
-  {
    "titulo": "TCU lança consulta pública sobre Guia de Linguagem Simples e Glossário do Controle",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-lanca-consulta-publica-sobre-guia-de-linguagem-simples-e-glossario-do-controle",
    "fonte": "TCU",
@@ -1350,17 +1356,19 @@
    "trecho": []
   },
   {
-   "titulo": "Vai a Plenário empréstimo de US$ 90 mi para Goiás modernizar gestão fiscal",
-   "link": "https://www.saogoncaloagora.com.br/noticia/252522/vai-a-plenario-emprestimo-de-us-90-mi-para-goias-modernizar-gestao-fiscal",
-   "fonte": "São Gonçalo Agora",
+   "titulo": "Senado aprova empréstimo de R$ 301 milhões para modernizar gestão fiscal do Piauí",
+   "link": "https://piauihoje.com/noticias/politica/senado-aprova-emprestimo-de-r-301-milhoes-para-modernizar-gestao-fiscal-do-piaui-473740.html",
+   "fonte": "Portal Piauí Hoje",
    "fonteId": "contabilidade",
-   "data": "2026-12-08T23:04:04.000Z",
-   "resumo": "",
-   "imagem": "",
+   "data": "2026-12-09T08:00:00.000Z",
+   "resumo": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
+   "imagem": "https://piauihoje.com/social-image/post/473740?v=1796876220",
    "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3lSanlMV1QzRDhPSDZtbF9SVF9QMzkyZW5KZkxhdk5JeVUta3lhWDM3WFIwc1RsMkRiQjBzZGhpUWpTbmlZWTdrXy1FODBubG9DTGFybHFUeGhPN3RiN09acmtVTTE1X2F4X2VIdWlfVkk4UGxQd1lUOEdkX1VRYm9YYzQtRVJuNlFmNXk3Tk8tcGZKZzlMRDJPbmRpdWM1V3ZlMkNKNjN6NjFwSzJheEl4cmNRODdTNDZ0N19rUU8?oc=5",
-   "linha": "",
-   "trecho": []
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlY1Y1VxWW1meldLTTJsZUFRSzl1YUhVS0d2R2w5T1pLUDlySjRJNm1fczlmMFJOQ1AxQXczMEpSVnl1QWcyS3FVUkdxODd5ek5ZT19mWnRjbHB3Q2FXN0Z6X1JUWlY0LU1rT21majJLQ1c4aklTb2pjaEFCS09vSVV2SkNZTTBpWldPSmFIYlhmSzNNZzBLVm14OE1tNFNxVl9sTnJGMnROdDVTQ001TTVha0JDajk0amFyU1BKUUUtVjlXcW9xX0ZCTWrSAdIBQVVfeXFMTVVSamk5Y3dmSTdEWmg1eXBldHltYWNzV0luMWxjY0FSd1MzTjJqUHJoMEx0TFp5ZERhdy1oNFRaNTk5UXhuRUozMTlHaWVobVZ6cnRBMmZ6RTZRNWRMYzNSRDYtdUtXV0VmMXV2c01JM3FnTEo5QnNsR0o4MmlZMFlpU2JaMFJCM2pNaE1mZW5FYkxFazJPVkQzaHA2MW9jS09BYmpKWHVia2wzeW1nV1F4SlJSbXBGUTcyc2VRWEcwdnZRbWw4Z2hBRTN3TTVCSjZn?oc=5",
+   "linha": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
+   "trecho": [
+    "O Piauí recebeu autorização do Senado Federal para contratar um empréstimo de aproximadamente R$ 301,3 milhões junto ao Banco Interamericano de Desenvolvimento (BID), com garantia da União. O financiamento será utilizado na modernização da gestão fiscal do estado, incluindo investimentos em tecnologia, digitalização de procedimentos administrativos e aperfeiçoamento dos mecanismos de arrecadação e fiscalização."
+   ]
   },
   {
    "titulo": "Novo ajuste fiscal do governo terá impacto no FPM, na educação e em repasse direto aos Municípios",
@@ -1389,6 +1397,44 @@
    "trecho": []
   },
   {
+   "titulo": "Farol Fazendário: plataforma reúne projetos, soluções e boas práticas dos estados e do DF na área de gestão fiscal",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0d4Wi1jUHFkc2o1ZGNUV2N3cVpSeDQyMFFVend3WTNKeWpGcGhYaWEweGdtblNpbkVkTDIwWUF3Tmg4cWdXN05kVzVLRWhqQk5tM1QzUlBoSU9IM0had0NDek01MkgxcC15ajVrWHJFQ0RZamc1UjBLVzRybllwcWc3eFVwSjdBLUdNaFhSb1hzRFhZTUhTSmY0UFk3N3ZkaUkwcG5sUlFhbHN0ak1tdkl4RXBhTkJNNGxEZTRPSnpGVGlqZmRWdjNDZkdKU0N4VTBkeERFY1NPdw?oc=5",
+   "fonte": "- Comsefaz",
+   "fonteId": "contabilidade",
+   "data": "2026-12-08T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal"
+  },
+  {
+   "titulo": "Tax tech: o que é e como transforma a gestão fiscal?",
+   "link": "https://www.senior.com.br/blog/tax-tech",
+   "fonte": "Senior Sistemas",
+   "fonteId": "contabilidade",
+   "data": "2026-12-08T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tbzA2c3RNYzYzb19xbDZ4TnlURHFIR0NjUi1SbWRkRTV2MC1DZ0xzajU3ak5RdkZhZDBNVjg2SkQxVGNzOFJ5X2ltSmM5X2JV?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública.png",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/view",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-07T20:48:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/@@images/5662d713-7feb-4787-8e88-cdb5e1d8dba0.png",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMioANBVV95cUxQT19nZnVTSkFQTWg5WkQ0aTAwbDMxdmtnSDV6RkFhTUdLUmVKSXpkSlVneG1Ub2JmZFEwOEtqV2lBT0RsM3FZSUtZRjFPak9vZktaWXRINlBSNFVKM3VwNHljOC1lb3pVU0VldmRfdVY1ZjV5NzJza1o5aUdBMGs1ZHBrVjdmSWZvaUYxdWZrNTdhOFBUeFU0cy1jMU5vOE5mT181clNseHprZnhsS0JIOXo5TEZXWTA2bUwwaG5USzhCVlNMYnJveVNRZ0R1Zm5xT0I0b1hKeEtSSElVYjBRSi10NEZvOXk0YTZmSWxsZHhnQlk1WHd1anp4YmsyUlBKSkJBTTFYU0t4bHZFYTZ1WGhSU01QSDNtQjhPcDJVdTdPLXRFUkd6LVVEWm5LNmFOLUI4eE9lb2V1eTY0em1Td2loUHd5X1U3elppSnhpazFwZjRyZFJhTElWeWVMU1Y1MXJrTlowMGl2WVpnZjVpTlRuN3J0SG5UTVBLejhtQ19RbG1ic2h4d3BfMm5leldvZmhlNW8zYlpPU1JZQ0ZMUQ?oc=5",
+   "linha": "",
+   "trecho": [
+    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
+   ]
+  },
+  {
    "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-desafios-da-fiscalizacao-do-mercado-de-bebidas",
    "fonte": "TCU",
@@ -1402,23 +1448,6 @@
     "O próximo episódio do Diálogos com TCU discute o mercado ilegal de bebidas alcoólicas no Brasil e os desafios para prevenir a adulteração e a comercialização de produtos irregulares. A conversa aborda os riscos à saúde dos consumidores, as falhas na fiscalização e as medidas necessárias para combater esse mercado.",
     "O programa recebe Cristiane Foja, presidente-executiva da Associação Brasileira de Bebidas (Abrabe), e Cézar Batalha, auditor do Tribunal de Contas da União (TCU). Os convidados debatem as formas de atuação do mercado ilegal e as iniciativas do poder público e do setor produtivo para enfrentar o problema.",
     "A crise de intoxicações por metanol, registrada em 2025, evidenciou os riscos da adulteração de bebidas alcoólicas. Segundo o Ministério da Saúde, foram confirmados mais de 70 casos e 22 mortes. O episódio também avalia como bebidas irregulares chegam ao consumidor e as dificuldades para identificar substâncias nocivas, como o metanol, que não pode ser detectado de forma confiável pelo cheiro, sabor ou aparência."
-   ]
-  },
-  {
-   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-07T08:00:00.000Z",
-   "resumo": "Ferramenta interativa reúne informações sobre o Sitai, a Rede Nacional de Integridade Pública e os programas Time Brasil e Educação Cidadã",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/@@images/5662d713-7feb-4787-8e88-cdb5e1d8dba0.png",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOalpDc3JVR29tLUI3MW9Qejc0YzRfRjN6YURMRmNJdUFjaEhuV21ZNU04THVPVjVOVGNTeHFtY09NcGJPTEttRUlQX3RicVM5N0lvOXdxX0hDSlBwdWhLWGlNZ2JTS3dMUFdIYmZlZjczOXpJLXdfUVl4bnc3ak5PbGg1MmQtRUJFd3h1VzdldDBReTY1bGdJd0FxNFh0VDZ4YkZ3Sm9vaEUxX1A5Q1VibnZYYVgybFdoVzhCNmhxa2I2YlN2c0RDOXBBSExJZ3hPdjFyQkIwSlU5UUJ3bGdwN0tWN1p4RkdNYlBOVlpEc1VFRVBvM2NfR0ZteWU?oc=5",
-   "linha": "Ferramenta interativa reúne informações sobre o Sitai, a Rede Nacional de Integridade Pública e os programas Time Brasil e Educação Cidadã",
-   "trecho": [
-    "A Controladoria-Geral da União (CGU) disponibiliza ao público o painel “Integridade em Dados”, painel interativo que reúne, em um único ambiente, informações sobre iniciativas desenvolvidas pela Secretaria de Integridade Pública (SIP). A ferramenta facilita o acesso a dados sobre ações de promoção da integridade pública, permitindo consultar informações e acompanhar a implementação de programas e instrumentos de gestão.",
-    "“A partir de agora, é possível ter acesso a distintos dados sobre o fortalecimento da integridade pública tanto no governo federal quanto nos estados e municípios aderentes ao Time Brasil e ao programa Educação Cidadã.”, disse a secretária de Integridade Pública, Patricia Alvares.",
-    "O painel consolida dados de diferentes frentes de atuação da Secretaria, incluindo instrumentos de gestão da integridade no âmbito do Sistema de Integridade, Transparência e Acesso à Informação da Administração Pública Federal (Sitai), informações sobre a Rede Nacional de Integridade Pública e iniciativas relacionadas aos programas Time Brasil e Educação Cidadã."
    ]
   },
   {
@@ -1557,19 +1586,6 @@
    ]
   },
   {
-   "titulo": "COMUNICADO SICOM Nº 31/2026",
-   "link": "https://portalsicom1.tce.mg.gov.br/comunicado/comunicado-sicom-no-31-2026/",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-12-02T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NWmNST0pIZUZ0aGlaU3Rwbno3SXBWb3RRUWthRjFhdEoxaHpVX1VXTGpXdGVHNHlaN25XN3JaMkNLcWJ4RG1xWWhhTFVFMk1RX0YxRERIdmMxWGVnVUZ4aHN5UXRDVnNiN1RoWV9oYTh3bUpYZ3AweXdybUpISWM?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Acordo AMM, TRF6, TCEMG e Caixa devolve mais R$ 2,3 mi a municípios",
    "link": "https://portalamm.org.br/noticias/acordo-amm-trf6-tcemg-e-caixa-devolve-mais-r-23-mi-a-municipios",
    "fonte": "AMM",
@@ -1609,23 +1625,6 @@
    "g": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lEckJIcG9uUlFLTkRNWEY4VGwyV1JFNHFoZUc2emFRclVxdU5Sa0NUMTlEbjFjdDN4akpkV1d6VXYyVzNUT3B4UWhJMWdqT1JUTGpjMHdaZnhMOVJHMURpbVl3dlB3SnpfTUoxcC1VQmpSQzZtQnNNa3FvNUhDUS1OX2pDN0dsejRRelNoM3p1Y004WlFLa3lWSQ?oc=5",
    "linha": "Portal de notícias e serviços da Associação Mineira de Municípios.",
    "trecho": []
-  },
-  {
-   "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-01T18:52:09.000Z",
-   "resumo": "Ações em Buritis (MG) e Bernardino de Campos (SP) incluem regulamentação de procedimentos de auditoria e estudo para utilização de sistema da CGU que auxilia na análise de licitações e contratos",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil/imagem1752.jpg/@@images/1c8a822d-099b-4386-a02e-a3a13641a5bf.jpeg",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2FUWjMxNlpkY2tNcThPWDNhZFBQM25QN3VIbVpRM1dmQ0FPVFFKREN6aW1Lekg0ZFlsWVFibllyaUVRRzA4dmFfMVpHTmxfMDlNVzZYbWZzelk2SlVTX0puWkdDYmo0V3JxclBxWll5ZjdPX29nNHZjdVdqbFR0SWtUQWt5c2VSRVlPaG9oQU1ubWFkS0pJREIxR0FlT05LUmVaYUNnUVpWU2xjYkhGVnpZTXNLb1FlMDRsRmxhV19pUXVTQVI3dDdta1JaNE45RGdlRm53?oc=5",
-   "linha": "Ações em Buritis (MG) e Bernardino de Campos (SP) incluem regulamentação de procedimentos de auditoria e estudo para utilização de sistema da CGU que auxilia na análise de licitações e contratos",
-   "trecho": [
-    "Município de Buritis (MG) avançou na regulamentação dos procedimentos de auditoria interna. Foto: Divulgação/Prefeitura Municipal de Buritis.",
-    "Organizar os procedimentos de auditoria interna e ampliar a capacidade de identificar riscos nas contratações públicas estão entre as iniciativas desenvolvidas por municípios participantes do Programa Time Brasil. Em Buritis (MG), a regulamentação das atividades de auditoria estabeleceu regras e responsabilidades para o trabalho da Controladoria Municipal. Já em Bernardino de Campos (SP), a administração elaborou um estudo de viabilidade para avaliar a utilização de uma ferramenta tecnológica da Controladoria-Geral da União (CGU) voltada à análise de licitações e contratos.",
-    "TIME BRASIL - O programa apoia estados, municípios e o Distrito Federal na implementação de medidas de integridade pública. A iniciativa completou um ano em outubro. A adesão é voluntária e permite que os participantes elaborem planos de ação de acordo com suas necessidades e capacidades institucionais, com acesso a orientações técnicas, capacitações, materiais de apoio e…"
-   ]
   },
   {
    "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
@@ -1699,24 +1698,39 @@
    "trecho": []
   },
   {
-   "titulo": "Mais de 160 órgãos públicos de MG serão premiados por sua transparência",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629354",
+   "titulo": "Suspensa ata de R$ 82,5 mi para a contratação de obras em 42 municípios",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629359",
    "fonte": "TCE-MG",
    "fonteId": "tce-mg",
-   "data": "2026-11-23T08:00:00.000Z",
+   "data": "2026-11-24T08:00:00.000Z",
    "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629354.png",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVVXWklqZ3hjQW5oU2U1V19PcjBWaFI3WVVSUGxZTDJZdEVYN3Bvb0ZhMDZfTU5EUXpmQThUOTZockpLOGFCMmRmTmpsd2pGbjdkOTg5VDBybXlFdURnNV9Ib2h5WjBtUVpLaXFRMjg1Yk9ROHRLNU1XZXRjTUJQMGlEQS1Vem5PYUdFNWpDZFBkam03bmhNVlRQWWRMcWV2bnBxazJjSlo5X0d5VHdKMS1KLS0zanlETm5zMDZXVQ?oc=5",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629359.jpg",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXpKQVJMemVMUEthOXRrWlFmb2ZSeVctZmN3RGs5ZGhRSmtBdXJ5azFmUFQ5cUUyM3RIUHFZS3NhbHNfTFF4blc4cS1VTTZSZVIxRTVsZ0VsS251QUNzT3VKbXh1dWZibEZrRHZLeFdZcHNhc0VLV3VkdElGdkdoTjVLanI5azRXb29xZTJnQjF4M0lwQzNMMUNtSVlLNURMRkphZklmODdwM0xLMU16SkJIdXpaeXZLaDh4aw?oc=5",
    "linha": "",
    "trecho": [
+    "A Segunda Câmara do Tribunal de Contas do Estado de Minas Gerais (TCEMG) confirmou, por unanimidade, na terça-feira (24/11/2026), a suspensão preventiva de uma ata de registro de preços (processo 1.221.310) de R$ 82,5 milhões destinada à contratação de obras e serviços de engenharia para atender 42 municípios mineiros.",
     "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
     "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
     "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
     "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
-    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
-    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
+    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
+   ]
+  },
+  {
+   "titulo": "TCEMG multa responsáveis em Congonhas por falhas em projeto habitacional",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629356",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629356.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2h4azJoNXhjaDdSWnZFOU42cFVpUkRDajVqcmtjUm52YU5McnNReHkxbnZPNFBETzBPVHVmRHpJblJhSFBqeUJ1UHpJbTNnVUF6UVVhZlRURkpRblcxRnFTa2hKR1dHbWlJWXNGQ3R4dS10ejR3YXVfUXNJSEJfUmFXaW04TUFkQzNOcjVQd0YtUWpQQkh2aEFHLUtiMmxIOEZYdExqTzdtNEVqNnVuQkhvMkxQSzdWWm1jd2dNZw?oc=5",
+   "linha": "",
+   "trecho": [
+    "Falhas no planejamento e na execução de um empreendimento habitacional destinado a famílias de baixa renda levaram o Tribunal de Contas do Estado de Minas Gerais (TCEMG) a aplicar multas a ex-gestores da Prefeitura Municipal de Congonhas. Em voto apresentado pelo conselheiro em exercício Hamilton Coelho, a auditoria concluiu que irregularidades no projeto básico, em aditivos contratuais e na fiscalização das obras contribuíram para o fracasso da política pública de moradia prevista para atender 328 famílias em situação de vulnerabilidade social.",
+    "A auditoria de Conformidade (Processo n. 1188092) examinou a Concorrência Pública n. 6/2023 e o Contrato n. 344/2023, que tinham como objetivo a construção das moradias para famílias de baixa renda no município. Durante a fiscalização, foram identificadas falhas importantes no projeto básico, incluindo ausência de estudos geotécnicos específicos; inconsistências entre projeto e orçamento e sobrepreços em diversos itens da contratação."
    ]
   },
   {
@@ -1768,6 +1782,22 @@
     "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) recebeu, em São Paulo, um troféu de reconhecimento por estar entre os 11 finalistas da categoria Projeto de Inovação Tecnológica do Prêmio de Inovação J.Ex 2026. O TCEMG foi o único Tribunal de Contas do país entre os indicados à premiação na categoria, que reúne iniciativas inovadoras de diferentes instituições do sistema de Justiça e órgãos de controle.",
     "A homenagem foi concedida ao ChatUAI, ferramenta de inteligência artificial (IA) desenvolvida em parceria entre a Secretaria do Pleno e a Diretoria de Tecnologia da Informação (DTI). Representando o TCEMG, receberam o troféu a diretora da Secretaria do Pleno, Flávia Ávila, e Gabriela Guerra, da Coordenadoria de Sistematização de Deliberações e Jurisprudência (CSDJ).",
     "Uma das primeiras iniciativas de inteligência artificial desenvolvidas pelo TCEMG, o ChatUAI já alcança reconhecimento nacional. Desde sua criação, outras soluções de IA foram implementadas, ampliando o uso da tecnologia em diferentes atividades da instituição."
+   ]
+  },
+  {
+   "titulo": "Cemig orienta sobre ajuda a instituições beneficentes com imposto de renda",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/cemig-orienta-sobre-ajuda-a-instituicoes-beneficentes-com-imposto-de-renda-113053",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-11-13T21:17:20.000Z",
+   "resumo": "O programa AI6%, da Cemig, apoia diversos projetos que beneficiam milhares de crianças e adolescentes em Minas Gerais (Cemig / Divulgação) Com o início do perío...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTkNuaHM4TEFHMkxOUk9US3RqNk5ySVkxazlLbnNQTzRzZ0pLLU5VNHhCSG5Zc3d6NlI4bllkQlN1SktaODUyaXNvZ2JncGhSTXdYYUVSNW85RDdNRVY3eFdKLUhmRDUyTGFrSzNWdW1vb1hMb3AtbEVMTldUaXJoeWlQX0J6MG12RTVUR2xBLV8xYjNXUmRzdlpSd1NXV1ZBQVVMaWFjNEhaWENOZU9Wem5Eakh0WnBxMmkwLU43Ylc3Zw?oc=5",
+   "linha": "O programa AI6%, da Cemig, apoia diversos projetos que beneficiam milhares de crianças e adolescentes em Minas Gerais (Cemig / Divulgação) Com o início do perío...",
+   "trecho": [
+    "Com o início do período anual disponibilizado pela Receita Federal para a entrega da declaração do Imposto de Renda Pessoa Física (IRPF) 2022, milhões de cidadãos no País deverão cumprir com essa obrigação e ficar em dia com o órgão fiscal. O prazo este ano é um pouco menor que nos dois últimos anos, e se encerra às 23h59 do dia 29 de abril.",
+    "A declaração é obrigatória para quem teve rendimentos tributáveis iguais ou superiores a R$ 28.559,70 em 2021. E muitos contribuintes desconhecem uma informação sobre a declaração do IRPF que pode ajudar muita gente: é possível destinar, no momento da declaração, até 3% do seu imposto devido em benefício dos Fundos da Infância e do Adolescente (FIAs) cadastrados de todo o Brasil. As leis federais de incentivo também permitem que pessoas jurídicas destinem até 1% do seu tributo devido aos FIAs."
    ]
   },
   {
@@ -1829,27 +1859,6 @@
    ]
   },
   {
-   "titulo": "TCEMG revoga suspensão de licitação do transporte coletivo de Juiz de Fora",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629327",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-11T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629327.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlpaSWJCSFd0ZlIxWE0wZWJGa29WVXg1LVVhQ1B5U1RTWVlqX3NaaGlXZjBELWlpQVZuZGdvQ3ZsMDZRRThWT3FhRlQ4a3FfazhwUHBaMjdwN2lnMno1SHJWdV9PWkJkSTNkY1lpWklGV2h5b0VIOFVjQU15R3Z6NU5aZUd4VnpMNWdUVUtncnVxY21PU3MyaFV1eTJxblhSVE9BVEZXZEp0N0JMbGgxbFdNZkE2dDhnV0xWZlNrRVpzQQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
-    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
-    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
-   ]
-  },
-  {
    "titulo": "Operação Rota Segura divulga primeiro raio X da fiscalização no transporte escolar em municípios mineiros",
    "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629322",
    "fonte": "TCE-MG",
@@ -1864,44 +1873,6 @@
     "Às 16h desta quarta-feira (11/11) o Tribunal de Contas do Estado de Minas Gerais (TCEMG) divulgou os resultados iniciais de dois dias da operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar em Minas Gerais, a mais recente auditoria do Tribunal mobilizou mais de 50 auditores e já fiscalizou 20 municípios distintos, geograficamente distribuídos por todas as mesorregiões do estado.",
     "Os municípios visitados pelas auditoras e auditores foram Água Boa, Arinos, Bonito de Minas, Caldas, Caraí, Conceição do Pará, Itamarandiba, Januária, Manhuaçu, Minas Novas, Muzambinho, Novo Cruzeiro, Paracatu, Piranga, Porteirinha, Prata, Rio Pardo de Minas, Rio Vermelho, São Francisco e Teófilo Otoni. A partir desta quarta-feira, as equipes iniciam o deslocamento para outras 20 cidades mineiras.",
     "Após 40 horas - as fiscalizações começaram simultaneamente às 8 da manhã da terça-feira (10/11) nos 20 municípios - foram identificadas 2.732 irregularidades, classificadas pela equipe de coordenação da Operação em três categorias: falhas de gestão (12,11%)…"
-   ]
-  },
-  {
-   "titulo": "Evento no TCEMG debate o papel das instituições no desenvolvimento e na garantia de direitos da sociedade",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629320",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629320.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUENlYkhGVmpmeXdxMHJ0OFZ1UXNFU3l5MDJfZ3VSelI5dGE1aVFrblM2RDNOczNFSldBaktFcy1ZUE5oRVpzUVowbHNSWi1VUlNveFF1WllvckVyMjJVY3NKb0R0amRjemp4V1EzNlJYTVNmNkYxRnI4WjBtVUZfR3V5TnJKOHNJZUlrVGRTVjAyTzBZeTZZVkp2dlp5Zk5uT1FhUnotNGpkMGRZSklabExBbFRuSFg3SkpHN09FWlpsQmRBWms5M3NRS2RSWXdMU1o1UDhfTDhDdkNkWFVGNEpZM3hfUHpmNlpN?oc=5",
-   "linha": "",
-   "trecho": [
-    "Com foco no papel das instituições para a promoção da cidadania e a garantia de direitos, a sede do Tribunal de Contas do Estado de Minas Gerais (TCEMG) sediou, nesta segunda-feira, o II Colóquio Internacional de Controle Externo: Instituições, Desenvolvimento e Efetividade das Políticas Públicas.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
-   ]
-  },
-  {
-   "titulo": "TCEMG coloca lupa sobre o transporte escolar: dos documentos às condições reais dos veículos",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629317",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629317.JPG",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVXRWY1NPakJLaWpKNWhUcVQwNVEyVUpQSzRrMlV0M25GdnYtZ0lXQ0lMd1hGbkp3MVZlRHJVcWRkUHRmNFJiVk4tQ0dKb01FQTRBZXJsZU40eUNPX3Jad3h0aHFibnFESlJRcUhlX1NoVW5RM3Y5d01MeUtRdDd2Q2hhV1p4ektGRm1MT2FlRTdJNTFSNFdzZV9BbFV3bVAtenhLNHBoVnZ5TEtUdU1Edm05NGo1Q1FBV3JBZ2FiX2dWQlhsb2JZRW9YLWd4LW5JZFVqQWFJRzBkdw?oc=5",
-   "linha": "",
-   "trecho": [
-    "Denominada Rota Segura, a operação vai avaliar contratos, situação dos veículos e habilitação dos condutores, percorrendo todas as regiões do estado",
-    "Nesta terça-feira (10/11), o Tribunal de Contas de Minas Gerais dá início, a partir das 8 horas, à Operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar destinado a estudantes das escolas públicas em Minas Gerais, a mais recente auditoria do TCEMG mobiliza mais de 50 auditores e vai visitar, neste momento, 20 cidades mineiras em todas as regiões do estado.",
-    "Juntos, os municípios fiscalizados transportam diariamente mais de 50 mil estudantes e receberam, em 2025, mais de R$ 200 milhões em repasses do governo do Estado para prestação do serviço de transporte escolar público.",
-    "Auditores e auditoras colocam a lupa em contratos e repasses financeiros. Também entram no radar do Tribunal as rotas, os diários de bordo e informações sobre consumo de combustíveis e manutenção dos veículos."
    ]
   }
  ],
