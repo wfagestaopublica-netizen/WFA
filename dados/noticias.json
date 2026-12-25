@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T13:52:38.735Z",
+ "atualizadoEm": "2026-12-25T19:52:51.640Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,35 @@
  ],
  "itens": [
   {
+   "titulo": "CNPJ para autônomos: entenda a nova exigência",
+   "link": "https://www.contabeis.com.br/artigos/81618/cnpj-para-autonomos-entenda-a-nova-exigencia/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-25T18:15:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUVnUW5xU1RTdm9NT2tmWXk2MXdNeDJsZ2hoZEpIWEVoc1RYRng0TlZlSWp2c2NPbElOMlpsZTFISjBhc2d4ZFlaRFJaSlVyMHhCaDRfQlplSzA4bDExSTd6dV83SHYtdF9QYUw4OVRBOEYzcFJPLWt0RlhDZjh2ZlF5cndOWnk0NGt5LXJjMG9fQQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Supremo rejeita ação do PL contra gestão fiscal do governo federal",
+   "link": "https://conjur.com.br/2026-dez-25/supremo-rejeita-acao-do-pl-contra-gestao-fiscal-do-governo-federal/",
+   "fonte": "Consultor Jurídico",
+   "fonteId": "contabilidade",
+   "data": "2026-12-25T17:31:55.000Z",
+   "resumo": "O ministro Gilmar Mendes, do STF, rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal.",
+   "imagem": "https://conjur.com.br/wp-content/uploads/2026/11/54991394857_0f3b7db1cb_o-scaled.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXZDNGh1VURldnFjNlpyWGZGdW8xQVc1ZjlpNDdveVZtWF9VUTJBTl9GTVRoVHE5dHdtMmNCTEhIX3M4R3JadVBxTjdneVhlczIyVVVOX21SNjhFMXcxRkg5a3pZcnBFVEVFbnFfWEJZQVAwLWJuTjhPZVFjdVBmakUzTXpRcWVUWEI4TDFtWVNhbUp5enJ6ZkZfWmZWVm4wcDVn?oc=5",
+   "linha": "O ministro Gilmar Mendes, do STF, rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal.",
+   "trecho": [
+    "Sem analisar o mérito do pedido, o ministro Gilmar Mendes, do Supremo Tribunal Federal, rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal. Segundo o ministro, a ação não atende às condições necessárias para ser analisada.",
+    "Na arguição de descumprimento de preceito fundamental, a legenda argumentava que a União tem adotado atos, práticas e omissões no planejamento e na execução orçamentária que comprometem a sustentabilidade e a transparência do sistema fiscal brasileiro."
+   ]
+  },
+  {
    "titulo": "TCE suspende licitação para modernizar semáforos de BH após suspeita de irregularidade",
    "link": "https://pordentrodetudo.com.br/tce-suspende-licitacao-semaforos-bh/",
    "fonte": "Por Dentro de Tudo",
@@ -141,6 +170,19 @@
    "trecho": []
   },
   {
+   "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
+   "link": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-24T16:00:02.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHZiUEI5emxCWWx3ZVI2UkhtUVc1MWpiQWVtelZ5NGlobm1uTGUtcUtZN2U0UDJjVzlna21pWWZjZ0tkZ2M4R2c1MDV1WUc1WUNVa2hqcjNkZkZkT2Jrek0zN1hHWS1aZDNRS0NrZ3FJeVRBTlVjZ3E3c0RTR0FjZDNMa2Vmd29LTzd2SVNlZHBEZ1ZzcllpVHBYa3RZTU9SWFNzdXByZG53M1lkZWYxVWN4WmcyUFZWN05XWFV5RFlsV25Rc1ppYkpWaG5MNFJqNXNJ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Simples Nacional: discussão do PLP 108/21 sobre os tetos fica para 2027, diz Motta",
    "link": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
    "fonte": "Portal Contábeis",
@@ -152,22 +194,6 @@
    "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON01EZkJrdU05RUtaQ0lxRlhBNTJpRVczM1R2V0Npa2VuTXJPVlJKZ1I5c3V3dUpEYjFSRGt3eVZ0ZWJ2a2NIMnpEd2YtMHRhWHV1X3d5LUNZQkpTSHRSZWNlcmVuRXFjVUNsYXV5YjNRUFFsRzZlMnpSLVNuYllwYkhOeU9YRng0WG9obHA2b2h0eG1EMkRVSnFkQkp4MW4wdFozWUowQTFoOFRJb1NEclpkWWhoNVp1U0RhaUx6NjVJcTQ?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "Gilmar Mendes rejeita ação do PL sobre gestão fiscal do governo federal",
-   "link": "https://jurinews.com.br/destaque-nacional/gilmar-mendes-rejeita-acao-do-pl-sobre-gestao-fiscal-do-governo-federal",
-   "fonte": "Jurinews",
-   "fonteId": "contabilidade",
-   "data": "2026-12-24T15:20:00.000Z",
-   "resumo": "STF rejeita ADPF 1305 do PL sobre a gestão fiscal do governo federal por falhas técnicas. Confira os detalhes da decisão do ministro Gilmar Mendes agora.",
-   "imagem": "https://jurinews.com.br/storage/uploads/featured-image-cropped-1798122267.jpg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODUyRjFiYWQyQndpNnlIRVU4MmYxUDR2akJGVFdiVWREcUdzdGxjWEluM0pVRzZHR3Vrc0xhYllUVUFaY1dOZ1BXYkRncWZReFlfcEF3ZjJLc3RlUWxaWmZxdUZMaGhnVExIQ2xIZ3hHWTh1MEh1N29iSlR5aERyYnhRYksyMFRyQTFiRHFCdDhtNFpSZzA2QllTTktlVWNhZkdJWTNyZXl1eUZCNXFSZjlWRQ?oc=5",
-   "linha": "STF rejeita ADPF 1305 do PL sobre a gestão fiscal do governo federal por falhas técnicas. Confira os detalhes da decisão do ministro Gilmar Mendes agora.",
-   "trecho": [
-    "Ministro Gilmar Mendes apontou falta de subsidiariedade e falhas na delimitação do objeto da petição apresentada pelo partido.",
-    "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal. A decisão, que não analisou o mérito do pedido, fundamentou-se no entendimento de que a petição não atende às condições necessárias para ser processada pela Corte."
-   ]
   },
   {
    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
@@ -517,25 +543,6 @@
    "trecho": []
   },
   {
-   "titulo": "Dino suspende julgamento sobre adiamento da reforma tributária",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/dino-suspende-julgamento-sobre-adiamento-da-reforma-tributaria",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-22T11:37:00.000Z",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque e interrompeu nessa segunda-feira (21) o julgamento sobre o adiamento da cobrança dos novos impostos da reforma tributária. Com…",
-   "imagem": "https://imagens.ebc.com.br/7vjU6P8E6LidhRaYoq1UFIQhpFQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/15/55530389414_9c5deca160_o.jpg?itok=3I1GPw8j",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWcwaDl6dTQwLXFIa3IxTER1VkJCWlMwcUlhTkZuS0ZIM0ZtUGYtaW05OVJjS293UjFFMDM1LUZXQXZJUWw2ZWF3MmtuTURKMDY4QU9TQTZOTC12TklzdlRzdWh5bVIxdXJkeUlOaEFZZTA2MS1JYWc3emFKNE1wc083VFg5QzBZaDFlVTNkd1pOanRpV1BaVnZpTmU5VkJkZXExdzl3dU55SDlSVkI4eWJrVDQ4aGd0c2RUMjFLN3JReERzVnhRb2xPQjlDWnFOZ3pReEQxSQ?oc=5",
-   "linha": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque e interrompeu nessa segunda-feira (21) o julgamento sobre o adiamento da cobrança dos novos impostos da reforma tributária. Com isso, a análise será retomada em sessão presencial, ainda sem data definida. O julgamento começou nessa segunda-feira, após…",
-   "trecho": [
-    "Com isso, a análise será retomada em sessão presencial, ainda sem data definida.",
-    "O julgamento começou nessa segunda-feira, após o ministro Dias Toffoli homologar um acordo entre o governo federal e entidades empresariais.",
-    "O entendimento adia de primeiro de janeiro para primeiro de março de 2027 o início da cobrança dos novos tributos.",
-    "A ideia é dar mais tempo para empresas e órgãos públicos adaptarem seus sistemas às novas regras.",
-    "Antes da interrupção, três ministros haviam votado a favor do adiamento: Dias Toffoli, Luiz Fux e André Mendonça."
-   ]
-  },
-  {
    "titulo": "Depois da água dentro do imóvel em BH, o IPTU já pago pode não ser caso encerrado, mas a prefeitura exige um papel",
    "link": "https://www.otempo.com.br/cidades/2026/12/21/depois-da-agua-dentro-do-imovel-em-bh-o-iptu-ja-pago-pode-nao-ser-caso-encerrado-mas-a",
    "fonte": "O Tempo",
@@ -745,13 +752,16 @@
   },
   {
    "titulo": "Presença digital fortalece pequenos negócios e contribui para impulsionar oportunidades",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUhnZVdjT01veXNvcjRWMUU0TTBTaTAtNWF3Ny03YjJiQkVHWWVwcDc3cmxaNUpYcjNKc2hhcDR0RnM0NHVvVkRWWHdPdmV2WDVRdmdqOUlIQ21fclhfanFkdlpXVGdhbnJIbW81djQ5MXhuQ3ZpaFV4dDhtY0dpUDVwRGlBdTVmZGo2VVFRTDJ2NVI2UGhCWFZQVjhiNGhHanpwazhqU1YzbkRLX0RDcEhaMjZScnVDQXZ4VVJfYW5kU0RENE9jdzgtTFV3SF82Ti1HS0lKUQ?oc=5",
+   "link": "https://pb.agenciasebrae.com.br/economia-e-politica/presenca-digital-fortalece-pequenos-negocios-e-contribui-para-impulsionar-oportunidades/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
    "data": "2026-12-17T20:48:26.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos"
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUhnZVdjT01veXNvcjRWMUU0TTBTaTAtNWF3Ny03YjJiQkVHWWVwcDc3cmxaNUpYcjNKc2hhcDR0RnM0NHVvVkRWWHdPdmV2WDVRdmdqOUlIQ21fclhfanFkdlpXVGdhbnJIbW81djQ5MXhuQ3ZpaFV4dDhtY0dpUDVwRGlBdTVmZGo2VVFRTDJ2NVI2UGhCWFZQVjhiNGhHanpwazhqU1YzbkRLX0RDcEhaMjZScnVDQXZ4VVJfYW5kU0RENE9jdzgtTFV3SF82Ti1HS0lKUQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "TCU lança guia sobre o uso dos recursos dos Precatórios do Fundef",
@@ -1227,6 +1237,19 @@
    "trecho": []
   },
   {
+   "titulo": "CONQUISTA: após forte mobilização do movimento, Congresso retira artigo que limitava crescimento do FPM à LOA",
+   "link": "https://cnm.org.br/comunicacao/noticias/conquista-apos-forte-mobilizacao-do-movimento-congresso-retira-artigo-que-limitava-crescimento-do-fpm-a-loa",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Orçamento",
+   "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUl9DaGQyVjM5N29HRl9pNmR6OTNuZzJyNmFqUzNPaE9UdzhrVnlFOEd5Sk1BVGJpTHI4SW8xOXpJSU1vVXBHQXJzUzcwQ0ZfaUR1dkFhak5TZmVQd2c1QlVac3dxSHFWT0NzTFpiOFp2bVRTN2t6TzhrQjZzcHdGV2ZreGFzRTRKQjZYVXJHWUVvQlgzTlQ4dTJTR0xiaThpN1d0TGhTQ3JuWEhsT29ia2VQS2ZfVDN5UkFQU1RUXzhFQ1FUb055V3NkSmVYQTBxVHZoMy1vSkt6Ykc4cVFDTw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Prefeitura realiza capacitação “Comunicação em Auditoria Interna”",
    "link": "https://www.uberlandia.mg.gov.br/2026/12/10/prefeitura-realiza-capacitacao-comunicacao-em-auditoria-interna/",
    "fonte": "Portal da Prefeitura de Uberlândia",
@@ -1592,6 +1615,19 @@
    ]
   },
   {
+   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
+   "link": "https://atricon.org.br/blog/uniao-e-fortalecimento-do-controle-externo-marcam-encerramento-do-x-encontro-nacional-dos-tribunais-de-contas/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-11-30T16:58:25.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Municípios podem consultar resultados da Complementação-VAAR do Fundeb",
    "link": "https://portalamm.org.br/noticias/municipios-podem-consultar-resultados-da-complementacao-vaar-do-fundeb",
    "fonte": "AMM",
@@ -1604,21 +1640,6 @@
    "linha": "As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec).",
    "trecho": [
     "As secretarias de Educação dos municípios, Estados e Distrito Federal já podem consultar os resultados completos da Complementação-Valor Aluno Ano por Resultados (VAAR) do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), referentes ao ciclo 2026/2027. As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec)."
-   ]
-  },
-  {
-   "titulo": "Atricon, IRB e STN lançam Guia de Custos para o Setor Público",
-   "link": "https://catc.atricon.org.br/noticias/atricon-irb-e-stn-lancam-guia-de-custos-para-o-setor-publico",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-11-24T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamNlOU9pY04ySlo3MzVnQnI4Y1VybTNVVkZteWF0aVBadGZwVHJINndpNXVHMHRGcTVDMkVPcUE4WlNxMUVfNjFyRmJGZU14VHhDanY2N0JtenVrd2ZQSDFNQ2N2T0J3VG9ub2FtTnNkM1N6UEI0TEh6aGFycXdYR1lwRWpWcnlXSXMwMWNPdV9vaHFQVFBGNTBvRk53Zw?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Instituto Rui Barbosa (IRB), a Associação dos Membros dos Tribunais de Contas do Brasil (Atricon) e a Secretaria do Tesouro Nacional (STN) lançaram, nesta terça-feira (24), o Guia de Custos para o Setor Público (GCSP), publicação que orienta e define referenciais para padronizar a gestão e avaliação de custos pela administração pública. O lançamento ocorreu no X Encontro Nacional dos Tribunais de Contas (ENTC), em Belém (PA)."
    ]
   },
   {
@@ -1777,27 +1798,6 @@
    ]
   },
   {
-   "titulo": "Transparência em destaque: TCEMG recebe o Selo Diamante do PNTP",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629326",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-11T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629326.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZngzTTdpYVRzQ1EzZ01zMU9QeElXbHFFNFVZanhyWURCRENOQ21wS0VxYlR3WDVjNVdrVUQyWmVNXzZQT2RabmZ3UEwydFZRME1FVnZDSWRCTzFMMFRfQ0N1NWNxVzBkcmpVXzdRbk0yc0xSTkdVeEliVW5DLVUwanJJa1JMb0Q3RHdOQjVaeHlZU2M5OWExY3VRMGF4YTJKcTFNZEZrSlRPdEcyYkJYNWhuYw?oc=5",
-   "linha": "",
-   "trecho": [
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
-    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
-    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
-   ]
-  },
-  {
    "titulo": "Operação Rota Segura divulga primeiro raio X da fiscalização no transporte escolar em municípios mineiros",
    "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629322",
    "fonte": "TCE-MG",
@@ -1812,44 +1812,6 @@
     "Às 16h desta quarta-feira (11/11) o Tribunal de Contas do Estado de Minas Gerais (TCEMG) divulgou os resultados iniciais de dois dias da operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar em Minas Gerais, a mais recente auditoria do Tribunal mobilizou mais de 50 auditores e já fiscalizou 20 municípios distintos, geograficamente distribuídos por todas as mesorregiões do estado.",
     "Os municípios visitados pelas auditoras e auditores foram Água Boa, Arinos, Bonito de Minas, Caldas, Caraí, Conceição do Pará, Itamarandiba, Januária, Manhuaçu, Minas Novas, Muzambinho, Novo Cruzeiro, Paracatu, Piranga, Porteirinha, Prata, Rio Pardo de Minas, Rio Vermelho, São Francisco e Teófilo Otoni. A partir desta quarta-feira, as equipes iniciam o deslocamento para outras 20 cidades mineiras.",
     "Após 40 horas - as fiscalizações começaram simultaneamente às 8 da manhã da terça-feira (10/11) nos 20 municípios - foram identificadas 2.732 irregularidades, classificadas pela equipe de coordenação da Operação em três categorias: falhas de gestão (12,11%)…"
-   ]
-  },
-  {
-   "titulo": "Evento no TCEMG debate o papel das instituições no desenvolvimento e na garantia de direitos da sociedade",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629320",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629320.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUENlYkhGVmpmeXdxMHJ0OFZ1UXNFU3l5MDJfZ3VSelI5dGE1aVFrblM2RDNOczNFSldBaktFcy1ZUE5oRVpzUVowbHNSWi1VUlNveFF1WllvckVyMjJVY3NKb0R0amRjemp4V1EzNlJYTVNmNkYxRnI4WjBtVUZfR3V5TnJKOHNJZUlrVGRTVjAyTzBZeTZZVkp2dlp5Zk5uT1FhUnotNGpkMGRZSklabExBbFRuSFg3SkpHN09FWlpsQmRBWms5M3NRS2RSWXdMU1o1UDhfTDhDdkNkWFVGNEpZM3hfUHpmNlpN?oc=5",
-   "linha": "",
-   "trecho": [
-    "Com foco no papel das instituições para a promoção da cidadania e a garantia de direitos, a sede do Tribunal de Contas do Estado de Minas Gerais (TCEMG) sediou, nesta segunda-feira, o II Colóquio Internacional de Controle Externo: Instituições, Desenvolvimento e Efetividade das Políticas Públicas.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
-   ]
-  },
-  {
-   "titulo": "TCEMG coloca lupa sobre o transporte escolar: dos documentos às condições reais dos veículos",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629317",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629317.JPG",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVXRWY1NPakJLaWpKNWhUcVQwNVEyVUpQSzRrMlV0M25GdnYtZ0lXQ0lMd1hGbkp3MVZlRHJVcWRkUHRmNFJiVk4tQ0dKb01FQTRBZXJsZU40eUNPX3Jad3h0aHFibnFESlJRcUhlX1NoVW5RM3Y5d01MeUtRdDd2Q2hhV1p4ektGRm1MT2FlRTdJNTFSNFdzZV9BbFV3bVAtenhLNHBoVnZ5TEtUdU1Edm05NGo1Q1FBV3JBZ2FiX2dWQlhsb2JZRW9YLWd4LW5JZFVqQWFJRzBkdw?oc=5",
-   "linha": "",
-   "trecho": [
-    "Denominada Rota Segura, a operação vai avaliar contratos, situação dos veículos e habilitação dos condutores, percorrendo todas as regiões do estado",
-    "Nesta terça-feira (10/11), o Tribunal de Contas de Minas Gerais dá início, a partir das 8 horas, à Operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar destinado a estudantes das escolas públicas em Minas Gerais, a mais recente auditoria do TCEMG mobiliza mais de 50 auditores e vai visitar, neste momento, 20 cidades mineiras em todas as regiões do estado.",
-    "Juntos, os municípios fiscalizados transportam diariamente mais de 50 mil estudantes e receberam, em 2025, mais de R$ 200 milhões em repasses do governo do Estado para prestação do serviço de transporte escolar público.",
-    "Auditores e auditoras colocam a lupa em contratos e repasses financeiros. Também entram no radar do Tribunal as rotas, os diários de bordo e informações sobre consumo de combustíveis e manutenção dos veículos."
    ]
   }
  ],
@@ -1989,19 +1951,6 @@
     "Mestrado Profissional em Ensino de Ciências abre seleção para turma de 2027",
     "A Coordenação do Programa de Pós-Graduação em Ensino de Ciências – nível mestrado profissional (Mpec) publica edital para ingresso na..."
    ]
-  },
-  {
-   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
-   "link": "https://atricon.org.br/blog/uniao-e-fortalecimento-do-controle-externo-marcam-encerramento-do-x-encontro-nacional-dos-tribunais-de-contas/",
-   "fonte": "Atricon",
-   "fonteId": "agenda",
-   "data": "2026-11-30T16:58:25.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Combate ao racismo: TCEMG e UFOP lançam curso de letramento racial",
