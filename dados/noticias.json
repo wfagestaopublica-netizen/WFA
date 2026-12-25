@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T06:04:56.704Z",
+ "atualizadoEm": "2026-12-25T13:52:38.735Z",
  "fontes": [
   {
    "id": "tcu",
@@ -88,6 +88,19 @@
   }
  ],
  "itens": [
+  {
+   "titulo": "TCE suspende licitação para modernizar semáforos de BH após suspeita de irregularidade",
+   "link": "https://pordentrodetudo.com.br/tce-suspende-licitacao-semaforos-bh/",
+   "fonte": "Por Dentro de Tudo",
+   "fonteId": "imprensa",
+   "data": "2026-12-25T10:20:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kX0FITjVsY1NPa3dHS3dxRmNKR1B6ZkdxVE9LZG1VcFQwaEl0NUlQMTAzenZFS1o3Z25paEJ6Vjg1TEl6MGtBc3FfcnU4S2c4N1Q5cjRXZ1hfc0RqVVlGV3JUdE1WRkhQV2dkT1J3RWthcnRoaHc?oc=5",
+   "linha": "",
+   "trecho": []
+  },
   {
    "titulo": "Afroempreendedoras | ASN Nacional",
    "link": "https://agenciasebrae.com.br/minuto-sebrae/afroempreendedoras/",
@@ -241,35 +254,6 @@
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRnEtb2NWdjlxeDJMYUNCTDdhWld5RWsteWJ5bkd4OEtac1FSOW1RTHZqaHJVWC0yTzUzRW4ybVZPc1V1UTBOQ01nWFVWUUlkb2JYOEhpYlNjQ0VqSXFtZ0FIVTFZaDFJenZXOWRjMVJuamV2a1BSWVJpWk1ZenVSRVdXNzBOc1MxTi1CWkZvWVhIWXhsa3h3S3ZhU0ozbVN6Tm9ub1hYbG40N2cyc0wwdHRnMzdBNWlGRlNyNUFtWjlOaFJEaVNBU2NmZGhkbUZ3cHpXV3lybnFhcm5BbWxxT2NGVnpJajlBbk9Tb2xMU0lxUQ?oc=5",
    "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "TCE-MG suspende licitação para modernização de semáforos em BH",
-   "link": "https://conexao424.com.br/tce-mg-suspende-licitacao-para-modernizar-semaforos-de-bh-apos-suspeita-de-irregularidade/",
-   "fonte": "Conexão 424",
-   "fonteId": "imprensa",
-   "data": "2026-12-24T02:48:52.000Z",
-   "resumo": "Tribunal de Contas suspende licitação para modernização de semáforos em BH por suspeitas de irregularidades, sem previsão de retorno.",
-   "imagem": "https://conexao424.com.br/wp-content/uploads/2026/12/tce-mg-suspende-licitacao-para-modernizar-semaforos-de-bh-apos-suspeita-de-irregularidade-1798080526.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHd0SXB4Z1VXdkRVUlc5TEJ6TlAwMzdMWUxFQjExYTNNOW5uMXJUaFdXcFMwYVBiM1hkMXpMbDJKMVZDTEVrb1JYbEkyNFMwaTFwUlROQk1QZFlNRDlrQ3NvdndQRE9oWjJ4YVJrQzNHRjBEQUFSQW00eDZkZHBLaGEwX2xYSElZSGh2ckZPWFJSMTd1YVRvZzZ3ZVQ5R2JlcVZzOW5hdmM1YmhUbUdxR0MwQlFJcG8?oc=5",
-   "linha": "Tribunal de Contas suspende licitação para modernização de semáforos em BH por suspeitas de irregularidades, sem previsão de retorno.",
-   "trecho": [
-    "A Prefeitura de Belo Horizonte (PBH) suspendeu uma licitação para modernizar os semáforos da capital, após determinação do Tribunal de Contas do Estado de Minas Gerais (TCE-MG). A decisão foi publicada nesta quarta-feira (23), no Diário Oficial do Município (DOM).",
-    "O processo, conduzido pela Empresa de Informática e Informação do Município (Prodabel), previa a contratação de uma solução para modernizar o sistema semafórico da cidade. O edital estabelecia um registro de preços com validade de 12 meses, prorrogável pelo mesmo período."
-   ]
-  },
-  {
-   "titulo": "TCE-MG barra licitação para modernizar semáforos em Belo Horizonte",
-   "link": "https://www.em.com.br/gerais/2026/12/7559016-tce-mg-barra-licitacao-para-modernizar-semaforos-em-belo-horizonte.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "imprensa",
-   "data": "2026-12-23T20:09:00.000Z",
-   "resumo": "Decisão ocorreu após denúncias de irregularidades no processo; Probabel afirma em nota que seguiu todas as regras de forma legal",
-   "imagem": "https://midias.em.com.br/_midias/jpg/2026/08/31/1000x1000/1_whatsapp-image-2026-08-31-at-08-30-53-67558692.jpeg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZG1CTWZFeW43QjJHVHhCaWFqYm1ROGhpZXduVHZ1Y1VScktyTllMUWk4eDJ0ZWdFSUdPcG0zbUxKZ0VEM3VJX2p5eHFzdHltR2xZZ0JaN3BndGtac0N3REgxMkpPajctcDZEMVQ2aDRfYjJLaFlsdUN1Tkx6TFpDdlYtNnFMcTdPM2FsMG9IUE5qSHBUemN3MVRPY3QxWWdOLVptNVhEdmMxd3VVOFNyN3ZIOEtrMlHSAbwBQVVfeXFMT2Y4c1BoNzRObTdtN1NBWWJIdHFTLUsyOFRhM1VzRHhDTUwxWDNMU24tLWNtMkE1NEd0SWllemVWa3pJOVk4NHJZdTFBaWhkbHN4N2FmOXBUVkZ4ZG9UUGo2d1Qta1hKaFpFQjM3TzNzMTJ3ZDJicFY1Z3NIMVJWbG0xbkdVa3Z2eTdPVFB1QlR3QXAxcEJMTEtwWFExVW5zb3NiTjhEQVpzSVRkYnVaWUJiaV81VFhWeUc1ZW8?oc=5",
-   "linha": "Decisão ocorreu após denúncias de irregularidades no processo; Probabel afirma em nota que seguiu todas as regras de forma legal",
    "trecho": []
   },
   {
@@ -432,19 +416,6 @@
    "trecho": []
   },
   {
-   "titulo": "Carlos Gago, da Trinity, defende parceria do contador com tributaristas",
-   "link": "https://www.em.com.br/networking-e-negocios/2026/12/7558385-carlos-gago-da-trinity-defende-parceria-do-contador-com-tributaristas.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-22T16:38:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbl9nX2pGYVB4cVpuRG5jNWE2WnZxRWRENllFbERKakZqR1NRRmhXMlpGOFNuVWhNaUJGMlg3S1liZU1SallTMXJ3c0ZMZkl3Z0NJRGx4bTh3aUE2UDVuWVJtSU5IbXY3YmtLeDNmLTNXU0R0dy1hbnBQR0FMNGU5eEZDQ2laWWEzUzVsMEFrUnlJVXBBQnBSZkt5WGwtdmtvLWpyamctX1poa3VWenkxTmdSWUNBMEdmTklXQ00tYTFOSXZOb18yU1k3eUVRQjTSAdQBQVVfeXFMTjN0Yl9mOWRGMjdEZXk0OVN4V1pNcWt0UXdpTjl2bWMyMnpPblhaOVVqVVNpd0pMMk9vcm05elFES0w5bGptS0RRdWd4NE05UXFkMldlZmRPeDBNRjJXUmhNOVBPX3hkLWhYVmNfdnRBb3Qtanh2a29TYjlkOUJaZ1RLWnFiemg3cFFqOG5NVzltTVdKeERaamhDY3c5enZjRC13ZVdreVExNHB2TjlkbC1IT0sxSjdtd3BQZ1NHR210V3EyQXBGaTRnMDFjZVlwYlFQWFk?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Royalties da mineração: tese de inconstitucionalidade não trava auditoria",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/royalties-da-mineracao-tese-de-inconstitucionalidade-nao-trava-auditoria",
    "fonte": "TCU",
@@ -578,32 +549,6 @@
    "trecho": []
   },
   {
-   "titulo": "Curso de instalações elétricas do Sebrae-SP abre oportunidades de trabalho e empreendedorismo em Itararé",
-   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-instalacoes-eletricas-do-sebrae-sp-abre-oportunidades-de-trabalho-e-empreendedorismo-em-itarare/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T23:24:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOVRWejJmM0lnNXhKTzBYQkx2b1lDSWhYNmNkS1JhbVZ1dEpOS250c0Iya29HaFM1ejgzN0JPeVpiN1dGeC1xNllfMGFETG1DOHBuZ25SbnA4YkQzMmZtTjB1ZE1ZN3FrWnVrcWZHVFk0dW03T0x2amhSUE80dm5aMnh5MjAxRWZTbmJRUk5mMzZoYURfdmxOVmJhUUNrQjFud3RfWFQyVjFJZDhxWXY3VG1zY2paUXp4MFdjQzM2VTBua3hWRVN6VXNibjRxLTA3ckhlZVFIWWl1MHBJdXVFMlEwbTdJRVY0LXpQblluYzM?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Planejamento e pés no chão: empreendedora aposta em estoque estratégico e capital próprio no primeiro Natal da loja",
-   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/planejamento-e-pes-no-chao-empreendedora-aposta-em-estoque-estrategico-e-capital-proprio-no-primeiro-natal-da-loja/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T20:28:49.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYUNIWEt4MmFoRi1YNTl2eGFfbmstdTRaeWxhRzhVSE45cEdKeHZyVC1zLWhmY0ZEWnEybGJJcDZTOVlCZG9fZl8yalFVOXh1U0k0ZUR3NnI5VFlMWTBzcEdiRjZsQVBIZmozTXIwZnEzbWdPTzhiMThoYndiWDhFTEZrY3paczJpMnBramhfNU1PUFVSbndLVExqZGU1R0dZZjVaS2ZRSm01TTRidFdXWHR0YW15TTZwNnNkTEwtTnVvQkFqY3pHQXF1djVXRFgyNG5SU1ZXYlpDLXlrRk5iREo2YTJSd0xBU0xYRk93cDA3WmlHYUJscHNsck1HQQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "CGU lança novo guia para fortalecer a integridade e a governança nas empresas estatais",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-para-fortalecer-a-integridade-e-a-governanca-nas-empresas-estatais",
    "fonte": "CGU",
@@ -664,6 +609,32 @@
     "O Senado autorizou, em 15 de dezembro, a contratação de um empréstimo de US$ 278 milhões pelo governo federal junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos financiarão um programa de modernização da gestão fiscal do Ministério da Fazenda.",
     "O programa prevê integrar bases de dados, atualizar sistemas de informação e aprimorar o planejamento e a fiscalização das contas públicas. Parte dos recursos será usada para capacitar equipes dos órgãos de administração fiscal."
    ]
+  },
+  {
+   "titulo": "Cafeteria do Sebrae reúne pequenos negócios do café em espaço colaborativo no Franca Shopping",
+   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/cafeteria-do-sebrae-reune-pequenos-negocios-do-cafe-em-espaco-colaborativo-no-franca-shopping/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T12:11:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYlltdDhwTHRQUFNKS0tzdlZLQ3d0SkFSSEZPeFpNLWd3N1c5Q1J5SW5UTlpIV2FDTUY5U0ZTaHYxQWtiQTRMWkpHOVEzMko4Y2hZRmZFWWs3ZWpPbmVZWXBoSzVpazl3X3FJRW5WQUs1SHBodWk2SmVYb240N3dDOEFwaWU2S0p1aE1aLVQxYk1rR3BWcHlzc0RjazFzV1haWlhJV3ltcEcwc3N2VDZFblBFei1hOXhJNVJsdEJUcW9rMGN3LUszOTJvUWhIWF9leGtNU2NlVVJ4OUZNbmx4QUtn?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
+   "link": "https://www.rcwtv.com.br/noticia/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
+   "fonte": "RCWTV",
+   "fonteId": "imprensa",
+   "data": "2026-12-21T10:48:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2thd2EtTklkRDhLQjZWTDFhWUVRSlE4bnhGbHlBU2NYLTFuMFMzUnZSS090QXlXV1VPcWVJRXBiMWJUcmhwYXVFQjB5azhnQzZCWVNwSUkzTHh3dWtBNUlsNEpjc1dQdnZMWm80d2d6Sk5yS3F3aVkwdlFoR0dici1GTm10bWtLdGVJSmxDdC0tUFFmMlFRdVY4RGVVaDg2dUNYNlNZSS1rUQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Diálogos com TCU discute formas de combater assédio e discriminação em universidades",
@@ -742,22 +713,6 @@
    ]
   },
   {
-   "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
-   "link": "https://portal.tcu.gov.br/imprensa/noticias/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
-   "fonte": "TCU",
-   "fonteId": "tcu",
-   "data": "2026-12-18T17:09:36.000Z",
-   "resumo": "Ensaio discute a responsabilização de gestores públicos e propõe critérios para a definição de débitos",
-   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/18/download.png",
-   "tema": "Controle externo",
-   "linha": "Ensaio discute a responsabilização de gestores públicos e propõe critérios para a definição de débitos",
-   "trecho": [
-    "A Revista do Tribunal de Contas da União (RTCU) publicou nesta quinta-feira (17/12) o artigo \"Proporcionalidade e responsabilidade do gestor público perante os tribunais de contas: entre a ilusão da reparação integral do dano e a modulação do débito\", do procurador do Ministério Público junto ao TCU (MPTCU) Rodrigo Medeiros de Lima.",
-    "O ensaio analisa a responsabilidade dos gestores públicos no controle externo à luz dos princípios da proporcionalidade e da racionalidade. O autor discute em que circunstâncias o valor a ser ressarcido aos cofres públicos pode ser ajustado à gravidade da conduta e às condições do agente, com base no Código Civil e na Lei de Introdução às Normas do Direito Brasileiro (Lindb).",
-    "O texto reúne doutrina, jurisprudência do TCU e experiências de outros países que adotam o modelo de tribunal de contas. Também aborda temas ainda pouco explorados no controle externo brasileiro, como a culpa concorrente da administração pública. Ao final, o autor propõe critérios para orientar decisões mais previsíveis, coerentes e proporcionais."
-   ]
-  },
-  {
    "titulo": "TCU estabelece novas regras para desenvolvimento e uso de soluções digitais",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais",
    "fonte": "TCU",
@@ -787,6 +742,61 @@
    "trecho": [
     "O Governo de Minas e o Ministério da Educação (MEC) firmaram, nesta quinta-feira (17/12), acordo em audiência de conciliação no Supremo Tribunal Federal (STF) sobre os procedimentos para a comprovação do cumprimento das metas do programa Juros por Educação, no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag). O acordo será submetido à homologação do ministro Gilmar Mendes, relator da ação no STF. O entendimento estabelece que Minas Gerais tem até 31 de março de 2027 para concluir os registros de frequência dos estudantes no Sistema Nacional de Informações da Educação Profissional e Tecnológica (Sistec) e apresentar o relatório de comprovação do cumprimento das metas referentes a 2026. Das 112,9 mil matrículas com as respectivas frequências que precisam ser registradas, mais de 100 mil já foram contabilizadas pelo Estado no sistema do MEC. Durante a audiência, ficou reconhecido que, uma vez comprovada a frequência mínima exigida dos estudantes, Minas Gerais superará as metas estabelecidas pelo programa para 2026."
    ]
+  },
+  {
+   "titulo": "Presença digital fortalece pequenos negócios e contribui para impulsionar oportunidades",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUhnZVdjT01veXNvcjRWMUU0TTBTaTAtNWF3Ny03YjJiQkVHWWVwcDc3cmxaNUpYcjNKc2hhcDR0RnM0NHVvVkRWWHdPdmV2WDVRdmdqOUlIQ21fclhfanFkdlpXVGdhbnJIbW81djQ5MXhuQ3ZpaFV4dDhtY0dpUDVwRGlBdTVmZGo2VVFRTDJ2NVI2UGhCWFZQVjhiNGhHanpwazhqU1YzbkRLX0RDcEhaMjZScnVDQXZ4VVJfYW5kU0RENE9jdzgtTFV3SF82Ti1HS0lKUQ?oc=5",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-17T20:48:26.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos"
+  },
+  {
+   "titulo": "TCU lança guia sobre o uso dos recursos dos Precatórios do Fundef",
+   "link": "https://atricon.org.br/blog/tcu-lanca-guia-sobre-o-uso-dos-recursos-dos-precatorios-do-fundef/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-17T19:21:37.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGxsQXBDUzY1c0Vvd2RHN1ZrWlNpZThnMVJXbjRXTFphak1sbFRzYjE4OVJjSTFBY3JxcVRsc2g1UlRmbGx4TnJqWWpjZ01kNE5FdEMyQVp1aV9JVlRZMzM4Y3ZiNHZmdWNfMkZUUW1Yak9FMGJOdENtSWxzVFZxblRna1BXcGlhdW1kYUZQdm9DVzMySXFtT2dB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "CPI do Fundeb terá auditoria independente para examinar recursos de 2018 a 2024",
+   "link": "https://pocosja.com.br/noticia/politica/2026/12/17/cpi-do-fundeb-tera-auditoria-independente-para-examinar-recursos-de-2018-a-2024/",
+   "fonte": "Poços Já",
+   "fonteId": "imprensa",
+   "data": "2026-12-17T19:20:00.000Z",
+   "resumo": "CPI investiga divergência de R$ 32,9 milhões entre saldo declarado e extrato bancário do Fundeb",
+   "imagem": "https://pocosja.com.br/wp-content/uploads/pjrs/og/post-570486-50422ce666.jpg",
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2NYaTFLdHVNdGtjZ2pwRmd4Z1ZVQTBQXzV6LXdOY3M5WTI5MzBWUF9hZmJUSDEzc3d3YzgxLWRxdlM5X0tiZmdDZ1VLSlJMYUlUU3RrZi1QNTRSRUE5QUI5M0VSMWRMT0N2RHpQWHcyMnhZblZKbjZIOUJ0NVNWUmRZXzl4N0kxNFM3eFc5ajlVYVE5aTRhRURDbGZQWnlwZ0RPeUtjcVBDamhtT20xYjVVUFJEWHg1NWk1QkdJTmRDOTJIOTFNaGxYdw?oc=5",
+   "linha": "CPI investiga divergência de R$ 32,9 milhões entre saldo declarado e extrato bancário do Fundeb",
+   "trecho": [
+    "Equipamento de contenção de água furtado em 7 de dezembro foi recuperado",
+    "Trabalhos avançaram com a pavimentação de trecho próximo à Urca e ao museu",
+    "Central de Abastecimento terá alterações nos dias de comercialização durante as festas",
+    "A decisão permite a retomada da instrução do processo de Licença de Instalação pela Feam",
+    "Início da temporada capricorniana estimula a organização da vida, enquanto a lua em Gêmeos movimenta a comunicação e as relações."
+   ]
+  },
+  {
+   "titulo": "Mobiliza São Luís fortalece empreendedorismo criativo e prepara nova etapa de conexões e oportunidades",
+   "link": "https://ma.agenciasebrae.com.br/cultura-empreendedora/mobiliza-sao-luis-fortalece-empreendedorismo-criativo-e-prepara-nova-etapa-de-conexoes-e-oportunidades/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-17T19:03:30.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGpZVmtxRG40MUR3TnRFWlNCeFF4Zi04bHBKYmdZSmNkcHVLU1VlOWlwNFVQTUxBS0NEWEU4ZkhNcE9sc3ZoY2QycDU4T19SV1gzdTVOdFhfbHZEdDZianBzV0dFd1FLQ2trWGNwU1dQUzZjMTZPbl9yd3hHSWx6WGJpNG95dzRpUUxLOC1fRy01MVFRSDd1dklqQmd0dm8zaUVRVGJyR25PaFktZDJnRFBzVllXdXd3VXQ5UlhYVkZuOW5xOHNyUEhobkJjRnhzUmJQaG51YkFpMTZnM2tFRFdvYUtoX2xHN1J4RV9n?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
@@ -866,40 +876,6 @@
    "trecho": [
     "O Tribunal de Contas do Estado de São Paulo (TCE-SP) emitiu, em 5 de dezembro de 2026, uma notificação contendo três alertas sobre a gestão fiscal da Prefeitura de Andradina. O documento, referente a outubro deste ano, integra o processo TC 3677/989/26, sob relatoria do conselheiro Maxwell Vieira, e identifica como responsável o prefeito Mario Celso Lopes.",
     "Os apontamentos foram elaborados a partir de informações declaradas pela própria administração municipal ao órgão fiscalizador."
-   ]
-  },
-  {
-   "titulo": "Senado aprova Política Nacional de Economia Circular e avança na regulamentação do Conselho de Gestão Fiscal",
-   "link": "https://abcagora.com.br/2026/12/16/senado-aprova-economia-circular/",
-   "fonte": "ABC Agora",
-   "fonteId": "contabilidade",
-   "data": "2026-12-16T22:21:11.000Z",
-   "resumo": "",
-   "imagem": "https://abcagora.com.br/wp-content/uploads/2026/12/Senado-aprova-Politica-Nacional-de-Economia-Circular-e-avanca-na-regulamentacao-do-Conselho-de-Gestao-Fiscal.webp",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GMV93aHplVnljZ1BoQXVqTDFwUjJkQXZhaDN4Xzk4cWxWYVVXSkk2MUl2ZFIxZ0o2WFB2WGNPb3ptS2Q1WFJMQjl3bmpRLWIyRGVROWQzYUQzbXVYVVA0R0hQc2hOYjEyT1NfLXNJWFZhbjB6RWc?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Senado Federal aprovou, nesta quarta-feira (16), duas matérias relevantes para a sustentabilidade econômica e a transparência das contas públicas no Brasil, com impacto direto na indústria e nas administrações municipais, inclusive nas sete cidades do Grande ABC. Em plenário, os senadores concluíram a votação do Projeto de Lei (PL) 1.874/2022, que institui a Política Nacional de Economia Circular e segue agora para sanção presidencial."
-   ]
-  },
-  {
-   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-16T19:08:09.000Z",
-   "resumo": "Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos.",
-   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro/simples-site.png/@@images/fbf4869c-937d-4804-828b-6fb19bacf313.png",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2h5SFpyVTkxZEpIS3ZuUzJpQ0ZkMF96T3pla2pySUpCS0dfNTVEYjdoNHZndEk1RTZHeFZmTHl6RXM0RWxIVzUyVzNBSkF2RU5BREptXzRRNUJJb0YtZE9zV2hMSmJxQzdEUjRiV2J1Mi1lV082MjltX3VFWGpDNjZCVGcyRTJERVhuSURQTF9leXlpN0h2azFjc3ROSmVfNFFKaWxKQTB2ejJRcVlVSnhTMFVWVVl3UFVqMHE1VnFaQ0c0SVZxUWl0U2V4b1YzcEpKaEJTV3c3ekxXZU1tOVpMeFR4cjhKRW1XX3JwTDFhcVZDbUt6SFZSX3dmQkU?oc=5",
-   "linha": "Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos.",
-   "trecho": [
-    "A Receita Federal alerta as empresas que passarão a recolher tributos pelo Simples Nacional a partir de 1º de janeiro de 2027 e estão obrigadas a preencher o módulo “Receitas Anteriores à Opção” do Programa Gerador do Documento de Arrecadação do Simples Nacional – Declaratório (PGDAS-D) sobre a proximidade do prazo para prestação das informações.",
-    "Os contribuintes devem conferir, corrigir ou complementar, quando necessário, os dados de receita bruta e folha de salários, observando os seguintes prazos:",
-    "Essas informações são necessárias para o cálculo da alíquota efetiva do Simples Nacional, inclusive daquela que será disponibilizada aos emissores de documentos fiscais a partir de janeiro de 2027, no contexto da Reforma Tributária do Consumo.",
-    "A obrigação alcança as empresas que ingressarão no Simples Nacional em 1º de janeiro de 2027 e que, durante 2026:",
-    "Estão dispensadas do preenchimento as empresas que iniciaram suas atividades em 2026 e permaneceram no Simples Nacional desde a inscrição no CNPJ até 31 de dezembro de 2026."
    ]
   },
   {
@@ -1197,6 +1173,19 @@
    ]
   },
   {
+   "titulo": "Goianos podem escolher o que o TCE-GO vai fiscalizar em 2027",
+   "link": "https://atricon.org.br/blog/goianos-podem-escolher-o-que-o-tce-go-vai-fiscalizar-em-2027/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-10T19:41:44.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTFBYzZJbVBTVHR6V2pTaTN1YTRRVHlJeGFyckZvRTBlWkU5TFpabGhvTWRnZGR4Yi1qZTRwZ0F2cERGYXpHV3pTMzFudjZmOFJMX19lb3NTV1ZfVUp0S182Z3phbGdOM3c1MlExX1lMQzFZa3YyVzVvbWhOcENkU3RjcnhXcTFsNkJ0X0dnSTRZa3M?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Municípios mineiros recebem R$1,35bi do repasse de 1% do FPM hoje (10)",
    "link": "https://portalamm.org.br/noticias/municipios-mineiros-recebem-r135bi-do-repasse-de-1-do-fpm-hoje-10",
    "fonte": "AMM",
@@ -1302,6 +1291,21 @@
    ]
   },
   {
+   "titulo": "Prefeitura realiza V Fórum Municipal de Governança Pública e entrega 1º Prêmio de Integridade ‘Mandou Bem’",
+   "link": "https://www.uberlandia.mg.gov.br/2026/12/09/prefeitura-realiza-v-forum-municipal-de-governanca-publica-e-entrega-1o-premio-de-integridade-mandou-bem/",
+   "fonte": "Portal da Prefeitura de Uberlândia",
+   "fonteId": "imprensa",
+   "data": "2026-12-09T15:45:54.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNG9ieFU1c1IyZ09sbUQzZVJhdnFBOTBLZHJTdU9nUmd0VW1Cc3JxX19qWjRGT0tQN3l5aFZ4VkUxVE0yYURsTFgwSVBDRC1ZOF9odDJmdUcyY1pUcFBMVmpnNVFEc0ZENHc3ZVB4bWNLWnNQd2J6aWYzZ2lOVHVLbHpMenZoeXlIREJvV0ZUSkg0MjZBZjQxZVlJNmowVktyVE5ZMTkzVWZ4Q2ZUdVZkcDcxYVd1V1dQbkMyMHFzVndfVUZCYlRYNm5BMk9zWVpIcUUwbDFUUTVScTMtRVFablpfUQ?oc=5",
+   "linha": "",
+   "trecho": [
+    "A Prefeitura de Uberlândia, por meio da Controladoria-Geral do Município (CGM) e da Subcontroladoria de Integridade, realiza, nesta quarta-feira (9), até as 18h, o V Fórum Municipal de Governança Pública, com o tema “Inteligência e Integridade: inovar com ética, governar com cuidado”. O evento ocorre no Espaço Clementina, no Hotel Mercure Uberlândia Plaza Shopping, foi aberto nesta manhã e incluiu a entrega do 1º Prêmio de Integridade e inovação “Mandou Bem”, que reconhece iniciativas desenvolvidas por órgãos e entidades da Prefeitura. A participação foi gratuita, com vagas limitadas."
+   ]
+  },
+  {
    "titulo": "Professora do ISC recebe prêmio por adaptar jogo ao ensino de políticas públicas",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/professora-do-isc-recebe-premio-por-adaptar-jogo-ao-ensino-de-politicas-publicas",
    "fonte": "TCU",
@@ -1331,6 +1335,19 @@
     "Um artigo do Mestrado Profissional do Tribunal de Contas da União (TCU) foi premiado na área de Contabilidade e Setor Público do XX Congresso ANPCONT, realizado de 25 a 27 de novembro de 2026, em Natal (RN). O trabalho da mestranda do programa de pós-graduação do ISC/TCU, Luiza Soares Bullock, e do professor doutor Lucas Oliveira Gomes Ferreira trata da transparência das contas públicas de Goiás. Ele foi um dos três indicados na área e saiu premiado.",
     "Ao todo, o mestrado, oferecido pelo Instituto Serzedello Corrêa (ISC), a Escola Superior do TCU, teve quatro trabalhos aprovados no congresso, promovido pela Associação Nacional dos Programas de Pós-Graduação em Ciências Contábeis (ANPCONT). Todos os estudos foram escritos em coautoria com o professor Lucas, que coordena o programa, e tratam de desafios atuais da gestão e do controle públicos. As pesquisas foram apresentadas nas sessões do evento por Luiza Bullock, pelo professor Lucas e por Renato Lima Cavalcante, mestre pelo programa e autor de um dos trabalhos aprovados."
    ]
+  },
+  {
+   "titulo": "Repasse do 1º decêndio de dezembro do FPM será creditado na quinta-feira (10)",
+   "link": "https://cnm.org.br/comunicacao/noticias/repasse-do-1o-decendio-de-dezembro-do-fpm-sera-creditado-na-quinta-feira-10",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-09T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVERudGdfRElYTWplOGJuT3BwcVI1YVJOdHVwMUZ2cTJPeVdyWXIyZnl0eVlSOUFldGVhU3o3M3NsejNNU2RDUHUyaUN2NXVyVXhsSk1uazl2RDR1UW9kaDZIenJteFZOZGg4dEZVQ0RkeFMzZHBIcmVpTV9Jekl0XzVLRExVNzVycDhoX01OZy1UajdKMVlJUFRDeTNXcm41NWFZYkJkeVVzWlAxaC1ST2x5a0toQQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Conquista do movimento municipalista, 1% extra do FPM de dezembro será creditado na próxima quinta-feira (10)",
@@ -1403,21 +1420,6 @@
    ]
   },
   {
-   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública.png",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/view",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-07T20:48:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/@@images/5662d713-7feb-4787-8e88-cdb5e1d8dba0.png",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMioANBVV95cUxQT19nZnVTSkFQTWg5WkQ0aTAwbDMxdmtnSDV6RkFhTUdLUmVKSXpkSlVneG1Ub2JmZFEwOEtqV2lBT0RsM3FZSUtZRjFPak9vZktaWXRINlBSNFVKM3VwNHljOC1lb3pVU0VldmRfdVY1ZjV5NzJza1o5aUdBMGs1ZHBrVjdmSWZvaUYxdWZrNTdhOFBUeFU0cy1jMU5vOE5mT181clNseHprZnhsS0JIOXo5TEZXWTA2bUwwaG5USzhCVlNMYnJveVNRZ0R1Zm5xT0I0b1hKeEtSSElVYjBRSi10NEZvOXk0YTZmSWxsZHhnQlk1WHd1anp4YmsyUlBKSkJBTTFYU0t4bHZFYTZ1WGhSU01QSDNtQjhPcDJVdTdPLXRFUkd6LVVEWm5LNmFOLUI4eE9lb2V1eTY0em1Td2loUHd5X1U3elppSnhpazFwZjRyZFJhTElWeWVMU1Y1MXJrTlowMGl2WVpnZjVpTlRuN3J0SG5UTVBLejhtQ19RbG1ic2h4d3BfMm5leldvZmhlNW8zYlpPU1JZQ0ZMUQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
-   ]
-  },
-  {
    "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-desafios-da-fiscalizacao-do-mercado-de-bebidas",
    "fonte": "TCU",
@@ -1432,6 +1434,32 @@
     "O programa recebe Cristiane Foja, presidente-executiva da Associação Brasileira de Bebidas (Abrabe), e Cézar Batalha, auditor do Tribunal de Contas da União (TCU). Os convidados debatem as formas de atuação do mercado ilegal e as iniciativas do poder público e do setor produtivo para enfrentar o problema.",
     "A crise de intoxicações por metanol, registrada em 2025, evidenciou os riscos da adulteração de bebidas alcoólicas. Segundo o Ministério da Saúde, foram confirmados mais de 70 casos e 22 mortes. O episódio também avalia como bebidas irregulares chegam ao consumidor e as dificuldades para identificar substâncias nocivas, como o metanol, que não pode ser detectado de forma confiável pelo cheiro, sabor ou aparência."
    ]
+  },
+  {
+   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-07T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOalpDc3JVR29tLUI3MW9Qejc0YzRfRjN6YURMRmNJdUFjaEhuV21ZNU04THVPVjVOVGNTeHFtY09NcGJPTEttRUlQX3RicVM5N0lvOXdxX0hDSlBwdWhLWGlNZ2JTS3dMUFdIYmZlZjczOXpJLXdfUVl4bnc3ak5PbGg1MmQtRUJFd3h1VzdldDBReTY1bGdJd0FxNFh0VDZ4YkZ3Sm9vaEUxX1A5Q1VibnZYYVgybFdoVzhCNmhxa2I2YlN2c0RDOXBBSExJZ3hPdjFyQkIwSlU5UUJ3bGdwN0tWN1p4RkdNYlBOVlpEc1VFRVBvM2NfR0ZteWU?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Avanço significativo na gestão fiscal e contábil das empresas",
+   "link": "https://www.jornaldeangola.ao/noticias/4/economia/701033/avan%C3%A7o-significativo--na-gest%C3%A3o-fiscal-e-cont%C3%A1bil--das-empresas",
+   "fonte": "Jornal de Angola",
+   "fonteId": "contabilidade",
+   "data": "2026-12-07T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ09KellndlJwVzVGY2VnckktaU5yMFRVWU9NME5Hd3FIYm52bnoxV1VoMzdsQUdEOXRxNm9TTWVFdlRUaWFOSldJZ1pKaTVDNC1tM2pmVklidE5TWDZYcTkyNGtmN0dwVVdvVmJ2dzlEUjd2Q0QyTG1fLUV5U3kyRDJXUkFFOEFvNGdXM2FMa1oxY1FnTjh5ekktNHM1QTRfcGsxREhwZ1JFM3NaSTJmOE1zRGNMU05ZWWkzdXE5dlJsYVRtVWpJV0VBLTNGcGY1?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Fiscalizações do TCU são destaque no 2º Fórum Nacional de Auditoria de TI",
@@ -1465,22 +1493,6 @@
    ]
   },
   {
-   "titulo": "TCU lança guia de orientação sobre precatórios do Fundef",
-   "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-lanca-guia-de-orientacao-sobre-precatorios-do-fundef",
-   "fonte": "TCU",
-   "fonteId": "tcu",
-   "data": "2026-12-04T12:48:53.000Z",
-   "resumo": "Publicação reúne orientações práticas para gestores e profissionais da educação para fortalecer transparência e controle social dos recursos",
-   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/04/FUNDEF_PORTALEXTERNO.png",
-   "tema": "Controle externo",
-   "linha": "Publicação reúne orientações práticas para gestores e profissionais da educação para fortalecer transparência e controle social dos recursos",
-   "trecho": [
-    "O Tribunal de Contas da União (TCU) lançou, no dia 2 de dezembro, o Guia de Orientação sobre os Precatórios do Fundef. Apresentado durante webinário promovido pela unidade do TCU especializada em educação, o material busca facilitar o acesso às informações, esclarecer dúvidas e contribuir para a aplicação correta dos recursos destinados à educação pública.",
-    "A publicação foi elaborada em parceria com a Secretaria de Relações Institucionais do TCU e é resultado de processo de escuta de instituições e representantes de diferentes segmentos ligados ao tema. As contribuições permitiram identificar as principais necessidades de informação dos públicos interessados e reunir, em linguagem acessível, orientações até então separadas em normas, decisões judiciais e acórdãos.",
-    "Na abertura do evento, a auditora-chefe Renata Silveira Carvalho ressaltou a necessidade de tornar as informações sobre os precatórios do Fundef mais acessíveis e agradeceu às instituições que contribuíram para a elaboração do material."
-   ]
-  },
-  {
    "titulo": "Decisão do TCU autoriza repasse extra a 18 municípios mineiros",
    "link": "https://portalamm.org.br/noticias/decisao-do-tcu-autoriza-repasse-extra-a-18-municipios-mineiros",
    "fonte": "AMM",
@@ -1494,49 +1506,6 @@
    "trecho": [
     "O Tribunal de Contas da União (TCU) aprovou, sob a relatoria do ministro Benjamin Zymler, decisão normativa que fixa os coeficientes individuais do Fundo de Participação dos Municípios (FPM). Minas Gerais tem 18 cidades de grande porte habilitadas a receber o acréscimo do Fundo de Participação dos Municípios (FPM) em 2027. O Estado ocupa o terceiro lugar no número de municípios elegíveis no País, atrás apenas de São Paulo (56) e do Rio de Janeiro (22)."
    ]
-  },
-  {
-   "titulo": "Servidor de Córrego Fundo é destaque acadêmico em curso de Finanças Públicas do TCE-MG",
-   "link": "https://www.portalarcos.com.br/noticia/36744/servidor-de-corrego-fundo-e-destaque-academico-em-curso-de-financas-publicas-do-tce-mg",
-   "fonte": "Portal Arcos",
-   "fonteId": "imprensa",
-   "data": "2026-12-04T08:00:00.000Z",
-   "resumo": "O servidor público municipal Jair Câmara Rodrigues, de Córrego Fundo, foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de…",
-   "imagem": "https://www.portalarcos.com.br/storage/news/36744/1796385959-cf-tce.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzNqa0ktY2FIdTF1X3ZIbmRidGViTGVLX2doMElZb0RoZ09WVzR4Ulp6ZmxxSGZ2SmtMNFBoS2o0c0ZqQkV2dWRnR29oM0oyck01ZC1qMXFwUERidkQxcnhTRkZkNmVOSXRZb2stU21qQW1zMnVvWTdkeGF4VHFSUzR3Ull6d1IwTjdmNTNMcWxvVFlwS3ZmOTlFdkI3RFplT29UTHA2T0lZYjB0Uk5oRDA5R0hxRWExaTE3eXVoVjRvajVfV0x1YjVqcw?oc=5",
-   "linha": "O servidor público municipal Jair Câmara Rodrigues, de Córrego Fundo, foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de Contas do Estado de Minas Gerais (TCEMG).",
-   "trecho": [
-    "O servidor público municipal de Córrego Fundo Jair Câmara Rodrigues defendeu, no dia 2 de dezembro, o Trabalho de Conclusão de Curso (TCC) da pós-graduação em Finanças Públicas e foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de Contas do Estado de Minas Gerais (TCEMG)."
-   ]
-  },
-  {
-   "titulo": "Procurador jurídico da AMAMS conclui especialização em Finanças Públicas pelo TCEMG",
-   "link": "https://gazetanm.com.br/procurador-juridico-da-amams-conclui-especializacao-em-financas-publicas-pelo-tcemg/",
-   "fonte": "Gazeta Norte Mineira",
-   "fonteId": "imprensa",
-   "data": "2026-12-04T08:00:00.000Z",
-   "resumo": "Fellipe Soares Leal apresentou trabalho sobre a autonomia técnica do controle interno nos municípios da comarca de Coração de Jesus. Pesquisa recebeu indicação para publicação pelo Tribunal de Contas…",
-   "imagem": "https://gazetanm.com.br/wp-content/uploads/P3F01-47.jpeg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalBBOE5HSDdkNUpVd0FDbWt2SU5LNGhxYVJ1QlY3V1g0Qm9EZERrTmZZMzdqV1VrLXc3cEVfaDU0LTJQY2NXZkRLVUFjRm5sbjM0b3hHVVEtc0JfaGx6MWFveklZdG5EOXRhQ0pfa2pwRzFzYkx1bVBsNHZxWWsyUTkxTEdWTk5OanY2cC11NHgyX0RmOU5XeWlYWnJHQlJCN2dpdmRuNnlCTXNY?oc=5",
-   "linha": "Fellipe Soares Leal apresentou trabalho sobre a autonomia técnica do controle interno nos municípios da comarca de Coração de Jesus. Pesquisa recebeu indicação para publicação pelo Tribunal de Contas O",
-   "trecho": [
-    "O procurador jurídico da Associação dos Municípios da Área Mineira da Sudene (AMAMS), Fellipe Soares Leal, concluiu, nesta quinta-feira (3), a pós-graduação em Especialização em Finanças Públicas, na modalidade de ensino a distância, oferecida pelo Tribunal de Contas do Estado de Minas Gerais (TCEMG). A formação foi encerrada com a apresentação de um trabalho de conclusão de curso sobre a estrutura e a atuação do controle interno nas administrações municipais."
-   ]
-  },
-  {
-   "titulo": "Robô do Tribunal de Contas monitora licitações das 853 cidades mineiras e já fiscalizou R$ 12 bilhões",
-   "link": "https://moonbh.com.br/politica-e-poder/2026/12/04/robo-solaris-tce-mg-fiscalizacao-licitacoes-prefeituras/",
-   "fonte": "Moon BH",
-   "fonteId": "imprensa",
-   "data": "2026-12-04T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRid2FzT0lJQUV1TzQ2Z2FIb29acXE0Nkxid095YzJLRzh1ZlRCWjBlVk55SXZEYV95dGpkUnhOVDlOR1JFUmZDUEpkRkcxcXJaaFBmdUt5N2t3YkF4b3hfdTM2V3lxYnRFNDVmQ05xSUFXV0cyVG1ZbzQ0SXF4S1RoZ3ZJSVpsX1AyY29hSjRhNXl5YVpVYmRlVjdoZnR5R2pvY29WcUZOUQ?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Nova regra da LRF exigirá mais controle de despesa para os municípios",
@@ -1595,6 +1564,19 @@
    "trecho": []
   },
   {
+   "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-01T18:52:09.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2FUWjMxNlpkY2tNcThPWDNhZFBQM25QN3VIbVpRM1dmQ0FPVFFKREN6aW1Lekg0ZFlsWVFibllyaUVRRzA4dmFfMVpHTmxfMDlNVzZYbWZzelk2SlVTX0puWkdDYmo0V3JxclBxWll5ZjdPX29nNHZjdVdqbFR0SWtUQWt5c2VSRVlPaG9oQU1ubWFkS0pJREIxR0FlT05LUmVaYUNnUVpWU2xjYkhGVnpZTXNLb1FlMDRsRmxhV19pUXVTQVI3dDdta1JaNE45RGdlRm53?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/13-salario-dos-servidores-governo-de-minas-vai-pagar-beneficio-no-dia-1812",
    "fonte": "Agência Minas",
@@ -1625,18 +1607,18 @@
    ]
   },
   {
-   "titulo": "Noticía | IRB, Atricon e Tesouro Nacional lançam Guia de Custos para o Setor Público",
-   "link": "https://irbcontas.org.br/irb-atricon-e-tesouro-nacional-lancam-guia-de-custos-para-o-setor-publico/",
+   "titulo": "Atricon, IRB e STN lançam Guia de Custos para o Setor Público",
+   "link": "https://catc.atricon.org.br/noticias/atricon-irb-e-stn-lancam-guia-de-custos-para-o-setor-publico",
    "fonte": "Atricon e IRB",
    "fonteId": "atricon",
-   "data": "2026-11-25T08:00:00.000Z",
-   "resumo": "Publicação reúne orientações para auxiliar os gestores na aplicação dos recursos públicos e na avaliação dos serviços prestados à população Quanto custa manter…",
-   "imagem": "https://s3-site.irbcontas.org.br/irbcontas/2026/11/x-cbd-jsjdd-destaque.webp",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
    "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXlMbG9QN0wxWURkcTZWMWZRZlZZbG9WMXJuWVA5MmFMRjdEQmEzc21CM1MxX3NUcGFmU2Z0eU1iOUZiUkp5S1lEY1E1bHdmUnhYR05sbUdRbW13a1IxalVDMXh3QXVDNWhKaWxscWNEQ0VtTk1oZE9YMlJya0p1WnZ6eWV5RHBrTnNmTW5DcjByOU90ZHA2V2NPa1ZSM1A0?oc=5",
-   "linha": "Publicação reúne orientações para auxiliar os gestores na aplicação dos recursos públicos e na avaliação dos serviços prestados à população Quanto custa manter…",
+   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamNlOU9pY04ySlo3MzVnQnI4Y1VybTNVVkZteWF0aVBadGZwVHJINndpNXVHMHRGcTVDMkVPcUE4WlNxMUVfNjFyRmJGZU14VHhDanY2N0JtenVrd2ZQSDFNQ2N2T0J3VG9ub2FtTnNkM1N6UEI0TEh6aGFycXdYR1lwRWpWcnlXSXMwMWNPdV9vaHFQVFBGNTBvRk53Zw?oc=5",
+   "linha": "",
    "trecho": [
-    "O documento é resultado do trabalho desenvolvido pelo Comitê Técnico de Custos no Setor Público do IRB, em parceria com a Atricon e a Secretaria do Tesouro Nacional, e reúne orientações para a implantação de sistemas de custos nas administrações municipais, estaduais e federal. A publicação foi apresentada inicialmente aos conselheiros reunidos na Assembleia Geral da Atricon e, posteriormente, lançada no auditório principal do evento."
+    "O Instituto Rui Barbosa (IRB), a Associação dos Membros dos Tribunais de Contas do Brasil (Atricon) e a Secretaria do Tesouro Nacional (STN) lançaram, nesta terça-feira (24), o Guia de Custos para o Setor Público (GCSP), publicação que orienta e define referenciais para padronizar a gestão e avaliação de custos pela administração pública. O lançamento ocorreu no X Encontro Nacional dos Tribunais de Contas (ENTC), em Belém (PA)."
    ]
   },
   {
@@ -1873,22 +1855,6 @@
  ],
  "agenda": [
   {
-   "titulo": "EGM divulga grade de cursos para janeiro de 2027",
-   "link": "https://portalamm.org.br/noticias/egm-divulga-grade-de-cursos-para-janeiro-de-2027",
-   "fonte": "AMM",
-   "fonteId": "agenda",
-   "data": "2026-12-17T00:47:13.000Z",
-   "resumo": "As capacitações da AMM também podem chegar à sua região, por meio das microrregionais e das prefeituras",
-   "imagem": "https://api.portalamm.org.br/uploads/news/cursos-da-egm-arte-geral-1797449070346-721515750.webp",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWhsckswc05PWXdWeTI3aHF1TWttUk1uOVRNaHFhUkZBaDV4OW5PbWZnZjNhTVo0LWlfNFp1SkstYm90ZDVzUWlMMHhDdXFmREtsS3ZCaGlVR0tEcjQ2M05FbDRGQWVLMGJXcHF5dTdXYmdHVmRObHp3M0dKRS1HQjRseFpDVGQwRGc?oc=5",
-   "linha": "As capacitações da AMM também podem chegar à sua região, por meio das microrregionais e das prefeituras",
-   "trecho": [
-    "O ano está terminando, e o balanço da Escola de Gestão Municipalista (EGM) da AMM é altamente positivo, com 141 cursos concluídos com muito sucesso. Para 2027, a Associação preparou uma programação que promete inovações e muita capacitação de qualidade. Confira a agenda e faça a sua inscrição.",
-    "Por meio da Escola de Gestão Municipalista (EGM), a AMM promove capacitações e atividades de formação para prefeitos, servidores e equipes técnicas."
-   ]
-  },
-  {
    "titulo": "42º Congresso Mineiro de Municípios já tem 40% dos estandes vendidos",
    "link": "https://portalamm.org.br/noticias/42-congresso-mineiro-de-municipios-ja-tem-40-dos-estandes-vendidos",
    "fonte": "AMM",
@@ -1945,6 +1911,19 @@
    "trecho": []
   },
   {
+   "titulo": "Servidor de Córrego Fundo é destaque acadêmico em curso de Finanças Públicas do TCE-MG",
+   "link": "https://www.portalarcos.com.br/noticia/36744/servidor-de-corrego-fundo-e-destaque-academico-em-curso-de-financas-publicas-do-tce-mg",
+   "fonte": "Portal Arcos",
+   "fonteId": "agenda",
+   "data": "2026-12-04T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzNqa0ktY2FIdTF1X3ZIbmRidGViTGVLX2doMElZb0RoZ09WVzR4Ulp6ZmxxSGZ2SmtMNFBoS2o0c0ZqQkV2dWRnR29oM0oyck01ZC1qMXFwUERidkQxcnhTRkZkNmVOSXRZb2stU21qQW1zMnVvWTdkeGF4VHFSUzR3Ull6d1IwTjdmNTNMcWxvVFlwS3ZmOTlFdkI3RFplT29UTHA2T0lZYjB0Uk5oRDA5R0hxRWExaTE3eXVoVjRvajVfV0x1YjVqcw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Abertas inscrições para o Imóveis Públicos Summit",
    "link": "https://portalamm.org.br/noticias/abertas-inscricoes-para-o-imoveis-publicos-summit",
    "fonte": "AMM",
@@ -1974,6 +1953,22 @@
    "linha": "Educação, Desenvolvimento Econômico, Meio Ambiente e Turismo são os quatro eixos da premiação, que recebe inscrições até 19 de fevereiro de 2027",
    "trecho": [
     "A partir desta terça-feira, 1º de dezembro, as prefeituras mineiras podem se inscrever no 15º Prêmio AMM de Boas Práticas na Gestão Municipal – Ciclo 2027. A premiação reconhece projetos que fazem a diferença na administração pública e na vida da população, incentivando soluções inovadoras, a melhoria dos serviços municipais e o compartilhamento de experiências que podem inspirar outras cidades."
+   ]
+  },
+  {
+   "titulo": "CNM Qualifica promove capacitação para gestores municipais em BH",
+   "link": "https://portalamm.org.br/noticias/cnm-qualifica-promove-capacitacao-para-gestores-municipais-em-bh",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Portal de notícias e serviços da Associação Mineira de Municípios.",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2l5eFROcGlVaTRud3Rzd3VxaWRzWXROZkFIaFIxaUhkaXoyNmExNXRfa1FneWotZmYtcFhMSDBuVV95aVQtOEdBUUxqUjBGUm9SM2QwTTY4TWFVOG53bmdRa2F6a2hsLXhJTGRvd2VmQ05pU29rZDNmMlZXYkNWZWY0V21KXy1lelUzMVEwMURNMWFTdnhvMEhBcmwzOFk?oc=5",
+   "linha": "Portal de notícias e serviços da Associação Mineira de Municípios.",
+   "trecho": [
+    "A Confederação Nacional de Municípios (CNM) realiza, no dia 8 de dezembro, em Belo Horizonte, mais uma edição do Conexão CNM – Qualifica, iniciativa voltada à capacitação de gestores, técnicos e servidores públicos municipais. O encontro será no Royal Center Hotel Lourdes, com quatro cursos presenciais sobre temas estratégicos para a administração pública.",
+    "A iniciativa busca ampliar o acesso dos municípios à formação técnica, aproximando conteúdos especializados dos profissionais que atuam nas prefeituras e contribuindo para o aprimoramento das…"
    ]
   },
   {
@@ -2007,6 +2002,25 @@
    "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
    "linha": "",
    "trecho": []
+  },
+  {
+   "titulo": "Combate ao racismo: TCEMG e UFOP lançam curso de letramento racial",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629363",
+   "fonte": "TCE-MG",
+   "fonteId": "agenda",
+   "data": "2026-11-30T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629363.jpg",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXZRYzg1THdQRmE1U295WGYwa3BySDJlcUhSYzhVVkVCZkw1cW8tWW5rejBMVEJ2b2RpWjlBQWNSelpONDN2enRsa2R1YzI5Znh0UVVyMkRpRVNrTHoxNkpzTC1RU3B5V05oaUhWTTFyMThsdnozX0lrdGszRGhmeHpJRnd3Y1FmY21neS10V3JsMEVISnF4MHJNamtadUpsanpYWldtS0RtTVRra29TbW02a05Mc1E?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) e a Universidade Federal de Ouro Preto (UFOP) formalizaram, nesta segunda-feira (30/11), a assinatura de um Protocolo de Intenções para a oferta de um curso de letramento racial. A iniciativa contará com 250 vagas gratuitas na modalidade de Ensino a Distância (EAD), garantindo o acesso democrático aos municípios do interior de Minas Gerais.",
+    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
+    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
+    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
+    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais."
+   ]
   },
   {
    "titulo": "Encontro Estadual da Mulher Contabilista > REFORMA TRIBUTÁRIA > OPORTUNIDADES > PROTAGONISMO > LIDERANÇA",
