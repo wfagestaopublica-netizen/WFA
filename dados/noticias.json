@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T18:54:33.443Z",
+ "atualizadoEm": "2026-12-26T23:42:47.843Z",
  "fontes": [
   {
    "id": "tcu",
@@ -88,6 +88,19 @@
   }
  ],
  "itens": [
+  {
+   "titulo": "Novo salário mínimo de 2027 sobe para R$ 1.743; veja o que muda na renda",
+   "link": "https://www.em.com.br/economia/2026/12/7559822-novo-salario-minimo-de-2027-sobe-para-rs-1-743-veja-o-que-muda-na-renda.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-26T17:37:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNURadG1Dby1nYXQxNktLT3I3ZEdBZjNXSlAxbUpjcko0bDVFb2JNNmlKRzg4V0xYZ1M5QkRSckw2OGJ2dzhIQ2dBcG1hSXdwMTBKeEk2STBnc1pUaS1pdDR4YzFaVUh5bTZ6S3pnckVlalRWUFk5T2U3Vld1dmhMX3g4dUxaVVROemlLWFB4Q2pTb1lwX1hZOUlWUEZCMmNkbzFJbFBmeGQtbThQNzdOWkRpdFYxSzlqODlXd29WcmTSAcYBQVVfeXFMTllYS1QzTC1mZzltelY0RXBCUlVwcnRHcU9ORl9fTlJKYmphcUlYVUdPbllISWJsQ2ZORHdNYlN2aWwtLTNENDRFblFZZjFfLWdRcnlCRzJjNUNiMGk0S1JGTWpCcFNhMnVDUWptSjNheWFORHlNa2tCakVQODNRdG82UU9fZTBOX0tiYmUxSGU4Y1RmV0VLenpkYlRIZUlSdHJqZnA4UVZDbHJ6N2JNeTRMYWY2WUxvZDNFMVBlRUJwbjM0LUpB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
   {
    "titulo": "Gilmar Mendes rejeita ação do PL contra gestão fiscal da União",
    "link": "https://www.esmaelmorais.com.br/gilmar-mendes-rejeita-adpf-1305-pl-gestao-fiscal/",
@@ -234,6 +247,23 @@
    "trecho": []
   },
   {
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-24T15:06:00.000Z",
+   "resumo": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
+   "imagem": "https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
+   "linha": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
+   "trecho": [
+    "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
+    "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
+    "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30."
+   ]
+  },
+  {
    "titulo": "Salário mínimo de 2027 será de R$ 1.743, com reajuste de 7,53%",
    "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/salario-minimo-de-2027-sera-de-r-1743-com-reajuste-de-753",
    "fonte": "Agência Brasil",
@@ -250,19 +280,6 @@
     "A hora trabalhada ficará em R$ 8,30, já levando em consideração a jornada semanal de 42 horas com a 5x2.",
     "No fim do ano que vem, a partir do dia 16 de dezembro, essa hora trabalhada será de R$ 8,72, porque vai ser calculada com base na redução definitiva da jornada semanal, que será de 40 horas."
    ]
-  },
-  {
-   "titulo": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
-   "link": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-24T14:30:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYXk1MC12M19HbHJYVGhtZlhFd2FIYzJ5dkdLWVNCN01ra3g2WTdvbWJPUEFON0VoTHhkbGpQTzVYQXlfYUJkTFU1OVp2NWNzek8xZkp1TW56V0FKZ1dVWWtPdjh5S09kakZrNDdLY1FCNmlNek9FRVRDWGdPMnQ0MFoyS3F4dVJ6S1dKZy1VcW1saGZvQ3Zpb0lrS3JjM0tNV2dDTVh2Y0dWNkVFRmxXVjVhbGxNUWhnUHlhN19CTWV4azA0QldNV1ZLbmw?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Contabilidade em 2027: desafios e oportunidades",
@@ -552,14 +569,14 @@
   },
   {
    "titulo": "GloboNews: Vice-presidente do TCE-SP fala sobre fiscalização de emendas parlamentares",
-   "link": "https://atricon.org.br/blog/globonews-diretor-marco-aurelio-bertaiolli-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
+   "link": "https://atricon.org.br/blog/globonews-vice-presidente-do-tce-sp-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
    "fonte": "Atricon e IRB",
    "fonteId": "atricon",
-   "data": "2026-12-22T13:13:03.000Z",
+   "data": "2026-12-22T13:31:17.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWdGdmJORzRKT1Rvck5ZZ014REo1T0Zhb2xqaHZTYk9vYWlNNzl2dTJuUlRlU2dGeVRVT1E4SUlIYlN0TURwTVBtMHdud0VkV2JobkZJT0VheXFDWTdtVzVncEpzekVJSkNxR2hHaTlkN3lsb3RrRmRWNTNveERMV1lJdjB0NlBGalRjRjRiNHkwOTgzUWRkVlh3WjRYalVpbE9lb0U2Y0o4WkVYbGFHQkVaSU1XdndlZTRjbA?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkE2YjVrbWNTbHhEaWJhQmdYUUZzbUF4U2w1eVpfTlh4OElTX2UwUnV5NGE4bVBJbWprZEJPRUlTRWhBUkp0cHc5eGFPb1FPMUtvZ3REQU5iSnpVbDdqNjdfVWxjcWEwVF9xUzVkUDNwWGcyaVVSNW1yV1h4Nm9CR0dYemItRkZyMDlnY2diZUs0NjFMTmVaVGFlbjhvT1UzZkEzVlV2bGNDWktKSDl4UGpIcw?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -573,6 +590,32 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbE1YR2FFYWE2TmtiTHZCWFhxN3ZwUHYxVWlEVlM4S1k3cVYtZy1GRW5uMnl4czFIQnM1MXJwaWRlTWgxQlV3ckNzSjRydUItSk1ETjNiTHg0LUYzUVdURGtJczBQWE1IYVY1Z3VBV1NuOG1FcVAyTlJHYjBXdUF1QnlWWWV0N2RUa3g0WThtaFFmVUFkZXJvdFl4S1YzSnhXUVZ2QnJ5enJHVHBJbXBVR1hJeDR4cUkyZXFfTDhKVmYzNkhLakFoZ1FDcw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Curso de pães nutritivos do Sebrae-SP conquista participantes e abre portas para o empreendedorismo em Itapeva",
+   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-paes-nutritivos-do-sebrae-sp-conquista-participantes-e-abre-portas-para-o-empreendedorismo-em-itapeva/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T23:24:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWng0YUJ2RFRXTTVyZ1ZLTDJlNEFRNzFXWkVNTHltSWx2dEtWc19UOVF6MlQxeWZpM0VJR0dYOUZheXAxRG9WZ05heFB1Z3pYTFE4R0oxWEZDMDlpQ3IyZXBBUDJlRlhMWGFVRXZZZUNyZG91bThLZ0VqMHQ3M2VBVXpQak03X25HMV9nMHViUS1GeXZJaVRNQ0tHSUtJOWRtT19aVldCQ2FsQS1xUTFpNGJKaWdzeXZCVDVjaHhKbmRxOG9KZ2lnbkxQenBiR1VLQ3BlS0g5MnN0WVp5ZDRvb2twb2g1aU1QQzRwYU1YWDVzYTltVDB2SQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Planejamento e pés no chão: empreendedora aposta em estoque estratégico e capital próprio no primeiro Natal da loja",
+   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/planejamento-e-pes-no-chao-empreendedora-aposta-em-estoque-estrategico-e-capital-proprio-no-primeiro-natal-da-loja/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T20:28:49.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYUNIWEt4MmFoRi1YNTl2eGFfbmstdTRaeWxhRzhVSE45cEdKeHZyVC1zLWhmY0ZEWnEybGJJcDZTOVlCZG9fZl8yalFVOXh1U0k0ZUR3NnI5VFlMWTBzcEdiRjZsQVBIZmozTXIwZnEzbWdPTzhiMThoYndiWDhFTEZrY3paczJpMnBramhfNU1PUFVSbndLVExqZGU1R0dZZjVaS2ZRSm01TTRidFdXWHR0YW15TTZwNnNkTEwtTnVvQkFqY3pHQXF1djVXRFgyNG5SU1ZXYlpDLXlrRk5iREo2YTJSd0xBU0xYRk93cDA3WmlHYUJscHNsck1HQQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -632,19 +675,6 @@
    "imagem": "",
    "tema": "Contabilidade",
    "g": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa3dncFpDZFJCLTJXbkR1czFrZkVlUWNXcU1WS2ItV1VOcTJ1M2JqanVJb0VGUnhFeF9YUjlkNm5KcHRtODB4ek9SWFJBV0hkbEhlLUpqWTNkSXV2eWJqNnJkaWJwbXFqWWQ4d3hYWG1RZC1icEdzNF9WUktsQTFYWVRuNVB0bXNzWXZ0RXJFaEszQ2dkaFdGOC1QRC16VW9PZHJ2c2FNTkUxU0hMSlp6cDdycFc1cG9CT3UzTFNXUzJ3OU1ncHkxbU4wUnUyWFE0YWlEWDZRYTZiZXM5aE5MenVjRWlpeVJwRXc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Missões empresariais aproximam empreendedores rondonienses de mercados e tendências",
-   "link": "https://ro.agenciasebrae.com.br/cultura-empreendedora/missoes-empresariais-aproximam-empreendedores-rondonienses-de-mercados-e-tendencias/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T13:04:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa0cyMExudUF3RmtYUXRKVTVEOWNydEExYWw5NVNqdEJfcGxnNVJNTnVKdHJNWnpRZEdLWUNHdlFEZjdfQ2tPbHVzOUlKbHhzQ3FDc1JIcE9aSzY2MmkyUW1TaUJUY2JfU2U1b0phMmxFLS1Tc284ckMyVGh3dlFLdExoWVU4WVhrcXpRcmJCQzZlNkpaSFR3UV92QzNzYzhOdGhHU09CMlpHWmNLQmxXUk4wSVRBMXduRTh1cTFPejIxdG1LcHpwMUR3dVBNMjhpZ3NxSA?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -722,19 +752,6 @@
     "A medida busca conciliar a autonomia das unidades do Tribunal no desenvolvimento de soluções digitais com a necessidade de garantir a segurança da informação, a proteção de dados pessoais e o uso eficiente dos recursos institucionais.",
     "Criar tecnologia ficou muito mais fácil. Hoje existem ferramentas que permitem montar sistemas e automações quase sem programar, chamadas de plataformas de baixo código ou sem código. Há programas usados pela internet mediante assinatura, sem instalação. Existem ainda ferramentas de inteligência artificial capazes de gerar textos, analisar documentos e executar tarefas."
    ]
-  },
-  {
-   "titulo": "Férias das crianças, trabalho dos pais: pequenos negócios levam recreação aos condomínios",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/ferias-das-criancas-trabalho-dos-pais-pequenos-negocios-levam-recreacao-aos-condominios/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-18T13:07:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3ItMWN2MFdQY0pmMVRUMUlnQVl3SUxiR3kyT3VZRU40NGpYM04xam9UTmZCcWdGUHZoNGNYTEd5MW5lZVpqN0RvUmxuRHhpSGMyVExPS3A3cHlpbEJrRzZuTDAxaFNWSjZwT091dFZid3d5T1F6YTlBSE5obFVkU2Z3Vm9VLTdQYTh2UVhwZ0JlQ3hCd2JIUDROLVQzZHZWN3k3bWhzUEY5WDdwWUVaVjBUeVVDbkVMbTFRSThJeHlkZVR5WWNnbUd5cTYycks3Z2drQW1R?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Governo de Minas e MEC firmam acordo no STF sobre cumprimento das metas do Juros por Educação",
@@ -1879,26 +1896,6 @@
     "Estabelecer controle de idioma e segurança ao tempo da sessão.",
     "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site.",
     "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análise e melhorar as funções do site."
-   ]
-  },
-  {
-   "titulo": "Programa Trilha de Aprendizagem: Aplicação Prática da Reforma Tributária “Módulo 5 – Impactos da Reforma Tributária para as PMEs e os Desafios na Formação de Novos Profissionais”",
-   "link": "https://cfc.org.br/eventoscfc/programa-trilha-de-aprendizagem-aplicacao-pratica-da-reforma-tributaria-modulo-5-impactos-da-reforma-tributaria-para-as-pmes-e-os-desafios-na-formacao-de-novos-profissionais/",
-   "fonte": "CFC",
-   "fonteId": "agenda",
-   "data": "2026-11-24T08:00:00.000Z",
-   "resumo": "🚀 A Reforma Tributária está mudando o cenário dos negócios. A sua atuação profissional está acompanhando essa transformação? Para discutir os impactos e os caminhos para enfrentar essas mudanças, o…",
-   "imagem": "",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNZHlrcl9FX1gtaEt2cjdhLUlfbklXOUZUTnZLUkd5azdCRG5yZnhkbE8yT0k4ZlJzLTFvUWFzMEJjYmcwNDk2WF9yRnVXZU9MamktQXFaX0FOWW5YR2JrdDhPdEhIYjRWa2xGaDJsUXEyNkNjQ1FfOTh4WWZkSXRiYm5SdDhMeG5oWkNhNzV6UmNjazM3YXNPUHE5NlplTHp2MVNvWS1IME9nZGxLMDdHVTlsLURxT04tWWpmRWYzWmxKcDZaMjlNYVY5bVB2Tmt1QWNRYjh1X3ZIejVDQkFtM3AwMzNOcWtLekdqNTk3ZXYtRVh2YldCVXg5N195M0lJUGJuaTEtNW8zTjlXbFd4R1B0ejhEQmpkTl9ZUkU2c2FWMzMwajJWWnJ6Rkg?oc=5",
-   "linha": "🚀 A Reforma Tributária está mudando o cenário dos negócios. A sua atuação profissional está acompanhando essa transformação? Para discutir os impactos e os caminhos para enfrentar essas mudanças, o CRCSC promove o Módulo 5 da Trilha de Aprendizagem com o tema \"Impactos da Reforma Tributária para as PMEs e…",
-   "trecho": [
-    "Para discutir os impactos e os caminhos para enfrentar essas mudanças, o CRCSC promove o Módulo 5 da Trilha de Aprendizagem com o tema \"Impactos da Reforma Tributária para as PMEs e os Desafios na Formação de Novos Profissionais\"",
-    "O encontro será dia 24 de novembro (terça-feira), às 14h, ao vivo pelo canal oficial do CRCSC no YouTube.",
-    "Eles contêm informações sobre a sua navegação em nossa página e retêm apenas informações relacionadas à suas preferências.",
-    "Assim, essa página consegue armazenar e recuperar os dados sobre os seus hábitos de navegação, de forma a melhorar a experiência de uso, por exemplo. É importante frisar que eles não contêm informações pessoais específicas, como dados sensíveis ou bancários.",
-    "Estabelecer controle de idioma e segurança ao tempo da sessão.",
-    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site."
    ]
   },
   {
