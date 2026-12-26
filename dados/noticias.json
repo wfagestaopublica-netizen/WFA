@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T00:01:50.393Z",
+ "atualizadoEm": "2026-12-26T05:57:42.168Z",
  "fontes": [
   {
    "id": "tcu",
@@ -470,6 +470,19 @@
    ]
   },
   {
+   "titulo": "Samara Azevedo - Portal Contábeis",
+   "link": "https://www.contabeis.com.br/usuarios/699762/samara-azevedo/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-22T15:20:32.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzRndnQWQzVS01VkY5dUxXTzNFYWtTRXkwN3ozQUJzQ2l3X2xBRmEwdWk2UGlBRG8yeTVuTDJuT2Y3LTR1ZVdDMHdlT2lsYS1OaUFVbHI2YlozT2xZVlZZNjRSaEVXMEFqYXdCVw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "CFC divulga resultado final da 2ª edição do Exame de Qualificação Técnica de 2026",
    "link": "https://cfc.org.br/noticias/cfc-divulga-resultado-final-da-2a-edicao-do-exame-de-qualificacao-tecnica-de-2026/",
    "fonte": "CFC",
@@ -534,7 +547,7 @@
    "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-22T13:47:38.000Z",
+   "data": "2026-12-22T13:47:20.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
@@ -544,13 +557,16 @@
   },
   {
    "titulo": "GloboNews: Vice-presidente do TCE-SP fala sobre fiscalização de emendas parlamentares",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkE2YjVrbWNTbHhEaWJhQmdYUUZzbUF4U2w1eVpfTlh4OElTX2UwUnV5NGE4bVBJbWprZEJPRUlTRWhBUkp0cHc5eGFPb1FPMUtvZ3REQU5iSnpVbDdqNjdfVWxjcWEwVF9xUzVkUDNwWGcyaVVSNW1yV1h4Nm9CR0dYemItRkZyMDlnY2diZUs0NjFMTmVaVGFlbjhvT1UzZkEzVlV2bGNDWktKSDl4UGpIcw?oc=5",
+   "link": "https://atricon.org.br/blog/globonews-vice-presidente-do-tce-sp-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
    "fonte": "Atricon e IRB",
    "fonteId": "atricon",
    "data": "2026-12-22T13:31:17.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Controle externo"
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkE2YjVrbWNTbHhEaWJhQmdYUUZzbUF4U2w1eVpfTlh4OElTX2UwUnV5NGE4bVBJbWprZEJPRUlTRWhBUkp0cHc5eGFPb1FPMUtvZ3REQU5iSnpVbDdqNjdfVWxjcWEwVF9xUzVkUDNwWGcyaVVSNW1yV1h4Nm9CR0dYemItRkZyMDlnY2diZUs0NjFMTmVaVGFlbjhvT1UzZkEzVlV2bGNDWktKSDl4UGpIcw?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Depois da água dentro do imóvel em BH, o IPTU já pago pode não ser caso encerrado, mas a prefeitura exige um papel",
@@ -599,6 +615,19 @@
    ]
   },
   {
+   "titulo": "Senado autoriza crédito de US$ 278 milhões para gestão fiscal",
+   "link": "https://veronoticias.com/politica/senado-autoriza-credito-de-us-278-milhoes-para-gestao-fiscal/",
+   "fonte": "Vero Notícias",
+   "fonteId": "contabilidade",
+   "data": "2026-12-21T15:15:56.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbHZEVGUwOU5XNEJ3Y2dLX1FmRzB2eGxncUxmZXRJUkpXVDNkR3JfWG1sWDNkRHhJclEtV0hNbm9DWkprdGRrWjRoT3FXX2txSXRzOWVRSEJIdXdCQkFYWlhUNG9DWGVraDl5Z2pncEthV3IwVGMtLU1ZTkx2YldJSDBEYVZpaG9kX3pDdGpTS0ZWNjRiRmd5emV3MA?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
    "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/21/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico.html",
    "fonte": "Contadores.cnt.br",
@@ -623,22 +652,6 @@
    "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa0cyMExudUF3RmtYUXRKVTVEOWNydEExYWw5NVNqdEJfcGxnNVJNTnVKdHJNWnpRZEdLWUNHdlFEZjdfQ2tPbHVzOUlKbHhzQ3FDc1JIcE9aSzY2MmkyUW1TaUJUY2JfU2U1b0phMmxFLS1Tc284ckMyVGh3dlFLdExoWVU4WVhrcXpRcmJCQzZlNkpaSFR3UV92QzNzYzhOdGhHU09CMlpHWmNLQmxXUk4wSVRBMXduRTh1cTFPejIxdG1LcHpwMUR3dVBNMjhpZ3NxSA?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "Senado autoriza crédito de US$ 278 milhões para gestão fiscal",
-   "link": "https://veronoticias.com/politica/senado-autoriza-credito-de-us-278-milhoes-para-gestao-fiscal/",
-   "fonte": "Vero Notícias",
-   "fonteId": "contabilidade",
-   "data": "2026-12-21T12:38:44.000Z",
-   "resumo": "O Senado autorizou, em 15 de dezembro, a contratação de um empréstimo de US$ 278 milhões pelo governo federal junto ao BID.",
-   "imagem": "https://veronoticias.com/wp-content/uploads/2024/08/53923700020_d55e519cd6_o-scaled.jpg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDVYRVpLR0Nza0w4anJIZzlEdEJmVDUtUGRvRi03X2Q3S1FwYTQwRWlZMjlNTFhNWEVkTFNuSlE3WWRFNEVRUGlOWURremduVVNLWjB4bVJ4QkpxYWcyd2tpSFBVQzJva2JTNmlsTkEtN2J2aWtKRGpuMTVRNkY2YzMtdk12NVhTelZ6LWRweWd6dEJkeVM4?oc=5",
-   "linha": "O Senado autorizou, em 15 de dezembro, a contratação de um empréstimo de US$ 278 milhões pelo governo federal junto ao BID.",
-   "trecho": [
-    "O Senado autorizou, em 15 de dezembro, a contratação de um empréstimo de US$ 278 milhões pelo governo federal junto ao Banco Interamericano de Desenvolvimento (BID). Os recursos financiarão um programa de modernização da gestão fiscal do Ministério da Fazenda.",
-    "O programa prevê integrar bases de dados, atualizar sistemas de informação e aprimorar o planejamento e a fiscalização das contas públicas. Parte dos recursos será usada para capacitar equipes dos órgãos de administração fiscal."
-   ]
   },
   {
    "titulo": "Cafeteria do Sebrae reúne pequenos negócios do café em espaço colaborativo no Franca Shopping",
@@ -760,13 +773,16 @@
   },
   {
    "titulo": "Férias das crianças, trabalho dos pais: pequenos negócios levam recreação aos condomínios",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3ItMWN2MFdQY0pmMVRUMUlnQVl3SUxiR3kyT3VZRU40NGpYM04xam9UTmZCcWdGUHZoNGNYTEd5MW5lZVpqN0RvUmxuRHhpSGMyVExPS3A3cHlpbEJrRzZuTDAxaFNWSjZwT091dFZid3d5T1F6YTlBSE5obFVkU2Z3Vm9VLTdQYTh2UVhwZ0JlQ3hCd2JIUDROLVQzZHZWN3k3bWhzUEY5WDdwWUVaVjBUeVVDbkVMbTFRSThJeHlkZVR5WWNnbUd5cTYycks3Z2drQW1R?oc=5",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/ferias-das-criancas-trabalho-dos-pais-pequenos-negocios-levam-recreacao-aos-condominios/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
    "data": "2026-12-18T13:07:00.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos"
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3ItMWN2MFdQY0pmMVRUMUlnQVl3SUxiR3kyT3VZRU40NGpYM04xam9UTmZCcWdGUHZoNGNYTEd5MW5lZVpqN0RvUmxuRHhpSGMyVExPS3A3cHlpbEJrRzZuTDAxaFNWSjZwT091dFZid3d5T1F6YTlBSE5obFVkU2Z3Vm9VLTdQYTh2UVhwZ0JlQ3hCd2JIUDROLVQzZHZWN3k3bWhzUEY5WDdwWUVaVjBUeVVDbkVMbTFRSThJeHlkZVR5WWNnbUd5cTYycks3Z2drQW1R?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Governo de Minas e MEC firmam acordo no STF sobre cumprimento das metas do Juros por Educação",
@@ -795,25 +811,6 @@
    "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGxsQXBDUzY1c0Vvd2RHN1ZrWlNpZThnMVJXbjRXTFphak1sbFRzYjE4OVJjSTFBY3JxcVRsc2g1UlRmbGx4TnJqWWpjZ01kNE5FdEMyQVp1aV9JVlRZMzM4Y3ZiNHZmdWNfMkZUUW1Yak9FMGJOdENtSWxzVFZxblRna1BXcGlhdW1kYUZQdm9DVzMySXFtT2dB?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "CPI do Fundeb terá auditoria independente para examinar recursos de 2018 a 2024",
-   "link": "https://pocosja.com.br/noticia/politica/2026/12/17/cpi-do-fundeb-tera-auditoria-independente-para-examinar-recursos-de-2018-a-2024/",
-   "fonte": "Poços Já",
-   "fonteId": "imprensa",
-   "data": "2026-12-17T19:20:00.000Z",
-   "resumo": "CPI investiga divergência de R$ 32,9 milhões entre saldo declarado e extrato bancário do Fundeb",
-   "imagem": "https://pocosja.com.br/wp-content/uploads/pjrs/og/post-570486-50422ce666.jpg",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2NYaTFLdHVNdGtjZ2pwRmd4Z1ZVQTBQXzV6LXdOY3M5WTI5MzBWUF9hZmJUSDEzc3d3YzgxLWRxdlM5X0tiZmdDZ1VLSlJMYUlUU3RrZi1QNTRSRUE5QUI5M0VSMWRMT0N2RHpQWHcyMnhZblZKbjZIOUJ0NVNWUmRZXzl4N0kxNFM3eFc5ajlVYVE5aTRhRURDbGZQWnlwZ0RPeUtjcVBDamhtT20xYjVVUFJEWHg1NWk1QkdJTmRDOTJIOTFNaGxYdw?oc=5",
-   "linha": "CPI investiga divergência de R$ 32,9 milhões entre saldo declarado e extrato bancário do Fundeb",
-   "trecho": [
-    "Equipamento de contenção de água furtado em 7 de dezembro foi recuperado",
-    "Trabalhos avançaram com a pavimentação de trecho próximo à Urca e ao museu",
-    "Central de Abastecimento terá alterações nos dias de comercialização durante as festas",
-    "A decisão permite a retomada da instrução do processo de Licença de Instalação pela Feam",
-    "Início da temporada capricorniana estimula a organização da vida, enquanto a lua em Gêmeos movimenta a comunicação e as relações."
-   ]
   },
   {
    "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
@@ -1244,6 +1241,19 @@
    "trecho": []
   },
   {
+   "titulo": "CONQUISTA: após forte mobilização do movimento, Congresso retira artigo que limitava crescimento do FPM à LOA",
+   "link": "https://cnm.org.br/comunicacao/noticias/conquista-apos-forte-mobilizacao-do-movimento-congresso-retira-artigo-que-limitava-crescimento-do-fpm-a-loa",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Orçamento",
+   "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUl9DaGQyVjM5N29HRl9pNmR6OTNuZzJyNmFqUzNPaE9UdzhrVnlFOEd5Sk1BVGJpTHI4SW8xOXpJSU1vVXBHQXJzUzcwQ0ZfaUR1dkFhak5TZmVQd2c1QlVac3dxSHFWT0NzTFpiOFp2bVRTN2t6TzhrQjZzcHdGV2ZreGFzRTRKQjZYVXJHWUVvQlgzTlQ4dTJTR0xiaThpN1d0TGhTQ3JuWEhsT29ia2VQS2ZfVDN5UkFQU1RUXzhFQ1FUb055V3NkSmVYQTBxVHZoMy1vSkt6Ykc4cVFDTw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Prefeitura realiza capacitação “Comunicação em Auditoria Interna”",
    "link": "https://www.uberlandia.mg.gov.br/2026/12/10/prefeitura-realiza-capacitacao-comunicacao-em-auditoria-interna/",
    "fonte": "Portal da Prefeitura de Uberlândia",
@@ -1438,13 +1448,16 @@
   },
   {
    "titulo": "Auditoria aponta R$ 3 bilhões de fundo da segurança sem uso nos estados e no DF",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUhUWVoyejU0aGdBT0dIZE5wY3d2eVJyamttaXNSMmo1WWtzeVRBRk54OVhIR2xiM0FBaVJUeV9iMEQ4a3BLaXI4Uk5DQkZiUXNiNDZKaXF6dmNfN2Z0MDc1ZUwwUERqVUVOcUdQc0o4UTVjWlotbVZLc2c3MVBiZzVYeGpaNDlrem1FV21yVmk4Q0RtcUFKRWxwcWJnS0RHQ2FiR1ZQSFB1bTA?oc=5",
+   "link": "https://atricon.org.br/blog/auditoria-aponta-r-3-bilhoes-de-fundo-da-seguranca-sem-uso-nos-estados-e-no-df/",
    "fonte": "Atricon e IRB",
    "fonteId": "atricon",
    "data": "2026-12-07T22:34:18.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Auditoria"
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUhUWVoyejU0aGdBT0dIZE5wY3d2eVJyamttaXNSMmo1WWtzeVRBRk54OVhIR2xiM0FBaVJUeV9iMEQ4a3BLaXI4Uk5DQkZiUXNiNDZKaXF6dmNfN2Z0MDc1ZUwwUERqVUVOcUdQc0o4UTVjWlotbVZLc2c3MVBiZzVYeGpaNDlrem1FV21yVmk4Q0RtcUFKRWxwcWJnS0RHQ2FiR1ZQSFB1bTA?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
@@ -1487,6 +1500,22 @@
    "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ09KellndlJwVzVGY2VnckktaU5yMFRVWU9NME5Hd3FIYm52bnoxV1VoMzdsQUdEOXRxNm9TTWVFdlRUaWFOSldJZ1pKaTVDNC1tM2pmVklidE5TWDZYcTkyNGtmN0dwVVdvVmJ2dzlEUjd2Q0QyTG1fLUV5U3kyRDJXUkFFOEFvNGdXM2FMa1oxY1FnTjh5ekktNHM1QTRfcGsxREhwZ1JFM3NaSTJmOE1zRGNMU05ZWWkzdXE5dlJsYVRtVWpJV0VBLTNGcGY1?oc=5",
    "linha": "",
    "trecho": []
+  },
+  {
+   "titulo": "Guia de Custos avança nos estados e fortalece o papel da contabilidade pública na qualidade do gasto",
+   "link": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/",
+   "fonte": "CFC",
+   "fonteId": "contabilidade",
+   "data": "2026-12-05T08:00:00.000Z",
+   "resumo": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na…",
+   "imagem": "",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQek1DV0dHOVgtV1JRX3c1T2R5NmdwUE0ySXo0aWh5SEVhUElidDNLUHE1X085VHpiV3hfejRlSkdkd1JYaGFOMWtCUTZTcmlBbDdIOW80TUg1N0FVd09BYThnZlllZV9LcWxnNkZKMkRPQ0l3Nzhrb2QyblVqQU1PUG9rSWsyN001enFtTnJfejREYWlPUHNyZ0k5am5nMjFyRUFuZkVQbmhYYVdWem5YRnpUWnV2cFJ6ZkVYWko2WjZHXzc3R3hHOA?oc=5",
+   "linha": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação dos profissionais da contabilidade. Poucos…",
+   "trecho": [
+    "A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação dos profissionais da contabilidade. Poucos dias após o lançamento do Guia de Custos para o Setor Público (GCSP), gestores e profissionais da área contábil de diferentes estados brasileiros se reuniram, em Fortaleza (CE), para discutir estratégias de aplicação da ferramenta, cuja adoção conta com o apoio institucional do Conselho Federal de Contabilidade (CFC).",
+    "O encontro ocorreu durante a programação da Semana Fazendária Ceará 2026, no âmbito do Grupo de Trabalho (GT) de Contabilidade do Grupo de Gestores das Finanças Estaduais (Gefin). A reunião contou com a participação de contadores-gerais, gestores e equipes técnicas das secretarias estaduais de Fazenda e Economia, com foco na estruturação de uma agenda de trabalho voltada à produção de informações contábeis de custos que subsidiem as decisões da administração pública."
+   ]
   },
   {
    "titulo": "Fiscalizações do TCU são destaque no 2º Fórum Nacional de Auditoria de TI",
@@ -1532,6 +1561,21 @@
    "linha": "Na cota específica para o interior de Minas, que engloba 852 municípios, a divisão é feita por faixa populacional",
    "trecho": [
     "O Tribunal de Contas da União (TCU) aprovou, sob a relatoria do ministro Benjamin Zymler, decisão normativa que fixa os coeficientes individuais do Fundo de Participação dos Municípios (FPM). Minas Gerais tem 18 cidades de grande porte habilitadas a receber o acréscimo do Fundo de Participação dos Municípios (FPM) em 2027. O Estado ocupa o terceiro lugar no número de municípios elegíveis no País, atrás apenas de São Paulo (56) e do Rio de Janeiro (22)."
+   ]
+  },
+  {
+   "titulo": "SINDAF-SC leva a Júlio Garcia propostas para modernizar a gestão fiscal e das finanças públicas de SC",
+   "link": "https://www.blogdoprisco.com.br/sindaf-sc-leva-a-julio-garcia-propostas-para-modernizar-a-gestao-fiscal-e-das-financas-publicas-de-sc/",
+   "fonte": "Blog do Prisco",
+   "fonteId": "contabilidade",
+   "data": "2026-12-03T08:00:00.000Z",
+   "resumo": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
+   "imagem": "https://www.blogdoprisco.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-14.11.13.jpeg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDQ0ZE05MlpZUnczalhlaTNOXzc5dFVHcExkMEJJYnEyQWNXdkFiNDRkQTE1VEFMRFJnRE1vbDlKMDVNQVFNZVdJUmFpVG5iYTJrWkFyaFZjLURVdzRhdDRGdU95VVlLTGhQS0RtQzNaMG1BSUxvbGF5SFRKM3d1X0hhQ0Z4NngzbHBHUmJIRjNOQnlfd2Mza3lyMF9mb3BqQU44ZWo2UTlnTk9sMkpFb2FPRkxCdlVqY0owbnI5OFFMenc5M0lqcFBzR081LXfSAdQBQVVfeXFMTjNNd19QMTAxcWl5ei1nSjhBUFBnUnJXVE04RGZvdURIa0t6cGVrQ3dEM2lBN1Q5aGFoYzNoa3dGZzZvd21fZFJRbVROejN3MUdkUXZWSVZCLU1iS2M4ZVUwR0NUTEtESlBYY2s2dFB2cU1HQjhqaUhsSGFUTndLVkttR1dWU1l4NGVOTVpZY3o1YmlTSGR2RmtCTjZsNkhFN01mZ2tfV0pHbmdobEdYY29oVHBWOWkwVklmRnBCRDd5aF9MYnF3NS1uVXltUEQ3cXMtdkU?oc=5",
+   "linha": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
+   "trecho": [
+    "Apresentar propostas para modernizar a gestão fiscal e a gestão das finanças públicas do Estado. Foi com esse objetivo que representantes do Sindicato dos Auditores Estaduais de Finanças Públicas de Santa Catarina (SINDAF-SC) se reuniram com o presidente da Assembleia Legislativa de Santa Catarina (ALESC), deputado estadual Júlio Garcia, no dia 02 de dezembro, quando foram apresentadas também as demandas de valorização da carreira."
    ]
   },
   {
@@ -1707,23 +1751,6 @@
    ]
   },
   {
-   "titulo": "Auditoria no transporte escolar identifica irregularidades em todos os municípios fiscalizados",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629339",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-13T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629339.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVWFQNDRPTDg2VkRJNEhZTjY0a2ZMRGFpMGNUU2wzS3FLdmdWbGhLTFh3eUdrOGRxdHJkQlN3Q3BNdlFlVURxdDRfSk4wLUVyLVQ5YjBTRGJCTjNKVmdtVjJURXZFUkZpUkF6cE51NG03WUdpQ3Z1TVllM2N3TmhMWmtkSEw1WDBYYVlaZHZKaU1HdVVzeG82cGlKalBteWNiUEJKRHU3RnV5V1Z5aXhoT2ZVZmM0OFhMaWlLUDRBVlN3d3NXbHFxSV9GckQtcTlVMXRjQS0yLTRWLW54?oc=5",
-   "linha": "",
-   "trecho": [
-    "Ação do TCEMG inspeciona 931 veículos, encontra falhas em extintores, em cintos de segurança, pneus em péssimo estado e identifica 25 motoristas sem carteira de habilitação",
-    "O levantamento sobre as condições do transporte escolar público em 40 municípios de Minas Gerais apontou irregularidades críticas em 75,30% da frota avaliada (701 de 931 veículos). A análise territorial dos dados, estruturada a partir da divisão em microrregiões geográficas do Instituto Brasileiro de Geografia e Estatística (IBGE), indica que os problemas não estão distribuídos de maneira uniforme pelo estado, mas concentram-se nas regiões Norte e nos vales do Mucuri e Jequitinhonha.",
-    "O principal foco de atenção é na microrregião de Januária, no Norte de Minas, que reúne 15% do total de municípios constantes na amostra (seis das 40 cidades) e registra a maior taxa regional de veículos comprometidos: 93,75% (120 irregularidades críticas em 128 veículos fiscalizados)."
-   ]
-  },
-  {
    "titulo": "TCEMG promove evento no dia 17 para valorizar igualdade racial",
    "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629338",
    "fonte": "TCE-MG",
@@ -1793,6 +1820,22 @@
    ]
   },
   {
+   "titulo": "Direito Administrativo Sancionador é tema de palestra de Flávio Dino no TCEMG",
+   "link": "https://servidor.adv.br/flavio-dino-direito-administrativo-sancionador-tcemg/",
+   "fonte": "Cassel Ruzzarin Advogados",
+   "fonteId": "agenda",
+   "data": "2026-12-15T10:11:46.000Z",
+   "resumo": "Isabella Fernandes acompanha palestra de Flávio Dino sobre Direito Administrativo Sancionador, prescrição e atuação dos órgãos de controle.",
+   "imagem": "https://servidor.adv.br/wp-content/uploads/2026/12/IMG_4423-scaled-e1797276428439.jpeg",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1ktZ2xFUlNObF9Cd1NQQzQzcnVQWGF0cEluNExlaWZZeW9MT1JjMl8tNDZUVmxWaFlWcDFTdGZwX1kzRURGdGF0QmFvT0pzUkppVFU2NURfSTRQOXVqVlFUeE5XS2g4VWdyLXZSZXI5M3ZtSDRvRk9EWVlLVU1lMU5yTQ?oc=5",
+   "linha": "Isabella Fernandes acompanha palestra de Flávio Dino sobre Direito Administrativo Sancionador, prescrição e atuação dos órgãos de controle.",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) recebeu, na sexta-feira, 11 de dezembro de 2026, o ministro do Supremo Tribunal Federal (STF) Flávio Dino para a palestra “Os Novos Desafios do Direito Administrativo Sancionador”.",
+    "Realizado no Auditório Vivaldi Moreira, em Belo Horizonte, o evento foi promovido pela Escola de Contas e Capacitação Professor Pedro Aleixo, em parceria com a Editora Fórum, e reuniu autoridades, gestores públicos, servidores e representantes de instituições jurídicas."
+   ]
+  },
+  {
    "titulo": "Curso Reporta+, da Abraji com a Atricon, recebe o Prêmio Transparência e Fiscalização Pública 2026 na terça-feira (8)",
    "link": "https://www.abraji.org.br/noticias/curso-reporta-da-abraji-com-a-atricon-recebe-o-premio-transparencia-e-fiscalizacao-publica-2026-na-terca-feira-8",
    "fonte": "Abraji",
@@ -1819,6 +1862,21 @@
    "g": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWg0Q0tqWEgwSzhjV2ZZWGQ4T2U5THcwclJ5a2dKVW82d2dnWW9PbXdWd01UNmtkWjQ1OTVCaVFOazJrVlJtVk13Z2lQaVZJS1RVVzBxWjZRSHZWZERWbjN1d3FTZF90N283d29jVW1tejVBX0tCT01wYm8yTEZiTDY2a0Z1cU8xNUxGRkVpbw?oc=5",
    "linha": "",
    "trecho": []
+  },
+  {
+   "titulo": "Servidor de Córrego Fundo é destaque acadêmico em curso de Finanças Públicas do TCE-MG",
+   "link": "https://www.portalarcos.com.br/noticia/36744/servidor-de-corrego-fundo-e-destaque-academico-em-curso-de-financas-publicas-do-tce-mg",
+   "fonte": "Portal Arcos",
+   "fonteId": "agenda",
+   "data": "2026-12-04T08:00:00.000Z",
+   "resumo": "O servidor público municipal Jair Câmara Rodrigues, de Córrego Fundo, foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de…",
+   "imagem": "https://www.portalarcos.com.br/storage/news/36744/1796385959-cf-tce.jpg",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzNqa0ktY2FIdTF1X3ZIbmRidGViTGVLX2doMElZb0RoZ09WVzR4Ulp6ZmxxSGZ2SmtMNFBoS2o0c0ZqQkV2dWRnR29oM0oyck01ZC1qMXFwUERidkQxcnhTRkZkNmVOSXRZb2stU21qQW1zMnVvWTdkeGF4VHFSUzR3Ull6d1IwTjdmNTNMcWxvVFlwS3ZmOTlFdkI3RFplT29UTHA2T0lZYjB0Uk5oRDA5R0hxRWExaTE3eXVoVjRvajVfV0x1YjVqcw?oc=5",
+   "linha": "O servidor público municipal Jair Câmara Rodrigues, de Córrego Fundo, foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de Contas do Estado de Minas Gerais (TCEMG).",
+   "trecho": [
+    "O servidor público municipal de Córrego Fundo Jair Câmara Rodrigues defendeu, no dia 2 de dezembro, o Trabalho de Conclusão de Curso (TCC) da pós-graduação em Finanças Públicas e foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de Contas do Estado de Minas Gerais (TCEMG)."
+   ]
   },
   {
    "titulo": "Abertas inscrições para o Imóveis Públicos Summit",
@@ -1866,6 +1924,25 @@
    "trecho": [
     "A Confederação Nacional de Municípios (CNM) realiza, no dia 8 de dezembro, em Belo Horizonte, mais uma edição do Conexão CNM – Qualifica, iniciativa voltada à capacitação de gestores, técnicos e servidores públicos municipais. O encontro será no Royal Center Hotel Lourdes, com quatro cursos presenciais sobre temas estratégicos para a administração pública.",
     "A iniciativa busca ampliar o acesso dos municípios à formação técnica, aproximando conteúdos especializados dos profissionais que atuam nas prefeituras e contribuindo para o aprimoramento das…"
+   ]
+  },
+  {
+   "titulo": "UFOP e TCE-MG formalizam pós-graduação em políticas públicas de combate ao racismo",
+   "link": "https://ufop.br/noticias/pos-graduacao/ufop-e-tce-mg-formalizam-pos-graduacao-em-politicas-publicas-de-combate-ao",
+   "fonte": "UFOP",
+   "fonteId": "agenda",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Nesta segunda (30), foi assinado o protocolo de intenções oficializando a criação do Programa de Pós-Graduação em Políticas Públicas de Combate ao Racismo e Letramento Racial na sala Ágora do…",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVJMdHhPYmUxUWR5NEZPejZ0eFR0RHE2MkF1SkRaQnoxN0ZILXBqdDV6SzFCTDhMOVBEcUlKazdkX1lxcmdWenlaNmllTnI1LUZiMGNycHdFZmxqcDBrdVhVaFZPZnNUdFE2ZWphWG1RWWU3Tnk4U19RRW5qVm43eEhOVFNXQjdVNzJwaWsyV0lkYU92Y2FfMjZLalJBd3FBQllaUTQ3dWpaMnRFdDA1M1dJTQ?oc=5",
+   "linha": "Nesta segunda (30), foi assinado o protocolo de intenções oficializando a criação do Programa de Pós-Graduação em Políticas Públicas de Combate ao Racismo e Letramento Racial na sala Ágora do Tribunal de Contas do Estado de Minas (TCE-MG), em Belo Horizonte.",
+   "trecho": [
+    "Criado por Ilana Munique em ter, 01/12/2026 - 09:58 | Editado por Patrícia Pereira há 3 semanas.",
+    "Pós em Ciência da Computação publica editais de mestrado e doutorado e bolsa de pós-doutorado",
+    "O Programa de Pós-Graduação em Ciência da Computação (PPGCC) publica editais para Mestrado, Doutorado e também para bolsa de Pós-doutorado...",
+    "Mestrado Profissional em Ensino de Ciências abre seleção para turma de 2027",
+    "A Coordenação do Programa de Pós-Graduação em Ensino de Ciências – nível mestrado profissional (Mpec) publica edital para ingresso na..."
    ]
   },
   {
@@ -1922,16 +1999,6 @@
    ]
   },
   {
-   "titulo": "TCEMG e UFOP criam pós-graduação em políticas públicas de combate ao racismo",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDVOZHdBTHNLT2ZzRXJQNFI0dXBTZXVTRDF2RVlnX3hjVVhGeVZHMjNjRENRTHdod25XdVgwSjFJeG4tS0VrMlBJbHU0STRCcW9mUnZUR3lmMU5zVzFDX2VmUlZuSGNsRUhDNENfQjFGcjI2NldUejF1NjhSbUNqUVhWcFpyUDVGV3F0TE8yR3VrMmZSckJ6b05RM2c0V2JRWlJlTzNnZEJ3WUZVZ3pTR3B6R1Y?oc=5",
-   "fonte": "TCE-MG",
-   "fonteId": "agenda",
-   "data": "2026-11-24T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Cursos e eventos"
-  },
-  {
    "titulo": "Próximos Eventos Seminário de Contabilidade Aplicada ao Terceiro Setor",
    "link": "https://cfc.org.br/eventoscfc/seminario-de-contabilidade-aplicada-ao-terceiro-setor/",
    "fonte": "CFC",
@@ -1969,6 +2036,19 @@
     "Estabelecer controle de idioma e segurança ao tempo da sessão.",
     "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site."
    ]
+  },
+  {
+   "titulo": "Jornada CTAT sobre Reforma Tributária terá 20 edições em dezembro pelo Conexão CNM Qualifica",
+   "link": "https://cnm.org.br/comunicacao/noticias/jornada-ctat-sobre-reforma-tributaria-tera-20-edicoes-em-dezembro-pelo-conexao-cnm-qualifica",
+   "fonte": "CNM",
+   "fonteId": "agenda",
+   "data": "2026-11-19T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFQyd3plNjlNSWVlZ2hNNEtWaFhXeUZDeHBLenoxNzBEX0VqaGwtWTcyaEYxSHUzZ1RPaThnT3Bzdkx4NFFKV2h5ZDJ4MWpaRENZd3VvTXU5MVdNTThVN3RKUFFmYkFkV3QtcnEteWlBd0x4bThWdzE5SkR5YlhJY09VVnRqMk1KZXFQZlp4amZhZ0RlR1hRdVhaQldZdmR0MHFCTTFyUVFXZmRRSmJyOVdLQTdRamZIMDh1bEx6UWpRY3g2SlJ6WjRZVzM?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Inscrições abertas para especialização em Finanças Públicas a distância",
