@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T05:57:42.168Z",
+ "atualizadoEm": "2026-12-26T13:12:21.123Z",
  "fontes": [
   {
    "id": "tcu",
@@ -1200,6 +1200,23 @@
    "trecho": []
   },
   {
+   "titulo": "IA e gestão pública serão temas de evento no TCEMG",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629386",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629386.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTV9WOWo1eXJyWGlmY3IzY2U1WkFzYXh4WUEtdTEzMERicDE4LWZwNk1xc2pxXzFQbGYta0UxZ2JocHAwWGxXc29aSndEb0toX0RGVjhQMkJqeXVZQUtabHowb0hVX2lDaW1LUFVjYlhXQ0lmWDRGQUQ2cXpVSHFYbnVXVHAwS1R0OUNYaVJuY1U0M0Fibm4xb3QxRUVKSm9JWGc?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas de Minas Gerais (TCEMG) sediará, nos dias 14 e 15 de dezembro, o evento “Inteligência Artificial na transformação e nos resultados da Gestão Pública”, voltado à discussão do uso da inteligência artificial e da análise de dados para modernizar a administração pública. O encontro irá apresentar soluções e experiências práticas que podem aumentar a eficiência, a produtividade e a qualidade dos serviços prestados ao cidadão.",
+    "A programação abordará temas relacionados à transformação digital no setor público, com destaque para palestras como “Microsoft 365 Copilot: uma nova forma de trabalhar no setor público”, “Do prompt ao processo: agentificação na prática” e “Segurança e governança para a adoção responsável de IA”. Também serão debatidas estratégias para ampliar o uso de dados e inteligência analítica por meio do Microsoft Fabric.",
+    "O evento é direcionado a prefeitos/as, presidentes de câmaras municipais, gestores/as públicos, controladores/as internos, profissionais de tecnologia da informação, servidores/as públicos e colaboradores/as de órgãos de controle e…"
+   ]
+  },
+  {
    "titulo": "Municípios mineiros recebem R$1,35bi do repasse de 1% do FPM hoje (10)",
    "link": "https://portalamm.org.br/noticias/municipios-mineiros-recebem-r135bi-do-repasse-de-1-do-fpm-hoje-10",
    "fonte": "AMM",
@@ -1215,6 +1232,21 @@
    ]
   },
   {
+   "titulo": "Municípios de Minas recebem R$957,16 milhões no 1º FPM de dezembro",
+   "link": "https://portalamm.org.br/noticias/municipios-de-minas-recebem-r95716-milhoes-no-1-fpm-de-dezembro",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
+   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-10-at-13-1796919108413-79772483.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTY0emlNZEU5UVZtRW1qYi1xM2Zsa1kzNmxCUUFYTnZrRzF5RFhnMzJyVDFza2ZienZjZmR2S3cyVHlfWno4YUhDUERQYW5qdjJJbDNsOGd6bVJQc0YxeUI2SVRlWWQwZ1JUS0hTdm4wRjNYWjdnaFl5ZURqRW8xVm1vOS1RSGlJUXZ4NTExV0NobllrM3RqZUZfTGZ1QQ?oc=5",
+   "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
+   "trecho": [
+    "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
+   ]
+  },
+  {
    "titulo": "CNM divulga estudo sobre impactos de decisão do TCU nos coeficientes do FPM para 2027",
    "link": "https://cnm.org.br/comunicacao/noticias/cnm-divulga-estudo-sobre-impactos-de-decisao-do-tcu-nos-coeficientes-do-fpm-para-2027",
    "fonte": "CNM",
@@ -1224,19 +1256,6 @@
    "imagem": "",
    "tema": "Controle externo",
    "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0l6T3FjcWJDbXpGVDBGU3FPVWdtOWRKdTJpbWVla2lzMFZuOU10aW9zeEhtNXM3TGFOM0d1RGZ5ckdDQUMwa1dyY0xtdllSQ1FPbmU3R0tZb1pHcXRmc0h4MlhtU1ZXcmtoNHoxTEQ4NHNoUzhaXzZmNzlUUU96b2x1YmtzazMwU01sc29xRjBmak4tYzdUMWVFOUVKWE5janFFdUVPWFBGMnJoVXUxblZZZ3dtMndSZEhCZlpUeW5NMWc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
-   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
-   "fonte": "IT Forum",
-   "fonteId": "contabilidade",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -1270,36 +1289,17 @@
    ]
   },
   {
-   "titulo": "Municípios de Minas recebem R$957,16 milhões no 1º FPM de dezembro",
-   "link": "https://portalamm.org.br/noticias/municipios-de-minas-recebem-r95716-milhoes-no-1-fpm-de-dezembro",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
-   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-10-at-13-1796919108413-79772483.webp",
-   "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTY0emlNZEU5UVZtRW1qYi1xM2Zsa1kzNmxCUUFYTnZrRzF5RFhnMzJyVDFza2ZienZjZmR2S3cyVHlfWno4YUhDUERQYW5qdjJJbDNsOGd6bVJQc0YxeUI2SVRlWWQwZ1JUS0hTdm4wRjNYWjdnaFl5ZURqRW8xVm1vOS1RSGlJUXZ4NTExV0NobllrM3RqZUZfTGZ1QQ?oc=5",
-   "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
-   "trecho": [
-    "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
-   ]
-  },
-  {
-   "titulo": "IA e gestão pública serão temas de evento no TCEMG",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629386",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
+   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
+   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
+   "fonte": "IT Forum",
+   "fonteId": "contabilidade",
    "data": "2026-12-10T08:00:00.000Z",
    "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629386.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTV9WOWo1eXJyWGlmY3IzY2U1WkFzYXh4WUEtdTEzMERicDE4LWZwNk1xc2pxXzFQbGYta0UxZ2JocHAwWGxXc29aSndEb0toX0RGVjhQMkJqeXVZQUtabHowb0hVX2lDaW1LUFVjYlhXQ0lmWDRGQUQ2cXpVSHFYbnVXVHAwS1R0OUNYaVJuY1U0M0Fibm4xb3QxRUVKSm9JWGc?oc=5",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
    "linha": "",
-   "trecho": [
-    "O Tribunal de Contas de Minas Gerais (TCEMG) sediará, nos dias 14 e 15 de dezembro, o evento “Inteligência Artificial na transformação e nos resultados da Gestão Pública”, voltado à discussão do uso da inteligência artificial e da análise de dados para modernizar a administração pública. O encontro irá apresentar soluções e experiências práticas que podem aumentar a eficiência, a produtividade e a qualidade dos serviços prestados ao cidadão.",
-    "A programação abordará temas relacionados à transformação digital no setor público, com destaque para palestras como “Microsoft 365 Copilot: uma nova forma de trabalhar no setor público”, “Do prompt ao processo: agentificação na prática” e “Segurança e governança para a adoção responsável de IA”. Também serão debatidas estratégias para ampliar o uso de dados e inteligência analítica por meio do Microsoft Fabric.",
-    "O evento é direcionado a prefeitos/as, presidentes de câmaras municipais, gestores/as públicos, controladores/as internos, profissionais de tecnologia da informação, servidores/as públicos e colaboradores/as de órgãos de controle e…"
-   ]
+   "trecho": []
   },
   {
    "titulo": "TCU lança consulta pública sobre Guia de Linguagem Simples e Glossário do Controle",
@@ -1564,21 +1564,6 @@
    ]
   },
   {
-   "titulo": "SINDAF-SC leva a Júlio Garcia propostas para modernizar a gestão fiscal e das finanças públicas de SC",
-   "link": "https://www.blogdoprisco.com.br/sindaf-sc-leva-a-julio-garcia-propostas-para-modernizar-a-gestao-fiscal-e-das-financas-publicas-de-sc/",
-   "fonte": "Blog do Prisco",
-   "fonteId": "contabilidade",
-   "data": "2026-12-03T08:00:00.000Z",
-   "resumo": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
-   "imagem": "https://www.blogdoprisco.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-14.11.13.jpeg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDQ0ZE05MlpZUnczalhlaTNOXzc5dFVHcExkMEJJYnEyQWNXdkFiNDRkQTE1VEFMRFJnRE1vbDlKMDVNQVFNZVdJUmFpVG5iYTJrWkFyaFZjLURVdzRhdDRGdU95VVlLTGhQS0RtQzNaMG1BSUxvbGF5SFRKM3d1X0hhQ0Z4NngzbHBHUmJIRjNOQnlfd2Mza3lyMF9mb3BqQU44ZWo2UTlnTk9sMkpFb2FPRkxCdlVqY0owbnI5OFFMenc5M0lqcFBzR081LXfSAdQBQVVfeXFMTjNNd19QMTAxcWl5ei1nSjhBUFBnUnJXVE04RGZvdURIa0t6cGVrQ3dEM2lBN1Q5aGFoYzNoa3dGZzZvd21fZFJRbVROejN3MUdkUXZWSVZCLU1iS2M4ZVUwR0NUTEtESlBYY2s2dFB2cU1HQjhqaUhsSGFUTndLVkttR1dWU1l4NGVOTVpZY3o1YmlTSGR2RmtCTjZsNkhFN01mZ2tfV0pHbmdobEdYY29oVHBWOWkwVklmRnBCRDd5aF9MYnF3NS1uVXltUEQ3cXMtdkU?oc=5",
-   "linha": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
-   "trecho": [
-    "Apresentar propostas para modernizar a gestão fiscal e a gestão das finanças públicas do Estado. Foi com esse objetivo que representantes do Sindicato dos Auditores Estaduais de Finanças Públicas de Santa Catarina (SINDAF-SC) se reuniram com o presidente da Assembleia Legislativa de Santa Catarina (ALESC), deputado estadual Júlio Garcia, no dia 02 de dezembro, quando foram apresentadas também as demandas de valorização da carreira."
-   ]
-  },
-  {
    "titulo": "Nova regra da LRF exigirá mais controle de despesa para os municípios",
    "link": "https://portalamm.org.br/noticias/nova-regra-da-lrf-exigira-mais-controle-de-despesa-para-os-municipios",
    "fonte": "AMM",
@@ -1591,6 +1576,21 @@
    "linha": "Mudança começa a valer a partir de janeiro, mas o encerramento de 2026 deve ser tratado como o ponto de partida para a nova regra",
    "trecho": [
     "Os gestores municipais precisam redobrar a atenção à saúde financeira diante da entrada em vigor de uma alteração na Lei de Responsabilidade Fiscal (LRF). O Artigo 41-A, que estabelece restrições para os Poderes e órgãos que encerrarem o exercício financeiro sem disponibilidade de caixa suficiente para honrar os compromissos, começa a valer a partir de 1º de janeiro de 2027. As consequências são progressivas e podem alcançar desde a concessão de benefícios tributários até decisões relacionadas à gestão de pessoal e à estrutura administrativa."
+   ]
+  },
+  {
+   "titulo": "SINDAF-SC leva a Júlio Garcia propostas para modernizar a gestão fiscal e das finanças públicas de SC",
+   "link": "https://www.blogdoprisco.com.br/sindaf-sc-leva-a-julio-garcia-propostas-para-modernizar-a-gestao-fiscal-e-das-financas-publicas-de-sc/",
+   "fonte": "Blog do Prisco",
+   "fonteId": "contabilidade",
+   "data": "2026-12-03T08:00:00.000Z",
+   "resumo": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
+   "imagem": "https://www.blogdoprisco.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-14.11.13.jpeg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDQ0ZE05MlpZUnczalhlaTNOXzc5dFVHcExkMEJJYnEyQWNXdkFiNDRkQTE1VEFMRFJnRE1vbDlKMDVNQVFNZVdJUmFpVG5iYTJrWkFyaFZjLURVdzRhdDRGdU95VVlLTGhQS0RtQzNaMG1BSUxvbGF5SFRKM3d1X0hhQ0Z4NngzbHBHUmJIRjNOQnlfd2Mza3lyMF9mb3BqQU44ZWo2UTlnTk9sMkpFb2FPRkxCdlVqY0owbnI5OFFMenc5M0lqcFBzR081LXfSAdQBQVVfeXFMTjNNd19QMTAxcWl5ei1nSjhBUFBnUnJXVE04RGZvdURIa0t6cGVrQ3dEM2lBN1Q5aGFoYzNoa3dGZzZvd21fZFJRbVROejN3MUdkUXZWSVZCLU1iS2M4ZVUwR0NUTEtESlBYY2s2dFB2cU1HQjhqaUhsSGFUTndLVkttR1dWU1l4NGVOTVpZY3o1YmlTSGR2RmtCTjZsNkhFN01mZ2tfV0pHbmdobEdYY29oVHBWOWkwVklmRnBCRDd5aF9MYnF3NS1uVXltUEQ3cXMtdkU?oc=5",
+   "linha": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
+   "trecho": [
+    "Apresentar propostas para modernizar a gestão fiscal e a gestão das finanças públicas do Estado. Foi com esse objetivo que representantes do Sindicato dos Auditores Estaduais de Finanças Públicas de Santa Catarina (SINDAF-SC) se reuniram com o presidente da Assembleia Legislativa de Santa Catarina (ALESC), deputado estadual Júlio Garcia, no dia 02 de dezembro, quando foram apresentadas também as demandas de valorização da carreira."
    ]
   },
   {
