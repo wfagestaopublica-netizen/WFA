@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T13:12:21.123Z",
+ "atualizadoEm": "2026-12-26T18:54:33.443Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,34 @@
  ],
  "itens": [
   {
+   "titulo": "Gilmar Mendes rejeita ação do PL contra gestão fiscal da União",
+   "link": "https://www.esmaelmorais.com.br/gilmar-mendes-rejeita-adpf-1305-pl-gestao-fiscal/",
+   "fonte": "Blog do Esmael",
+   "fonteId": "contabilidade",
+   "data": "2026-12-26T14:12:37.000Z",
+   "resumo": "Decano do STF não analisou o mérito da ADPF 1305, em que o PL acusava a União de manter um orçamento paralelo. Leia no Blog do Esmael.",
+   "imagem": "https://www.esmaelmorais.com.br/wp-content/uploads/2026/12/gilmar-mendes-rejeita-ao-do-pl-contra-gesto-fiscal-1200x675.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkxkVGgxbk1udFdRNHRuTlBDRmZSVXNSN0dvcWp4Ym5NRHZ4YVNLQU9hWDRrY0hrZTNyeVlGUkZsUzFRUEU4MGtpb3psa1lma3lYUHRQQ2puWHRKQlVTLXRlRUUyZlVYY3F0UGNVVW1zcFlnZklfSDB5aGRMWEMwUFYyOWpkaTRh?oc=5",
+   "linha": "Decano do STF não analisou o mérito da ADPF 1305, em que o PL acusava a União de manter um orçamento paralelo. Leia no Blog do Esmael.",
+   "trecho": [
+    "O ministro Gilmar Mendes, decano do Supremo Tribunal Federal (STF), rejeitou sem examinar o mérito a ação em que o Partido Liberal (PL) acusava a União de manter um “orçamento paralelo” na gestão fiscal. A decisão na Arguição de Descumprimento de Preceito Fundamental (ADPF) 1305 foi divulgada pelo tribunal em 24 de dezembro de 2026."
+   ]
+  },
+  {
+   "titulo": "Contabilidade para PMEs: o que organizar antes de 2027",
+   "link": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-26T13:00:04.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakFVQVFxQnJlcDRtSmVKOWJzSG14a3FOMURPT1V6b3R5Z2ZUX1Nta3N5RU5rVmJqTW9MUWVlSnktR3VoUUVUaU1jWnZnblFabnRvZjRFM2VCYW9YT3ZxS2RPbWlJenBpRENINmFxb21MZTdZNEo1T3ZDYVNfX1ZjMEw4QnlLSmdxODdUMnlaYmdJWFJtNzVISTZjam1IV00?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Controle externo brasileiro e auditoria estatal chinesa: centralidade da Golden Audit",
    "link": "https://atricon.org.br/blog/controle-externo-brasileiro-e-auditoria-estatal-chinesa-centralidade-da-golden-audit/",
    "fonte": "Atricon e IRB",
@@ -128,20 +156,17 @@
    "trecho": []
   },
   {
-   "titulo": "Supremo rejeita ação do PL contra gestão fiscal do governo federal",
-   "link": "https://conjur.com.br/2026-dez-25/supremo-rejeita-acao-do-pl-contra-gestao-fiscal-do-governo-federal/",
-   "fonte": "Consultor Jurídico",
-   "fonteId": "contabilidade",
-   "data": "2026-12-25T17:31:55.000Z",
-   "resumo": "O ministro Gilmar Mendes, do STF, rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal.",
-   "imagem": "https://conjur.com.br/wp-content/uploads/2026/11/54991394857_0f3b7db1cb_o-scaled.jpg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXZDNGh1VURldnFjNlpyWGZGdW8xQVc1ZjlpNDdveVZtWF9VUTJBTl9GTVRoVHE5dHdtMmNCTEhIX3M4R3JadVBxTjdneVhlczIyVVVOX21SNjhFMXcxRkg5a3pZcnBFVEVFbnFfWEJZQVAwLWJuTjhPZVFjdVBmakUzTXpRcWVUWEI4TDFtWVNhbUp5enJ6ZkZfWmZWVm4wcDVn?oc=5",
-   "linha": "O ministro Gilmar Mendes, do STF, rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal.",
-   "trecho": [
-    "Sem analisar o mérito do pedido, o ministro Gilmar Mendes, do Supremo Tribunal Federal, rejeitou a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal. Segundo o ministro, a ação não atende às condições necessárias para ser analisada.",
-    "Na arguição de descumprimento de preceito fundamental, a legenda argumentava que a União tem adotado atos, práticas e omissões no planejamento e na execução orçamentária que comprometem a sustentabilidade e a transparência do sistema fiscal brasileiro."
-   ]
+   "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
+   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-25T12:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Nkb2gxTTRXeEdJY1dpQURGOV8xUjhxeEtxZ1lzNTN6dEFkTWIwZnJ5bXVRajRSYkpieFpSZHdlNmtlV1JZSkR3ckxBY3dQNmNNN0JvSEQ2aS1lT0huLXBBOWYtQ09Qb3VUOTFCZUstMl9USGFVbDEwdWlrSHZFdFdtZTI3a2R1X0Q0dmExcG9DclNjV3pfNnFYNmpmM1QtYl9kcw?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "TCE suspende licitação para modernizar semáforos de BH após suspeita de irregularidade",
@@ -209,23 +234,6 @@
    "trecho": []
   },
   {
-   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-24T15:06:00.000Z",
-   "resumo": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
-   "imagem": "https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
-   "linha": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
-   "trecho": [
-    "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
-    "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
-    "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30."
-   ]
-  },
-  {
    "titulo": "Salário mínimo de 2027 será de R$ 1.743, com reajuste de 7,53%",
    "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/salario-minimo-de-2027-sera-de-r-1743-com-reajuste-de-753",
    "fonte": "Agência Brasil",
@@ -242,6 +250,19 @@
     "A hora trabalhada ficará em R$ 8,30, já levando em consideração a jornada semanal de 42 horas com a 5x2.",
     "No fim do ano que vem, a partir do dia 16 de dezembro, essa hora trabalhada será de R$ 8,72, porque vai ser calculada com base na redução definitiva da jornada semanal, que será de 40 horas."
    ]
+  },
+  {
+   "titulo": "Decreto nº 13.219 fixa salário mínimo de 2027 em R$ 1.743 e define dois valores por hora",
+   "link": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-24T14:30:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYXk1MC12M19HbHJYVGhtZlhFd2FIYzJ5dkdLWVNCN01ra3g2WTdvbWJPUEFON0VoTHhkbGpQTzVYQXlfYUJkTFU1OVp2NWNzek8xZkp1TW56V0FKZ1dVWWtPdjh5S09kakZrNDdLY1FCNmlNek9FRVRDWGdPMnQ0MFoyS3F4dVJ6S1dKZy1VcW1saGZvQ3Zpb0lrS3JjM0tNV2dDTVh2Y0dWNkVFRmxXVjVhbGxNUWhnUHlhN19CTWV4azA0QldNV1ZLbmw?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Contabilidade em 2027: desafios e oportunidades",
@@ -455,6 +476,19 @@
    "trecho": []
   },
   {
+   "titulo": "“2027 será um grande ano para fortalecer ainda mais o empreendedorismo”, diz presidente do Sebrae",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-22T21:05:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb3c3VHdfVGdMNnU5M1NGSnBuSWRLZFJUamdfQkRSSTliVXAwWl9qNE5CMmJOOGt1VXhrTzBHYmp5TU0wdW1Cc1h6aTliMDYzV2Z5Y3hDV3pnd0RBR1VlQlJfTWcwMlNVZ2UtQ240c1dLWEZZN2lqSEI4YlZJRDRNTGxrV2R1blhWUUt4VmJNOEtKdUY3VFBxY3J3d1lJcmtqYTNOQmE5WndIMWx6THpyRTV4NEdhY0xodWpMSFFjVVR5UnhPYkRDWFlqdmxGczBSNFh0RWlhODlKZXZX?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Royalties da mineração: tese de inconstitucionalidade não trava auditoria",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/royalties-da-mineracao-tese-de-inconstitucionalidade-nao-trava-auditoria",
    "fonte": "TCU",
@@ -468,19 +502,6 @@
     "Quem garante que o dinheiro pago pelas mineradoras para compensar os impactos da atividade está sendo bem usado pelos municípios? E o que acontece quando, no meio da auditoria, alguém alega que a própria lei que criou essa compensação é inconstitucional? As duas perguntas estão no centro de um artigo publicado na Revista do Tribunal de Contas da União (RTCU), que analisa como os tribunais de contas podem lidar com a Constituição sem paralisar a fiscalização.",
     "Assinado pelos pesquisadores Túlio Macedo Rosa e Silva, da Universidade Estadual de Goiás (UEG), e Lázaro Apopi Ferreira da Silva de Queiroz, da Universidade do Estado do Amazonas (UEA), o estudo \"Controle incidental de constitucionalidade nos tribunais de contas como mecanismo de proteção ambiental\" parte de um caso concreto. Trata-se da auditoria de conformidade do Tribunal de Contas do Estado de Minas Gerais (TCE-MG) sobre os recursos da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) recebidos pelo município de São Gonçalo do Rio Abaixo em 2013."
    ]
-  },
-  {
-   "titulo": "Samara Azevedo - Portal Contábeis",
-   "link": "https://www.contabeis.com.br/usuarios/699762/samara-azevedo/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-22T15:20:32.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzRndnQWQzVS01VkY5dUxXTzNFYWtTRXkwN3ozQUJzQ2l3X2xBRmEwdWk2UGlBRG8yeTVuTDJuT2Y3LTR1ZVdDMHdlT2lsYS1OaUFVbHI2YlozT2xZVlZZNjRSaEVXMEFqYXdCVw?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "CFC divulga resultado final da 2ª edição do Exame de Qualificação Técnica de 2026",
@@ -530,41 +551,15 @@
    "trecho": []
   },
   {
-   "titulo": "Fechamento contábil de 2026: checklist para contadores",
-   "link": "https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-22T14:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUkl0TThsZ01xSUU4RDgxWGRETEhDSnJDTEIyVVZkZUYxX0gyR0xqMjI4OFhQR0R6Rjk4aG9xVlVfT1NPbEljbG9TR2QxY1F5SGl2aHdld2xMajlYWlg3LWtBRDY2WXl4SWZDb2dpQ0thczE1Wm8yTG1GcThDTHNsZU44cUJzYTdZai16NE1McG10UDRRY2xRV2ZYLTRWSE0?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-22T13:47:20.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUNLZlNjeHhVYW1uLU9jeVA3RWJ3eHd1R1pqcW1BWkF2WmFJbGhuRURnSjc4dkN6SUxhdDhmYjNNUXRwRXp1dW43S3V4eFAxLVNKQTNxanlKODZmS0FDYTBZV0ZEQlY2Ykl2VkhYd1FNbTRzMmdBVHhFRTFWbWlPUmpDclNxM2R1OGJ1Q0llZkRCd19oSUFtM3pTdnJ3Wl8xQ25xeHpacjQ4Qll6RXJEV0Z4TklrQzBEeUhJUzFmNXVNMTVvVngw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "GloboNews: Vice-presidente do TCE-SP fala sobre fiscalização de emendas parlamentares",
-   "link": "https://atricon.org.br/blog/globonews-vice-presidente-do-tce-sp-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
+   "link": "https://atricon.org.br/blog/globonews-diretor-marco-aurelio-bertaiolli-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
    "fonte": "Atricon e IRB",
    "fonteId": "atricon",
-   "data": "2026-12-22T13:31:17.000Z",
+   "data": "2026-12-22T13:13:03.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkE2YjVrbWNTbHhEaWJhQmdYUUZzbUF4U2w1eVpfTlh4OElTX2UwUnV5NGE4bVBJbWprZEJPRUlTRWhBUkp0cHc5eGFPb1FPMUtvZ3REQU5iSnpVbDdqNjdfVWxjcWEwVF9xUzVkUDNwWGcyaVVSNW1yV1h4Nm9CR0dYemItRkZyMDlnY2diZUs0NjFMTmVaVGFlbjhvT1UzZkEzVlV2bGNDWktKSDl4UGpIcw?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWdGdmJORzRKT1Rvck5ZZ014REo1T0Zhb2xqaHZTYk9vYWlNNzl2dTJuUlRlU2dGeVRVT1E4SUlIYlN0TURwTVBtMHdud0VkV2JobkZJT0VheXFDWTdtVzVncEpzekVJSkNxR2hHaTlkN3lsb3RrRmRWNTNveERMV1lJdjB0NlBGalRjRjRiNHkwOTgzUWRkVlh3WjRYalVpbE9lb0U2Y0o4WkVYbGFHQkVaSU1XdndlZTRjbA?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -654,19 +649,6 @@
    "trecho": []
   },
   {
-   "titulo": "Cafeteria do Sebrae reúne pequenos negócios do café em espaço colaborativo no Franca Shopping",
-   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/cafeteria-do-sebrae-reune-pequenos-negocios-do-cafe-em-espaco-colaborativo-no-franca-shopping/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T12:11:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYlltdDhwTHRQUFNKS0tzdlZLQ3d0SkFSSEZPeFpNLWd3N1c5Q1J5SW5UTlpIV2FDTUY5U0ZTaHYxQWtiQTRMWkpHOVEzMko4Y2hZRmZFWWs3ZWpPbmVZWXBoSzVpazl3X3FJRW5WQUs1SHBodWk2SmVYb240N3dDOEFwaWU2S0p1aE1aLVQxYk1rR3BWcHlzc0RjazFzV1haWlhJV3ltcEcwc3N2VDZFblBFei1hOXhJNVJsdEJUcW9rMGN3LUszOTJvUWhIWF9leGtNU2NlVVJ4OUZNbmx4QUtn?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
    "link": "https://www.rcwtv.com.br/noticia/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
    "fonte": "RCWTV",
@@ -695,23 +677,6 @@
    ]
   },
   {
-   "titulo": "Escala de pagamento da primeira parcela do IPVA termina nesta sexta-feira",
-   "link": "https://www.agenciaminas.mg.gov.br/noticia/escala-de-pagamento-da-primeira-parcela-do-ipva-termina-nesta-sexta-feira-93556",
-   "fonte": "Agência Minas",
-   "fonteId": "agencia-minas",
-   "data": "2026-12-21T02:57:10.000Z",
-   "resumo": "Termina nesta sexta-feira (30) a escala de pagamento da primeira parcela do Imposto sobre Propriedade de Veículos Automotores (IPVA), de 2015, em Minas Gerais....",
-   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQXNDYW9BemF5WVNhc0h0TVRPZVBzOVBGUi1vRjQwZzhyTDdjVE56VWlfT09qRXY0b1RhakVqOEtlTDRfM0FPcUxOSTluUnAwaXNOOVF2bU9hWFJkWk1CWVJXZGkxNFNkU1VaMFI4dTdEMEx0V0E3TFdkZGZtaG1ZUWxPMDJHU0kyQTZWb3oxRjlDZkNzNVMzOGc5LUE4SzRxYU9aRm5IZHFTZFJlMDRuLWRfT2pBWk1kYWtUMy1LOA?oc=5",
-   "linha": "Termina nesta sexta-feira (30) a escala de pagamento da primeira parcela do Imposto sobre Propriedade de Veículos Automotores (IPVA), de 2015, em Minas Gerais....",
-   "trecho": [
-    "Termina nesta sexta-feira (30) a escala de pagamento da primeira parcela do Imposto sobre Propriedade de Veículos Automotores (IPVA), de 2015, em Minas Gerais. O vencimento de hoje é para veículos com placas de final 0. Segunda e terceira parcelas deverão ser pagas em fevereiro e março.",
-    "O não pagamento da parcela nos prazos estabelecidos gera multa de 0,3% ao dia (até o 30º dia), multa de 20% após o 30º dia e juros (SELIC) calculados sobre o valor do imposto ou das parcelas, conforme o caso.",
-    "Os recursos das contribuições de IPVA são distribuídos para o caixa único do Estado (40%), para o município de emplacamento (40%) e para o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). Construção e reparos de estradas, moradias, viadutos e escolas, bem como a compra e a distribuição de alimentos e de remédios, estão entre as possibilidades de utilização da verba, que não é totalmente direcionada para a manutenção das vias públicas."
-   ]
-  },
-  {
    "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
    "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
    "fonte": "CFC",
@@ -727,32 +692,19 @@
    ]
   },
   {
-   "titulo": "Carta Nacional das Mulheres estabelece agenda de compromissos pela equidade no controle externo",
-   "link": "https://atricon.org.br/blog/carta-nacional-das-mulheres-estabelece-agenda-de-compromissos-pela-equidade-no-controle-externo/",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-12-18T19:53:06.000Z",
+   "titulo": "Municípios mineiros recebem diretrizes para garantir recursos e alinhar orçamento da educação em 2027",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629421",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-18T20:38:30.000Z",
    "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU08tMXBjcC16Q2xaRDVhMEZpaHlDU2JjMEhNd3o2RzQxNVdoV1c4VHFiVG9uZnB5bXBPN0JMZmdUUlU3ZmFBdGhtZVBBSU5ZN2EzdjU0b0ZlUWhLZ2ZYV0VuTGE3NWRMQTcxLXBGLU1HbWdacG5KLWRlTHlCZklqazZRMWZtejNtcnBQeU9zaDhmejlrVHNrOFdaa0MxaHpxemNCandfcnhsV05Ia0dhYV9TWUNEYkV5ZG44YjVrY1FJUQ?oc=5",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629421.jpg",
+   "tema": "Orçamento",
+   "g": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczRsaTg1eDYzY05TQjFhYy1TVWEyRHh4VEVXY1E3am5oM2pjT2k5cE5lN1hPTFA2ZUhmZ25Ob0hWcUVPTmoxdnI5ZHBLUTY2bjg4SG9Oampfc1ZKUlQ3b2p4c2EzTEVaR1d6ZzJXU3UyQTdVcWFiQVVsbHVNbjlZNjVzMmx4WjdCMEw1eU0ybHlrQ1RHU1JsNm5oTkhUZEdGQW1CdWxKaFpWZHpjMGlBc1c3TE1ES1FwbGxwNTVqQm5CNGhqc0pfX1luWG1mandBY2NrdDBIUmlxa1lBU1VlSHBhX2NWUQ?oc=5",
    "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "TCEMG adequa regras do Sicom à nova sistemática de remessas",
-   "link": "https://portalamm.org.br/noticias/tcemg-adequa-regras-do-sicom-a-nova-sistematica-de-remessas",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-18T19:13:33.000Z",
-   "resumo": "Os setores de contabilidade e de controle interno dos municípios devem manter os procedimentos atuais para o fechamento de 2026 e acompanhar as orientações",
-   "imagem": "https://api.portalamm.org.br/uploads/news/sicom-tcemg-1797615314992-505111600.webp",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXBNMFk2SVhSWDRjVkZfUE9Ibzd1ZWZaQjJoVEl0cjVjZTBjTUZQczd1YzZodW1yeTZKYktyd0x1RExoZlhwa25RVTQ0VDZnMUo0X3N5U1NKWkdiN2ItR0ZwZWRxNy1LMl9hbGFMQVdzQnNwSUQyMkp2VEhVWXA3eWhlX3hBLWhWbWpRUkJ5UGxjRGpGMDZJbA?oc=5",
-   "linha": "Os setores de contabilidade e de controle interno dos municípios devem manter os procedimentos atuais para o fechamento de 2026 e acompanhar as orientações",
    "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) publicou no Diário Oficial de Contas de 15 de dezembro de 2026 a Instrução Normativa nº 05/2026, aprovada pelo Tribunal Pleno em 10 de dezembro, que altera a Instrução Normativa nº 3/2015.",
-    "A instrução disciplina a remessa, pelos municípios, dos instrumentos de planejamento e das informações orçamentárias, financeiras, contábeis, operacionais e patrimoniais por meio do Sistema Informatizado de Contas dos Municípios (Sicom)."
+    "Notas técnicas elaboradas pelo Gaepe em Minas Gerais orientam prefeituras, câmaras e conselhos sobre regras do Fundeb e aplicação de verbas com foco na equidade",
+    "O Gabinete de Articulação para a Efetividade da Política da Educação (Gaepe) em Minas Gerais) emitiu, nesta sexta (18/12), duas notas técnicas com orientações direcionadas ao Estado, aos 853 municípios mineiros, às Câmaras Municipais, aos Conselhos de Educação e aos órgãos de controle. Os documentos funcionam como um guia prático para garantir o acesso a verbas federais do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e assegurar que o orçamento de 2027 priorize a aprendizagem e a redução das desigualdades nas escolas."
    ]
   },
   {
@@ -811,6 +763,25 @@
    "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGxsQXBDUzY1c0Vvd2RHN1ZrWlNpZThnMVJXbjRXTFphak1sbFRzYjE4OVJjSTFBY3JxcVRsc2g1UlRmbGx4TnJqWWpjZ01kNE5FdEMyQVp1aV9JVlRZMzM4Y3ZiNHZmdWNfMkZUUW1Yak9FMGJOdENtSWxzVFZxblRna1BXcGlhdW1kYUZQdm9DVzMySXFtT2dB?oc=5",
    "linha": "",
    "trecho": []
+  },
+  {
+   "titulo": "CPI do Fundeb terá auditoria independente para examinar recursos de 2018 a 2024",
+   "link": "https://pocosja.com.br/noticia/politica/2026/12/17/cpi-do-fundeb-tera-auditoria-independente-para-examinar-recursos-de-2018-a-2024/",
+   "fonte": "Poços Já",
+   "fonteId": "imprensa",
+   "data": "2026-12-17T19:20:00.000Z",
+   "resumo": "CPI investiga divergência de R$ 32,9 milhões entre saldo declarado e extrato bancário do Fundeb",
+   "imagem": "https://pocosja.com.br/wp-content/uploads/pjrs/og/post-570486-50422ce666.jpg",
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2NYaTFLdHVNdGtjZ2pwRmd4Z1ZVQTBQXzV6LXdOY3M5WTI5MzBWUF9hZmJUSDEzc3d3YzgxLWRxdlM5X0tiZmdDZ1VLSlJMYUlUU3RrZi1QNTRSRUE5QUI5M0VSMWRMT0N2RHpQWHcyMnhZblZKbjZIOUJ0NVNWUmRZXzl4N0kxNFM3eFc5ajlVYVE5aTRhRURDbGZQWnlwZ0RPeUtjcVBDamhtT20xYjVVUFJEWHg1NWk1QkdJTmRDOTJIOTFNaGxYdw?oc=5",
+   "linha": "CPI investiga divergência de R$ 32,9 milhões entre saldo declarado e extrato bancário do Fundeb",
+   "trecho": [
+    "Equipamento de contenção de água furtado em 7 de dezembro foi recuperado",
+    "Trabalhos avançaram com a pavimentação de trecho próximo à Urca e ao museu",
+    "Central de Abastecimento terá alterações nos dias de comercialização durante as festas",
+    "A decisão permite a retomada da instrução do processo de Licença de Instalação pela Feam",
+    "Início da temporada capricorniana estimula a organização da vida, enquanto a lua em Gêmeos movimenta a comunicação e as relações."
+   ]
   },
   {
    "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
@@ -1200,23 +1171,6 @@
    "trecho": []
   },
   {
-   "titulo": "IA e gestão pública serão temas de evento no TCEMG",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629386",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629386.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTV9WOWo1eXJyWGlmY3IzY2U1WkFzYXh4WUEtdTEzMERicDE4LWZwNk1xc2pxXzFQbGYta0UxZ2JocHAwWGxXc29aSndEb0toX0RGVjhQMkJqeXVZQUtabHowb0hVX2lDaW1LUFVjYlhXQ0lmWDRGQUQ2cXpVSHFYbnVXVHAwS1R0OUNYaVJuY1U0M0Fibm4xb3QxRUVKSm9JWGc?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas de Minas Gerais (TCEMG) sediará, nos dias 14 e 15 de dezembro, o evento “Inteligência Artificial na transformação e nos resultados da Gestão Pública”, voltado à discussão do uso da inteligência artificial e da análise de dados para modernizar a administração pública. O encontro irá apresentar soluções e experiências práticas que podem aumentar a eficiência, a produtividade e a qualidade dos serviços prestados ao cidadão.",
-    "A programação abordará temas relacionados à transformação digital no setor público, com destaque para palestras como “Microsoft 365 Copilot: uma nova forma de trabalhar no setor público”, “Do prompt ao processo: agentificação na prática” e “Segurança e governança para a adoção responsável de IA”. Também serão debatidas estratégias para ampliar o uso de dados e inteligência analítica por meio do Microsoft Fabric.",
-    "O evento é direcionado a prefeitos/as, presidentes de câmaras municipais, gestores/as públicos, controladores/as internos, profissionais de tecnologia da informação, servidores/as públicos e colaboradores/as de órgãos de controle e…"
-   ]
-  },
-  {
    "titulo": "Municípios mineiros recebem R$1,35bi do repasse de 1% do FPM hoje (10)",
    "link": "https://portalamm.org.br/noticias/municipios-mineiros-recebem-r135bi-do-repasse-de-1-do-fpm-hoje-10",
    "fonte": "AMM",
@@ -1232,21 +1186,6 @@
    ]
   },
   {
-   "titulo": "Municípios de Minas recebem R$957,16 milhões no 1º FPM de dezembro",
-   "link": "https://portalamm.org.br/noticias/municipios-de-minas-recebem-r95716-milhoes-no-1-fpm-de-dezembro",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
-   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-10-at-13-1796919108413-79772483.webp",
-   "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTY0emlNZEU5UVZtRW1qYi1xM2Zsa1kzNmxCUUFYTnZrRzF5RFhnMzJyVDFza2ZienZjZmR2S3cyVHlfWno4YUhDUERQYW5qdjJJbDNsOGd6bVJQc0YxeUI2SVRlWWQwZ1JUS0hTdm4wRjNYWjdnaFl5ZURqRW8xVm1vOS1RSGlJUXZ4NTExV0NobllrM3RqZUZfTGZ1QQ?oc=5",
-   "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
-   "trecho": [
-    "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
-   ]
-  },
-  {
    "titulo": "CNM divulga estudo sobre impactos de decisão do TCU nos coeficientes do FPM para 2027",
    "link": "https://cnm.org.br/comunicacao/noticias/cnm-divulga-estudo-sobre-impactos-de-decisao-do-tcu-nos-coeficientes-do-fpm-para-2027",
    "fonte": "CNM",
@@ -1256,6 +1195,19 @@
    "imagem": "",
    "tema": "Controle externo",
    "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0l6T3FjcWJDbXpGVDBGU3FPVWdtOWRKdTJpbWVla2lzMFZuOU10aW9zeEhtNXM3TGFOM0d1RGZ5ckdDQUMwa1dyY0xtdllSQ1FPbmU3R0tZb1pHcXRmc0h4MlhtU1ZXcmtoNHoxTEQ4NHNoUzhaXzZmNzlUUU96b2x1YmtzazMwU01sc29xRjBmak4tYzdUMWVFOUVKWE5janFFdUVPWFBGMnJoVXUxblZZZ3dtMndSZEhCZlpUeW5NMWc?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
+   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
+   "fonte": "IT Forum",
+   "fonteId": "contabilidade",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -1289,17 +1241,19 @@
    ]
   },
   {
-   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
-   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
-   "fonte": "IT Forum",
-   "fonteId": "contabilidade",
+   "titulo": "Municípios de Minas recebem R$957,16 milhões no 1º FPM de dezembro",
+   "link": "https://portalamm.org.br/noticias/municipios-de-minas-recebem-r95716-milhoes-no-1-fpm-de-dezembro",
+   "fonte": "AMM",
+   "fonteId": "amm",
    "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
-   "linha": "",
-   "trecho": []
+   "resumo": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
+   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-10-at-13-1796919108413-79772483.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTY0emlNZEU5UVZtRW1qYi1xM2Zsa1kzNmxCUUFYTnZrRzF5RFhnMzJyVDFza2ZienZjZmR2S3cyVHlfWno4YUhDUERQYW5qdjJJbDNsOGd6bVJQc0YxeUI2SVRlWWQwZ1JUS0hTdm4wRjNYWjdnaFl5ZURqRW8xVm1vOS1RSGlJUXZ4NTExV0NobllrM3RqZUZfTGZ1QQ?oc=5",
+   "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
+   "trecho": [
+    "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
+   ]
   },
   {
    "titulo": "TCU lança consulta pública sobre Guia de Linguagem Simples e Glossário do Controle",
@@ -1460,6 +1414,21 @@
    "trecho": []
   },
   {
+   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública.png",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/view",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-07T20:48:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/@@images/5662d713-7feb-4787-8e88-cdb5e1d8dba0.png",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMioANBVV95cUxQT19nZnVTSkFQTWg5WkQ0aTAwbDMxdmtnSDV6RkFhTUdLUmVKSXpkSlVneG1Ub2JmZFEwOEtqV2lBT0RsM3FZSUtZRjFPak9vZktaWXRINlBSNFVKM3VwNHljOC1lb3pVU0VldmRfdVY1ZjV5NzJza1o5aUdBMGs1ZHBrVjdmSWZvaUYxdWZrNTdhOFBUeFU0cy1jMU5vOE5mT181clNseHprZnhsS0JIOXo5TEZXWTA2bUwwaG5USzhCVlNMYnJveVNRZ0R1Zm5xT0I0b1hKeEtSSElVYjBRSi10NEZvOXk0YTZmSWxsZHhnQlk1WHd1anp4YmsyUlBKSkJBTTFYU0t4bHZFYTZ1WGhSU01QSDNtQjhPcDJVdTdPLXRFUkd6LVVEWm5LNmFOLUI4eE9lb2V1eTY0em1Td2loUHd5X1U3elppSnhpazFwZjRyZFJhTElWeWVMU1Y1MXJrTlowMGl2WVpnZjVpTlRuN3J0SG5UTVBLejhtQ19RbG1ic2h4d3BfMm5leldvZmhlNW8zYlpPU1JZQ0ZMUQ?oc=5",
+   "linha": "",
+   "trecho": [
+    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
+   ]
+  },
+  {
    "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-desafios-da-fiscalizacao-do-mercado-de-bebidas",
    "fonte": "TCU",
@@ -1473,48 +1442,6 @@
     "O próximo episódio do Diálogos com TCU discute o mercado ilegal de bebidas alcoólicas no Brasil e os desafios para prevenir a adulteração e a comercialização de produtos irregulares. A conversa aborda os riscos à saúde dos consumidores, as falhas na fiscalização e as medidas necessárias para combater esse mercado.",
     "O programa recebe Cristiane Foja, presidente-executiva da Associação Brasileira de Bebidas (Abrabe), e Cézar Batalha, auditor do Tribunal de Contas da União (TCU). Os convidados debatem as formas de atuação do mercado ilegal e as iniciativas do poder público e do setor produtivo para enfrentar o problema.",
     "A crise de intoxicações por metanol, registrada em 2025, evidenciou os riscos da adulteração de bebidas alcoólicas. Segundo o Ministério da Saúde, foram confirmados mais de 70 casos e 22 mortes. O episódio também avalia como bebidas irregulares chegam ao consumidor e as dificuldades para identificar substâncias nocivas, como o metanol, que não pode ser detectado de forma confiável pelo cheiro, sabor ou aparência."
-   ]
-  },
-  {
-   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-07T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOalpDc3JVR29tLUI3MW9Qejc0YzRfRjN6YURMRmNJdUFjaEhuV21ZNU04THVPVjVOVGNTeHFtY09NcGJPTEttRUlQX3RicVM5N0lvOXdxX0hDSlBwdWhLWGlNZ2JTS3dMUFdIYmZlZjczOXpJLXdfUVl4bnc3ak5PbGg1MmQtRUJFd3h1VzdldDBReTY1bGdJd0FxNFh0VDZ4YkZ3Sm9vaEUxX1A5Q1VibnZYYVgybFdoVzhCNmhxa2I2YlN2c0RDOXBBSExJZ3hPdjFyQkIwSlU5UUJ3bGdwN0tWN1p4RkdNYlBOVlpEc1VFRVBvM2NfR0ZteWU?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Avanço significativo na gestão fiscal e contábil das empresas",
-   "link": "https://www.jornaldeangola.ao/noticias/4/economia/701033/avan%C3%A7o-significativo--na-gest%C3%A3o-fiscal-e-cont%C3%A1bil--das-empresas",
-   "fonte": "Jornal de Angola",
-   "fonteId": "contabilidade",
-   "data": "2026-12-07T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ09KellndlJwVzVGY2VnckktaU5yMFRVWU9NME5Hd3FIYm52bnoxV1VoMzdsQUdEOXRxNm9TTWVFdlRUaWFOSldJZ1pKaTVDNC1tM2pmVklidE5TWDZYcTkyNGtmN0dwVVdvVmJ2dzlEUjd2Q0QyTG1fLUV5U3kyRDJXUkFFOEFvNGdXM2FMa1oxY1FnTjh5ekktNHM1QTRfcGsxREhwZ1JFM3NaSTJmOE1zRGNMU05ZWWkzdXE5dlJsYVRtVWpJV0VBLTNGcGY1?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Guia de Custos avança nos estados e fortalece o papel da contabilidade pública na qualidade do gasto",
-   "link": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/",
-   "fonte": "CFC",
-   "fonteId": "contabilidade",
-   "data": "2026-12-05T08:00:00.000Z",
-   "resumo": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na…",
-   "imagem": "",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQek1DV0dHOVgtV1JRX3c1T2R5NmdwUE0ySXo0aWh5SEVhUElidDNLUHE1X085VHpiV3hfejRlSkdkd1JYaGFOMWtCUTZTcmlBbDdIOW80TUg1N0FVd09BYThnZlllZV9LcWxnNkZKMkRPQ0l3Nzhrb2QyblVqQU1PUG9rSWsyN001enFtTnJfejREYWlPUHNyZ0k5am5nMjFyRUFuZkVQbmhYYVdWem5YRnpUWnV2cFJ6ZkVYWko2WjZHXzc3R3hHOA?oc=5",
-   "linha": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação dos profissionais da contabilidade. Poucos…",
-   "trecho": [
-    "A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação dos profissionais da contabilidade. Poucos dias após o lançamento do Guia de Custos para o Setor Público (GCSP), gestores e profissionais da área contábil de diferentes estados brasileiros se reuniram, em Fortaleza (CE), para discutir estratégias de aplicação da ferramenta, cuja adoção conta com o apoio institucional do Conselho Federal de Contabilidade (CFC).",
-    "O encontro ocorreu durante a programação da Semana Fazendária Ceará 2026, no âmbito do Grupo de Trabalho (GT) de Contabilidade do Grupo de Gestores das Finanças Estaduais (Gefin). A reunião contou com a participação de contadores-gerais, gestores e equipes técnicas das secretarias estaduais de Fazenda e Economia, com foco na estruturação de uma agenda de trabalho voltada à produção de informações contábeis de custos que subsidiem as decisões da administração pública."
    ]
   },
   {
@@ -1579,21 +1506,6 @@
    ]
   },
   {
-   "titulo": "SINDAF-SC leva a Júlio Garcia propostas para modernizar a gestão fiscal e das finanças públicas de SC",
-   "link": "https://www.blogdoprisco.com.br/sindaf-sc-leva-a-julio-garcia-propostas-para-modernizar-a-gestao-fiscal-e-das-financas-publicas-de-sc/",
-   "fonte": "Blog do Prisco",
-   "fonteId": "contabilidade",
-   "data": "2026-12-03T08:00:00.000Z",
-   "resumo": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
-   "imagem": "https://www.blogdoprisco.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-14.11.13.jpeg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWDQ0ZE05MlpZUnczalhlaTNOXzc5dFVHcExkMEJJYnEyQWNXdkFiNDRkQTE1VEFMRFJnRE1vbDlKMDVNQVFNZVdJUmFpVG5iYTJrWkFyaFZjLURVdzRhdDRGdU95VVlLTGhQS0RtQzNaMG1BSUxvbGF5SFRKM3d1X0hhQ0Z4NngzbHBHUmJIRjNOQnlfd2Mza3lyMF9mb3BqQU44ZWo2UTlnTk9sMkpFb2FPRkxCdlVqY0owbnI5OFFMenc5M0lqcFBzR081LXfSAdQBQVVfeXFMTjNNd19QMTAxcWl5ei1nSjhBUFBnUnJXVE04RGZvdURIa0t6cGVrQ3dEM2lBN1Q5aGFoYzNoa3dGZzZvd21fZFJRbVROejN3MUdkUXZWSVZCLU1iS2M4ZVUwR0NUTEtESlBYY2s2dFB2cU1HQjhqaUhsSGFUTndLVkttR1dWU1l4NGVOTVpZY3o1YmlTSGR2RmtCTjZsNkhFN01mZ2tfV0pHbmdobEdYY29oVHBWOWkwVklmRnBCRDd5aF9MYnF3NS1uVXltUEQ3cXMtdkU?oc=5",
-   "linha": "Auditores de Finanças defendem que Assembleia Legislativa e Executivo avaliem as medidas ainda em 2026 para preparar o Estado para mudanças que podem afetar a",
-   "trecho": [
-    "Apresentar propostas para modernizar a gestão fiscal e a gestão das finanças públicas do Estado. Foi com esse objetivo que representantes do Sindicato dos Auditores Estaduais de Finanças Públicas de Santa Catarina (SINDAF-SC) se reuniram com o presidente da Assembleia Legislativa de Santa Catarina (ALESC), deputado estadual Júlio Garcia, no dia 02 de dezembro, quando foram apresentadas também as demandas de valorização da carreira."
-   ]
-  },
-  {
    "titulo": "Acordo AMM, TRF6, TCEMG e Caixa devolve mais R$ 2,3 mi a municípios",
    "link": "https://portalamm.org.br/noticias/acordo-amm-trf6-tcemg-e-caixa-devolve-mais-r-23-mi-a-municipios",
    "fonte": "AMM",
@@ -1609,28 +1521,15 @@
    ]
   },
   {
-   "titulo": "AMM publica Nota Técnica Orientativa sobre artigo 41-A da LRF",
-   "link": "https://portalamm.org.br/noticias/amm-publica-nota-tecnica-orientativa-sobre-artigo-41-a-da-lrf",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-01T20:10:47.000Z",
-   "resumo": "Portal de notícias e serviços da Associação Mineira de Municípios.",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lEckJIcG9uUlFLTkRNWEY4VGwyV1JFNHFoZUc2emFRclVxdU5Sa0NUMTlEbjFjdDN4akpkV1d6VXYyVzNUT3B4UWhJMWdqT1JUTGpjMHdaZnhMOVJHMURpbVl3dlB3SnpfTUoxcC1VQmpSQzZtQnNNa3FvNUhDUS1OX2pDN0dsejRRelNoM3p1Y004WlFLa3lWSQ?oc=5",
-   "linha": "Portal de notícias e serviços da Associação Mineira de Municípios.",
-   "trecho": []
-  },
-  {
-   "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-01T18:52:09.000Z",
+   "titulo": "NOTA RECOMENDATÓRIA ATRICON-IRB-CNPTC Nº 02/2026 - Guia de Custos para o Setor Público (GCSP)",
+   "link": "https://cdn.atricon.org.br/2026/12/NOTA-RECOMENDATORIA-ATRICON-IRB-CNPTC-No-02_2026-Guia-de-Custos-para-o-Setor-Publico-GCSP.pdf",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-01T22:31:41.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2FUWjMxNlpkY2tNcThPWDNhZFBQM25QN3VIbVpRM1dmQ0FPVFFKREN6aW1Lekg0ZFlsWVFibllyaUVRRzA4dmFfMVpHTmxfMDlNVzZYbWZzelk2SlVTX0puWkdDYmo0V3JxclBxWll5ZjdPX29nNHZjdVdqbFR0SWtUQWt5c2VSRVlPaG9oQU1ubWFkS0pJREIxR0FlT05LUmVaYUNnUVpWU2xjYkhGVnpZTXNLb1FlMDRsRmxhV19pUXVTQVI3dDdta1JaNE45RGdlRm53?oc=5",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFNIdXRORHZZM1BQaXlWaFBhU3lnR01hWXBDaUR4dENnOHpmMm9PeE5LMWZFQUhPRzhnLTRXbk5ZYmVrOURtR0t0ZFBwRlNrYU8tRDJxclhoWThQU2NVc1Utd0FKWDcwMGIyejJmUlRzQ2RYSnJSR0ZOb2NObjY1aDRuRVMzM281SzF1d3dNR3JJTWtGa3hYaFJyQmVuaHNWdFFDWmhTdEVDWGdadHQtckZ6cGJPMFU5QXBrRy01MVNUdGRjT2I4?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -1647,21 +1546,6 @@
    "linha": "Pagamento do 13º vai contemplar mais de 636 mil servidores e 53 mil pensionistas. Veja os detalhes.",
    "trecho": [
     "O Governo de Minas anunciou, nesta terça-feira (1/12), que vai pagar o 13º salário dos servidores do Estado – ativos, aposentados e pensionistas – no dia 18/12, em parcela única. A confirmação foi feita pelo governador Mateus Simões, por meio de suas redes sociais. “Esse é um direito do servidor, mas que foi descumprido durante anos e só voltou a ocorrer porque, desde o primeiro mandato do ex-governador Zema, trabalhamos muito para colocar as contas em ordem. Sempre vai haver quem reclame sem ter feito nada, mas essa conquista ninguém tira: salário em dia e 13º pago em dezembro, como tem de ser!\", afirmou Mateus Simões em sua conta no X."
-   ]
-  },
-  {
-   "titulo": "Municípios podem consultar resultados da Complementação-VAAR do Fundeb",
-   "link": "https://portalamm.org.br/noticias/municipios-podem-consultar-resultados-da-complementacao-vaar-do-fundeb",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-11-26T08:00:00.000Z",
-   "resumo": "As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec).",
-   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-11-26-at-12-1795708025765-900835488.webp",
-   "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUS1mQ0dQVUU3UGY3WWRocXhjeVQzS29Oa3QtdU9EbGpValJkMUpJSVNQYmpodEYxb1c3ZlJ2Tmg4WWwxcm1WY1Jfd0JCTXJTcEZxRWRwdkI2STNMaFVmaGhOVFV0dGdhRHpBcWx4TlBqYkI3RmdQOHFhX2gwUVMwLWctMkpZTmhkb2NoNGY3eTFLMkxkUTB5bG5tOFYwWFVzSUlrOUxXUQ?oc=5",
-   "linha": "As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec).",
-   "trecho": [
-    "As secretarias de Educação dos municípios, Estados e Distrito Federal já podem consultar os resultados completos da Complementação-Valor Aluno Ano por Resultados (VAAR) do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), referentes ao ciclo 2026/2027. As informações estão disponíveis no Sistema Integrado de Monitoramento, Execução e Controle (Simec)."
    ]
   },
   {
@@ -1786,20 +1670,19 @@
    ]
   },
   {
-   "titulo": "Operação Rota Segura divulga primeiro raio X da fiscalização no transporte escolar em municípios mineiros",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629322",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-11T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629322.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ09aeWU1RzJ5S3h6V2Q4NlBJaWxrck5yaUZ1ek9aY2NvOUdyeU9RemlIZEVuT2lCSHJFaUFUYmMyNGY2dFJIY0pXS1N0djhwMGdJM0hqM1BXQ1hLNTRVNHFTUjRfRl9WaFdkS2k2Ymdva1VRQXh4MHVGbkxjOWRzNWpSbjNrSlMxNkFyX1JMT1F0eXdTRGpPNlhrVUdyZkxzZXA0dVJ3YmlyUkJrbXNkazRyU3lzNmozVzJpUkFhbloyWUdkUEtzZnBDQjF5bkd5Mno5ZkxLOHN0bDAtSzJfM2FfdmxRRVJROXhZ?oc=5",
-   "linha": "",
+   "titulo": "Pagar IPVA à vista traz vantagens para o contribuinte mineiro",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/pagar-ipva-a-vista-traz-vantagens-para-o-contribuinte-mineiro-93538",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-10-28T06:39:52.000Z",
+   "resumo": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ21NWGdkbjhRNEhxVmdFT1RfQm9yYVp2Y29rcnhDSDQyUUdFSG1uMUtCZGlKd1BYNFhzcDBpVjVvZ3hyb2ZUX01GNjdzWnRFUF9EVjdzemk0WGh4WEFtWVhEdzAzZXJLbi1QS2V0bERmM0ktUUQ5cmJrRF9US2dCMU91VmpqMFVPejBJamtfbnR0eUc4dVVJX3ZIakc4cHpqQndJa3FhLV9EbldXbGJn?oc=5",
+   "linha": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
    "trecho": [
-    "Às 16h desta quarta-feira (11/11) o Tribunal de Contas do Estado de Minas Gerais (TCEMG) divulgou os resultados iniciais de dois dias da operação Rota Segura. Planejada para avaliar condições contratuais e operacionais do transporte escolar em Minas Gerais, a mais recente auditoria do Tribunal mobilizou mais de 50 auditores e já fiscalizou 20 municípios distintos, geograficamente distribuídos por todas as mesorregiões do estado.",
-    "Os municípios visitados pelas auditoras e auditores foram Água Boa, Arinos, Bonito de Minas, Caldas, Caraí, Conceição do Pará, Itamarandiba, Januária, Manhuaçu, Minas Novas, Muzambinho, Novo Cruzeiro, Paracatu, Piranga, Porteirinha, Prata, Rio Pardo de Minas, Rio Vermelho, São Francisco e Teófilo Otoni. A partir desta quarta-feira, as equipes iniciam o deslocamento para outras 20 cidades mineiras.",
-    "Após 40 horas - as fiscalizações começaram simultaneamente às 8 da manhã da terça-feira (10/11) nos 20 municípios - foram identificadas 2.732 irregularidades, classificadas pela equipe de coordenação da Operação em três categorias: falhas de gestão (12,11%)…"
+    "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento em três vezes, com vencimentos nos meses de janeiro, fevereiro e março. Uma conta simples mostra que vale a pena o proprietário do veículo aproveitar o abatimento oferecido pelo Estado, de 3%, mediante o pagamento da cota única até a data indicada, de acordo com o final da placa.",
+    "Para tirar a prova, basta o contribuinte calcular quanto renderia uma aplicação financeira no valor total do IPVA nos meses em que o tributo seria parcelado. Geralmente, o rendimento da aplicação será menor que o desconto oferecido pelo Estado, o que justifica o pagamento à vista."
    ]
   }
  ],
@@ -1959,25 +1842,6 @@
    "trecho": []
   },
   {
-   "titulo": "Combate ao racismo: TCEMG e UFOP lançam curso de letramento racial",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629363",
-   "fonte": "TCE-MG",
-   "fonteId": "agenda",
-   "data": "2026-11-30T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629363.jpg",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXZRYzg1THdQRmE1U295WGYwa3BySDJlcUhSYzhVVkVCZkw1cW8tWW5rejBMVEJ2b2RpWjlBQWNSelpONDN2enRsa2R1YzI5Znh0UVVyMkRpRVNrTHoxNkpzTC1RU3B5V05oaUhWTTFyMThsdnozX0lrdGszRGhmeHpJRnd3Y1FmY21neS10V3JsMEVISnF4MHJNamtadUpsanpYWldtS0RtTVRra29TbW02a05Mc1E?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) e a Universidade Federal de Ouro Preto (UFOP) formalizaram, nesta segunda-feira (30/11), a assinatura de um Protocolo de Intenções para a oferta de um curso de letramento racial. A iniciativa contará com 250 vagas gratuitas na modalidade de Ensino a Distância (EAD), garantindo o acesso democrático aos municípios do interior de Minas Gerais.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais."
-   ]
-  },
-  {
    "titulo": "Encontro Estadual da Mulher Contabilista > REFORMA TRIBUTÁRIA > OPORTUNIDADES > PROTAGONISMO > LIDERANÇA",
    "link": "https://cfc.org.br/eventoscfc/encontro-estadual-da-mulher-contabilista-reforma-tributaria-oportunidades-protagonismo-lideranca/",
    "fonte": "CFC",
@@ -2047,6 +1911,19 @@
    "imagem": "",
    "tema": "Cursos e eventos",
    "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFQyd3plNjlNSWVlZ2hNNEtWaFhXeUZDeHBLenoxNzBEX0VqaGwtWTcyaEYxSHUzZ1RPaThnT3Bzdkx4NFFKV2h5ZDJ4MWpaRENZd3VvTXU5MVdNTThVN3RKUFFmYkFkV3QtcnEteWlBd0x4bThWdzE5SkR5YlhJY09VVnRqMk1KZXFQZlp4amZhZ0RlR1hRdVhaQldZdmR0MHFCTTFyUVFXZmRRSmJyOVdLQTdRamZIMDh1bEx6UWpRY3g2SlJ6WjRZVzM?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Jornada CTAT/CNM Reforma Tributária - Edição Poços de Caldas/MG",
+   "link": "https://ctat.cnm.org.br/eventos/jornada-ctatcnm-reforma-tributaria-edicao-pocos-de-caldasmg",
+   "fonte": "CNM",
+   "fonteId": "agenda",
+   "data": "2026-11-18T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3hVSFNjSk9LSjdYQkJBcjI1ek5ERTkxSTNUa1NUUGdXNUtqV0pSNTM1Z2tQeWVGZlBsS1ZYZ2lsN1Q5dXloMFZTb003TkEzWnhrZEJpaWRWWkdITWdoakdiM2xHU2hzQ2QyTV9PUEljOVNTYzZPdXducE5vQkI3SjFlOF9SX1lpa3Z6aUVZendhUENqMWc?oc=5",
    "linha": "",
    "trecho": []
   },
