@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T13:23:01.840Z",
+ "atualizadoEm": "2026-12-27T18:54:32.394Z",
  "fontes": [
   {
    "id": "tcu",
@@ -88,6 +88,22 @@
   }
  ],
  "itens": [
+  {
+   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-27T18:24:00.000Z",
+   "resumo": "A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
+   "imagem": "https://imagens.ebc.com.br/bvpvK8qG5DzyVL7DyAExVjIKpo4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_020120a84t47535212.jpg?itok=th9qNyMT",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVTB6dVJqQnBmcnJROUhhU0prS01XRkxQUmoxbEtJSGFHRC1tVE5JV0w3ODNzTnpIYXhFV2w4UnB6Q3IwbGJpY3ZmMGh1d1I1LXpLMjZHQXdjeVF1WlVrelJvSU44eW5LNkY1dzJZY0JpWkVEQ2MtVFVxQUV0MERaWl9MSzRPQkFXaHZaM0p5SWZjSEhyM1N0ZjNzdG5uN1JHbVNZN1cwSDZ5dmJ6a0FINlRhS21PLVZ3RlZhNzV4T29DbjluTEZv?oc=5",
+   "linha": "A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
+   "trecho": [
+    "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
+    "O adiamento foi anunciado na última quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), em razão da prorrogação do período de testes da reforma."
+   ]
+  },
   {
    "titulo": "STF rejeita ação contra gestão fiscal do governo federal",
    "link": "https://www.issoenoticia.com.br/politica-e-poder/stf-rejeita-acao-contra-gestao-fiscal-do-governo-federal/936375",
@@ -293,19 +309,6 @@
    ]
   },
   {
-   "titulo": "Contabilidade em 2027: desafios e oportunidades",
-   "link": "https://www.contabeis.com.br/noticias/81279/contabilidade-em-2027-desafios-e-oportunidades/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-24T13:30:12.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTXJGd1R0cGNHZTVhLW55QVZtVWdUZ0M2cVRUcHd0QUU0bjMtaDhrM0huc2Z5UzdISE9SbDBfZzl3eEFSMXZLUXFHa0dVa3VhUnJQSlQ4bVNTNmFUZG5EOVE5YzZJdFNHVEt0ZWJhRHhFYVE4NDk3YTlRSEJrT1JsZ0c3cTNPVUxTMDBhNWNlNGVsb1dWM1E?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Atricon, FNDE, Receita Federal e TCU orientam sobre titularidade das contas do Fundeb",
    "link": "https://atricon.org.br/blog/atricon-fnde-receita-federal-e-tcu-orientam-sobre-titularidade-das-contas-do-fundeb/",
    "fonte": "Atricon e IRB",
@@ -323,7 +326,7 @@
    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-24T13:13:05.000Z",
+   "data": "2026-12-24T13:12:49.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
@@ -592,6 +595,19 @@
    "trecho": []
   },
   {
+   "titulo": "Curso de pães nutritivos do Sebrae-SP conquista participantes e abre portas para o empreendedorismo em Itapeva",
+   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-paes-nutritivos-do-sebrae-sp-conquista-participantes-e-abre-portas-para-o-empreendedorismo-em-itapeva/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T23:24:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWng0YUJ2RFRXTTVyZ1ZLTDJlNEFRNzFXWkVNTHltSWx2dEtWc19UOVF6MlQxeWZpM0VJR0dYOUZheXAxRG9WZ05heFB1Z3pYTFE4R0oxWEZDMDlpQ3IyZXBBUDJlRlhMWGFVRXZZZUNyZG91bThLZ0VqMHQ3M2VBVXpQak03X25HMV9nMHViUS1GeXZJaVRNQ0tHSUtJOWRtT19aVldCQ2FsQS1xUTFpNGJKaWdzeXZCVDVjaHhKbmRxOG9KZ2lnbkxQenBiR1VLQ3BlS0g5MnN0WVp5ZDRvb2twb2g1aU1QQzRwYU1YWDVzYTltVDB2SQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "CGU lança novo guia para fortalecer a integridade e a governança nas empresas estatais",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-lanca-novo-guia-para-fortalecer-a-integridade-e-a-governanca-nas-empresas-estatais",
    "fonte": "CGU",
@@ -752,19 +768,6 @@
    "trecho": [
     "O Governo de Minas e o Ministério da Educação (MEC) firmaram, nesta quinta-feira (17/12), acordo em audiência de conciliação no Supremo Tribunal Federal (STF) sobre os procedimentos para a comprovação do cumprimento das metas do programa Juros por Educação, no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag). O acordo será submetido à homologação do ministro Gilmar Mendes, relator da ação no STF. O entendimento estabelece que Minas Gerais tem até 31 de março de 2027 para concluir os registros de frequência dos estudantes no Sistema Nacional de Informações da Educação Profissional e Tecnológica (Sistec) e apresentar o relatório de comprovação do cumprimento das metas referentes a 2026. Das 112,9 mil matrículas com as respectivas frequências que precisam ser registradas, mais de 100 mil já foram contabilizadas pelo Estado no sistema do MEC. Durante a audiência, ficou reconhecido que, uma vez comprovada a frequência mínima exigida dos estudantes, Minas Gerais superará as metas estabelecidas pelo programa para 2026."
    ]
-  },
-  {
-   "titulo": "Presença digital fortalece pequenos negócios e contribui para impulsionar oportunidades",
-   "link": "https://pb.agenciasebrae.com.br/economia-e-politica/presenca-digital-fortalece-pequenos-negocios-e-contribui-para-impulsionar-oportunidades/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-17T20:48:26.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUhnZVdjT01veXNvcjRWMUU0TTBTaTAtNWF3Ny03YjJiQkVHWWVwcDc3cmxaNUpYcjNKc2hhcDR0RnM0NHVvVkRWWHdPdmV2WDVRdmdqOUlIQ21fclhfanFkdlpXVGdhbnJIbW81djQ5MXhuQ3ZpaFV4dDhtY0dpUDVwRGlBdTVmZGo2VVFRTDJ2NVI2UGhCWFZQVjhiNGhHanpwazhqU1YzbkRLX0RDcEhaMjZScnVDQXZ4VVJfYW5kU0RENE9jdzgtTFV3SF82Ti1HS0lKUQ?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "TCU lança guia sobre o uso dos recursos dos Precatórios do Fundef",
@@ -1429,21 +1432,6 @@
    "trecho": []
   },
   {
-   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública.png",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/view",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-07T20:48:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/@@images/5662d713-7feb-4787-8e88-cdb5e1d8dba0.png",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMioANBVV95cUxQT19nZnVTSkFQTWg5WkQ0aTAwbDMxdmtnSDV6RkFhTUdLUmVKSXpkSlVneG1Ub2JmZFEwOEtqV2lBT0RsM3FZSUtZRjFPak9vZktaWXRINlBSNFVKM3VwNHljOC1lb3pVU0VldmRfdVY1ZjV5NzJza1o5aUdBMGs1ZHBrVjdmSWZvaUYxdWZrNTdhOFBUeFU0cy1jMU5vOE5mT181clNseHprZnhsS0JIOXo5TEZXWTA2bUwwaG5USzhCVlNMYnJveVNRZ0R1Zm5xT0I0b1hKeEtSSElVYjBRSi10NEZvOXk0YTZmSWxsZHhnQlk1WHd1anp4YmsyUlBKSkJBTTFYU0t4bHZFYTZ1WGhSU01QSDNtQjhPcDJVdTdPLXRFUkd6LVVEWm5LNmFOLUI4eE9lb2V1eTY0em1Td2loUHd5X1U3elppSnhpazFwZjRyZFJhTElWeWVMU1Y1MXJrTlowMGl2WVpnZjVpTlRuN3J0SG5UTVBLejhtQ19RbG1ic2h4d3BfMm5leldvZmhlNW8zYlpPU1JZQ0ZMUQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
-   ]
-  },
-  {
    "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-desafios-da-fiscalizacao-do-mercado-de-bebidas",
    "fonte": "TCU",
@@ -1457,6 +1445,23 @@
     "O próximo episódio do Diálogos com TCU discute o mercado ilegal de bebidas alcoólicas no Brasil e os desafios para prevenir a adulteração e a comercialização de produtos irregulares. A conversa aborda os riscos à saúde dos consumidores, as falhas na fiscalização e as medidas necessárias para combater esse mercado.",
     "O programa recebe Cristiane Foja, presidente-executiva da Associação Brasileira de Bebidas (Abrabe), e Cézar Batalha, auditor do Tribunal de Contas da União (TCU). Os convidados debatem as formas de atuação do mercado ilegal e as iniciativas do poder público e do setor produtivo para enfrentar o problema.",
     "A crise de intoxicações por metanol, registrada em 2025, evidenciou os riscos da adulteração de bebidas alcoólicas. Segundo o Ministério da Saúde, foram confirmados mais de 70 casos e 22 mortes. O episódio também avalia como bebidas irregulares chegam ao consumidor e as dificuldades para identificar substâncias nocivas, como o metanol, que não pode ser detectado de forma confiável pelo cheiro, sabor ou aparência."
+   ]
+  },
+  {
+   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-07T08:00:00.000Z",
+   "resumo": "Ferramenta interativa reúne informações sobre o Sitai, a Rede Nacional de Integridade Pública e os programas Time Brasil e Educação Cidadã",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/@@images/5662d713-7feb-4787-8e88-cdb5e1d8dba0.png",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOalpDc3JVR29tLUI3MW9Qejc0YzRfRjN6YURMRmNJdUFjaEhuV21ZNU04THVPVjVOVGNTeHFtY09NcGJPTEttRUlQX3RicVM5N0lvOXdxX0hDSlBwdWhLWGlNZ2JTS3dMUFdIYmZlZjczOXpJLXdfUVl4bnc3ak5PbGg1MmQtRUJFd3h1VzdldDBReTY1bGdJd0FxNFh0VDZ4YkZ3Sm9vaEUxX1A5Q1VibnZYYVgybFdoVzhCNmhxa2I2YlN2c0RDOXBBSExJZ3hPdjFyQkIwSlU5UUJ3bGdwN0tWN1p4RkdNYlBOVlpEc1VFRVBvM2NfR0ZteWU?oc=5",
+   "linha": "Ferramenta interativa reúne informações sobre o Sitai, a Rede Nacional de Integridade Pública e os programas Time Brasil e Educação Cidadã",
+   "trecho": [
+    "A Controladoria-Geral da União (CGU) disponibiliza ao público o painel “Integridade em Dados”, painel interativo que reúne, em um único ambiente, informações sobre iniciativas desenvolvidas pela Secretaria de Integridade Pública (SIP). A ferramenta facilita o acesso a dados sobre ações de promoção da integridade pública, permitindo consultar informações e acompanhar a implementação de programas e instrumentos de gestão.",
+    "“A partir de agora, é possível ter acesso a distintos dados sobre o fortalecimento da integridade pública tanto no governo federal quanto nos estados e municípios aderentes ao Time Brasil e ao programa Educação Cidadã.”, disse a secretária de Integridade Pública, Patricia Alvares.",
+    "O painel consolida dados de diferentes frentes de atuação da Secretaria, incluindo instrumentos de gestão da integridade no âmbito do Sistema de Integridade, Transparência e Acesso à Informação da Administração Pública Federal (Sitai), informações sobre a Rede Nacional de Integridade Pública e iniciativas relacionadas aos programas Time Brasil e Educação Cidadã."
    ]
   },
   {
@@ -1546,6 +1551,36 @@
    "tema": "Contabilidade",
    "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFNIdXRORHZZM1BQaXlWaFBhU3lnR01hWXBDaUR4dENnOHpmMm9PeE5LMWZFQUhPRzhnLTRXbk5ZYmVrOURtR0t0ZFBwRlNrYU8tRDJxclhoWThQU2NVc1Utd0FKWDcwMGIyejJmUlRzQ2RYSnJSR0ZOb2NObjY1aDRuRVMzM281SzF1d3dNR3JJTWtGa3hYaFJyQmVuaHNWdFFDWmhTdEVDWGdadHQtckZ6cGJPMFU5QXBrRy01MVNUdGRjT2I4?oc=5",
    "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Experiências municipais mostram avanços no Controle Interno com apoio do Time Brasil",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-01T18:52:09.000Z",
+   "resumo": "Ações em Buritis (MG) e Bernardino de Campos (SP) incluem regulamentação de procedimentos de auditoria e estudo para utilização de sistema da CGU que auxilia na análise de licitações e contratos",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-municipais-mostram-avancos-no-controle-interno-com-apoio-do-time-brasil/imagem1752.jpg/@@images/1c8a822d-099b-4386-a02e-a3a13641a5bf.jpeg",
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2FUWjMxNlpkY2tNcThPWDNhZFBQM25QN3VIbVpRM1dmQ0FPVFFKREN6aW1Lekg0ZFlsWVFibllyaUVRRzA4dmFfMVpHTmxfMDlNVzZYbWZzelk2SlVTX0puWkdDYmo0V3JxclBxWll5ZjdPX29nNHZjdVdqbFR0SWtUQWt5c2VSRVlPaG9oQU1ubWFkS0pJREIxR0FlT05LUmVaYUNnUVpWU2xjYkhGVnpZTXNLb1FlMDRsRmxhV19pUXVTQVI3dDdta1JaNE45RGdlRm53?oc=5",
+   "linha": "Ações em Buritis (MG) e Bernardino de Campos (SP) incluem regulamentação de procedimentos de auditoria e estudo para utilização de sistema da CGU que auxilia na análise de licitações e contratos",
+   "trecho": [
+    "Município de Buritis (MG) avançou na regulamentação dos procedimentos de auditoria interna. Foto: Divulgação/Prefeitura Municipal de Buritis.",
+    "Organizar os procedimentos de auditoria interna e ampliar a capacidade de identificar riscos nas contratações públicas estão entre as iniciativas desenvolvidas por municípios participantes do Programa Time Brasil. Em Buritis (MG), a regulamentação das atividades de auditoria estabeleceu regras e responsabilidades para o trabalho da Controladoria Municipal. Já em Bernardino de Campos (SP), a administração elaborou um estudo de viabilidade para avaliar a utilização de uma ferramenta tecnológica da Controladoria-Geral da União (CGU) voltada à análise de licitações e contratos.",
+    "TIME BRASIL - O programa apoia estados, municípios e o Distrito Federal na implementação de medidas de integridade pública. A iniciativa completou um ano em outubro. A adesão é voluntária e permite que os participantes elaborem planos de ação de acordo com suas necessidades e capacidades institucionais, com acesso a orientações técnicas, capacitações, materiais de apoio e…"
+   ]
+  },
+  {
+   "titulo": "Mais produtos recolherão o ICMS por regime de substituição tributária",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/mais-produtos-recolherao-o-icms-por-regime-de-substituicao-tributaria-40845",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "BELO HORIZONTE (17/11/05) – A partir de 1º de dezembro, produtos de papelaria, colchoaria, ópticos, ferramentas, material de limpeza doméstica, cosméticos, perf...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjEyM094UE9SaUMzNFVWLWJQXzNYRVFTa0J2T3VsbWV1R1RzVHhFcUVnMUN0TTBNLTNqZzlJZlk0NkZzdDQ1RVhFWXluQjVLaS1FMlh6RXM4WU84MDFUNXVBOC1CVUQtbHUySllkQ1hGcGtILXZWRFN1LWZmSUZQaTdjLU13OURlTU9rdlhxUE40amtkVVR6SE9ROHp2aGY0Mk9fenBZVkR6aUhiVlItcDNsVko3dzJSYVE?oc=5",
+   "linha": "BELO HORIZONTE (17/11/05) – A partir de 1º de dezembro, produtos de papelaria, colchoaria, ópticos, ferramentas, material de limpeza doméstica, cosméticos, perf...",
    "trecho": []
   },
   {
@@ -1667,22 +1702,6 @@
    "linha": "Beneficiários do Instituto de Previdência dos Servidores do Estado de Minas Gerais (Ipsemg) que ainda não realizaram a declaração do Imposto de Renda (IR) 2023,...",
    "trecho": [
     "Beneficiários do Instituto de Previdência dos Servidores do Estado de Minas Gerais (Ipsemg) que ainda não realizaram a declaração do Imposto de Renda (IR) 2023, referente ao ano de 2022, têm até 31/5 para realizá-la. Ao reunir os documentos necessários para o procedimento, o beneficiário do instituto não deve esquecer de apresentar o informe de contribuição e pagamentos de despesas com assistência à saúde, relatório importante para a base de cálculos do IR, que pode ser emitido no site do Ipsemg. Para que os beneficiários do Ipsemg tenham acesso ao documento, é preciso acessar o site www.ipsemg.gov.br, ir até “Acesso Rápido” e clicar em “Informe IRPF – Contribuição à Saúde”. É importante destacar que para acessar o extrato do Informe de Contribuição Assistência à Saúde, é fundamental informar a matrícula do Ipsemg (sem o dígito) e em seguida, digitar a senha. Para aqueles que ainda não usaram o serviço, basta clicar em “Primeiro Acesso” e preencher as informações solicitadas durante o cadastro."
-   ]
-  },
-  {
-   "titulo": "Pagar IPVA à vista traz vantagens para o contribuinte mineiro",
-   "link": "https://www.agenciaminas.mg.gov.br/noticia/pagar-ipva-a-vista-traz-vantagens-para-o-contribuinte-mineiro-93538",
-   "fonte": "Agência Minas",
-   "fonteId": "agencia-minas",
-   "data": "2026-10-28T06:39:52.000Z",
-   "resumo": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
-   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ21NWGdkbjhRNEhxVmdFT1RfQm9yYVp2Y29rcnhDSDQyUUdFSG1uMUtCZGlKd1BYNFhzcDBpVjVvZ3hyb2ZUX01GNjdzWnRFUF9EVjdzemk0WGh4WEFtWVhEdzAzZXJLbi1QS2V0bERmM0ktUUQ5cmJrRF9US2dCMU91VmpqMFVPejBJamtfbnR0eUc4dVVJX3ZIakc4cHpqQndJa3FhLV9EbldXbGJn?oc=5",
-   "linha": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
-   "trecho": [
-    "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento em três vezes, com vencimentos nos meses de janeiro, fevereiro e março. Uma conta simples mostra que vale a pena o proprietário do veículo aproveitar o abatimento oferecido pelo Estado, de 3%, mediante o pagamento da cota única até a data indicada, de acordo com o final da placa.",
-    "Para tirar a prova, basta o contribuinte calcular quanto renderia uma aplicação financeira no valor total do IPVA nos meses em que o tributo seria parcelado. Geralmente, o rendimento da aplicação será menor que o desconto oferecido pelo Estado, o que justifica o pagamento à vista."
    ]
   }
  ],
