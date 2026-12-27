@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-26T23:42:47.843Z",
+ "atualizadoEm": "2026-12-27T05:49:36.821Z",
  "fontes": [
   {
    "id": "tcu",
@@ -594,19 +594,6 @@
    "trecho": []
   },
   {
-   "titulo": "Curso de pães nutritivos do Sebrae-SP conquista participantes e abre portas para o empreendedorismo em Itapeva",
-   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-paes-nutritivos-do-sebrae-sp-conquista-participantes-e-abre-portas-para-o-empreendedorismo-em-itapeva/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T23:24:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWng0YUJ2RFRXTTVyZ1ZLTDJlNEFRNzFXWkVNTHltSWx2dEtWc19UOVF6MlQxeWZpM0VJR0dYOUZheXAxRG9WZ05heFB1Z3pYTFE4R0oxWEZDMDlpQ3IyZXBBUDJlRlhMWGFVRXZZZUNyZG91bThLZ0VqMHQ3M2VBVXpQak03X25HMV9nMHViUS1GeXZJaVRNQ0tHSUtJOWRtT19aVldCQ2FsQS1xUTFpNGJKaWdzeXZCVDVjaHhKbmRxOG9KZ2lnbkxQenBiR1VLQ3BlS0g5MnN0WVp5ZDRvb2twb2g1aU1QQzRwYU1YWDVzYTltVDB2SQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Planejamento e pés no chão: empreendedora aposta em estoque estratégico e capital próprio no primeiro Natal da loja",
    "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/planejamento-e-pes-no-chao-empreendedora-aposta-em-estoque-estrategico-e-capital-proprio-no-primeiro-natal-da-loja/",
    "fonte": "Agência Sebrae",
@@ -679,6 +666,19 @@
    "trecho": []
   },
   {
+   "titulo": "Missões empresariais aproximam empreendedores rondonienses de mercados e tendências",
+   "link": "https://ro.agenciasebrae.com.br/cultura-empreendedora/missoes-empresariais-aproximam-empreendedores-rondonienses-de-mercados-e-tendencias/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T13:04:02.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa0cyMExudUF3RmtYUXRKVTVEOWNydEExYWw5NVNqdEJfcGxnNVJNTnVKdHJNWnpRZEdLWUNHdlFEZjdfQ2tPbHVzOUlKbHhzQ3FDc1JIcE9aSzY2MmkyUW1TaUJUY2JfU2U1b0phMmxFLS1Tc284ckMyVGh3dlFLdExoWVU4WVhrcXpRcmJCQzZlNkpaSFR3UV92QzNzYzhOdGhHU09CMlpHWmNLQmxXUk4wSVRBMXduRTh1cTFPejIxdG1LcHpwMUR3dVBNMjhpZ3NxSA?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
    "link": "https://www.rcwtv.com.br/noticia/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
    "fonte": "RCWTV",
@@ -736,6 +736,19 @@
     "Notas técnicas elaboradas pelo Gaepe em Minas Gerais orientam prefeituras, câmaras e conselhos sobre regras do Fundeb e aplicação de verbas com foco na equidade",
     "O Gabinete de Articulação para a Efetividade da Política da Educação (Gaepe) em Minas Gerais) emitiu, nesta sexta (18/12), duas notas técnicas com orientações direcionadas ao Estado, aos 853 municípios mineiros, às Câmaras Municipais, aos Conselhos de Educação e aos órgãos de controle. Os documentos funcionam como um guia prático para garantir o acesso a verbas federais do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e assegurar que o orçamento de 2027 priorize a aprendizagem e a redução das desigualdades nas escolas."
    ]
+  },
+  {
+   "titulo": "Carta Nacional das Mulheres estabelece agenda de compromissos pela equidade no controle externo",
+   "link": "https://atricon.org.br/blog/carta-nacional-das-mulheres-estabelece-agenda-de-compromissos-pela-equidade-no-controle-externo/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-18T19:53:06.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU08tMXBjcC16Q2xaRDVhMEZpaHlDU2JjMEhNd3o2RzQxNVdoV1c4VHFiVG9uZnB5bXBPN0JMZmdUUlU3ZmFBdGhtZVBBSU5ZN2EzdjU0b0ZlUWhLZ2ZYV0VuTGE3NWRMQTcxLXBGLU1HbWdacG5KLWRlTHlCZklqazZRMWZtejNtcnBQeU9zaDhmejlrVHNrOFdaa0MxaHpxemNCandfcnhsV05Ia0dhYV9TWUNEYkV5ZG44YjVrY1FJUQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "TCU estabelece novas regras para desenvolvimento e uso de soluções digitais",
@@ -1160,21 +1173,6 @@
    ]
   },
   {
-   "titulo": "TCEMG suspende municipalização da Casa de Saúde Padre Damião e determina manutenção do apoio financeiro do Estado",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629388",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-12-10T20:23:34.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629388.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTDN2VXFMZTJ4MVlnTnFiSEtBSDFfb3FRbTkxNk16TkhULUhNV3BWUzJFdnhXR2tSZmdnUmxXOElEb0NsQWNWcEhHNGV1T2JId25xWF8wTUFsYU93UGZQbk51dXhrakRIS2V1Rk1RNHdtT0tpNy04aHdrZTdaZnpUSVdtUE5fWGtQaURXTkFRUXU3S0tpLVYtdG9NN0MzVkJRZFQ5Qlh5cmhxME1sWC1seTNVTHRZLThTMlRSelpadndxT0VhZVg1NTZvcWNCbnZ5VTU3S0NTaVlHMVVVdWZIVDAyd2ZaQ1JaRTllTE1IUzFfbzNHeGc?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) suspendeu a conclusão do processo de municipalização da Casa de Saúde Padre Damião, em Ubá, na Zona da Mata, e determinou que o Governo de Minas, por meio da Secretaria de Estado de Saúde (SES-MG) e da Fundação Hospitalar do Estado de Minas Gerais (Fhemig), mantenha o suporte financeiro, administrativo, operacional e assistencial à unidade. A decisão preventiva, referendada pelo Tribunal Pleno em sessão desta quinta-feira (10/12), busca evitar a interrupção dos serviços de saúde prestados à população enquanto são esclarecidas as condições necessárias para a transferência definitiva da gestão ao município. O processo, de número 1.221.333, tem como relator o conselheiro em exercício Hamilton Coelho e reúne duas representações: uma apresentada pelo deputado estadual Lucas Lasmar e outra pelo prefeito de Ubá, José Damato Neto."
-   ]
-  },
-  {
    "titulo": "Goianos podem escolher o que o TCE-GO vai fiscalizar em 2027",
    "link": "https://atricon.org.br/blog/goianos-podem-escolher-o-que-o-tce-go-vai-fiscalizar-em-2027/",
    "fonte": "Atricon e IRB",
@@ -1255,6 +1253,21 @@
    "trecho": [
     "A Prefeitura de Uberlândia, por meio da Controladoria-Geral do Município (CGM), iniciou nesta quinta (10) e continua nesta sexta (11), a capacitação “Comunicação em Auditoria Interna”, destinada à equipe da Auditoria-Geral do Município. O curso está sendo realizado nas dependências do Centro Municipal de Cultura, localizado na praça Professor Jacy de Assis, com carga horária intensiva, das 8h às 17h30. O mesmo integra a política de qualificação permanente dos servidores públicos municipais, adotada como estratégia para o aprimoramento da gestão pública, seguindo diretriz do prefeito Paulo Sérgio.",
     "“Ressaltamos que a capacitação integra os esforços da Prefeitura de Uberlândia, por meio da Controladoria-Geral do Município, voltados ao fortalecimento da governança, ao aprimoramento dos conhecimentos técnicos da equipe e ao desenvolvimento contínuo das atividades de auditoria interna, contribuindo para o aperfeiçoamento dos serviços prestados à Administração Pública Municipal”, destacou o controlador-geral do Município, Modesto Geraldo Rabelo."
+   ]
+  },
+  {
+   "titulo": "TCEMG suspende municipalização da Casa de Saúde Padre Damião e determina manutenção do apoio financeiro do Estado",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629388",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629388.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTDN2VXFMZTJ4MVlnTnFiSEtBSDFfb3FRbTkxNk16TkhULUhNV3BWUzJFdnhXR2tSZmdnUmxXOElEb0NsQWNWcEhHNGV1T2JId25xWF8wTUFsYU93UGZQbk51dXhrakRIS2V1Rk1RNHdtT0tpNy04aHdrZTdaZnpUSVdtUE5fWGtQaURXTkFRUXU3S0tpLVYtdG9NN0MzVkJRZFQ5Qlh5cmhxME1sWC1seTNVTHRZLThTMlRSelpadndxT0VhZVg1NTZvcWNCbnZ5VTU3S0NTaVlHMVVVdWZIVDAyd2ZaQ1JaRTllTE1IUzFfbzNHeGc?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) suspendeu a conclusão do processo de municipalização da Casa de Saúde Padre Damião, em Ubá, na Zona da Mata, e determinou que o Governo de Minas, por meio da Secretaria de Estado de Saúde (SES-MG) e da Fundação Hospitalar do Estado de Minas Gerais (Fhemig), mantenha o suporte financeiro, administrativo, operacional e assistencial à unidade. A decisão preventiva, referendada pelo Tribunal Pleno em sessão desta quinta-feira (10/12), busca evitar a interrupção dos serviços de saúde prestados à população enquanto são esclarecidas as condições necessárias para a transferência definitiva da gestão ao município. O processo, de número 1.221.333, tem como relator o conselheiro em exercício Hamilton Coelho e reúne duas representações: uma apresentada pelo deputado estadual Lucas Lasmar e outra pelo prefeito de Ubá, José Damato Neto."
    ]
   },
   {
@@ -1536,19 +1549,6 @@
    "trecho": [
     "Após mais de um ano de intensas negociações, a Associação Mineira de Municípios (AMM) comemora importante conquista aos municípios mineiros. A assessoria jurídica da entidade participou, nessa terça-feira, 1º de dezembro de 2026, de quatro audiências de conciliação na sede do Tribunal Regional Federal da 6ª Região (TRF6), em Belo Horizonte, que resultaram na restituição de mais de R$ 2,3 milhões em recursos públicos desviados por meio de fraudes bancárias em contas mantidas na Caixa Econômica Federal."
    ]
-  },
-  {
-   "titulo": "NOTA RECOMENDATÓRIA ATRICON-IRB-CNPTC Nº 02/2026 - Guia de Custos para o Setor Público (GCSP)",
-   "link": "https://cdn.atricon.org.br/2026/12/NOTA-RECOMENDATORIA-ATRICON-IRB-CNPTC-No-02_2026-Guia-de-Custos-para-o-Setor-Publico-GCSP.pdf",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-12-01T22:31:41.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFNIdXRORHZZM1BQaXlWaFBhU3lnR01hWXBDaUR4dENnOHpmMm9PeE5LMWZFQUhPRzhnLTRXbk5ZYmVrOURtR0t0ZFBwRlNrYU8tRDJxclhoWThQU2NVc1Utd0FKWDcwMGIyejJmUlRzQ2RYSnJSR0ZOb2NObjY1aDRuRVMzM281SzF1d3dNR3JJTWtGa3hYaFJyQmVuaHNWdFFDWmhTdEVDWGdadHQtckZ6cGJPMFU5QXBrRy01MVNUdGRjT2I4?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
