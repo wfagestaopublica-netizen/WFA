@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T05:49:36.821Z",
+ "atualizadoEm": "2026-12-27T13:23:01.840Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,19 @@
  ],
  "itens": [
   {
+   "titulo": "STF rejeita ação contra gestão fiscal do governo federal",
+   "link": "https://www.issoenoticia.com.br/politica-e-poder/stf-rejeita-acao-contra-gestao-fiscal-do-governo-federal/936375",
+   "fonte": "Isso É Notícia",
+   "fonteId": "contabilidade",
+   "data": "2026-12-27T12:58:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblphNHp4MGlzWGZ4UUFPa3A5bGRSMGVGaktkNWtHdHQwd29IZlRmaUNEbmhCSXFHOUNQZFdtbUFPUzI2NDdLUWMtUnRhX085VVloSlBHcFRMeDR5alZERjlqYUpaRGh6VjE5cVdOM1FGbzNYVVZwbHdqb1huR2Y0TTU5djZmZTFuSWJJaE40X184Wkh1Q1VFQUFGOFgycUZjUjBlMDZEV2R5WkFHVUthTld3?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Novo salário mínimo de 2027 sobe para R$ 1.743; veja o que muda na renda",
    "link": "https://www.em.com.br/economia/2026/12/7559822-novo-salario-minimo-de-2027-sobe-para-rs-1-743-veja-o-que-muda-na-renda.html",
    "fonte": "Estado de Minas",
@@ -102,21 +115,6 @@
    "trecho": []
   },
   {
-   "titulo": "Gilmar Mendes rejeita ação do PL contra gestão fiscal da União",
-   "link": "https://www.esmaelmorais.com.br/gilmar-mendes-rejeita-adpf-1305-pl-gestao-fiscal/",
-   "fonte": "Blog do Esmael",
-   "fonteId": "contabilidade",
-   "data": "2026-12-26T14:12:37.000Z",
-   "resumo": "Decano do STF não analisou o mérito da ADPF 1305, em que o PL acusava a União de manter um orçamento paralelo. Leia no Blog do Esmael.",
-   "imagem": "https://www.esmaelmorais.com.br/wp-content/uploads/2026/12/gilmar-mendes-rejeita-ao-do-pl-contra-gesto-fiscal-1200x675.jpg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkxkVGgxbk1udFdRNHRuTlBDRmZSVXNSN0dvcWp4Ym5NRHZ4YVNLQU9hWDRrY0hrZTNyeVlGUkZsUzFRUEU4MGtpb3psa1lma3lYUHRQQ2puWHRKQlVTLXRlRUUyZlVYY3F0UGNVVW1zcFlnZklfSDB5aGRMWEMwUFYyOWpkaTRh?oc=5",
-   "linha": "Decano do STF não analisou o mérito da ADPF 1305, em que o PL acusava a União de manter um orçamento paralelo. Leia no Blog do Esmael.",
-   "trecho": [
-    "O ministro Gilmar Mendes, decano do Supremo Tribunal Federal (STF), rejeitou sem examinar o mérito a ação em que o Partido Liberal (PL) acusava a União de manter um “orçamento paralelo” na gestão fiscal. A decisão na Arguição de Descumprimento de Preceito Fundamental (ADPF) 1305 foi divulgada pelo tribunal em 24 de dezembro de 2026."
-   ]
-  },
-  {
    "titulo": "Contabilidade para PMEs: o que organizar antes de 2027",
    "link": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
    "fonte": "Portal Contábeis",
@@ -126,6 +124,19 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakFVQVFxQnJlcDRtSmVKOWJzSG14a3FOMURPT1V6b3R5Z2ZUX1Nta3N5RU5rVmJqTW9MUWVlSnktR3VoUUVUaU1jWnZnblFabnRvZjRFM2VCYW9YT3ZxS2RPbWlJenBpRENINmFxb21MZTdZNEo1T3ZDYVNfX1ZjMEw4QnlLSmdxODdUMnlaYmdJWFJtNzVISTZjam1IV00?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Tudo Sobre regularidade-do-fgts | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/regularidade-do-fgts",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-26T12:07:03.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTzJ2VDB5cF9WRzRBXzRJX1pwcEUxc0s1RjhreGo1VDh1OHhTaG9lTkcxaGY4SDhsZGc5d0JMV3lWdFJTQUl4aF9jNG5rdUR6RnVIQ1lxRjBFVFZVcHl0MDNoY0xtZFlOcWJVQw?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -349,19 +360,6 @@
    ]
   },
   {
-   "titulo": "IRPFM: minuta prevê novas regras para altas rendas",
-   "link": "https://www.contabeis.com.br/artigos/81619/irpfm-minuta-preve-novas-regras-para-altas-rendas/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-23T16:30:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEItMm5nd1IxRy1qalljVFliRmp2ZU9GTmdNU1R0VDAtZmRBUVY5VVlyZkttblJzUEd5M2NDVml1dTA3SGdsSWZyV290R1FHSlBNYmhEOFFQa1drVVZMSGVadFphbWVpYjNXcU05TEhfWmVOWVMwRUxSZVRaLWhHNzB2cDN2a3B1aEFFdU96dVFhSTJYN3FKVg?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "TCE-MG determina suspensão de licitação de semáforos em BH",
    "link": "https://www.n3news.com.br/2026/12/tce-mg-suspende-licitacao-de-semaforos-em-bh",
    "fonte": "n3news.com.br",
@@ -423,19 +421,6 @@
     "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões.",
     "Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil."
    ]
-  },
-  {
-   "titulo": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-23T14:30:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVWlNZE4xOHR5VGFiUnNFQzJwSmwzZkloODRGYVdFZ0kzd1ZQak9mMWhxVEo2RGNYc0ZzZ19zQ0k3QkVEYUpXUzE2SFNNZDdTWndPWG1OUmVHa2lpWHE2d3RqSFdNWVBtbTFhWngyM2t5YlR6aEZUdm1VaGZRX3hGeWVuS3UzVkJVWEV2NTI0U3duWWtEaGRlbU1vSzVEVktiVjI2N2VNLUQ1TWY3aDhnR09nZkJwX2xubE5rWlZuWVNCQ1F2VEZMVA?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "CGU lança Referencial Técnico para consolidar atuação das Assessorias Especiais de Controle Interno nos ministérios",
@@ -568,6 +553,19 @@
    "trecho": []
   },
   {
+   "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-22T13:42:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUNLZlNjeHhVYW1uLU9jeVA3RWJ3eHd1R1pqcW1BWkF2WmFJbGhuRURnSjc4dkN6SUxhdDhmYjNNUXRwRXp1dW43S3V4eFAxLVNKQTNxanlKODZmS0FDYTBZV0ZEQlY2Ykl2VkhYd1FNbTRzMmdBVHhFRTFWbWlPUmpDclNxM2R1OGJ1Q0llZkRCd19oSUFtM3pTdnJ3Wl8xQ25xeHpacjQ4Qll6RXJEV0Z4TklrQzBEeUhJUzFmNXVNMTVvVngw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "GloboNews: Vice-presidente do TCE-SP fala sobre fiscalização de emendas parlamentares",
    "link": "https://atricon.org.br/blog/globonews-vice-presidente-do-tce-sp-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
    "fonte": "Atricon e IRB",
@@ -590,19 +588,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbE1YR2FFYWE2TmtiTHZCWFhxN3ZwUHYxVWlEVlM4S1k3cVYtZy1GRW5uMnl4czFIQnM1MXJwaWRlTWgxQlV3ckNzSjRydUItSk1ETjNiTHg0LUYzUVdURGtJczBQWE1IYVY1Z3VBV1NuOG1FcVAyTlJHYjBXdUF1QnlWWWV0N2RUa3g0WThtaFFmVUFkZXJvdFl4S1YzSnhXUVZ2QnJ5enJHVHBJbXBVR1hJeDR4cUkyZXFfTDhKVmYzNkhLakFoZ1FDcw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Planejamento e pés no chão: empreendedora aposta em estoque estratégico e capital próprio no primeiro Natal da loja",
-   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/planejamento-e-pes-no-chao-empreendedora-aposta-em-estoque-estrategico-e-capital-proprio-no-primeiro-natal-da-loja/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T20:28:49.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYUNIWEt4MmFoRi1YNTl2eGFfbmstdTRaeWxhRzhVSE45cEdKeHZyVC1zLWhmY0ZEWnEybGJJcDZTOVlCZG9fZl8yalFVOXh1U0k0ZUR3NnI5VFlMWTBzcEdiRjZsQVBIZmozTXIwZnEzbWdPTzhiMThoYndiWDhFTEZrY3paczJpMnBramhfNU1PUFVSbndLVExqZGU1R0dZZjVaS2ZRSm01TTRidFdXWHR0YW15TTZwNnNkTEwtTnVvQkFqY3pHQXF1djVXRFgyNG5SU1ZXYlpDLXlrRk5iREo2YTJSd0xBU0xYRk93cDA3WmlHYUJscHNsck1HQQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -666,19 +651,6 @@
    "trecho": []
   },
   {
-   "titulo": "Missões empresariais aproximam empreendedores rondonienses de mercados e tendências",
-   "link": "https://ro.agenciasebrae.com.br/cultura-empreendedora/missoes-empresariais-aproximam-empreendedores-rondonienses-de-mercados-e-tendencias/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T13:04:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa0cyMExudUF3RmtYUXRKVTVEOWNydEExYWw5NVNqdEJfcGxnNVJNTnVKdHJNWnpRZEdLWUNHdlFEZjdfQ2tPbHVzOUlKbHhzQ3FDc1JIcE9aSzY2MmkyUW1TaUJUY2JfU2U1b0phMmxFLS1Tc284ckMyVGh3dlFLdExoWVU4WVhrcXpRcmJCQzZlNkpaSFR3UV92QzNzYzhOdGhHU09CMlpHWmNLQmxXUk4wSVRBMXduRTh1cTFPejIxdG1LcHpwMUR3dVBNMjhpZ3NxSA?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
    "link": "https://www.rcwtv.com.br/noticia/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
    "fonte": "RCWTV",
@@ -738,19 +710,6 @@
    ]
   },
   {
-   "titulo": "Carta Nacional das Mulheres estabelece agenda de compromissos pela equidade no controle externo",
-   "link": "https://atricon.org.br/blog/carta-nacional-das-mulheres-estabelece-agenda-de-compromissos-pela-equidade-no-controle-externo/",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-12-18T19:53:06.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU08tMXBjcC16Q2xaRDVhMEZpaHlDU2JjMEhNd3o2RzQxNVdoV1c4VHFiVG9uZnB5bXBPN0JMZmdUUlU3ZmFBdGhtZVBBSU5ZN2EzdjU0b0ZlUWhLZ2ZYV0VuTGE3NWRMQTcxLXBGLU1HbWdacG5KLWRlTHlCZklqazZRMWZtejNtcnBQeU9zaDhmejlrVHNrOFdaa0MxaHpxemNCandfcnhsV05Ia0dhYV9TWUNEYkV5ZG44YjVrY1FJUQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "TCU estabelece novas regras para desenvolvimento e uso de soluções digitais",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais",
    "fonte": "TCU",
@@ -767,6 +726,19 @@
    ]
   },
   {
+   "titulo": "Férias das crianças, trabalho dos pais: pequenos negócios levam recreação aos condomínios",
+   "link": "https://agenciasebrae.com.br/cultura-empreendedora/ferias-das-criancas-trabalho-dos-pais-pequenos-negocios-levam-recreacao-aos-condominios/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-18T13:07:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3ItMWN2MFdQY0pmMVRUMUlnQVl3SUxiR3kyT3VZRU40NGpYM04xam9UTmZCcWdGUHZoNGNYTEd5MW5lZVpqN0RvUmxuRHhpSGMyVExPS3A3cHlpbEJrRzZuTDAxaFNWSjZwT091dFZid3d5T1F6YTlBSE5obFVkU2Z3Vm9VLTdQYTh2UVhwZ0JlQ3hCd2JIUDROLVQzZHZWN3k3bWhzUEY5WDdwWUVaVjBUeVVDbkVMbTFRSThJeHlkZVR5WWNnbUd5cTYycks3Z2drQW1R?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Governo de Minas e MEC firmam acordo no STF sobre cumprimento das metas do Juros por Educação",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-e-mec-firmam-acordo-no-stf-sobre-cumprimento-das-metas-do-juros-por-educacao",
    "fonte": "Agência Minas",
@@ -780,6 +752,19 @@
    "trecho": [
     "O Governo de Minas e o Ministério da Educação (MEC) firmaram, nesta quinta-feira (17/12), acordo em audiência de conciliação no Supremo Tribunal Federal (STF) sobre os procedimentos para a comprovação do cumprimento das metas do programa Juros por Educação, no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag). O acordo será submetido à homologação do ministro Gilmar Mendes, relator da ação no STF. O entendimento estabelece que Minas Gerais tem até 31 de março de 2027 para concluir os registros de frequência dos estudantes no Sistema Nacional de Informações da Educação Profissional e Tecnológica (Sistec) e apresentar o relatório de comprovação do cumprimento das metas referentes a 2026. Das 112,9 mil matrículas com as respectivas frequências que precisam ser registradas, mais de 100 mil já foram contabilizadas pelo Estado no sistema do MEC. Durante a audiência, ficou reconhecido que, uma vez comprovada a frequência mínima exigida dos estudantes, Minas Gerais superará as metas estabelecidas pelo programa para 2026."
    ]
+  },
+  {
+   "titulo": "Presença digital fortalece pequenos negócios e contribui para impulsionar oportunidades",
+   "link": "https://pb.agenciasebrae.com.br/economia-e-politica/presenca-digital-fortalece-pequenos-negocios-e-contribui-para-impulsionar-oportunidades/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-17T20:48:26.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUhnZVdjT01veXNvcjRWMUU0TTBTaTAtNWF3Ny03YjJiQkVHWWVwcDc3cmxaNUpYcjNKc2hhcDR0RnM0NHVvVkRWWHdPdmV2WDVRdmdqOUlIQ21fclhfanFkdlpXVGdhbnJIbW81djQ5MXhuQ3ZpaFV4dDhtY0dpUDVwRGlBdTVmZGo2VVFRTDJ2NVI2UGhCWFZQVjhiNGhHanpwazhqU1YzbkRLX0RDcEhaMjZScnVDQXZ4VVJfYW5kU0RENE9jdzgtTFV3SF82Ti1HS0lKUQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "TCU lança guia sobre o uso dos recursos dos Precatórios do Fundef",
@@ -1551,33 +1536,31 @@
    ]
   },
   {
-   "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
-   "link": "https://www.agenciaminas.mg.gov.br/noticia/13-salario-dos-servidores-governo-de-minas-vai-pagar-beneficio-no-dia-1812",
-   "fonte": "Agência Minas",
-   "fonteId": "agencia-minas",
-   "data": "2026-12-01T08:00:00.000Z",
-   "resumo": "Pagamento do 13º vai contemplar mais de 636 mil servidores e 53 mil pensionistas. Veja os detalhes.",
-   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/news_588c762b5b8520a5471fc9304be5f266-whatsapp-image-2026-12-01-at-083511.jpeg",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemhXalcwWDVQbTFINUNOakJCZWVPUU5MUXRxbGgzaHhGMG1pVDVyMHM1U0pMUnYyTWFlejl6YnRRRHJMOU1tWHFmU3FnM1NhMG5nZXFLc09GR3NrNlNoOWhLbi1JeUhfcWU3d0FkUjlraTVfVEhQbHpZRWVrZUZjc192MXQyV1I3WGVwM0VpTVB2Rl9qOEZPWE1vTlRSNldTRmN2V0U4bk0zdkVSaE1RekZJbVFuNjlQ?oc=5",
-   "linha": "Pagamento do 13º vai contemplar mais de 636 mil servidores e 53 mil pensionistas. Veja os detalhes.",
-   "trecho": [
-    "O Governo de Minas anunciou, nesta terça-feira (1/12), que vai pagar o 13º salário dos servidores do Estado – ativos, aposentados e pensionistas – no dia 18/12, em parcela única. A confirmação foi feita pelo governador Mateus Simões, por meio de suas redes sociais. “Esse é um direito do servidor, mas que foi descumprido durante anos e só voltou a ocorrer porque, desde o primeiro mandato do ex-governador Zema, trabalhamos muito para colocar as contas em ordem. Sempre vai haver quem reclame sem ter feito nada, mas essa conquista ninguém tira: salário em dia e 13º pago em dezembro, como tem de ser!\", afirmou Mateus Simões em sua conta no X."
-   ]
+   "titulo": "NOTA RECOMENDATÓRIA ATRICON-IRB-CNPTC Nº 02/2026 - Guia de Custos para o Setor Público (GCSP)",
+   "link": "https://cdn.atricon.org.br/2026/12/NOTA-RECOMENDATORIA-ATRICON-IRB-CNPTC-No-02_2026-Guia-de-Custos-para-o-Setor-Publico-GCSP.pdf",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-01T22:31:41.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFNIdXRORHZZM1BQaXlWaFBhU3lnR01hWXBDaUR4dENnOHpmMm9PeE5LMWZFQUhPRzhnLTRXbk5ZYmVrOURtR0t0ZFBwRlNrYU8tRDJxclhoWThQU2NVc1Utd0FKWDcwMGIyejJmUlRzQ2RYSnJSR0ZOb2NObjY1aDRuRVMzM281SzF1d3dNR3JJTWtGa3hYaFJyQmVuaHNWdFFDWmhTdEVDWGdadHQtckZ6cGJPMFU5QXBrRy01MVNUdGRjT2I4?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
-   "titulo": "Suspensa ata de R$ 82,5 mi para a contratação de obras em 42 municípios",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629359",
+   "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629362",
    "fonte": "TCE-MG",
    "fonteId": "tce-mg",
-   "data": "2026-11-24T08:00:00.000Z",
+   "data": "2026-11-27T08:00:00.000Z",
    "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629359.jpg",
-   "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXpKQVJMemVMUEthOXRrWlFmb2ZSeVctZmN3RGs5ZGhRSmtBdXJ5azFmUFQ5cUUyM3RIUHFZS3NhbHNfTFF4blc4cS1VTTZSZVIxRTVsZ0VsS251QUNzT3VKbXh1dWZibEZrRHZLeFdZcHNhc0VLV3VkdElGdkdoTjVLanI5azRXb29xZTJnQjF4M0lwQzNMMUNtSVlLNURMRkphZklmODdwM0xLMU16SkJIdXpaeXZLaDh4aw?oc=5",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629362.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUpsTGxSdi1tSVpkMWprb2NYTl93dmtubXhrd0FobEZ3Mkx1cEtxblJVTE5uNWl6QXNOMUtqckhIZGhjMmZjVXpHeVd0UkNQaXJQX3dOaUZiUzR2V1Q2aXVoTDNzcno3LVJvTmVBOHlYanFOOXdxTU9tSW93ejdlaXpyU2ZtSkhFT2dWVDVoc3pqYVF6eUptMkVWdzJKZXZhcEpNb3czX09ZbHdnWGZQZlAwMGp4NkpCZ2RwSzhPcHZSWjZFUnJEcnNCNlI?oc=5",
    "linha": "",
    "trecho": [
-    "A Segunda Câmara do Tribunal de Contas do Estado de Minas Gerais (TCEMG) confirmou, por unanimidade, na terça-feira (24/11/2026), a suspensão preventiva de uma ata de registro de preços (processo 1.221.310) de R$ 82,5 milhões destinada à contratação de obras e serviços de engenharia para atender 42 municípios mineiros.",
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) participou, durante o X Encontro Nacional dos Tribunais de Contas (ENTC), realizado em Belém (PA), de um debate sobre o papel da mineração no desenvolvimento social.",
     "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
     "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
     "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
