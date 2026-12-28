@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T23:58:18.322Z",
+ "atualizadoEm": "2026-12-28T06:41:50.491Z",
  "fontes": [
   {
    "id": "tcu",
@@ -105,6 +105,32 @@
    ]
   },
   {
+   "titulo": "Tudo Sobre cnpj-ativo | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/cnpj-ativo",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-27T13:07:30.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1abG0tS04xLUE2WE9ObnRuMndLN2ZRci1WNjVxX1djMEhrN1pXNmNoSDZ5MFhVSU9fOXVWTEFTb0VscFNva25JcTZ5aUZEMXh6U3pqaHhmc1pJS0E4RXVz?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
+   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-27T13:00:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXd3SjBtNGpyZVNwa3RYaVlXM2VhVWFXS1VxakZoOExDVlltLWtCX1d6eDc5SlE2a2lkRE8tVnc1a09JQlFQZFAzSUJPZV90dHdjMTZBa0hXNFNyZXVOenlGek5WNGIxYUdXamk0TGZwdzhYSk02VTY4RjRJMTBRTkpLY3pSSTRuQm1jVTBoYXVKR2g1anFrU01SVHY2Y3NBNUE?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "STF rejeita ação contra gestão fiscal do governo federal",
    "link": "https://www.issoenoticia.com.br/politica-e-poder/stf-rejeita-acao-contra-gestao-fiscal-do-governo-federal/936375",
    "fonte": "Isso É Notícia",
@@ -140,19 +166,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakFVQVFxQnJlcDRtSmVKOWJzSG14a3FOMURPT1V6b3R5Z2ZUX1Nta3N5RU5rVmJqTW9MUWVlSnktR3VoUUVUaU1jWnZnblFabnRvZjRFM2VCYW9YT3ZxS2RPbWlJenBpRENINmFxb21MZTdZNEo1T3ZDYVNfX1ZjMEw4QnlLSmdxODdUMnlaYmdJWFJtNzVISTZjam1IV00?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Tudo Sobre regularidade-do-fgts | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/regularidade-do-fgts",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-26T12:07:03.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTzJ2VDB5cF9WRzRBXzRJX1pwcEUxc0s1RjhreGo1VDh1OHhTaG9lTkcxaGY4SDhsZGc5d0JMV3lWdFJTQUl4aF9jNG5rdUR6RnVIQ1lxRjBFVFZVcHl0MDNoY0xtZFlOcWJVQw?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -196,19 +209,6 @@
    "trecho": []
   },
   {
-   "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
-   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-25T12:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Nkb2gxTTRXeEdJY1dpQURGOV8xUjhxeEtxZ1lzNTN6dEFkTWIwZnJ5bXVRajRSYkpieFpSZHdlNmtlV1JZSkR3ckxBY3dQNmNNN0JvSEQ2aS1lT0huLXBBOWYtQ09Qb3VUOTFCZUstMl9USGFVbDEwdWlrSHZFdFdtZTI3a2R1X0Q0dmExcG9DclNjV3pfNnFYNmpmM1QtYl9kcw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "TCE suspende licitação para modernizar semáforos de BH após suspeita de irregularidade",
    "link": "https://pordentrodetudo.com.br/tce-suspende-licitacao-semaforos-bh/",
    "fonte": "Por Dentro de Tudo",
@@ -222,19 +222,6 @@
    "trecho": []
   },
   {
-   "titulo": "Reforma Tributária pode afetar o capital de giro",
-   "link": "https://www.contabeis.com.br/artigos/81566/reforma-tributaria-pode-afetar-o-capital-de-giro/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-24T18:15:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWNIeTlPY0M3Nnh4RGYxUU56a3dmYWVxUFZjR08zdW9hN1M0SUhiQlUySXc1aElpQXF5anVXZjFpNXl0dmNOd2lNd2oyMFFYd3h1Y2ZEQjU3MEtwejRxTGlCNmxIdGg4clBKVmlFbHVOZDNkWFlfTl9yODdPMVNYbHdJTFhGVnU3andkVjlYSEdtOUtGYjJv?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
    "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
    "fonte": "Agência Sebrae",
@@ -244,19 +231,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGdES1FPUDlwbVI3T3VOVERvcjBUeUVzMXZXenB3UXY1QVRkdEdyZUlXNkUzSVdiQW9YV2ZlTGh1R3Fsd2dpOHdtQUpvSWY3ZEMxWnBVTkx4N3ZGTGcxWG1fR09MVFJiMUllM3VsWlRFRnRxdy1ScHlvbk5oSDFqMzBOYWN0ckZMdGsycXluaXNLblhMZEw1VUkyMTdDR0piZDE0QlAwYnpWSjQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
-   "link": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-24T16:00:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHZiUEI5emxCWWx3ZVI2UkhtUVc1MWpiQWVtelZ5NGlobm1uTGUtcUtZN2U0UDJjVzlna21pWWZjZ0tkZ2M4R2c1MDV1WUc1WUNVa2hqcjNkZkZkT2Jrek0zN1hHWS1aZDNRS0NrZ3FJeVRBTlVjZ3E3c0RTR0FjZDNMa2Vmd29LTzd2SVNlZHBEZ1ZzcllpVHBYa3RZTU9SWFNzdXByZG53M1lkZWYxVWN4WmcyUFZWN05XWFV5RFlsV25Rc1ppYkpWaG5MNFJqNXNJ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -582,6 +556,25 @@
    "trecho": []
   },
   {
+   "titulo": "Dino suspende julgamento sobre adiamento da reforma tributária",
+   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/dino-suspende-julgamento-sobre-adiamento-da-reforma-tributaria",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-22T11:37:00.000Z",
+   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque e interrompeu nessa segunda-feira (21) o julgamento sobre o adiamento da cobrança dos novos impostos da reforma tributária. Com…",
+   "imagem": "https://imagens.ebc.com.br/7vjU6P8E6LidhRaYoq1UFIQhpFQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/15/55530389414_9c5deca160_o.jpg?itok=3I1GPw8j",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWcwaDl6dTQwLXFIa3IxTER1VkJCWlMwcUlhTkZuS0ZIM0ZtUGYtaW05OVJjS293UjFFMDM1LUZXQXZJUWw2ZWF3MmtuTURKMDY4QU9TQTZOTC12TklzdlRzdWh5bVIxdXJkeUlOaEFZZTA2MS1JYWc3emFKNE1wc083VFg5QzBZaDFlVTNkd1pOanRpV1BaVnZpTmU5VkJkZXExdzl3dU55SDlSVkI4eWJrVDQ4aGd0c2RUMjFLN3JReERzVnhRb2xPQjlDWnFOZ3pReEQxSQ?oc=5",
+   "linha": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque e interrompeu nessa segunda-feira (21) o julgamento sobre o adiamento da cobrança dos novos impostos da reforma tributária. Com isso, a análise será retomada em sessão presencial, ainda sem data definida. O julgamento começou nessa segunda-feira, após…",
+   "trecho": [
+    "Com isso, a análise será retomada em sessão presencial, ainda sem data definida.",
+    "O julgamento começou nessa segunda-feira, após o ministro Dias Toffoli homologar um acordo entre o governo federal e entidades empresariais.",
+    "O entendimento adia de primeiro de janeiro para primeiro de março de 2027 o início da cobrança dos novos tributos.",
+    "A ideia é dar mais tempo para empresas e órgãos públicos adaptarem seus sistemas às novas regras.",
+    "Antes da interrupção, três ministros haviam votado a favor do adiamento: Dias Toffoli, Luiz Fux e André Mendonça."
+   ]
+  },
+  {
    "titulo": "Depois da água dentro do imóvel em BH, o IPTU já pago pode não ser caso encerrado, mas a prefeitura exige um papel",
    "link": "https://www.otempo.com.br/cidades/2026/12/21/depois-da-agua-dentro-do-imovel-em-bh-o-iptu-ja-pago-pode-nao-ser-caso-encerrado-mas-a",
    "fonte": "O Tempo",
@@ -591,6 +584,19 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbE1YR2FFYWE2TmtiTHZCWFhxN3ZwUHYxVWlEVlM4S1k3cVYtZy1GRW5uMnl4czFIQnM1MXJwaWRlTWgxQlV3ckNzSjRydUItSk1ETjNiTHg0LUYzUVdURGtJczBQWE1IYVY1Z3VBV1NuOG1FcVAyTlJHYjBXdUF1QnlWWWV0N2RUa3g0WThtaFFmVUFkZXJvdFl4S1YzSnhXUVZ2QnJ5enJHVHBJbXBVR1hJeDR4cUkyZXFfTDhKVmYzNkhLakFoZ1FDcw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Curso de pães nutritivos do Sebrae-SP conquista participantes e abre portas para o empreendedorismo em Itapeva",
+   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-paes-nutritivos-do-sebrae-sp-conquista-participantes-e-abre-portas-para-o-empreendedorismo-em-itapeva/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-21T23:24:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWng0YUJ2RFRXTTVyZ1ZLTDJlNEFRNzFXWkVNTHltSWx2dEtWc19UOVF6MlQxeWZpM0VJR0dYOUZheXAxRG9WZ05heFB1Z3pYTFE4R0oxWEZDMDlpQ3IyZXBBUDJlRlhMWGFVRXZZZUNyZG91bThLZ0VqMHQ3M2VBVXpQak03X25HMV9nMHViUS1GeXZJaVRNQ0tHSUtJOWRtT19aVldCQ2FsQS1xUTFpNGJKaWdzeXZCVDVjaHhKbmRxOG9KZ2lnbkxQenBiR1VLQ3BlS0g5MnN0WVp5ZDRvb2twb2g1aU1QQzRwYU1YWDVzYTltVDB2SQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -609,6 +615,19 @@
     "A Controladoria-Geral da União (CGU) lançou, nesta sexta-feira (18/12), o documento Integridade nas Empresas Estatais: Guia de Conformidade, Implementação e Boas Práticas. A publicação reúne orientações atualizadas para auxiliar as empresas estatais na implementação, no monitoramento e no aprimoramento de seus programas de integridade, contribuindo para o fortalecimento da governança corporativa, a prevenção da corrupção e a proteção do interesse público.",
     "O lançamento foi feito durante o webinar “Integridade nas Empresas Estatais”, transmitido pelo canal oficial da CGU no YouTube. Na ocasião, também foi lançado o Módulo Pacto Brasil para Empresas Estatais, ampliando as iniciativas da Controladoria voltadas à promoção da cultura de integridade no ambiente empresarial."
    ]
+  },
+  {
+   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "link": "https://www.em.com.br/economia/2026/12/7557890-toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-21T18:38:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPamVmcC1pd2hzelNtaS1uSlJjNXpHXzFUZk84T0RZYVc3ZGJ3Z2ZJLW9JbldQc2cyUzEzYzFaTFEwOFM5d3VMdTI0Um9sQ29YNzR0QXlVMTRtSjF3QkJUMDdXQXZvYmJ4aTZ6dHQzdkgyUW5uU0dweWdENUhjT1hxUWN3UGFNel9hSV9GX2lCLVlhT3BEWTZaNkhWOXRzdkdlSzc1dUxvNGgybk5lVE02VjF1UzQwSUN50gG-AUFVX3lxTFA5SFJqNU5tS1laWWx6dnl0SFIyYWdQNkJDUzNOZlpTc0c3aWhKVllSSnhnenoyTmtLQkwtWHFpZFpZaUluMV9VYjJzcUJGLUtZcnVCWUVpQUJJTmt0b3VWRFV5QndjelpvUl9vZHlVN0tKSENHZU5uc0dsMVhvR1V2dXo0MmJISXdaS1NUWHU2bGlLYzlOanJhMVNxOHhGeGlPdE5kb00xUHNaUzQwc3FNeW10ZjRibTB5dHRwMWc?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
@@ -697,22 +716,6 @@
    ]
   },
   {
-   "titulo": "Municípios mineiros recebem diretrizes para garantir recursos e alinhar orçamento da educação em 2027",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629421",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-12-18T20:38:30.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629421.jpg",
-   "tema": "Orçamento",
-   "g": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczRsaTg1eDYzY05TQjFhYy1TVWEyRHh4VEVXY1E3am5oM2pjT2k5cE5lN1hPTFA2ZUhmZ25Ob0hWcUVPTmoxdnI5ZHBLUTY2bjg4SG9Oampfc1ZKUlQ3b2p4c2EzTEVaR1d6ZzJXU3UyQTdVcWFiQVVsbHVNbjlZNjVzMmx4WjdCMEw1eU0ybHlrQ1RHU1JsNm5oTkhUZEdGQW1CdWxKaFpWZHpjMGlBc1c3TE1ES1FwbGxwNTVqQm5CNGhqc0pfX1luWG1mandBY2NrdDBIUmlxa1lBU1VlSHBhX2NWUQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "Notas técnicas elaboradas pelo Gaepe em Minas Gerais orientam prefeituras, câmaras e conselhos sobre regras do Fundeb e aplicação de verbas com foco na equidade",
-    "O Gabinete de Articulação para a Efetividade da Política da Educação (Gaepe) em Minas Gerais) emitiu, nesta sexta (18/12), duas notas técnicas com orientações direcionadas ao Estado, aos 853 municípios mineiros, às Câmaras Municipais, aos Conselhos de Educação e aos órgãos de controle. Os documentos funcionam como um guia prático para garantir o acesso a verbas federais do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e assegurar que o orçamento de 2027 priorize a aprendizagem e a redução das desigualdades nas escolas."
-   ]
-  },
-  {
    "titulo": "TCU estabelece novas regras para desenvolvimento e uso de soluções digitais",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais",
    "fonte": "TCU",
@@ -742,6 +745,22 @@
    "trecho": []
   },
   {
+   "titulo": "Municípios mineiros recebem diretrizes para garantir recursos e alinhar orçamento da educação em 2027",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629421",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-12-18T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629421.jpg",
+   "tema": "Orçamento",
+   "g": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczRsaTg1eDYzY05TQjFhYy1TVWEyRHh4VEVXY1E3am5oM2pjT2k5cE5lN1hPTFA2ZUhmZ25Ob0hWcUVPTmoxdnI5ZHBLUTY2bjg4SG9Oampfc1ZKUlQ3b2p4c2EzTEVaR1d6ZzJXU3UyQTdVcWFiQVVsbHVNbjlZNjVzMmx4WjdCMEw1eU0ybHlrQ1RHU1JsNm5oTkhUZEdGQW1CdWxKaFpWZHpjMGlBc1c3TE1ES1FwbGxwNTVqQm5CNGhqc0pfX1luWG1mandBY2NrdDBIUmlxa1lBU1VlSHBhX2NWUQ?oc=5",
+   "linha": "",
+   "trecho": [
+    "Notas técnicas elaboradas pelo Gaepe em Minas Gerais orientam prefeituras, câmaras e conselhos sobre regras do Fundeb e aplicação de verbas com foco na equidade",
+    "O Gabinete de Articulação para a Efetividade da Política da Educação (Gaepe) em Minas Gerais) emitiu, nesta sexta (18/12), duas notas técnicas com orientações direcionadas ao Estado, aos 853 municípios mineiros, às Câmaras Municipais, aos Conselhos de Educação e aos órgãos de controle. Os documentos funcionam como um guia prático para garantir o acesso a verbas federais do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e assegurar que o orçamento de 2027 priorize a aprendizagem e a redução das desigualdades nas escolas."
+   ]
+  },
+  {
    "titulo": "Governo de Minas e MEC firmam acordo no STF sobre cumprimento das metas do Juros por Educação",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-e-mec-firmam-acordo-no-stf-sobre-cumprimento-das-metas-do-juros-por-educacao",
    "fonte": "Agência Minas",
@@ -755,19 +774,6 @@
    "trecho": [
     "O Governo de Minas e o Ministério da Educação (MEC) firmaram, nesta quinta-feira (17/12), acordo em audiência de conciliação no Supremo Tribunal Federal (STF) sobre os procedimentos para a comprovação do cumprimento das metas do programa Juros por Educação, no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag). O acordo será submetido à homologação do ministro Gilmar Mendes, relator da ação no STF. O entendimento estabelece que Minas Gerais tem até 31 de março de 2027 para concluir os registros de frequência dos estudantes no Sistema Nacional de Informações da Educação Profissional e Tecnológica (Sistec) e apresentar o relatório de comprovação do cumprimento das metas referentes a 2026. Das 112,9 mil matrículas com as respectivas frequências que precisam ser registradas, mais de 100 mil já foram contabilizadas pelo Estado no sistema do MEC. Durante a audiência, ficou reconhecido que, uma vez comprovada a frequência mínima exigida dos estudantes, Minas Gerais superará as metas estabelecidas pelo programa para 2026."
    ]
-  },
-  {
-   "titulo": "Presença digital fortalece pequenos negócios e contribui para impulsionar oportunidades",
-   "link": "https://pb.agenciasebrae.com.br/economia-e-politica/presenca-digital-fortalece-pequenos-negocios-e-contribui-para-impulsionar-oportunidades/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-17T20:48:26.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUhnZVdjT01veXNvcjRWMUU0TTBTaTAtNWF3Ny03YjJiQkVHWWVwcDc3cmxaNUpYcjNKc2hhcDR0RnM0NHVvVkRWWHdPdmV2WDVRdmdqOUlIQ21fclhfanFkdlpXVGdhbnJIbW81djQ5MXhuQ3ZpaFV4dDhtY0dpUDVwRGlBdTVmZGo2VVFRTDJ2NVI2UGhCWFZQVjhiNGhHanpwazhqU1YzbkRLX0RDcEhaMjZScnVDQXZ4VVJfYW5kU0RENE9jdzgtTFV3SF82Ti1HS0lKUQ?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "TCU lança guia sobre o uso dos recursos dos Precatórios do Fundef",
@@ -816,6 +822,19 @@
     "Após a aprovação na CTFC, o projeto seguiu para a Comissão de Constituição, Justiça e Cidadania (CCJ), onde aguardava a designação de um relator em 16 de dezembro de 2026.",
     "A proposta tem origem no PL 3.744/2000, apresentado na Câmara dos Deputados, e busca regulamentar o artigo 67 da Lei Complementar 101/2000, que prevê a criação do Conselho de Gestão Fiscal."
    ]
+  },
+  {
+   "titulo": "Ajuste fiscal demanda atenção especial dos Municípios no orçamento de 2027 da Assistência Social",
+   "link": "https://cnm.org.br/comunicacao/noticias/ajuste-fiscal-demanda-atencao-especial-dos-municipios-no-orcamento-de-2027-da-assistencia-social",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-17T16:24:47.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Orçamento",
+   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelBnMWtOdFFZUERERldpTG9RaGUyZENNaUdBQ3NpaHZibkxtRV9TT3VMMkNVSVVfcy1qUy1CTWNPM29rWjljLTVQNmpFdXpUcnExWmFNWmdSRzhLSGJSbHQ2ZkY2WVFpb3o0U2IzalhQVWlBS0NITThrSmNxT1hxdXktWXN4V2RKeGJjcGdHQW1FcmJLc3E5am9xZU01aWpDel9sY2YwZDQ4X2w5Qmo1Q1VicVV2SlppZmZUcDZnZmRRVXVPR25LcmREV2E0TkRaQXc?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "CGE-MG consulta população sobre prioridades de auditoria para 2027",
@@ -971,6 +990,19 @@
     "O seminário contou com seis horas de programação, transmitidas pelo canal do TCU no YouTube, e reuniu auditores, gestores públicos, dirigentes hospitalares e profissionais de saúde.",
     "A iniciativa faz parte da estratégia do TCU de melhorar o desempenho dos hospitais no Sistema Único de Saúde (SUS), considerando que uma contratualização bem estruturada pode ampliar o acesso aos serviços, melhorar a qualidade da assistência e tornar o uso dos recursos públicos mais eficiente."
    ]
+  },
+  {
+   "titulo": "CBS: o que muda no seu dia a dia em 2027 — Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_cbs.pdf/@@download/file",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-16T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPY2g0VlhoNHZ0ekphRzhEYTFXV2V0MjlFNXNOTFNHbFp1SmhrTkJaYmsyRmF5ckd0U2gzNjR6UGl5dWVLSTVjaUNxUWN3XzhOQ0tnY1dHVFNGbkFZWGd3RzUyM0V6TkwxR1NUaW5RcmJTWnRBVzR6MXQwYUdLaUdCV3RFbTF4V0ZvMUNoTURXS3dIb3ZhajlPNHlFS1M4OW94ODMtRkNRc2htcFhoMDlCVzY4N294X0FuSV9nWWZFQ3JuMmJDaUdvQkxaVlg1Y2JNNmw3NUF3RWJmMU5TWmozdkFxN3J4U3JLdjFiY0lVcjljTy1PUGh6eEhYVXdYSE1JZmliUEJ5ZW01VDB4djliZnRSMA?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Primeiro leilão para contratar energia em baterias é analisado pelo TCU",
@@ -1390,19 +1422,6 @@
    "trecho": []
   },
   {
-   "titulo": "Prefeito de Otacílio Costa (SC) esclarece dúvidas sobre Reforma Tributária e LRF na sede da CNM",
-   "link": "https://cnm.org.br/comunicacao/noticias/prefeito-de-otacilio-costa-sc-esclarece-duvidas-sobre-reforma-tributaria-e-lrf-na-sede-da-cnm",
-   "fonte": "CNM",
-   "fonteId": "cnm",
-   "data": "2026-12-08T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGFqZmlaT3RuLW5QMXkyZEhZNXU4dE9oOGx0RmlkRzhESXoxaTNBcWJ4NWhwYUxYUWpVOW83elJyaEZIZFZlSmRTNHNMMGVMa3FFNFBPQWtlaldBbUxVSGpvbVhmWmJ6VGdzN2VmNkpWVG4wMzQ4N2JtMzdvelFJR09nUDVSOGdzUnB4bzlZenJHUmNDRkNSWWJoZlBEb3pNWU1SMy0waGZ6Z29UTjItcUlRZFEwN0hpU0Y4dDFtR0ZrWFBrcS02eDNQU2N3QQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Farol Fazendário: plataforma reúne projetos, soluções e boas práticas dos estados e do DF na área de gestão fiscal",
    "link": "https://comsefaz.org.br/novo/farol-fazendario-plataforma-reune-projetos-solucoes-e-boas-praticas-dos-estados-e-do-df-na-area-de-gestao-fiscal/",
    "fonte": "- Comsefaz",
@@ -1563,6 +1582,21 @@
    "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjEyM094UE9SaUMzNFVWLWJQXzNYRVFTa0J2T3VsbWV1R1RzVHhFcUVnMUN0TTBNLTNqZzlJZlk0NkZzdDQ1RVhFWXluQjVLaS1FMlh6RXM4WU84MDFUNXVBOC1CVUQtbHUySllkQ1hGcGtILXZWRFN1LWZmSUZQaTdjLU13OURlTU9rdlhxUE40amtkVVR6SE9ROHp2aGY0Mk9fenBZVkR6aUhiVlItcDNsVko3dzJSYVE?oc=5",
    "linha": "BELO HORIZONTE (17/11/05) – A partir de 1º de dezembro, produtos de papelaria, colchoaria, ópticos, ferramentas, material de limpeza doméstica, cosméticos, perf...",
    "trecho": []
+  },
+  {
+   "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/13-salario-dos-servidores-governo-de-minas-vai-pagar-beneficio-no-dia-1812",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Pagamento do 13º vai contemplar mais de 636 mil servidores e 53 mil pensionistas. Veja os detalhes.",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/news_588c762b5b8520a5471fc9304be5f266-whatsapp-image-2026-12-01-at-083511.jpeg",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemhXalcwWDVQbTFINUNOakJCZWVPUU5MUXRxbGgzaHhGMG1pVDVyMHM1U0pMUnYyTWFlejl6YnRRRHJMOU1tWHFmU3FnM1NhMG5nZXFLc09GR3NrNlNoOWhLbi1JeUhfcWU3d0FkUjlraTVfVEhQbHpZRWVrZUZjc192MXQyV1I3WGVwM0VpTVB2Rl9qOEZPWE1vTlRSNldTRmN2V0U4bk0zdkVSaE1RekZJbVFuNjlQ?oc=5",
+   "linha": "Pagamento do 13º vai contemplar mais de 636 mil servidores e 53 mil pensionistas. Veja os detalhes.",
+   "trecho": [
+    "O Governo de Minas anunciou, nesta terça-feira (1/12), que vai pagar o 13º salário dos servidores do Estado – ativos, aposentados e pensionistas – no dia 18/12, em parcela única. A confirmação foi feita pelo governador Mateus Simões, por meio de suas redes sociais. “Esse é um direito do servidor, mas que foi descumprido durante anos e só voltou a ocorrer porque, desde o primeiro mandato do ex-governador Zema, trabalhamos muito para colocar as contas em ordem. Sempre vai haver quem reclame sem ter feito nada, mas essa conquista ninguém tira: salário em dia e 13º pago em dezembro, como tem de ser!\", afirmou Mateus Simões em sua conta no X."
+   ]
   },
   {
    "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
