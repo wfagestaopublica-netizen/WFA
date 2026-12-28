@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-28T06:41:50.491Z",
+ "atualizadoEm": "2026-12-28T19:05:37.650Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,175 @@
  ],
  "itens": [
   {
+   "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-28T18:13:00.000Z",
+   "resumo": "Último boletim Focus do ano projeta IPCA de 5,21% e alta de 1,67% do PIB em 2026.",
+   "imagem": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5",
+   "linha": "Último boletim Focus do ano projeta IPCA de 5,21% e alta de 1,67% do PIB em 2026.",
+   "trecho": [
+    "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, passou de 5,20% para 5,21%. Há quatro semanas, a expectativa era de inflação de 5,17%.",
+    "Já a previsão de crescimento do Produto Interno Bruto (PIB), a soma de todos os bens e serviços produzidos no país, caiu de 1,69% para 1,67%. Há quatro semanas, o mercado projetava expansão de 1,70%."
+   ]
+  },
+  {
+   "titulo": "Tudo Sobre cnd-empresarial | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/cnd-empresarial",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-28T18:07:11.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlVWcU1nZ244RHBTR3VHN2xkSDlQYVJIU1ZyaTZSWnVNaXNEZlZfdnVUSU9RWFlOUGtUS2NadDJSY1hZMU04U00tLVY0enA4NXVmX1pqOXJZZ2R6MHZoMnUwNmlSUQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Exclusão do Simples Nacional - Quotas em Tesouraria",
+   "link": "https://www.contabeis.com.br/forum/Tributos%20Federais/416466/exclusao-do-simples-nacional-quotas-em-tesouraria/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-28T18:00:57.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjNFMWUxb0VHUmhqUzhRSkVUN0RMRnFwM3VVQ0lMRElVaHFIclNiRmhOYW5hZmZjVjEyUDYyNU5neEE3Z3djczhzVmNSa241a1JMaTFid1dxeEE0cmVtNExNQVQ1Z1p6LU5ocWtKd1R0TjBydTV6aVItRGYydDR0YUVtM0NNUzdfNnBvN1ZteEh3OF91Ym5TSzZsOFVELVUzcEY5eWlGd01qN3c3SjhKOUln?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Sebrae em Barreiras realiza mais de 17 mil atendimentos em 2026 e impulsiona empreendedorismo no Oeste baiano",
+   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-em-barreiras-realiza-mais-de-17-mil-atendimentos-em-2026-e-impulsiona-empreendedorismo-no-oeste-baiano/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-28T17:49:11.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVFVWTEhoUUxXOHhpX3NCYWE5LUk3Z3BKS3Z5c3cyVnBiazNTNjJ1aS1DeG8wdzA1UlVfUE1oaUo0UUx1dVZlTkRQU194OU94d2trQV9VYWhWcjhzWU5KSVNqc0xfZmZVbk5ibEdJVE5LaF9XM3RxRTFjSll5NVNISlJvMUVUb1dGTEdNaFlWa2xnLXo2ZmEycURLNWdaNE0yYzJtME9rS0lmLXVhTENBSmFHYUxDeEdWRUtUQ0piSnNnTHNUejRaUk1IcFJqX2FlMDl0ZGwtNDJJSXBaWmtwV2VHZWFFSEZ3M2I2ZlBFbF9WZkE0VmVB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-28T17:19:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbndZM2FRYUM5WmZESEFUYWhBMTdNS2s0MzZZVW5uZDE2SEg3aks2Z3dlX2xCMGhZa1E5b2l3dFBNY251MFdvU05obWFjWmdhTHJScHJ6eTdWc3ZyRFNEMTE3SXQ3RUItcEVxbWZKZVZBMUE2QVk1N1BOdG90NzJoTXV4OTF3U1RNMG15bkRqenRYbTJQUWx3NDc2ZG9zSjVhZ2duejlJT2VuOG1iUWg0djBjemJEeW9qYzdHbnYyYw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-28T15:27:00.000Z",
+   "resumo": "Total de notas fiscais dentro das novas regras sobe para 80,3%, segundo dados da Receita Federal.",
+   "imagem": "https://imagens.ebc.com.br/wmbXKWzlT8lNt5mxDlD-XtzsHoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/23875500810_b503179d56_4k.jpg?itok=X7roMpXk",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSW9PTjdzYUpibzVWMFRXVnU4UkdpT0ZPU0FESTB4Q0d2ZTR2cENxOVBVR2dSangtSUpIbXpsSVd2dVZrNjFHSWw1UlJINEVoOUdSUy1pZ0tOXzZsVDR1bFJrbGVmZ3ZESVR1ZmN6c1Y1aWh4MDBiSExiQWNSWmVzQnU5Tmw4N3ZHT0RybWFsZzVtLVdJbTcxR3FhaFdKT2hVQnkyWHFEeEZjdW9oYlhKSnBXWXFtV1A1R1UtSHZnNlQ?oc=5",
+   "linha": "Total de notas fiscais dentro das novas regras sobe para 80,3%, segundo dados da Receita Federal.",
+   "trecho": [
+    "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes do Painel da Reforma Tributária, da Receita Federal, 80,3% de um total de 6,03 bilhões de documentos especificavam o novo tributo.",
+    "O painel registra o período de 30 dias corridos até a madrugada deste domingo (27). Em 4 de dezembro, o percentual de documentos fiscais com a CBS destacada em 30 dias acumulados estava em 75,2%."
+   ]
+  },
+  {
+   "titulo": "Jundiaí encerra 2026 com nota ‘A’ em gestão fiscal",
+   "link": "https://jr.jor.br/2026/12/28/jundiai-encerra-2026-com-nota-a-em-gestao-fiscal/",
+   "fonte": "JORNAL DA REGIÃO",
+   "fonteId": "contabilidade",
+   "data": "2026-12-28T14:00:46.000Z",
+   "resumo": "A Prefeitura de Jundiaí encerra 2026 com resultados importantes na gestão das contas públicas. Com receita projetada em aproximadamente R$ 4,6 bilhões, o",
+   "imagem": "https://jr.jor.br/wp-content/uploads/2026/12/balanco-2026-jundiai-encerra-2026-com-nota-a-em-gestao.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXEtYjNvSy1aNGlITEJsQVVpamx4MFJsbDNOcVlvMWc4X25Eb1RtWU95RnVWeUFVeFhHN3Fvbk9vZnNhM3NQUkk0TDY0ZEQxakJLUTBzaTFfemhsM3R1QnQwajAwQU5OV2c1N09sanF0emozVEtnQlhmUDI5T0RVVktScFc?oc=5",
+   "linha": "A Prefeitura de Jundiaí encerra 2026 com resultados importantes na gestão das contas públicas. Com receita projetada em aproximadamente R$ 4,6 bilhões, o",
+   "trecho": [
+    "A Prefeitura de Jundiaí encerra 2026 com resultados importantes na gestão das contas públicas. Com receita projetada em aproximadamente R$ 4,6 bilhões, o município manteve o compromisso com o equilíbrio fiscal, o controle das despesas e a aplicação responsável dos recursos públicos. O desempenho também foi reconhecido nacionalmente, com a conquista da nota ‘A’ em capacidade de pagamento e gestão."
+   ]
+  },
+  {
+   "titulo": "TCU e instituições parceiras orientam sobre regularização das contas do Fundeb",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-e-instituicoes-parceiras-orientam-sobre-regularizacao-das-contas-do-fundeb",
+   "fonte": "TCU",
+   "fonteId": "tcu",
+   "data": "2026-12-28T13:31:09.000Z",
+   "resumo": "Nota Recomendatória Conjunta reforça a atuação dos tribunais de contas para garantir transparência e correta aplicação dos recursos destinados à educação básica pública",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/28/fundeb.png",
+   "tema": "Controle externo",
+   "linha": "Nota Recomendatória Conjunta reforça a atuação dos tribunais de contas para garantir transparência e correta aplicação dos recursos destinados à educação básica pública",
+   "trecho": [
+    "O Tribunal de Contas da União (TCU), o Fundo Nacional de Desenvolvimento da Educação (FNDE), a Receita Federal do Brasil (RFB) e a Associação dos Membros dos Tribunais de Contas do Brasil (Atricon) elaboraram a Nota Recomendatória Conjunta nº 1/2026, que orienta os tribunais de contas a apoiar estados e municípios na regularização da titularidade das contas bancárias do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb).",
+    "O documento, de 18 de dezembro, busca uniformizar a interpretação da legislação, prevenir inconsistências cadastrais que possam comprometer a movimentação dos recursos e assegurar mais transparência na aplicação das verbas destinadas à educação básica.",
+    "Principal mecanismo de financiamento da educação básica pública brasileira, o Fundeb tem receita estimada em aproximadamente R$ 374 bilhões para 2026, destinados à manutenção e ao desenvolvimento do ensino e à valorização dos profissionais da educação."
+   ]
+  },
+  {
+   "titulo": "Com corte de impostos e controle da dívida, gestão fiscal do Paraná vira referência de equilíbrio",
+   "link": "https://marechalnews.com.br/noticia/225561/com-corte-de-impostos-e-controle-da-divida-gestao-fiscal-do-parana-vira-referencia-de-equilibrio",
+   "fonte": "Marechal News",
+   "fonteId": "contabilidade",
+   "data": "2026-12-28T13:15:07.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEpqR0JNYWJxYkNUdWwxaDktOHRmYlhubDUyNlpmVXExSTdhVHNyeDV0MXdHR09NcEFQY0Q2UWZybzB2X1B3QWRrZzdyV2JPcW1HN016R3J2WEJqVy1uUGs5d18ySEhuTWNWWEZCRkNPNHRHMlZVS0V6WHBSUWExMEtDSTgybklSXzR3YjhoN3ZWT0dzQmpTRm1TLUhNbU1nc2hvQnMxRVdKSnhLamdjQ1FuR2p2WENzVEszODg4TEE1ckQwa2hDdHJQWmVZbnZvVlJmQ0hn?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Teto do MEI pode subir para R$ 110 mil em 2027: o que falta para valer",
+   "link": "https://www.em.com.br/networking-e-negocios/2026/12/7560266-teto-do-mei-pode-subir-para-rs-110-mil-em-2027-o-que-falta-para-valer.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-28T13:01:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS1NnUVZSQ1NNOEJPYV9FdU56d3ZIaWNRUmRMeEpFajQzTzhKVnpBRmI1eXJ0YmVKMmVEUXhVNjBsMS13dF9paWttbG1uYS1oN1pmZUNiTzVjdmV2bWlPYVBDWVhtcC1mdnJ6YmUyNWVRQ1poRDY3QllGZXI5NUo5UGpGUGM3Y3RFblBOY2laa05Ea2p5WTZVNldPYlBCYjhEVHZYZENsRkJOeG11WmRTOXBZSEV2UVRvTlJGYnJwU3FoWm1uV3R0R0hOM3hZbW_SAdQBQVVfeXFMTVI0elg5WUEzT2xfbXJWeFRBZjJrOGNjQXRpbHFMTHBRcE5tSG5HSDJYbTdndENYSGJwR0U0NXZobkgyamFrbVhHaVpDN0RuVzdMOVZjZWJyRFJJR3JDX2ZlR3pKOWR1RUtDWVpuendPWGlzNlhRak4tdlM1T1RhZUZ2djBrNFdRYW9oQ0lRTkJ0MHhjOWJaanBiNjZ4dmdBWjBNQ1ItOTN5cEhEcmZPaEFUNE5yTTlXSWR6VjFOYzNIUHBZQUp4TUFxYkJINXBCd19nM0s?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Prefeituras terão de observar novas orientações de contabilidade pública a partir de 2027, estabelece Tesouro Nacional",
+   "link": "https://portalacre.com.br/2026/12/prefeituras-terao-de-observar-novas-orientacoes-de-contabilidade-publica-a-partir-de-2027-estabelece-tesouro-nacional/",
+   "fonte": "Portal Acre",
+   "fonteId": "contabilidade",
+   "data": "2026-12-28T12:40:00.000Z",
+   "resumo": "As administrações municipais terão de observar novas orientações para o registro e a apresentação das contas públicas a partir de 1º de janeiro de 2027. A",
+   "imagem": "https://portalacre.com.br/wp-content/uploads/2026/12/tesouro-nacional-dez28.jpeg",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWnRXbl92QkUwdHhjM1BxaF9JSjFMUkcyRkhwSGpZRFdpSkdwemhyM1JUZWF6Nk1IOHE0MXlkLVlrb2M1TE9aS3JNWmphRmJ3VUlZU2poVVBpZkNzLU8yN2pfV0VoSGRjT1NWRTlFaFF0YmFhUkt6akRwd2lsTmxQSGptN1hPeWdKd1RfLUNKQ052Ymo0anV4REcyQ25kQTdRMUJzNFRLZ3M0a2NoU08tM1ZObk5xa29JY0pnejRyeXQ3MTVYZ1Uwd3lBank1S1lQeEJvR3ZaZFNqa0lMZ3JtdEJFMDVlYnM?oc=5",
+   "linha": "As administrações municipais terão de observar novas orientações para o registro e a apresentação das contas públicas a partir de 1º de janeiro de 2027. A",
+   "trecho": [
+    "As administrações municipais terão de observar novas orientações para o registro e a apresentação das contas públicas a partir de 1º de janeiro de 2027. A mudança está prevista na 12ª edição do Manual de Contabilidade Aplicada ao Setor Público (MCASP), publicado pela Secretaria do Tesouro Nacional (STN), que estabelece procedimentos para padronizar os registros contábeis e aprimorar a transparência das informações financeiras dos governos."
+   ]
+  },
+  {
+   "titulo": "Réveillon movimenta pequenos negócios e abre oportunidades para aumentar os lucros",
+   "link": "https://ma.agenciasebrae.com.br/cultura-empreendedora/reveillon-movimenta-pequenos-negocios-e-abre-oportunidades-para-aumentar-os-lucros/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-28T11:33:43.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaTRVWHl1VUMtZzhWTnRLeWI5S2JCSm9uVTZobU8wNzFWUmtscE5ER3pyNEUtdGJYOHhXellZTGJTQ0c1NkxSZ2FTQkJoWDlsTzRwN0RZdkxBVUxON3o2RWR5dE9uQVczQkR1Z0x0TFcyblpVNEx2bUwtMzBldDJBOHlMOGh4Z09pcVVESUJFYTlsaUtiV0JvNnc4Rjd5MjUwMGFsMmNrUUR5VW1ZNlRDN0dHU3hZSGctbE5rSmhnOEplWnNWUEJON1YxcldfZUU2eDVV?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
    "fonte": "Agência Brasil",
@@ -103,32 +272,6 @@
     "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
     "O adiamento foi anunciado na última quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), em razão da prorrogação do período de testes da reforma."
    ]
-  },
-  {
-   "titulo": "Tudo Sobre cnpj-ativo | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/cnpj-ativo",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-27T13:07:30.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1abG0tS04xLUE2WE9ObnRuMndLN2ZRci1WNjVxX1djMEhrN1pXNmNoSDZ5MFhVSU9fOXVWTEFTb0VscFNva25JcTZ5aUZEMXh6U3pqaHhmc1pJS0E4RXVz?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
-   "link": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-27T13:00:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXd3SjBtNGpyZVNwa3RYaVlXM2VhVWFXS1VxakZoOExDVlltLWtCX1d6eDc5SlE2a2lkRE8tVnc1a09JQlFQZFAzSUJPZV90dHdjMTZBa0hXNFNyZXVOenlGek5WNGIxYUdXamk0TGZwdzhYSk02VTY4RjRJMTBRTkpLY3pSSTRuQm1jVTBoYXVKR2g1anFrU01SVHY2Y3NBNUE?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "STF rejeita ação contra gestão fiscal do governo federal",
@@ -196,19 +339,6 @@
    "trecho": []
   },
   {
-   "titulo": "CNPJ para autônomos: entenda a nova exigência",
-   "link": "https://www.contabeis.com.br/artigos/81618/cnpj-para-autonomos-entenda-a-nova-exigencia/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-25T18:15:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSUVnUW5xU1RTdm9NT2tmWXk2MXdNeDJsZ2hoZEpIWEVoc1RYRng0TlZlSWp2c2NPbElOMlpsZTFISjBhc2d4ZFlaRFJaSlVyMHhCaDRfQlplSzA4bDExSTd6dV83SHYtdF9QYUw4OVRBOEYzcFJPLWt0RlhDZjh2ZlF5cndOWnk0NGt5LXJjMG9fQQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "TCE suspende licitação para modernizar semáforos de BH após suspeita de irregularidade",
    "link": "https://pordentrodetudo.com.br/tce-suspende-licitacao-semaforos-bh/",
    "fonte": "Por Dentro de Tudo",
@@ -218,19 +348,6 @@
    "imagem": "",
    "tema": "Controle externo",
    "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kX0FITjVsY1NPa3dHS3dxRmNKR1B6ZkdxVE9LZG1VcFQwaEl0NUlQMTAzenZFS1o3Z25paEJ6Vjg1TEl6MGtBc3FfcnU4S2c4N1Q5cjRXZ1hfc0RqVVlGV3JUdE1WRkhQV2dkT1J3RWthcnRoaHc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-24T16:02:50.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGdES1FPUDlwbVI3T3VOVERvcjBUeUVzMXZXenB3UXY1QVRkdEdyZUlXNkUzSVdiQW9YV2ZlTGh1R3Fsd2dpOHdtQUpvSWY3ZEMxWnBVTkx4N3ZGTGcxWG1fR09MVFJiMUllM3VsWlRFRnRxdy1ScHlvbk5oSDFqMzBOYWN0ckZMdGsycXluaXNLblhMZEw1VUkyMTdDR0piZDE0QlAwYnpWSjQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -442,24 +559,11 @@
    "trecho": []
   },
   {
-   "titulo": "“2027 será um grande ano para fortalecer ainda mais o empreendedorismo”, diz presidente do Sebrae",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-22T21:05:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb3c3VHdfVGdMNnU5M1NGSnBuSWRLZFJUamdfQkRSSTliVXAwWl9qNE5CMmJOOGt1VXhrTzBHYmp5TU0wdW1Cc1h6aTliMDYzV2Z5Y3hDV3pnd0RBR1VlQlJfTWcwMlNVZ2UtQ240c1dLWEZZN2lqSEI4YlZJRDRNTGxrV2R1blhWUUt4VmJNOEtKdUY3VFBxY3J3d1lJcmtqYTNOQmE5WndIMWx6THpyRTV4NEdhY0xodWpMSFFjVVR5UnhPYkRDWFlqdmxGczBSNFh0RWlhODlKZXZX?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Royalties da mineração: tese de inconstitucionalidade não trava auditoria",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/royalties-da-mineracao-tese-de-inconstitucionalidade-nao-trava-auditoria",
    "fonte": "TCU",
    "fonteId": "tcu",
-   "data": "2026-12-22T15:26:31.000Z",
+   "data": "2026-12-22T15:26:02.000Z",
    "resumo": "Estudo publicado na Revista do TCU analisa como o TCE-MG afastou alegação contra a lei da CFEM e manteve a fiscalização",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/23/download.png",
    "tema": "Controle externo",
@@ -543,38 +647,6 @@
    "trecho": []
   },
   {
-   "titulo": "Inovação fortalece conexões e amplia oportunidades para empreendedores em Rondônia",
-   "link": "https://ro.agenciasebrae.com.br/inovacao-e-tecnologia/inovacao-fortalece-conexoes-e-amplia-oportunidades-para-empreendedores-em-rondonia/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-22T13:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZjJ2RU1oa2lFbTdDbVFsRXBmZ1gxemcwY0pfWmpsLXRsSUZkV1IwcGN1TnRDZl9xM1c3VjM0bEN3d1dIUmpIVXFaeHRnOGY5VHVUaENMT0VXNVZVLVo0TG9NYnBDaWZ2RjVXdVB4T0UzRFFlSlJQU0JreDV1Q1R2SGN4MjVyOTB4blRGN0RuYzMxWnRMUEUyZERRSThIS0JJVjBFbmg3Ym9HdXNoTGtkLXRsSzU0eUhvcDlNRE56YU9CWEIyeWg1ejc3eWdmblpmRDlF?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Dino suspende julgamento sobre adiamento da reforma tributária",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/dino-suspende-julgamento-sobre-adiamento-da-reforma-tributaria",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-22T11:37:00.000Z",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque e interrompeu nessa segunda-feira (21) o julgamento sobre o adiamento da cobrança dos novos impostos da reforma tributária. Com…",
-   "imagem": "https://imagens.ebc.com.br/7vjU6P8E6LidhRaYoq1UFIQhpFQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/15/55530389414_9c5deca160_o.jpg?itok=3I1GPw8j",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWcwaDl6dTQwLXFIa3IxTER1VkJCWlMwcUlhTkZuS0ZIM0ZtUGYtaW05OVJjS293UjFFMDM1LUZXQXZJUWw2ZWF3MmtuTURKMDY4QU9TQTZOTC12TklzdlRzdWh5bVIxdXJkeUlOaEFZZTA2MS1JYWc3emFKNE1wc083VFg5QzBZaDFlVTNkd1pOanRpV1BaVnZpTmU5VkJkZXExdzl3dU55SDlSVkI4eWJrVDQ4aGd0c2RUMjFLN3JReERzVnhRb2xPQjlDWnFOZ3pReEQxSQ?oc=5",
-   "linha": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque e interrompeu nessa segunda-feira (21) o julgamento sobre o adiamento da cobrança dos novos impostos da reforma tributária. Com isso, a análise será retomada em sessão presencial, ainda sem data definida. O julgamento começou nessa segunda-feira, após…",
-   "trecho": [
-    "Com isso, a análise será retomada em sessão presencial, ainda sem data definida.",
-    "O julgamento começou nessa segunda-feira, após o ministro Dias Toffoli homologar um acordo entre o governo federal e entidades empresariais.",
-    "O entendimento adia de primeiro de janeiro para primeiro de março de 2027 o início da cobrança dos novos tributos.",
-    "A ideia é dar mais tempo para empresas e órgãos públicos adaptarem seus sistemas às novas regras.",
-    "Antes da interrupção, três ministros haviam votado a favor do adiamento: Dias Toffoli, Luiz Fux e André Mendonça."
-   ]
-  },
-  {
    "titulo": "Depois da água dentro do imóvel em BH, o IPTU já pago pode não ser caso encerrado, mas a prefeitura exige um papel",
    "link": "https://www.otempo.com.br/cidades/2026/12/21/depois-da-agua-dentro-do-imovel-em-bh-o-iptu-ja-pago-pode-nao-ser-caso-encerrado-mas-a",
    "fonte": "O Tempo",
@@ -584,19 +656,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbE1YR2FFYWE2TmtiTHZCWFhxN3ZwUHYxVWlEVlM4S1k3cVYtZy1GRW5uMnl4czFIQnM1MXJwaWRlTWgxQlV3ckNzSjRydUItSk1ETjNiTHg0LUYzUVdURGtJczBQWE1IYVY1Z3VBV1NuOG1FcVAyTlJHYjBXdUF1QnlWWWV0N2RUa3g0WThtaFFmVUFkZXJvdFl4S1YzSnhXUVZ2QnJ5enJHVHBJbXBVR1hJeDR4cUkyZXFfTDhKVmYzNkhLakFoZ1FDcw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Curso de pães nutritivos do Sebrae-SP conquista participantes e abre portas para o empreendedorismo em Itapeva",
-   "link": "https://sp.agenciasebrae.com.br/cultura-empreendedora/curso-de-paes-nutritivos-do-sebrae-sp-conquista-participantes-e-abre-portas-para-o-empreendedorismo-em-itapeva/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-21T23:24:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWng0YUJ2RFRXTTVyZ1ZLTDJlNEFRNzFXWkVNTHltSWx2dEtWc19UOVF6MlQxeWZpM0VJR0dYOUZheXAxRG9WZ05heFB1Z3pYTFE4R0oxWEZDMDlpQ3IyZXBBUDJlRlhMWGFVRXZZZUNyZG91bThLZ0VqMHQ3M2VBVXpQak03X25HMV9nMHViUS1GeXZJaVRNQ0tHSUtJOWRtT19aVldCQ2FsQS1xUTFpNGJKaWdzeXZCVDVjaHhKbmRxOG9KZ2lnbkxQenBiR1VLQ3BlS0g5MnN0WVp5ZDRvb2twb2g1aU1QQzRwYU1YWDVzYTltVDB2SQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -615,19 +674,6 @@
     "A Controladoria-Geral da União (CGU) lançou, nesta sexta-feira (18/12), o documento Integridade nas Empresas Estatais: Guia de Conformidade, Implementação e Boas Práticas. A publicação reúne orientações atualizadas para auxiliar as empresas estatais na implementação, no monitoramento e no aprimoramento de seus programas de integridade, contribuindo para o fortalecimento da governança corporativa, a prevenção da corrupção e a proteção do interesse público.",
     "O lançamento foi feito durante o webinar “Integridade nas Empresas Estatais”, transmitido pelo canal oficial da CGU no YouTube. Na ocasião, também foi lançado o Módulo Pacto Brasil para Empresas Estatais, ampliando as iniciativas da Controladoria voltadas à promoção da cultura de integridade no ambiente empresarial."
    ]
-  },
-  {
-   "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-   "link": "https://www.em.com.br/economia/2026/12/7557890-toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-21T18:38:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPamVmcC1pd2hzelNtaS1uSlJjNXpHXzFUZk84T0RZYVc3ZGJ3Z2ZJLW9JbldQc2cyUzEzYzFaTFEwOFM5d3VMdTI0Um9sQ29YNzR0QXlVMTRtSjF3QkJUMDdXQXZvYmJ4aTZ6dHQzdkgyUW5uU0dweWdENUhjT1hxUWN3UGFNel9hSV9GX2lCLVlhT3BEWTZaNkhWOXRzdkdlSzc1dUxvNGgybk5lVE02VjF1UzQwSUN50gG-AUFVX3lxTFA5SFJqNU5tS1laWWx6dnl0SFIyYWdQNkJDUzNOZlpTc0c3aWhKVllSSnhnenoyTmtLQkwtWHFpZFpZaUluMV9VYjJzcUJGLUtZcnVCWUVpQUJJTmt0b3VWRFV5QndjelpvUl9vZHlVN0tKSENHZU5uc0dsMVhvR1V2dXo0MmJISXdaS1NUWHU2bGlLYzlOanJhMVNxOHhGeGlPdE5kb00xUHNaUzQwc3FNeW10ZjRibTB5dHRwMWc?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
@@ -690,7 +736,7 @@
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-formas-de-combater-assedio-e-discriminacao-em-universidades",
    "fonte": "TCU",
    "fonteId": "tcu",
-   "data": "2026-12-21T09:59:27.000Z",
+   "data": "2026-12-21T09:59:37.000Z",
    "resumo": "Episódio reúne reitora da UnB e auditor do Tribunal para discutir prevenção, acolhimento de vítimas e resultados de fiscalização realizada nas instituições federais de ensino superior",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/21/FCF_0244.JPG",
    "tema": "Controle externo",
@@ -701,18 +747,19 @@
    ]
   },
   {
-   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
-   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
-   "fonte": "CFC",
-   "fonteId": "cfc",
-   "data": "2026-12-19T11:58:29.000Z",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas sobre a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e…",
+   "titulo": "As receitas do regime específico de tributação podem ser acobertadas por nota fiscal com destaque de IBS e CBS?",
+   "link": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/dere/dere/perguntas-gerais/as-receitas-do-regime-especifico",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-18T17:43:00.000Z",
+   "resumo": "",
    "imagem": "",
-   "tema": "Contabilidade",
-   "linha": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência…",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ1I5eUo0akZUNXJrbWZ1NjBpalF4emgzdnppN19MbTZHcnVia2xsNVlCT1V1M3N1NTJSb3Zoc0ZXTUVwSzhOdXFJTWJJSnhUSUkyeXFZdWllWHlvRE5NUlRhVklaZ1c4UU5YbW5XNWNIc2JlODNRNW1rcjJYOGhvUXJsZDhjTXByRlhsb0h6M2FhQVZOX0Jjbzh2UUx6Qlo3UzZfaXhZZWl3TENNUko1SGZKdDZVR3N3dnBEaTZ5LUUyMUtiRTlPakhiS0V0c1JMS2xZOHM5b0ZHNE9vb1E?oc=5",
+   "linha": "",
    "trecho": [
-    "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas ao regime específico de serviços financeiros e de microentidades.",
-    "A iniciativa de publicação da orientação técnica voltada ao mercado supervisionado pela Superintendência de Seguros Privados (SUSEP) parte do pressuposto de que o regime regular tratado na Orientação Técnica CFC nº 1/2026 difere do regime específico de serviços financeiros na aplicação das premissas conceituais, no reconhecimento, na mensuração e na evidenciação. Ainda trata do período de transição de 2026."
+    "Não. É expressamente proibido o destaque de IBS, CBS e IS em notas fiscais municipais ou estaduais emitidas para receitas enquadradas no regime específico, emitidas exclusivamente para fins de tributação do ISS ou ICMS.",
+    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
    ]
   },
   {
@@ -720,7 +767,7 @@
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais",
    "fonte": "TCU",
    "fonteId": "tcu",
-   "data": "2026-12-18T16:58:47.000Z",
+   "data": "2026-12-18T16:58:07.000Z",
    "resumo": "Portaria permite que unidades e servidores do Tribunal desenvolvam soluções tecnológicas, com controles de acordo com o nível de risco e regras específicas para o uso de inteligência artificial",
    "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/18/7fa4b0fa-4c7c-47ec-9434-40913b9f9638.png",
    "tema": "Controle externo",
@@ -730,19 +777,6 @@
     "A medida busca conciliar a autonomia das unidades do Tribunal no desenvolvimento de soluções digitais com a necessidade de garantir a segurança da informação, a proteção de dados pessoais e o uso eficiente dos recursos institucionais.",
     "Criar tecnologia ficou muito mais fácil. Hoje existem ferramentas que permitem montar sistemas e automações quase sem programar, chamadas de plataformas de baixo código ou sem código. Há programas usados pela internet mediante assinatura, sem instalação. Existem ainda ferramentas de inteligência artificial capazes de gerar textos, analisar documentos e executar tarefas."
    ]
-  },
-  {
-   "titulo": "Férias das crianças, trabalho dos pais: pequenos negócios levam recreação aos condomínios",
-   "link": "https://agenciasebrae.com.br/cultura-empreendedora/ferias-das-criancas-trabalho-dos-pais-pequenos-negocios-levam-recreacao-aos-condominios/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-18T13:07:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3ItMWN2MFdQY0pmMVRUMUlnQVl3SUxiR3kyT3VZRU40NGpYM04xam9UTmZCcWdGUHZoNGNYTEd5MW5lZVpqN0RvUmxuRHhpSGMyVExPS3A3cHlpbEJrRzZuTDAxaFNWSjZwT091dFZid3d5T1F6YTlBSE5obFVkU2Z3Vm9VLTdQYTh2UVhwZ0JlQ3hCd2JIUDROLVQzZHZWN3k3bWhzUEY5WDdwWUVaVjBUeVVDbkVMbTFRSThJeHlkZVR5WWNnbUd5cTYycks3Z2drQW1R?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Municípios mineiros recebem diretrizes para garantir recursos e alinhar orçamento da educação em 2027",
@@ -808,35 +842,6 @@
    ]
   },
   {
-   "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
-   "link": "https://www.contabeis.com.br/noticias/81892/senado-avanca-com-regulamentacao-do-conselho-de-gestao-fiscal/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabilidade",
-   "data": "2026-12-17T17:30:02.000Z",
-   "resumo": "PL prevê 15 integrantes e define atribuições do Conselho de Gestão Fiscal previsto na LRF.",
-   "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74807-df4f037167ed21af7c843188ea403db3-og.jpg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeVlvVmlpc2JqZzduWEk1ZzFJVl9UcnRvS0pJOVVHT3BIV3p4Mm9lMWVQNE5WSWc0R3E5SU1naFRQX2JVbVV5U01rRS1lRWVKNGlVMVpUdGQtUDF6WDEzMU5IekJVSGtyOUtQaXQ0ZnNWaHJpRWtpVHN3dGpiNlVOVjA4WjRHSzFaaWtuaV80elJrcGI5NG9KWkRadWhqUzRTbzczcHZsNjQydw?oc=5",
-   "linha": "PL prevê 15 integrantes e define atribuições do Conselho de Gestão Fiscal previsto na LRF.",
-   "trecho": [
-    "Após a aprovação na CTFC, o projeto seguiu para a Comissão de Constituição, Justiça e Cidadania (CCJ), onde aguardava a designação de um relator em 16 de dezembro de 2026.",
-    "A proposta tem origem no PL 3.744/2000, apresentado na Câmara dos Deputados, e busca regulamentar o artigo 67 da Lei Complementar 101/2000, que prevê a criação do Conselho de Gestão Fiscal."
-   ]
-  },
-  {
-   "titulo": "Ajuste fiscal demanda atenção especial dos Municípios no orçamento de 2027 da Assistência Social",
-   "link": "https://cnm.org.br/comunicacao/noticias/ajuste-fiscal-demanda-atencao-especial-dos-municipios-no-orcamento-de-2027-da-assistencia-social",
-   "fonte": "CNM",
-   "fonteId": "cnm",
-   "data": "2026-12-17T16:24:47.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Orçamento",
-   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelBnMWtOdFFZUERERldpTG9RaGUyZENNaUdBQ3NpaHZibkxtRV9TT3VMMkNVSVVfcy1qUy1CTWNPM29rWjljLTVQNmpFdXpUcnExWmFNWmdSRzhLSGJSbHQ2ZkY2WVFpb3o0U2IzalhQVWlBS0NITThrSmNxT1hxdXktWXN4V2RKeGJjcGdHQW1FcmJLc3E5am9xZU01aWpDel9sY2YwZDQ4X2w5Qmo1Q1VicVV2SlppZmZUcDZnZmRRVXVPR25LcmREV2E0TkRaQXc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "CGE-MG consulta população sobre prioridades de auditoria para 2027",
    "link": "https://portalamm.org.br/noticias/cge-mg-consulta-populacao-sobre-prioridades-de-auditoria-para-2027",
    "fonte": "AMM",
@@ -899,6 +904,19 @@
     "O Tribunal de Contas do Estado de São Paulo (TCE-SP) emitiu, em 5 de dezembro de 2026, uma notificação contendo três alertas sobre a gestão fiscal da Prefeitura de Andradina. O documento, referente a outubro deste ano, integra o processo TC 3677/989/26, sob relatoria do conselheiro Maxwell Vieira, e identifica como responsável o prefeito Mario Celso Lopes.",
     "Os apontamentos foram elaborados a partir de informações declaradas pela própria administração municipal ao órgão fiscalizador."
    ]
+  },
+  {
+   "titulo": "Comissão aprova regulamentação do Conselho de Gestão Fiscal",
+   "link": "https://portalczn.com.br/noticia/39491/comissao-aprova-regulamentacao-do-conselho-de-gestao-fiscal",
+   "fonte": "Portal CZN",
+   "fonteId": "contabilidade",
+   "data": "2026-12-16T18:53:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmtzRDFqcms3NENUb3NoMWlVQ2pXZXpTa3VQdnh5bGpPUjNseTRQYjNwSVUzWXcwdEN3SU9GeUxCZUpSWXBUOFNOUm9Ld1RreEZVSHRDX0xieFhKVldWNkxrazd5Z0tNc3ZsdnRsMWV2ekJYOU1EeVc2ZGE2NHg3RGVjcnpqRTc5WVAtbzVWSGlFOTdSUW1OSDJxSGV5MHc?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Sumário Executivo traz análise sobre Custo Brasil no setor de telecomunicações",
@@ -1115,6 +1133,25 @@
    ]
   },
   {
+   "titulo": "Painel: Conselheiro João Antonio volta a presidir o Tribunal de Contas do Município de SP",
+   "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/conselheiro-joao-antonio-volta-a-presidir-o-tribunal-de-contas-do-municipio-de-sp.shtml",
+   "fonte": "Folha de S.Paulo",
+   "fonteId": "imprensa",
+   "data": "2026-12-14T08:00:00.000Z",
+   "resumo": "Ex-petista, que foi secretário de Fernando Haddad, irá comandar o órgão pela sexta vez",
+   "imagem": "https://f.i.uol.com.br/fotografia/2023/03/07/167819978564074be9b1e39_1678199785_3x2_rt.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaERxWm95VWRQNkxEUERUQVFVd25RNTlrdzI2cVp5TnJXZTFKRXB4MEdvSDlMeGw0ZDJIVnlsbEpETXV5ZTN0UWNzSzhsdFZqMkhERHd2NDZBMUItT3I2bTJpajlmN0d5OENLaGNGenI2OFdOeHl1LXdHQUJBMUYxYm1GeGZCbFJmcm52bXI1aHNqRTZGZXBFZDhrTFNoM1RzU0ZUMFhCUEJyQzJ0ZE1JazI3blF1UVVoYm5SLWNEOTh1alJOLXVGeF9HUVRrZnBxLVlIUDVUTQ?oc=5",
+   "linha": "Ex-petista, que foi secretário de Fernando Haddad, irá comandar o órgão pela sexta vez",
+   "trecho": [
+    "Editado por Fábio Zanini, espaço traz notícias e bastidores da política. Com Carlos Petrocilo e Gabriela Echenique",
+    "Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler.",
+    "Assinantes podem liberar 7 acessos por dia para conteúdos da Folha.",
+    "Receba no seu email as informações exclusivas da coluna Painel",
+    "O conselheiro do TCM-SP (Tribunal de Contas do Município de São Paulo) João Antonio foi eleito nesta segunda-feira (14), pela sexta vez, presidente do órgão encarregado de fiscalizar contratos e a execução…"
+   ]
+  },
+  {
    "titulo": "Soften alerta PMEs sobre revisão de ERP e gestão fiscal para a Reforma Tributária em 2027",
    "link": "https://brasilinovador.com.br/soften-alerta-pmes-sobre-revisao-de-erp-e-gestao-fiscal-para-a-reforma-tributaria-em-2027/",
    "fonte": "Brasil Inovador",
@@ -1276,21 +1313,6 @@
    ]
   },
   {
-   "titulo": "TCEMG suspende municipalização da Casa de Saúde Padre Damião e determina manutenção do apoio financeiro do Estado",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629388",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629388.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTDN2VXFMZTJ4MVlnTnFiSEtBSDFfb3FRbTkxNk16TkhULUhNV3BWUzJFdnhXR2tSZmdnUmxXOElEb0NsQWNWcEhHNGV1T2JId25xWF8wTUFsYU93UGZQbk51dXhrakRIS2V1Rk1RNHdtT0tpNy04aHdrZTdaZnpUSVdtUE5fWGtQaURXTkFRUXU3S0tpLVYtdG9NN0MzVkJRZFQ5Qlh5cmhxME1sWC1seTNVTHRZLThTMlRSelpadndxT0VhZVg1NTZvcWNCbnZ5VTU3S0NTaVlHMVVVdWZIVDAyd2ZaQ1JaRTllTE1IUzFfbzNHeGc?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) suspendeu a conclusão do processo de municipalização da Casa de Saúde Padre Damião, em Ubá, na Zona da Mata, e determinou que o Governo de Minas, por meio da Secretaria de Estado de Saúde (SES-MG) e da Fundação Hospitalar do Estado de Minas Gerais (Fhemig), mantenha o suporte financeiro, administrativo, operacional e assistencial à unidade. A decisão preventiva, referendada pelo Tribunal Pleno em sessão desta quinta-feira (10/12), busca evitar a interrupção dos serviços de saúde prestados à população enquanto são esclarecidas as condições necessárias para a transferência definitiva da gestão ao município. O processo, de número 1.221.333, tem como relator o conselheiro em exercício Hamilton Coelho e reúne duas representações: uma apresentada pelo deputado estadual Lucas Lasmar e outra pelo prefeito de Ubá, José Damato Neto."
-   ]
-  },
-  {
    "titulo": "Municípios de Minas recebem R$957,16 milhões no 1º FPM de dezembro",
    "link": "https://portalamm.org.br/noticias/municipios-de-minas-recebem-r95716-milhoes-no-1-fpm-de-dezembro",
    "fonte": "AMM",
@@ -1394,21 +1416,6 @@
    "trecho": []
   },
   {
-   "titulo": "Senado aprova empréstimo de R$ 301 milhões para modernizar gestão fiscal do Piauí",
-   "link": "https://piauihoje.com/noticias/politica/senado-aprova-emprestimo-de-r-301-milhoes-para-modernizar-gestao-fiscal-do-piaui-473740.html",
-   "fonte": "Portal Piauí Hoje",
-   "fonteId": "contabilidade",
-   "data": "2026-12-09T08:00:00.000Z",
-   "resumo": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
-   "imagem": "https://piauihoje.com/social-image/post/473740?v=1796876220",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlY1Y1VxWW1meldLTTJsZUFRSzl1YUhVS0d2R2w5T1pLUDlySjRJNm1fczlmMFJOQ1AxQXczMEpSVnl1QWcyS3FVUkdxODd5ek5ZT19mWnRjbHB3Q2FXN0Z6X1JUWlY0LU1rT21majJLQ1c4aklTb2pjaEFCS09vSVV2SkNZTTBpWldPSmFIYlhmSzNNZzBLVm14OE1tNFNxVl9sTnJGMnROdDVTQ001TTVha0JDajk0amFyU1BKUUUtVjlXcW9xX0ZCTWrSAdIBQVVfeXFMTVVSamk5Y3dmSTdEWmg1eXBldHltYWNzV0luMWxjY0FSd1MzTjJqUHJoMEx0TFp5ZERhdy1oNFRaNTk5UXhuRUozMTlHaWVobVZ6cnRBMmZ6RTZRNWRMYzNSRDYtdUtXV0VmMXV2c01JM3FnTEo5QnNsR0o4MmlZMFlpU2JaMFJCM2pNaE1mZW5FYkxFazJPVkQzaHA2MW9jS09BYmpKWHVia2wzeW1nV1F4SlJSbXBGUTcyc2VRWEcwdnZRbWw4Z2hBRTN3TTVCSjZn?oc=5",
-   "linha": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
-   "trecho": [
-    "O Piauí recebeu autorização do Senado Federal para contratar um empréstimo de aproximadamente R$ 301,3 milhões junto ao Banco Interamericano de Desenvolvimento (BID), com garantia da União. O financiamento será utilizado na modernização da gestão fiscal do estado, incluindo investimentos em tecnologia, digitalização de procedimentos administrativos e aperfeiçoamento dos mecanismos de arrecadação e fiscalização."
-   ]
-  },
-  {
    "titulo": "Novo ajuste fiscal do governo terá impacto no FPM, na educação e em repasse direto aos Municípios",
    "link": "https://cnm.org.br/comunicacao/noticias/novo-ajuste-fiscal-do-governo-tera-impacto-no-fpm-na-educacao-e-em-repasse-direto-aos-municipios",
    "fonte": "CNM",
@@ -1420,22 +1427,6 @@
    "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM2UyTUJ6M2llNzJ6bk9RdHlQZm10NGhKQmIwUmN3aFlLX1dsdHBFeXhvN3IyX29NaDBmLWhFTWVfbzNRZU44OVdDRkdXTWVjQTh6Y2NsM09URmlTSWpGdGpzS2U0bTVuMlhWRXJHOWZlemI4a3RKWG1PY2owWnhYWVNYdFlsa05QdmtEOXBicUdOWjA5Y3BabDFkNFJITEh1Y1d0SjNKTFE0Z2hrSUZocWlYZlZnVlVoclFEWDIzQzNtUXdUTDF4V1I4WWVnc1VHaHc?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "Farol Fazendário: plataforma reúne projetos, soluções e boas práticas dos estados e do DF na área de gestão fiscal",
-   "link": "https://comsefaz.org.br/novo/farol-fazendario-plataforma-reune-projetos-solucoes-e-boas-praticas-dos-estados-e-do-df-na-area-de-gestao-fiscal/",
-   "fonte": "- Comsefaz",
-   "fonteId": "contabilidade",
-   "data": "2026-12-08T08:00:00.000Z",
-   "resumo": "Portal idealizado pelo Cogef em parceria com o BID conta com apoio do Comsefaz para ampliar acervo e dar mais visibilidade às Fazendas estaduais",
-   "imagem": "https://comsefaz.org.br/novo/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-11.21.29.jpeg",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0d4Wi1jUHFkc2o1ZGNUV2N3cVpSeDQyMFFVend3WTNKeWpGcGhYaWEweGdtblNpbkVkTDIwWUF3Tmg4cWdXN05kVzVLRWhqQk5tM1QzUlBoSU9IM0had0NDek01MkgxcC15ajVrWHJFQ0RZamc1UjBLVzRybllwcWc3eFVwSjdBLUdNaFhSb1hzRFhZTUhTSmY0UFk3N3ZkaUkwcG5sUlFhbHN0ak1tdkl4RXBhTkJNNGxEZTRPSnpGVGlqZmRWdjNDZkdKU0N4VTBkeERFY1NPdw?oc=5",
-   "linha": "Portal idealizado pelo Cogef em parceria com o BID conta com apoio do Comsefaz para ampliar acervo e dar mais visibilidade às Fazendas estaduais",
-   "trecho": [
-    "As soluções, os projetos e os exemplos de boas práticas de gestão fiscal desenvolvidos pelas Fazendas estaduais dos 26 estados e do Distrito Federal serão reunidos, a partir de agora, em uma única plataforma virtual para consulta pública.",
-    "O Farol Fazendário, idealizado pela Comissão de Gestão Fazendária (Cogef) em parceria com o Banco Interamericano de Desenvolvimento (BID), foi apresentado aos secretários de Fazenda durante a 55ª Reunião Ordinária do Comsefaz, realizada dia 3 de dezembro, em Fortaleza (CE)."
-   ]
   },
   {
    "titulo": "Auditoria aponta R$ 3 bilhões de fundo da segurança sem uso nos estados e no DF",
@@ -1619,42 +1610,6 @@
    ]
   },
   {
-   "titulo": "Suspensa ata de R$ 82,5 mi para a contratação de obras em 42 municípios",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629359",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-24T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629359.jpg",
-   "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXpKQVJMemVMUEthOXRrWlFmb2ZSeVctZmN3RGs5ZGhRSmtBdXJ5azFmUFQ5cUUyM3RIUHFZS3NhbHNfTFF4blc4cS1VTTZSZVIxRTVsZ0VsS251QUNzT3VKbXh1dWZibEZrRHZLeFdZcHNhc0VLV3VkdElGdkdoTjVLanI5azRXb29xZTJnQjF4M0lwQzNMMUNtSVlLNURMRkphZklmODdwM0xLMU16SkJIdXpaeXZLaDh4aw?oc=5",
-   "linha": "",
-   "trecho": [
-    "A Segunda Câmara do Tribunal de Contas do Estado de Minas Gerais (TCEMG) confirmou, por unanimidade, na terça-feira (24/11/2026), a suspensão preventiva de uma ata de registro de preços (processo 1.221.310) de R$ 82,5 milhões destinada à contratação de obras e serviços de engenharia para atender 42 municípios mineiros.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
-   ]
-  },
-  {
-   "titulo": "TCEMG multa responsáveis em Congonhas por falhas em projeto habitacional",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629356",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-24T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629356.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2h4azJoNXhjaDdSWnZFOU42cFVpUkRDajVqcmtjUm52YU5McnNReHkxbnZPNFBETzBPVHVmRHpJblJhSFBqeUJ1UHpJbTNnVUF6UVVhZlRURkpRblcxRnFTa2hKR1dHbWlJWXNGQ3R4dS10ejR3YXVfUXNJSEJfUmFXaW04TUFkQzNOcjVQd0YtUWpQQkh2aEFHLUtiMmxIOEZYdExqTzdtNEVqNnVuQkhvMkxQSzdWWm1jd2dNZw?oc=5",
-   "linha": "",
-   "trecho": [
-    "Falhas no planejamento e na execução de um empreendimento habitacional destinado a famílias de baixa renda levaram o Tribunal de Contas do Estado de Minas Gerais (TCEMG) a aplicar multas a ex-gestores da Prefeitura Municipal de Congonhas. Em voto apresentado pelo conselheiro em exercício Hamilton Coelho, a auditoria concluiu que irregularidades no projeto básico, em aditivos contratuais e na fiscalização das obras contribuíram para o fracasso da política pública de moradia prevista para atender 328 famílias em situação de vulnerabilidade social.",
-    "A auditoria de Conformidade (Processo n. 1188092) examinou a Concorrência Pública n. 6/2023 e o Contrato n. 344/2023, que tinham como objetivo a construção das moradias para famílias de baixa renda no município. Durante a fiscalização, foram identificadas falhas importantes no projeto básico, incluindo ausência de estudos geotécnicos específicos; inconsistências entre projeto e orçamento e sobrepreços em diversos itens da contratação."
-   ]
-  },
-  {
    "titulo": "TCEMG restabelece acesso externo a portais institucionais",
    "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629351",
    "fonte": "TCE-MG",
@@ -1689,6 +1644,19 @@
    ]
   },
   {
+   "titulo": "Cartilha Orientativa — Ética, Integridade e Uso Responsável das Redes Sociais",
+   "link": "https://www.tce.mg.gov.br/corregedoria/cartilha-etica-uso-redes-sociais-11-26.pdf",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-14T20:51:02.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Transparência",
+   "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnBqYWNCSDVRcU8wN3RPSVhfUno5Nl9Dbm92eHg1NTV2Q1YtUkxSYlJjeUZ5aThDYnM3YXJGRnZTdVlnX1lnZkJ3YkpzQUNzQzZmNk1uQS0tZHQzaUZZWUFzbHlBLXl4cEFwaWp1ZlloeWFKeHZfTUVHTzNENkxHVUZON3RFenhy?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Cemig orienta sobre ajuda a instituições beneficentes com imposto de renda",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/cemig-orienta-sobre-ajuda-a-instituicoes-beneficentes-com-imposto-de-renda-113053",
    "fonte": "Agência Minas",
@@ -1705,38 +1673,19 @@
    ]
   },
   {
-   "titulo": "TCEMG promove evento no dia 17 para valorizar igualdade racial",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629338",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-13T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629338.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeU1xWGM1VHpBSXJ1Q3BweTA2b1pUdXlnUXFwN3NJZVJxdTIzc01tWU50VWlWMFR6UzExbU10ZUhzUXdibW42SlY3aXJNVVJ3dHc0c3hMdjk1OHBCbHEwQ2JKX3JPMTJJaFl4aEItdEV2U2NONnJoWFdoOHFtZ2dUSVNZN3VYS2M1SHBXeDByM0Q2Sl9GaFpNTFktQklnWlNoV1hIRF9zVEdueVJxRW92Q2pR?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) realiza, no dia 17 de novembro, uma manhã dedicada à reflexão e ao debate sobre a Consciência Negra. O evento é gratuito e acontece na sede do Tribunal, em Belo Horizonte.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
-   ]
-  },
-  {
-   "titulo": "Informe de contribuição à saúde do Ipsemg para o Imposto de Renda pode ser retirado pela internet",
-   "link": "https://www.agenciaminas.mg.gov.br/noticia/informe-de-contribuicao-a-saude-do-ipsemg-para-o-imposto-de-renda-pode-ser-retirado-pela-internet-117382",
+   "titulo": "Pagar IPVA à vista traz vantagens para o contribuinte mineiro",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/pagar-ipva-a-vista-traz-vantagens-para-o-contribuinte-mineiro-93538",
    "fonte": "Agência Minas",
    "fonteId": "agencia-minas",
-   "data": "2026-11-12T14:51:21.000Z",
-   "resumo": "Beneficiários do Instituto de Previdência dos Servidores do Estado de Minas Gerais (Ipsemg) que ainda não realizaram a declaração do Imposto de Renda (IR) 2023,...",
+   "data": "2026-10-28T06:39:52.000Z",
+   "resumo": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
    "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUkh4LW1QN214bzN1QlZ2SUJIOUg1bHBYdXBjMG13TWg5MG1sRmhFZ29vMS1QNUZCTWlLQzlCbjVMS2puX0VnWjBKZHljeTBnQVR6WHhjaUdjTXE2OHZxT0d6X3gyRWpDQTctRDlLNjU3UHo0RDY0bHlZSm84WjJnRkdiVnM0aTRWNjZuRkV3TnprYVlvc2hDX2F6dXNhb1hBV3hvMmtTUXhxZlc5Z3hDWUN5U3luTTNwQWc1N1lORnN4NFZJV3JSMlNHdEVMWTJHcWxFYkNjOHJhOEVNaWwyTA?oc=5",
-   "linha": "Beneficiários do Instituto de Previdência dos Servidores do Estado de Minas Gerais (Ipsemg) que ainda não realizaram a declaração do Imposto de Renda (IR) 2023,...",
+   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ21NWGdkbjhRNEhxVmdFT1RfQm9yYVp2Y29rcnhDSDQyUUdFSG1uMUtCZGlKd1BYNFhzcDBpVjVvZ3hyb2ZUX01GNjdzWnRFUF9EVjdzemk0WGh4WEFtWVhEdzAzZXJLbi1QS2V0bERmM0ktUUQ5cmJrRF9US2dCMU91VmpqMFVPejBJamtfbnR0eUc4dVVJX3ZIakc4cHpqQndJa3FhLV9EbldXbGJn?oc=5",
+   "linha": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
    "trecho": [
-    "Beneficiários do Instituto de Previdência dos Servidores do Estado de Minas Gerais (Ipsemg) que ainda não realizaram a declaração do Imposto de Renda (IR) 2023, referente ao ano de 2022, têm até 31/5 para realizá-la. Ao reunir os documentos necessários para o procedimento, o beneficiário do instituto não deve esquecer de apresentar o informe de contribuição e pagamentos de despesas com assistência à saúde, relatório importante para a base de cálculos do IR, que pode ser emitido no site do Ipsemg. Para que os beneficiários do Ipsemg tenham acesso ao documento, é preciso acessar o site www.ipsemg.gov.br, ir até “Acesso Rápido” e clicar em “Informe IRPF – Contribuição à Saúde”. É importante destacar que para acessar o extrato do Informe de Contribuição Assistência à Saúde, é fundamental informar a matrícula do Ipsemg (sem o dígito) e em seguida, digitar a senha. Para aqueles que ainda não usaram o serviço, basta clicar em “Primeiro Acesso” e preencher as informações solicitadas durante o cadastro."
+    "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento em três vezes, com vencimentos nos meses de janeiro, fevereiro e março. Uma conta simples mostra que vale a pena o proprietário do veículo aproveitar o abatimento oferecido pelo Estado, de 3%, mediante o pagamento da cota única até a data indicada, de acordo com o final da placa.",
+    "Para tirar a prova, basta o contribuinte calcular quanto renderia uma aplicação financeira no valor total do IPVA nos meses em que o tributo seria parcelado. Geralmente, o rendimento da aplicação será menor que o desconto oferecido pelo Estado, o que justifica o pagamento à vista."
    ]
   }
  ],
@@ -1917,25 +1866,6 @@
    ]
   },
   {
-   "titulo": "Próximos Eventos Seminário de Contabilidade Aplicada ao Terceiro Setor",
-   "link": "https://cfc.org.br/eventoscfc/seminario-de-contabilidade-aplicada-ao-terceiro-setor/",
-   "fonte": "CFC",
-   "fonteId": "agenda",
-   "data": "2026-11-24T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWRSVU1XQlRLbkxVSUFVSm9fYjg1SEdhOGpNR1RUUHlGTXVRc0I5bklfMnFfY1VScHVwSnkxeWhfWnNtbTF0X29VZTNsU2hnc3pJMTdwc1oxVllkQmhVNExIaERuX2NvUV9Wend5OTk2dTB1ZWo4MWhXdlFhODd6bnk3Y2RRWTlLaU01Qg?oc=5",
-   "linha": "",
-   "trecho": [
-    "Eles contêm informações sobre a sua navegação em nossa página e retêm apenas informações relacionadas à suas preferências.",
-    "Assim, essa página consegue armazenar e recuperar os dados sobre os seus hábitos de navegação, de forma a melhorar a experiência de uso, por exemplo. É importante frisar que eles não contêm informações pessoais específicas, como dados sensíveis ou bancários.",
-    "Estabelecer controle de idioma e segurança ao tempo da sessão.",
-    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site.",
-    "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análise e melhorar as funções do site."
-   ]
-  },
-  {
    "titulo": "Jornada CTAT sobre Reforma Tributária terá 20 edições em dezembro pelo Conexão CNM Qualifica",
    "link": "https://cnm.org.br/comunicacao/noticias/jornada-ctat-sobre-reforma-tributaria-tera-20-edicoes-em-dezembro-pelo-conexao-cnm-qualifica",
    "fonte": "CNM",
@@ -1960,40 +1890,6 @@
    "g": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQTF1MDVua2hZbUZ2dVR4S1hpXzZsRGRHN1RhV2VmajF1aURzb1g2ZEZSclhVdy0tSVk0X3BXU0liMTV4VVVOeDlya0pqNUhqTVU5WHJRbVQ5dmtIamk2dnVuZ1JvTmVReWVVYzVIYnF5TE5XSzFURTlsXzM5NWZXYVVkOUR6Ylc5cWNXeWVxRHlBUQ?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "Inscrições abertas para especialização em Finanças Públicas a distância",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629333",
-   "fonte": "TCE-MG",
-   "fonteId": "agenda",
-   "data": "2026-11-13T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629333.jpg",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOW5CX2VlRDN3a251SWZJRkVOelJHMkR4T0k0RndwcWFyUzF5LW5jbkNuc19CTmtELVpZTkZENWgzUldCMmNCT2s2UHlsMHE2S1RyY0xmTWt2VVJFdC1GdlM3bkJMaXR2VFI2ZnNjQTZIUUkwVlg3Qmg5T3dTS2FLd3FiS1dPZTZZY0I3NExkR0hjcU5iLTNlTDFXa2Z6LUNLZFZyamo3ZEdEbGRLbXJHejRadWpQNVE3cHBpb3dOdw?oc=5",
-   "linha": "",
-   "trecho": [
-    "Servidores públicos municipais e estaduais de Minas Gerais poderão se inscrever, entre os dias 16 e 30 de novembro, no processo seletivo para o Curso de Pós-Graduação Lato Sensu em Finanças Públicas, na modalidade de educação a distância (EaD), oferecido pela Escola de Contas e Capacitação Professor Pedro Aleixo do Tribunal de Contas do Estado de Minas Gerais (TCEMG).",
-    "Ao todo, serão disponibilizadas 120 vagas. O curso é voltado exclusivamente para servidores da administração pública direta municipal e estadual e tem como objetivo capacitar os participantes para atuar no planejamento e na execução da atividade financeira estatal.",
-    "Com carga horária total de 360 horas-aula, a especialização terá início em 22 de fevereiro de 2027 e previsão de término em dezembro do mesmo ano. As atividades serão realizadas principalmente no Ambiente Virtual de Aprendizagem (AVA) da Escola de Contas, mas também contarão com encontros presenciais em Belo Horizonte, incluindo a disciplina introdutória e a apresentação do Trabalho de Conclusão de Curso (TCC)."
-   ]
-  },
-  {
-   "titulo": "CFC e Fenacon promovem seminário sobre Reforma Tributária em Minas Gerais",
-   "link": "https://crcmg.org.br/noticias/cfc-e-fenacon-promovem-seminario-sobre-reforma-tributaria-em-minas-gerais-2/",
-   "fonte": "CRCMG",
-   "fonteId": "agenda",
-   "data": "2026-11-13T08:00:00.000Z",
-   "resumo": "Por Comunicação CFC Profissionais da contabilidade terão a oportunidade de aprofundar conhecimentos sobre as novas regras tributárias e os desafios da transição para 2027. O Conselho Federal de…",
-   "imagem": "https://crcmg.org.br/wp-content/uploads/2022/05/CRCMG-icon-square.png",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTlDYnFsaDlyTHMzYWxiQnMzek53QXFqbmhDMDBFR3hGcVhKOGdFTlJBY2h6SldsRlJELVZHbDhhZ2FmZlJ3amVVaXBVLVVQSU1INnViR1V0N3plYjRXZ25GTkJvSWtZNF9nRVc0MXNCT0N4M05kbVl4X1EzRlJiUktCdmdrN2JTQ3l1ZVNHT2JKVWJFeEk3ME9HQzRHbFM3UnRlRGwycWxPQQ?oc=5",
-   "linha": "Por Comunicação CFC Profissionais da contabilidade terão a oportunidade de aprofundar conhecimentos sobre as novas regras tributárias e os desafios da transição para 2027. O Conselho Federal de Contabilidade (CFC), […]",
-   "trecho": [
-    "Profissionais da contabilidade terão a oportunidade de aprofundar conhecimentos sobre as novas regras tributárias e os desafios da transição para 2027.",
-    "O Conselho Federal de Contabilidade (CFC), em parceria com a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon), promove, no dia 3 de dezembro, mais uma edição do seminário Reforma Tributária pelo Brasil. O encontro será realizado no auditório da Fecomércio MG, a partir das 9h, com palestras de especialistas e representantes da classe contábil.",
-    "A iniciativa busca ampliar o acesso à informação técnica e preparar os profissionais da contabilidade para as mudanças no sistema tributário brasileiro. Ao longo do dia, cinco palestras abordarão temas como Reforma Tributária do Consumo, Reforma Tributária na prática, o que muda e como se preparar diante da reforma e Ecossistema Tributário."
-   ]
   }
  ]
 }
