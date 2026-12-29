@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-29T03:00:23.641Z",
+ "atualizadoEm": "2026-12-29T12:37:26.352Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,11 +89,58 @@
  ],
  "itens": [
   {
+   "titulo": "Reforma Tributária tem 37 pendências em aberto, apontam entidades",
+   "link": "https://www.otempo.com.br/economia/2026/12/29/reforma-tributaria-tem-37-pendencias-em-aberto-apontam-entidades",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-29T11:58:27.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXFCcXNYbW9rY09ka2I3VEJTNTNsWF9CMkt5SkNrUUhnWHRSd3dYYWJtMExkVFNUZmwteWlrdWhVWjlaRnNDNEpwX2xsODE1eTNid0ZLYXNDRS1GcmprblRjRnp5V21WZG5iTEFnVE1HbEpHQ09adm5tYldCbUpKZzNfVlRDM3VUSnFLUnFxaVdfZkpheFVQbFJNa1FPNnhzNEp1aFZEcEl1SDlxMlJZ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "CGU e PF apuram suspeitas de irregularidades em licitação de município sergipano",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacao-de-municipio-sergipano-1",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-29T10:56:06.000Z",
+   "resumo": "Operação Alicerce investiga indícios de fraudes e desvios de recursos públicos das áreas da educação e saúde",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacao-de-municipio-sergipano-1/2026-08-06-operacao-fatura-exposta-serpro-65-grande-1.jpeg/@@images/63f170d9-cefb-492a-99d6-7e2f124cfc50.jpeg",
+   "tema": "Auditoria",
+   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdFhJQkt0Y2xiODVBdFNzaHJUMEYzQjQ5MU5lZkJPS3dheHZKdUVHMU5xWVF6ZzhCb1dsdnhiZWRSX0JoZTRJcDk2TDh4RUo2ejBvLTl0aF9LWmNma1pRT2stNEZFR0d0czgxZG53MGlOWlU1TTY4RUpGMFI5WTJKdUp6TFZmNElCSlBGSXJTeFFOZ3VtSENaOWpMeG9NSHRzb2l1elVLc2U0NFJ0YVlLSHh1SGlUXzBQUWZFYUFEeTZhOVQwZDlraEp5MXVpdV9FeXFj?oc=5",
+   "linha": "Operação Alicerce investiga indícios de fraudes e desvios de recursos públicos das áreas da educação e saúde",
+   "trecho": [
+    "A Controladoria-Geral da União (CGU) atuou na investigação que resultou na Operação Alicerce, realizada pela Polícia Federal (PF), nesta terça-feira (29/12). A ação tem como objetivo apurar a possível contratação de uma empresa de fachada para simular a prestação de serviços e viabilizar o desvio de recursos públicos em Aquidabã (SE).",
+    "A contratação feita pelo município que está sob análise alcança o montante de R$ 4,8 milhões. Os pagamentos efetuados envolvem recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e de repasses federais ao Fundo Municipal de Saúde.",
+    "As apurações iniciais realizadas pela CGU encaminhadas à PF apontam uma possível fraude em licitação, com desclassificação indevida do licitante detentor da melhor proposta. Além de direcionamento do certame, por meio da habilitação da empresa favorecida, a despeito de indicativos de irregularidades na documentação por ela apresentada. Também foram identificados elementos característicos de superfaturamento."
+   ]
+  },
+  {
+   "titulo": "Jerônimo Rodrigues nomeia Adolfo Menezes como conselheiro do Tribunal de Contas dos Municípios da Bahia",
+   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/29/jeronimo-rodrigues-nomeia-adolfo-menezes-como-conselheiro-do-tribunal-de-contas-dos-municipios-da-bahia.ghtml",
+   "fonte": "G1",
+   "fonteId": "imprensa",
+   "data": "2026-12-29T10:29:23.000Z",
+   "resumo": "Adolfo Menezes assume vaga no TCM-BA após nomeação de Jerônimo Rodrigues. Ex-presidente da Alba deixa a vida partidária após duas décadas de atuação no Legislativo.",
+   "imagem": "https://s2-g1.glbimg.com/YlwuPxPGUuifAsCu-IrWS4ciAhg=/1280x0/filters:format(jpeg)/https://s04.video.glbimg.com/x720/992055.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbURoVE5xR0hCSGUzVmd6bWtCaXRtM0I4VkM2X1gzaXk1dnhmdkhSQlVGaEFMNlZfaTIxR2dOZG5JWGVyY3Fha0dBRVpPeUtVVFh1dVhFamo2V1Nvckd2djVMaXRBZ3YtOVM5bUdRXzFWcXg1bE5HWW5aZGtWMU5jZUphVUQ2ejVzWEYtQUhabzdaWHJjb3NiSUtURlRJUWR1Ynh1cXB3VkQxVFQ3aDBEQ0Y4REtaRHhVTV81ZjR2dGhBTnJpRnhxS2xpeGFXYkJKT3N2U1NUX3dJRS1FSU9yX3RUcVN1RjAwNVdhRjIyc9IB_gFBVV95cUxPQ3ItUExWY0FhNzBsN0dyTHNrdUlDZFR5dlVUb0lCWmVBdWZkcFBNWU5iRUdJWXpjcVZFalY2bFVuQ2ZwRXpyamdhT0ZCQnJMamN3aWN5NXVKbFp1SjhESE1RNUowUVZGMWdnY1V6dGMtQ2J3dG1ab0lNcGNXQW5aU045SDNtcTVHazBNb05fb0tJSDcxc1N0RExPMFJUQW9kUm5kWkZ3Wnk4TGkyTVFOQWp5UEdpc2VIeExxTF9pcWxZZkItN09Vd2JsTUlTRTdjY2k5aEJfaVREcDJZQ2lGS0ZseEw5TG4yUmhnSGIwVk5pdGk2QUhjcU1BMlo3QQ?oc=5",
+   "linha": "Adolfo Menezes assume vaga no TCM-BA após nomeação de Jerônimo Rodrigues. Ex-presidente da Alba deixa a vida partidária após duas décadas de atuação no Legislativo.",
+   "trecho": [
+    "O governador Jerônimo Rodrigues nomeou o deputado Adolfo Menezes como conselheiro do TCM-BA. A nomeação foi publicada no Diário Oficial desta terça-feira (29).",
+    "O ato foi assinado na segunda-feira (28), oficializando a indicação da Alba. Adolfo se despediu da Assembleia em 15 de dezembro, após 2 décadas de atuação.",
+    "No TCM, ele ficará impedido de participar de atividades político-partidárias. Ele iniciou na política como vereador e prefeito de Campo Formoso."
+   ]
+  },
+  {
    "titulo": "Municípios recebem FPM nesta quarta-feira, 30 de dezembro; confira os valores",
    "link": "https://cnm.org.br/comunicacao/noticias/municipios-recebem-fpm-nesta-quarta-feira-30-de-dezembro-confira-os-valores",
    "fonte": "CNM",
    "fonteId": "cnm",
-   "data": "2026-12-28T21:47:07.000Z",
+   "data": "2026-12-28T21:57:01.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Municípios",
@@ -148,7 +195,7 @@
    "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-em-barreiras-realiza-mais-de-17-mil-atendimentos-em-2026-e-impulsiona-empreendedorismo-no-oeste-baiano/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-28T17:53:43.000Z",
+   "data": "2026-12-28T17:49:11.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
@@ -157,11 +204,24 @@
    "trecho": []
   },
   {
+   "titulo": "Sebrae em Ilhéus encerra 2026 com quase 20 mil pequenos negócios atendidos",
+   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-em-ilheus-encerra-2026-com-quase-20-mil-pequenos-negocios-atendidos/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-28T17:39:19.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1N3RGd2S28tTjFnc2RoRGFzeTVaVmdISFJvYVNrTUtHQjZQR1BQZDgtODJKM25CSFBqeGhUbnk4QzZVM2ZQWHliNGxSaDEwQU43aklOd0s5TzVNLThuSFJMbWQ4bjU5dmFGdFRZNWFkQkVESmpmc21xOGdMbHJNR29BTGJ4NHBZWU42LWVoQnpqOVNkX1ZyTzNPWjR0My1XS0JQLUZId0IydnBzSlpWLWY0QnVWZF8zLXl1bFdxSy16OXNPemQzag?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
    "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-28T17:19:00.000Z",
+   "data": "2026-12-28T17:23:46.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
@@ -257,14 +317,14 @@
   },
   {
    "titulo": "Teto do MEI pode subir para R$ 110 mil em 2027: o que falta para valer",
-   "link": "https://www.em.com.br/networking-e-negocios/2026/12/7560266-teto-do-mei-pode-subir-para-rs-110-mil-em-2027-o-que-falta-para-valer.html",
+   "link": "https://www.em.com.br/networking-e-negocios/2026/12/amp/7560266-teto-do-mei-pode-subir-para-rs-110-mil-em-2027-o-que-falta-para-valer.html",
    "fonte": "Estado de Minas",
    "fonteId": "em",
    "data": "2026-12-28T13:01:00.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS1NnUVZSQ1NNOEJPYV9FdU56d3ZIaWNRUmRMeEpFajQzTzhKVnpBRmI1eXJ0YmVKMmVEUXhVNjBsMS13dF9paWttbG1uYS1oN1pmZUNiTzVjdmV2bWlPYVBDWVhtcC1mdnJ6YmUyNWVRQ1poRDY3QllGZXI5NUo5UGpGUGM3Y3RFblBOY2laa05Ea2p5WTZVNldPYlBCYjhEVHZYZENsRkJOeG11WmRTOXBZSEV2UVRvTlJGYnJwU3FoWm1uV3R0R0hOM3hZbW_SAdQBQVVfeXFMTVI0elg5WUEzT2xfbXJWeFRBZjJrOGNjQXRpbHFMTHBRcE5tSG5HSDJYbTdndENYSGJwR0U0NXZobkgyamFrbVhHaVpDN0RuVzdMOVZjZWJyRFJJR3JDX2ZlR3pKOWR1RUtDWVpuendPWGlzNlhRak4tdlM1T1RhZUZ2djBrNFdRYW9oQ0lRTkJ0MHhjOWJaanBiNjZ4dmdBWjBNQ1ItOTN5cEhEcmZPaEFUNE5yTTlXSWR6VjFOYzNIUHBZQUp4TUFxYkJINXBCd19nM0s?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUjR6WDlZQTNPbF9tclZ4VEFmMms4Y2NBdGlscUxMcFFwTm1IbkdIMlhtN2d0Q1hIYnBHRTQ1dmhuSDJqYWttWEdpWkM3RG5XN0w5VmNlYnJEUklHckNfZmVHeko5ZHVFS0NZWm56d09YaXM2WFFqTi12UzVPVGFlRnZ2MGs0V1Fhb2hDSVFOQnQweGM5YlpqcGI2Nnh2Z0FaME1DUi05M3lwSERyZk9oQVQ0TnJNOVdJZHpWMU5jM0hQcFlBSnhNQXFiQkg1cEJ3X2czS9IB1AFBVV95cUxNUjR6WDlZQTNPbF9tclZ4VEFmMms4Y2NBdGlscUxMcFFwTm1IbkdIMlhtN2d0Q1hIYnBHRTQ1dmhuSDJqYWttWEdpWkM3RG5XN0w5VmNlYnJEUklHckNfZmVHeko5ZHVFS0NZWm56d09YaXM2WFFqTi12UzVPVGFlRnZ2MGs0V1Fhb2hDSVFOQnQweGM5YlpqcGI2Nnh2Z0FaME1DUi05M3lwSERyZk9oQVQ0TnJNOVdJZHpWMU5jM0hQcFlBSnhNQXFiQkg1cEJ3X2czSw?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -297,24 +357,11 @@
    "trecho": []
   },
   {
-   "titulo": "Pequenos negócios avançam nos pagamentos digitais, mas ainda enfrentam gargalos de gestão",
-   "link": "https://www.otempo.com.br/economia/2026/12/28/pequenos-negocios-avancam-nos-pagamentos-digitais-mas-ainda-enfrentam-gargalos-de-gestao",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-28T10:07:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTc1eFJmTU9NN3B1aGM2Vnl3NC1BT21vaUVyQkptRkY1UlY3S1NKMHUtR19wd1dJc19TZEVIZmRrVURWczBpWm9rTDQ1VkxVOHpxclhvUml5YTFoenRpbWYyNlBtUWl5N2VmNVJidUt4eC1RUzdKQlNlYjNnWW1lMnVsQ3hMLUprd1VTQTFHdDZEb0RVaU5SazRqRjAzM205TUYyM09VNS04Znk0OUR3UjVhNW9WdF92YWRpZ182MXhNN1EtRUpUb2dLYmRlTWc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
    "fonte": "Agência Brasil",
    "fonteId": "agencia-brasil",
-   "data": "2026-12-27T21:24:00.000Z",
+   "data": "2026-12-27T18:24:00.000Z",
    "resumo": "A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
    "imagem": "https://imagens.ebc.com.br/bvpvK8qG5DzyVL7DyAExVjIKpo4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_020120a84t47535212.jpg?itok=th9qNyMT",
    "tema": "Economia e impostos",
@@ -361,19 +408,6 @@
    "imagem": "",
    "tema": "Controle externo",
    "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0YtNDNwbXpwaXVVZ19mVUZpRkh2MEJUVWwxbmZmbVlkc1hRN20wTnp6eEMxWUdnaUIxbXYyVXdkcFRPZUtLWGtaUVRkcEREMXNtdkZvUURldGsxaDlYTXR6elFEZmRwUHpYUk9XTHhFWGJSeFltblJrbk5TNkZIMkVIV1lsSXgxYmRFWDJvMzNKZnFhemwtTnZBYkhLUGVsaGRnUDB0cUw4U2cxdkY2dU5lUQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "TCE suspende licitação para modernizar semáforos de BH após suspeita de irregularidade",
-   "link": "https://pordentrodetudo.com.br/tce-suspende-licitacao-semaforos-bh/",
-   "fonte": "Por Dentro de Tudo",
-   "fonteId": "imprensa",
-   "data": "2026-12-25T10:20:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kX0FITjVsY1NPa3dHS3dxRmNKR1B6ZkdxVE9LZG1VcFQwaEl0NUlQMTAzenZFS1o3Z25paEJ6Vjg1TEl6MGtBc3FfcnU4S2c4N1Q5cjRXZ1hfc0RqVVlGV3JUdE1WRkhQV2dkT1J3RWthcnRoaHc?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -439,6 +473,19 @@
    "trecho": []
   },
   {
+   "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
+   "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-24T11:03:24.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmw5dUVKNldvRC1mVk5QaWpUX3M4VGVPYThPZ1BFNzRwb2ZpTHZYM1kzUGpmSFllQXVBZlFxMTdYd3pBOTJzU0VzUnRGeERyajVvN0g0QTh1M0ZuU3NrZVJ0MFpOeVlmSzd0bnRJWWRDNGw1dndlajRPWEFDaTV6R2hLNmg3REU1WDV4S3Y0UElrN2ZKUDNkbGV0a3NfUms3eldEYjBSMC1oT3FtdkNieg?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
    "fonte": "Receita Federal",
@@ -449,6 +496,19 @@
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRnEtb2NWdjlxeDJMYUNCTDdhWld5RWsteWJ5bkd4OEtac1FSOW1RTHZqaHJVWC0yTzUzRW4ybVZPc1V1UTBOQ01nWFVWUUlkb2JYOEhpYlNjQ0VqSXFtZ0FIVTFZaDFJenZXOWRjMVJuamV2a1BSWVJpWk1ZenVSRVdXNzBOc1MxTi1CWkZvWVhIWXhsa3h3S3ZhU0ozbVN6Tm9ub1hYbG40N2cyc0wwdHRnMzdBNWlGRlNyNUFtWjlOaFJEaVNBU2NmZGhkbUZ3cHpXV3lybnFhcm5BbWxxT2NGVnpJajlBbk9Tb2xMU0lxUQ?oc=5",
    "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "TCE-MG barra licitação para modernizar semáforos em Belo Horizonte",
+   "link": "https://www.em.com.br/gerais/2026/12/7559016-tce-mg-barra-licitacao-para-modernizar-semaforos-em-belo-horizonte.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "imprensa",
+   "data": "2026-12-23T20:09:00.000Z",
+   "resumo": "Decisão ocorreu após denúncias de irregularidades no processo; Probabel afirma em nota que seguiu todas as regras de forma legal",
+   "imagem": "https://midias.em.com.br/_midias/jpg/2026/08/31/1000x1000/1_whatsapp-image-2026-08-31-at-08-30-53-67558692.jpeg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZG1CTWZFeW43QjJHVHhCaWFqYm1ROGhpZXduVHZ1Y1VScktyTllMUWk4eDJ0ZWdFSUdPcG0zbUxKZ0VEM3VJX2p5eHFzdHltR2xZZ0JaN3BndGtac0N3REgxMkpPajctcDZEMVQ2aDRfYjJLaFlsdUN1Tkx6TFpDdlYtNnFMcTdPM2FsMG9IUE5qSHBUemN3MVRPY3QxWWdOLVptNVhEdmMxd3VVOFNyN3ZIOEtrMlHSAbwBQVVfeXFMT2Y4c1BoNzRObTdtN1NBWWJIdHFTLUsyOFRhM1VzRHhDTUwxWDNMU24tLWNtMkE1NEd0SWllemVWa3pJOVk4NHJZdTFBaWhkbHN4N2FmOXBUVkZ4ZG9UUGo2d1Qta1hKaFpFQjM3TzNzMTJ3ZDJicFY1Z3NIMVJWbG0xbkdVa3Z2eTdPVFB1QlR3QXAxcEJMTEtwWFExVW5zb3NiTjhEQVpzSVRkYnVaWUJiaV81VFhWeUc1ZW8?oc=5",
+   "linha": "Decisão ocorreu após denúncias de irregularidades no processo; Probabel afirma em nota que seguiu todas as regras de forma legal",
    "trecho": []
   },
   {
@@ -634,19 +694,6 @@
    "trecho": []
   },
   {
-   "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-22T13:42:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUNLZlNjeHhVYW1uLU9jeVA3RWJ3eHd1R1pqcW1BWkF2WmFJbGhuRURnSjc4dkN6SUxhdDhmYjNNUXRwRXp1dW43S3V4eFAxLVNKQTNxanlKODZmS0FDYTBZV0ZEQlY2Ykl2VkhYd1FNbTRzMmdBVHhFRTFWbWlPUmpDclNxM2R1OGJ1Q0llZkRCd19oSUFtM3pTdnJ3Wl8xQ25xeHpacjQ4Qll6RXJEV0Z4TklrQzBEeUhJUzFmNXVNMTVvVngw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "GloboNews: Vice-presidente do TCE-SP fala sobre fiscalização de emendas parlamentares",
    "link": "https://atricon.org.br/blog/globonews-vice-presidente-do-tce-sp-fala-sobre-fiscalizacao-de-emendas-parlamentares/",
    "fonte": "Atricon e IRB",
@@ -794,19 +841,6 @@
    ]
   },
   {
-   "titulo": "TCU lança guia sobre o uso dos recursos dos Precatórios do Fundef",
-   "link": "https://atricon.org.br/blog/tcu-lanca-guia-sobre-o-uso-dos-recursos-dos-precatorios-do-fundef/",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-12-17T19:21:37.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGxsQXBDUzY1c0Vvd2RHN1ZrWlNpZThnMVJXbjRXTFphak1sbFRzYjE4OVJjSTFBY3JxcVRsc2g1UlRmbGx4TnJqWWpjZ01kNE5FdEMyQVp1aV9JVlRZMzM4Y3ZiNHZmdWNfMkZUUW1Yak9FMGJOdENtSWxzVFZxblRna1BXcGlhdW1kYUZQdm9DVzMySXFtT2dB?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "CPI do Fundeb terá auditoria independente para examinar recursos de 2018 a 2024",
    "link": "https://pocosja.com.br/noticia/politica/2026/12/17/cpi-do-fundeb-tera-auditoria-independente-para-examinar-recursos-de-2018-a-2024/",
    "fonte": "Poços Já",
@@ -824,29 +858,6 @@
     "A decisão permite a retomada da instrução do processo de Licença de Instalação pela Feam",
     "Início da temporada capricorniana estimula a organização da vida, enquanto a lua em Gêmeos movimenta a comunicação e as relações."
    ]
-  },
-  {
-   "titulo": "Senado avança com regulamentação do Conselho de Gestão Fiscal",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeVlvVmlpc2JqZzduWEk1ZzFJVl9UcnRvS0pJOVVHT3BIV3p4Mm9lMWVQNE5WSWc0R3E5SU1naFRQX2JVbVV5U01rRS1lRWVKNGlVMVpUdGQtUDF6WDEzMU5IekJVSGtyOUtQaXQ0ZnNWaHJpRWtpVHN3dGpiNlVOVjA4WjRHSzFaaWtuaV80elJrcGI5NG9KWkRadWhqUzRTbzczcHZsNjQydw?oc=5",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabilidade",
-   "data": "2026-12-17T17:30:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
-  },
-  {
-   "titulo": "Ajuste fiscal demanda atenção especial dos Municípios no orçamento de 2027 da Assistência Social",
-   "link": "https://cnm.org.br/comunicacao/noticias/ajuste-fiscal-demanda-atencao-especial-dos-municipios-no-orcamento-de-2027-da-assistencia-social",
-   "fonte": "CNM",
-   "fonteId": "cnm",
-   "data": "2026-12-17T16:24:47.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Orçamento",
-   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelBnMWtOdFFZUERERldpTG9RaGUyZENNaUdBQ3NpaHZibkxtRV9TT3VMMkNVSVVfcy1qUy1CTWNPM29rWjljLTVQNmpFdXpUcnExWmFNWmdSRzhLSGJSbHQ2ZkY2WVFpb3o0U2IzalhQVWlBS0NITThrSmNxT1hxdXktWXN4V2RKeGJjcGdHQW1FcmJLc3E5am9xZU01aWpDel9sY2YwZDQ4X2w5Qmo1Q1VicVV2SlppZmZUcDZnZmRRVXVPR25LcmREV2E0TkRaQXc?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "CGE-MG consulta população sobre prioridades de auditoria para 2027",
@@ -913,20 +924,17 @@
    ]
   },
   {
-   "titulo": "As operadoras de saúde devem destacar IBS e CBS nas notas fiscais? — Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/dere/dere/6-perguntas-sobre-setores-especificos/as-operadoras-de",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-17T08:00:00.000Z",
+   "titulo": "Comissão aprova regulamentação do Conselho de Gestão Fiscal",
+   "link": "https://portalczn.com.br/noticia/39491/comissao-aprova-regulamentacao-do-conselho-de-gestao-fiscal",
+   "fonte": "Portal CZN",
+   "fonteId": "contabilidade",
+   "data": "2026-12-16T18:53:00.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaFFWOFI3eDlKdEFmLVFVUms2bk9iSFY4VlZPLTZETFN2eDZtcTJseDV5ZzZjaVZxdTVfWEJJR0Vya1NrY0xoMnk0NGxNTUxUQll6MWVtRWZqUGZXaVV1cFJtVEVnS3NoejZlZ0ZfWDZvZDhrY1R4eHdsNDJJLW13Rmg2UU1YNGROb2JPb0gwcmI0RTU0NWZYZ2NZWVNCQThVNjN2WDcxbHplVVNTNnd1bnBWMTJnWUc5dk44emRnLVl2b2hTa0VyUHlNckg4cXlGNzduVUV4bGN4Y0RjSC1tNm5ZcEI?oc=5",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmtzRDFqcms3NENUb3NoMWlVQ2pXZXpTa3VQdnh5bGpPUjNseTRQYjNwSVUzWXcwdEN3SU9GeUxCZUpSWXBUOFNOUm9Ld1RreEZVSHRDX0xieFhKVldWNkxrazd5Z0tNc3ZsdnRsMWV2ekJYOU1EeVc2ZGE2NHg3RGVjcnpqRTc5WVAtbzVWSGlFOTdSUW1OSDJxSGV5MHc?oc=5",
    "linha": "",
-   "trecho": [
-    "Não. Para as receitas sujeitas ao regime específico, a apuração é consolidada na DeRE. O destaque em nota fiscal é indevido e proibido.",
-    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
-   ]
+   "trecho": []
   },
   {
    "titulo": "Sumário Executivo traz análise sobre Custo Brasil no setor de telecomunicações",
@@ -972,21 +980,6 @@
    "g": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZFdIcWRKeF83Q2ptZnhXZUZwRHhtZDI3bXYzWjk1ZGFyLTYwQTd0X0d6aDlURG15MGJXRGJBWXBjXzEyQVViamJzX0NBeGFCR1psRDlEbTlLb1pZME05ZEdCVl83cmIxLVZzNWd0SF9fcm9BdGtsczY5UzBYUllzRXYzR0w5RVV3YzE3M0RuNkFtUER4YzA2QUp6Y1hCNEtmVnN1S0NIcFRfeVVoMmtJc09wRkNibXF1el9qV0xnVmprem53UThVODROa1Q5QmtNbzVSWWxoZG5zSmRFTEE?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "CGU e PF apuram suspeitas de irregularidades em licitações em Roraima",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacoes-em-roraima/54556725559_b6544bab85_k-1.jpg/view",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-16T12:25:00.000Z",
-   "resumo": "Entre os possíveis problemas identificados pela CGU estão a flexibilização de exigências de edital e aceitação de documentos vencidos. Foto: Kenzo Suzuki/CGU.",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-apuram-suspeitas-de-irregularidades-em-licitacoes-em-roraima/54556725559_b6544bab85_k-1.jpg/@@images/1fcb1d69-34bd-485e-a772-52ff8ee92100.jpeg",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMWdlYzN2LS1wdGdCdDluRUxMN0FRNDg0VVpjTEprUnBWeFdVOVcxNThaNnByY24xdWpqVFpoNEdzdDNRZXQwYmZwMG9yUDdXUlJFeFpGUHNUNnNySjRsN2IxYlBfV05WSHZiN01TSzdhenBKSjNvbkd5TXdmNUNOVldRNW9wYlhJMWdXc1ZZTmF2LWdWc2hTcXdxWFFkc1FlanphVjh4ZTFQLXd0VVFlQ3JfM2pWRzBuLVRlT0JsY2dlUk5fN1FQbGRTbm1lZXE0TURZWXVWNE04Y0dra1ROSW1oQUdSemlTTXBQQU5PbGd2Zw?oc=5",
-   "linha": "Entre os possíveis problemas identificados pela CGU estão a flexibilização de exigências de edital e aceitação de documentos vencidos. Foto: Kenzo Suzuki/CGU.",
-   "trecho": [
-    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
-   ]
   },
   {
    "titulo": "Brasil na ONU fortalece integração do controle e amplia alcance das auditorias",
@@ -1389,15 +1382,15 @@
    ]
   },
   {
-   "titulo": "Repasse do 1º decêndio de dezembro do FPM será creditado na quinta-feira (10)",
-   "link": "https://cnm.org.br/comunicacao/noticias/repasse-do-1o-decendio-de-dezembro-do-fpm-sera-creditado-na-quinta-feira-10",
+   "titulo": "Conquista do movimento municipalista, 1% extra do FPM de dezembro será creditado na próxima quinta-feira (10)",
+   "link": "https://cnm.org.br/comunicacao/noticias/conquista-do-movimento-municipalista-1-extra-do-fpm-de-dezembro-sera-creditado-na-proxima-quinta-feira-10",
    "fonte": "CNM",
    "fonteId": "cnm",
    "data": "2026-12-09T08:00:00.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVERudGdfRElYTWplOGJuT3BwcVI1YVJOdHVwMUZ2cTJPeVdyWXIyZnl0eVlSOUFldGVhU3o3M3NsejNNU2RDUHUyaUN2NXVyVXhsSk1uazl2RDR1UW9kaDZIenJteFZOZGg4dEZVQ0RkeFMzZHBIcmVpTV9Jekl0XzVLRExVNzVycDhoX01OZy1UajdKMVlJUFRDeTNXcm41NWFZYkJkeVVzWlAxaC1ST2x5a0toQQ?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1NPellNbW9jRzBXTjk5cDV6SHpVelQ5WjZleDExclV2dkVZSDhNTmZkMFRaQUNxUG5BbWJyZy1JSDFQM3lrZFZpUFhBT3ZKaF9qaUpONHNCZ25WXzZ2MS1NbnB6YjdIYVBZaG9fdUxkM2VfNEg1MmFqLXNWR1VrYjJueHh6Nm9UUmZMYmNIN01hNzZVelMtUWQta0FFWmFxTkdxYzJTNnVSNE5YWThtRUF4V1ZUTkh6aUZuNWliYjNyM2lCY2l3X3pkMUdkSVdfV0xOTlhKWWE0YmZid1E?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -1413,21 +1406,6 @@
    "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUhUWVoyejU0aGdBT0dIZE5wY3d2eVJyamttaXNSMmo1WWtzeVRBRk54OVhIR2xiM0FBaVJUeV9iMEQ4a3BLaXI4Uk5DQkZiUXNiNDZKaXF6dmNfN2Z0MDc1ZUwwUERqVUVOcUdQc0o4UTVjWlotbVZLc2c3MVBiZzVYeGpaNDlrem1FV21yVmk4Q0RtcUFKRWxwcWJnS0RHQ2FiR1ZQSFB1bTA?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "CGU disponibiliza painel Integridade em Dados para ampliar transparência sobre iniciativas de integridade pública.png",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/view",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-07T20:48:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica/cgu-disponibiliza-painel-integridade-em-dados-para-ampliar-transparencia-sobre-iniciativas-de-integridade-publica.png/@@images/5662d713-7feb-4787-8e88-cdb5e1d8dba0.png",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMioANBVV95cUxQT19nZnVTSkFQTWg5WkQ0aTAwbDMxdmtnSDV6RkFhTUdLUmVKSXpkSlVneG1Ub2JmZFEwOEtqV2lBT0RsM3FZSUtZRjFPak9vZktaWXRINlBSNFVKM3VwNHljOC1lb3pVU0VldmRfdVY1ZjV5NzJza1o5aUdBMGs1ZHBrVjdmSWZvaUYxdWZrNTdhOFBUeFU0cy1jMU5vOE5mT181clNseHprZnhsS0JIOXo5TEZXWTA2bUwwaG5USzhCVlNMYnJveVNRZ0R1Zm5xT0I0b1hKeEtSSElVYjBRSi10NEZvOXk0YTZmSWxsZHhnQlk1WHd1anp4YmsyUlBKSkJBTTFYU0t4bHZFYTZ1WGhSU01QSDNtQjhPcDJVdTdPLXRFUkd6LVVEWm5LNmFOLUI4eE9lb2V1eTY0em1Td2loUHd5X1U3elppSnhpazFwZjRyZFJhTElWeWVMU1Y1MXJrTlowMGl2WVpnZjVpTlRuN3J0SG5UTVBLejhtQ19RbG1ic2h4d3BfMm5leldvZmhlNW8zYlpPU1JZQ0ZMUQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
-   ]
   },
   {
    "titulo": "Diálogos com TCU discute desafios da fiscalização do mercado de bebidas",
@@ -1535,6 +1513,19 @@
    "trecho": []
   },
   {
+   "titulo": "AMM publica Nota Técnica Orientativa sobre artigo 41-A da LRF",
+   "link": "https://portalamm.org.br/noticias/amm-publica-nota-tecnica-orientativa-sobre-artigo-41-a-da-lrf",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-01T20:10:47.000Z",
+   "resumo": "Portal de notícias e serviços da Associação Mineira de Municípios.",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lEckJIcG9uUlFLTkRNWEY4VGwyV1JFNHFoZUc2emFRclVxdU5Sa0NUMTlEbjFjdDN4akpkV1d6VXYyVzNUT3B4UWhJMWdqT1JUTGpjMHdaZnhMOVJHMURpbVl3dlB3SnpfTUoxcC1VQmpSQzZtQnNNa3FvNUhDUS1OX2pDN0dsejRRelNoM3p1Y004WlFLa3lWSQ?oc=5",
+   "linha": "Portal de notícias e serviços da Associação Mineira de Municípios.",
+   "trecho": []
+  },
+  {
    "titulo": "Mais produtos recolherão o ICMS por regime de substituição tributária",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/mais-produtos-recolherao-o-icms-por-regime-de-substituicao-tributaria-40845",
    "fonte": "Agência Minas",
@@ -1561,6 +1552,19 @@
    "trecho": [
     "O Governo de Minas anunciou, nesta terça-feira (1/12), que vai pagar o 13º salário dos servidores do Estado – ativos, aposentados e pensionistas – no dia 18/12, em parcela única. A confirmação foi feita pelo governador Mateus Simões, por meio de suas redes sociais. “Esse é um direito do servidor, mas que foi descumprido durante anos e só voltou a ocorrer porque, desde o primeiro mandato do ex-governador Zema, trabalhamos muito para colocar as contas em ordem. Sempre vai haver quem reclame sem ter feito nada, mas essa conquista ninguém tira: salário em dia e 13º pago em dezembro, como tem de ser!\", afirmou Mateus Simões em sua conta no X."
    ]
+  },
+  {
+   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
+   "link": "https://atricon.org.br/blog/uniao-e-fortalecimento-do-controle-externo-marcam-encerramento-do-x-encontro-nacional-dos-tribunais-de-contas/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-11-30T16:58:25.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
@@ -1679,6 +1683,27 @@
    ]
   },
   {
+   "titulo": "Lista provisória para especialização em Finanças Públicas é divulgada",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629385",
+   "fonte": "TCE-MG",
+   "fonteId": "agenda",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629385.jpg",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1hHUVpLc3doV0pNeE5QQWJZTWlhbzVVVlNSR3ZfQXpFWHFXcTdXdGJiUzJrcGl2cVN5N1JqX0NKZ1p6MUdSd0FGd0ZqZklIQzR0VlJ1dV9kMzZMeGcxVVhibmVtWm9aRUhHS045ajY0ek1Ub2w4OU92V05EbHNrX0xLUEM5YUVIMUpPQlhkcDdYbDd3Sk1TTXl4MXVHaDJnaVVBQXZsc3lfSkVjVzV6SC1wTHZTSGNDVjFr?oc=5",
+   "linha": "",
+   "trecho": [
+    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
+    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
+    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
+    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
+    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
+    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
+    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
+   ]
+  },
+  {
    "titulo": "Curso Reporta+, da Abraji com a Atricon, recebe o Prêmio Transparência e Fiscalização Pública 2026 na terça-feira (8)",
    "link": "https://www.abraji.org.br/noticias/curso-reporta-da-abraji-com-a-atricon-recebe-o-premio-transparencia-e-fiscalizacao-publica-2026-na-terca-feira-8",
    "fonte": "Abraji",
@@ -1787,19 +1812,6 @@
     "Mestrado Profissional em Ensino de Ciências abre seleção para turma de 2027",
     "A Coordenação do Programa de Pós-Graduação em Ensino de Ciências – nível mestrado profissional (Mpec) publica edital para ingresso na..."
    ]
-  },
-  {
-   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
-   "link": "https://atricon.org.br/blog/uniao-e-fortalecimento-do-controle-externo-marcam-encerramento-do-x-encontro-nacional-dos-tribunais-de-contas/",
-   "fonte": "Atricon",
-   "fonteId": "agenda",
-   "data": "2026-11-30T16:58:25.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Encontro Estadual da Mulher Contabilista > REFORMA TRIBUTÁRIA > OPORTUNIDADES > PROTAGONISMO > LIDERANÇA",
