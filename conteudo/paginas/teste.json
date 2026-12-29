@@ -1,0 +1,117 @@
+{
+  "v": 3,
+  "pagina": "teste",
+  "atualizadoEm": "2026-12-29T22:57:12.881Z",
+  "blocos": {
+    "sec:nova-1|k4": {
+      "v": "Gestão pública feita com proximidade.",
+      "o": ""
+    },
+    "sec:nova-1|k5": {
+      "v": "Conte em poucas linhas como a WFA trabalha, para quem e com que resultado. Troque a foto ao lado por uma imagem da equipe ou de um atendimento.",
+      "o": ""
+    },
+    "sec:nova-1|k6": {
+      "v": "Fale com a WFA",
+      "o": ""
+    }
+  },
+  "imagens": {},
+  "estilos": {},
+  "listas": {},
+  "secoes": {
+    "ordem": [
+      "nova-1"
+    ],
+    "ocultas": [],
+    "fundo": {},
+    "espaco": {},
+    "novas": {
+      "nova-1": {
+        "modelo": "tela",
+        "tema": "papel",
+        "W": 1180,
+        "H": 762,
+        "els": [
+          {
+            "id": "k1",
+            "t": "forma",
+            "x": 671,
+            "y": 298,
+            "w": 450,
+            "h": 440,
+            "s": {
+              "bg": "var(--gold-200)"
+            }
+          },
+          {
+            "id": "k2",
+            "t": "imagem",
+            "x": 418,
+            "y": 45,
+            "w": 450,
+            "h": 440,
+            "s": {
+              "fit": "cover"
+            }
+          },
+          {
+            "id": "k4",
+            "t": "titulo",
+            "x": -180,
+            "y": 158,
+            "w": 500,
+            "h": 99,
+            "ha": true,
+            "s": {
+              "fonte": "titulos",
+              "fs": 46,
+              "fw": "700",
+              "lh": 1.08,
+              "cor": "var(--navy-900)"
+            }
+          },
+          {
+            "id": "k5",
+            "t": "texto",
+            "x": 70,
+            "y": 330,
+            "w": 470,
+            "h": 82,
+            "ha": true,
+            "s": {
+              "fs": 16,
+              "lh": 1.7,
+              "cor": "var(--slate)"
+            }
+          },
+          {
+            "id": "k6",
+            "t": "botao",
+            "x": 333,
+            "y": 492,
+            "w": 230,
+            "h": 52,
+            "href": "/#contato",
+            "s": {
+              "fs": 12,
+              "fw": "800",
+              "tt": "uppercase",
+              "ls": 0.12,
+              "al": "center",
+              "va": "middle",
+              "cor": "var(--navy-950)",
+              "bg": "var(--gold-500)",
+              "p": [
+                0,
+                22,
+                0,
+                22
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
