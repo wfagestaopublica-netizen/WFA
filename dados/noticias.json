@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-29T21:16:12.885Z",
+ "atualizadoEm": "2026-12-30T02:44:10.399Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,35 @@
  ],
  "itens": [
   {
+   "titulo": "Prefeitura de São Sebastião fortalece gestão fiscal, transparência e fiscalização em 2026",
+   "link": "https://bomdiaguarulhos.com.br/noticia/88062/prefeitura-de-sao-sebastiao-fortalece-gestao-fiscal-transparencia-e-fiscalizacao-em-2026",
+   "fonte": "BOM DIA GUARULHOS",
+   "fonteId": "contabilidade",
+   "data": "2026-12-29T23:27:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSV9ZeVBEYXh5TzNLZWRsX05zaEdkVm5uN0VLT1RlcFlkSTdsdExIemd3Rk12Y0V6dFdSeklJZmZaWDhHVG56RExKNkJMWDhpeGtIMGlacGpGVEJhU3pOYko4T28tMVpTUk5kTkJMNV9kRkJnR3djblVIUlUyTlVEVFgtSEY3cWFJR0tIM0N3YnMySmtnNkY3MV9rT1pSWERlakZPOV84cWVaMDhBdmFOQUt6cnhxR1VJdzk0MG1jZWxaRDdJOE55Smw0UFRoUQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Margarida Salomão defende gestão fiscal e projeta entregas para 2027",
+   "link": "https://www.rcwtv.com.br/video/margarida-salomao-defende-gestao-fiscal-e-projeta-entregas-para-2027",
+   "fonte": "RCWTV",
+   "fonteId": "contabilidade",
+   "data": "2026-12-29T21:42:00.000Z",
+   "resumo": "",
+   "imagem": "https://img.youtube.com/vi/uchGUbtXCb0/hqdefault.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjByRjB6N1JCR1hCc2pRS1dtNmNPNlBMR1UtZnlSSFlnRzhfMUhWRjFLeGZCazVCVVlsdmdHUHN6ZDZ6enlWRmRGWDdwZGNsbm12WHlyRGhYZDhCNlpYeWR4WHlWN1pQS1YycnJmcmVTXzJiX3RoOTNEWDdjaHpsaTU2NXBYUkUyREQ1dldIbnB5dmQwWDVHN2xobHUyeWds?oc=5",
+   "linha": "",
+   "trecho": [
+    "Adicione nosso site às suas fontes preferidas para acompanhar nossas notícias. 📰",
+    "A prefeita de Juiz de Fora, Margarida Salomão, defendeu a política fiscal da administração municipal em entrevista concedida nesta terça-feira (29). O objetivo central do governo é equilibrar as contas públicas e zerar o déficit de R$ 169 milhões projetado no orçamento para o ano de 2027."
+   ]
+  },
+  {
    "titulo": "Gestão fiscal em Vitória vai mirar na inovação e equilíbrio",
    "link": "https://esbrasil.com.br/gestao-fiscal-vitoria-inovacao-equilibrio-2027/",
    "fonte": "ES Brasil",
@@ -115,15 +144,15 @@
    "trecho": []
   },
   {
-   "titulo": "Imposto de Renda: LCI e LCA emitida ou adquirida neste ano garante isenção, que será extinta em 2027",
-   "link": "https://www.otempo.com.br/economia/2026/12/29/imposto-de-renda-lci-e-lca-emitida-ou-adquirida-neste-ano-garante-isencao-que-sera-extinta-em-2027",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T18:06:09.000Z",
+   "titulo": "Regime tributário: quem pode optar por cada modelo?",
+   "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-29T18:00:01.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcEM3bHE1MEY0T3ZJaTR0VzR5WHIxXzJYcU1qbm9MdU44X1dlTmFZRU1TZTk2TkdQeVM4S2NoV0wzU0RDaTFtUW5XOXdIcTk4eXJkaHJRbldBb2cxd3N6Q25DVHBlbXhWT1Y0cnk2azlVNFJOekE1Qjc0SmhSZHo5c1A5aWc4Y3RTQkU5V1BIRmFqM0xxazc1Rk94QzlfNFhJQ1ZVNVNYLXF0S3dhMGwzcDBOMmxUYnhIYm9VZXlVQ2pDRU5LT242U3plNWVsMGxrVmpPYkRuaHlnOUNk?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZIaFQzc1JNa2ltdW9QQWdlSW1OeXpKeUhCbkZRZWpJQlM3eks5SkFRWi0tWlFIU0tmY1Rab3NuLV9xbFUtdTJLMW1YcVB6LVE5OGhoV1lmQ2kzRDFOMlRQWjltS2QzZF9tU1ZhZlM3YldOQkRuUjhKME1GV0JqTFNMNE96d2I4NFliSXpkT0NTTXlqSTJ5bFRn?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -203,6 +232,19 @@
    "trecho": []
   },
   {
+   "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-29T16:18:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYzNNZHYtUEhSOU93cTZ4eGVqTjI4QUNScDFSZmVUa1FxNFVYSWR0QUdCenNYb3BERUJISUEweFNCQkF1LWxHeHVITTdkaFNhbXNvQ0ZhS196VV9BbVIxZkxyb2s0RjAxWTFoTFNuUnJxRVpWSGdoQTFBZnA4U0hSWm11cFJ6c3VmalhFSl81cHJxclN2UWFfNUxnZjFZYS1QTk13MlB2bG1aMkxQS2VkejN6YmNlNVNiTTI4b0JBTUtmb2pVbXh6alRuV0Q5eE5FeFRyM0ZaR1RRc2dOZjNneFRVSEs?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "IPVA 2027: calendário de pagamento em SP começa em 11 de janeiro; veja prazos e descontos",
    "link": "https://www.otempo.com.br/sao-paulo/2026/12/29/ipva-2027-calendario-de-pagamento-em-sp-comeca-em-11-de-janeiro-veja-prazos-e-descontos",
    "fonte": "O Tempo",
@@ -229,34 +271,30 @@
    "trecho": []
   },
   {
-   "titulo": "Desemprego nunca foi tão baixo no Brasil, mas um grupo de 4 milhões tem renda média menor que o salário mínimo",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXNTeXhiVEJ1VFZwcW1WT3FKQktUUkxnTTFaZlRPZzlxYUlZU3d2aXZtdTR6M3prZlMwcElSLTVHV0NwTEhIUUNMblU4clZkcXZ5ZVdQbGtBNDYwcHRJY0pxd3UyaHZrLWc1QWJkWXY1aElVenNTSjFod0FXaGgzejBaYzBhR19ZUTVkamFybE9tNFVMNmhnQ2FsTU44R0tZVTlRNlJmN2EyMnFlekt3SE9SYV9sbEJKZnBwWjd0XzFadjRqNkhaZVFIMWE4b00?oc=5",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T15:14:04.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos"
-  },
-  {
    "titulo": "Tudo Sobre bonus-por-desempenho | Contábeis",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sMmV0b1h4TGhlZmFmNU4yZkNqZmptUGRUZC1jTXFOMGlncEtlUTdXcjdrQ1ZTOUtISlBWSlhMaXNoekp4S1VubGNBRkNpcW5NZDI3RVY5eGlfSnloVDZsY0NkT3h3N00wSU9PSQ?oc=5",
+   "link": "https://www.contabeis.com.br/tudo-sobre/bonus-por-desempenho",
    "fonte": "Portal Contábeis",
    "fonteId": "contabeis",
    "data": "2026-12-29T15:12:38.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos"
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sMmV0b1h4TGhlZmFmNU4yZkNqZmptUGRUZC1jTXFOMGlncEtlUTdXcjdrQ1ZTOUtISlBWSlhMaXNoekp4S1VubGNBRkNpcW5NZDI3RVY5eGlfSnloVDZsY0NkT3h3N00wSU9PSQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "IBS-CBS-Alíquotas - Tributos Federais",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSl96NTFoc19xRTRTZk1fRkdlbXVjYzcwUXpSY3pnaVZSVDd1UFRPcEEwTmZqam5KZWp6VGlRVmlWcVZHUWs0VDRTX1pPSTJOQ0V5X1VwQnBHWFIteS00ZGhHOERsNWNDY2RTdkdYVzRzeFY0cW0zUUc4cEt4N0NtUzhfQlNzeDQ?oc=5",
+   "link": "https://www.contabeis.com.br/forum/Tributos%20Federais/416475/ibs-cbs-aliquotas/",
    "fonte": "Portal Contábeis",
    "fonteId": "contabeis",
    "data": "2026-12-29T15:01:33.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos"
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSl96NTFoc19xRTRTZk1fRkdlbXVjYzcwUXpSY3pnaVZSVDd1UFRPcEEwTmZqam5KZWp6VGlRVmlWcVZHUWs0VDRTX1pPSTJOQ0V5X1VwQnBHWFIteS00ZGhHOERsNWNDY2RTdkdYVzRzeFY0cW0zUUc4cEt4N0NtUzhfQlNzeDQ?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Reforma Tributária tem 37 pendências em aberto, apontam entidades",
@@ -273,13 +311,16 @@
   },
   {
    "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdThsZXpmRnhHWnBNMFVCZjhWTjFmUHFyUVpWTDltYXJWdWpmSGlVaXFEQzBaYVMwOFZjZktiSjFrelpiZFZiYVVMN3ZIQlB6QThqUDJoQ1preVZsZmhVOV9KMXVzbTI2a1lic0V5dDI5ZlVWaFVJb2w5T2FlRksyaUstTUtiUkVYSFkzeUR4ZV8zb0pqY1hWM2pqNmw3NVNkdTF5MmFJMVNISjBzRm9XZg?oc=5",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-29T11:48:32.000Z",
+   "data": "2026-12-29T11:49:03.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos"
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdThsZXpmRnhHWnBNMFVCZjhWTjFmUHFyUVpWTDltYXJWdWpmSGlVaXFEQzBaYVMwOFZjZktiSjFrelpiZFZiYVVMN3ZIQlB6QThqUDJoQ1preVZsZmhVOV9KMXVzbTI2a1lic0V5dDI5ZlVWaFVJb2w5T2FlRksyaUstTUtiUkVYSFkzeUR4ZV8zb0pqY1hWM2pqNmw3NVNkdTF5MmFJMVNISjBzRm9XZg?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "CGU e PF apuram suspeitas de irregularidades em licitação de município sergipano",
@@ -470,19 +511,6 @@
    "trecho": []
   },
   {
-   "titulo": "Teto do MEI pode subir para R$ 110 mil em 2027: o que falta para valer",
-   "link": "https://www.em.com.br/networking-e-negocios/2026/12/amp/7560266-teto-do-mei-pode-subir-para-rs-110-mil-em-2027-o-que-falta-para-valer.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-28T13:01:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUjR6WDlZQTNPbF9tclZ4VEFmMms4Y2NBdGlscUxMcFFwTm1IbkdIMlhtN2d0Q1hIYnBHRTQ1dmhuSDJqYWttWEdpWkM3RG5XN0w5VmNlYnJEUklHckNfZmVHeko5ZHVFS0NZWm56d09YaXM2WFFqTi12UzVPVGFlRnZ2MGs0V1Fhb2hDSVFOQnQweGM5YlpqcGI2Nnh2Z0FaME1DUi05M3lwSERyZk9oQVQ0TnJNOVdJZHpWMU5jM0hQcFlBSnhNQXFiQkg1cEJ3X2czS9IB1AFBVV95cUxNUjR6WDlZQTNPbF9tclZ4VEFmMms4Y2NBdGlscUxMcFFwTm1IbkdIMlhtN2d0Q1hIYnBHRTQ1dmhuSDJqYWttWEdpWkM3RG5XN0w5VmNlYnJEUklHckNfZmVHeko5ZHVFS0NZWm56d09YaXM2WFFqTi12UzVPVGFlRnZ2MGs0V1Fhb2hDSVFOQnQweGM5YlpqcGI2Nnh2Z0FaME1DUi05M3lwSERyZk9oQVQ0TnJNOVdJZHpWMU5jM0hQcFlBSnhNQXFiQkg1cEJ3X2czSw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Prefeituras terão de observar novas orientações de contabilidade pública a partir de 2027, estabelece Tesouro Nacional",
    "link": "https://portalacre.com.br/2026/12/prefeituras-terao-de-observar-novas-orientacoes-de-contabilidade-publica-a-partir-de-2027-estabelece-tesouro-nacional/",
    "fonte": "Portal Acre",
@@ -514,14 +542,32 @@
    ]
   },
   {
+   "titulo": "Novo salário mínimo de 2027 sobe para R$ 1.743; veja o que muda na renda",
+   "link": "https://www.em.com.br/economia/2026/12/7559822-novo-salario-minimo-de-2027-sobe-para-rs-1-743-veja-o-que-muda-na-renda.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-26T17:37:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNURadG1Dby1nYXQxNktLT3I3ZEdBZjNXSlAxbUpjcko0bDVFb2JNNmlKRzg4V0xYZ1M5QkRSckw2OGJ2dzhIQ2dBcG1hSXdwMTBKeEk2STBnc1pUaS1pdDR4YzFaVUh5bTZ6S3pnckVlalRWUFk5T2U3Vld1dmhMX3g4dUxaVVROemlLWFB4Q2pTb1lwX1hZOUlWUEZCMmNkbzFJbFBmeGQtbThQNzdOWkRpdFYxSzlqODlXd29WcmTSAcYBQVVfeXFMTllYS1QzTC1mZzltelY0RXBCUlVwcnRHcU9ORl9fTlJKYmphcUlYVUdPbllISWJsQ2ZORHdNYlN2aWwtLTNENDRFblFZZjFfLWdRcnlCRzJjNUNiMGk0S1JGTWpCcFNhMnVDUWptSjNheWFORHlNa2tCakVQODNRdG82UU9fZTBOX0tiYmUxSGU4Y1RmV0VLenpkYlRIZUlSdHJqZnA4UVZDbHJ6N2JNeTRMYWY2WUxvZDNFMVBlRUJwbjM0LUpB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Gilmar Mendes rejeita ação do PL contra gestão fiscal da União",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkxkVGgxbk1udFdRNHRuTlBDRmZSVXNSN0dvcWp4Ym5NRHZ4YVNLQU9hWDRrY0hrZTNyeVlGUkZsUzFRUEU4MGtpb3psa1lma3lYUHRQQ2puWHRKQlVTLXRlRUUyZlVYY3F0UGNVVW1zcFlnZklfSDB5aGRMWEMwUFYyOWpkaTRh?oc=5",
+   "link": "https://www.esmaelmorais.com.br/gilmar-mendes-rejeita-adpf-1305-pl-gestao-fiscal/",
    "fonte": "Blog do Esmael",
    "fonteId": "contabilidade",
    "data": "2026-12-26T14:12:37.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal"
+   "resumo": "Decano do STF não analisou o mérito da ADPF 1305, em que o PL acusava a União de manter um orçamento paralelo. Leia no Blog do Esmael.",
+   "imagem": "https://www.esmaelmorais.com.br/wp-content/uploads/2026/12/gilmar-mendes-rejeita-ao-do-pl-contra-gesto-fiscal-1200x675.jpg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkxkVGgxbk1udFdRNHRuTlBDRmZSVXNSN0dvcWp4Ym5NRHZ4YVNLQU9hWDRrY0hrZTNyeVlGUkZsUzFRUEU4MGtpb3psa1lma3lYUHRQQ2puWHRKQlVTLXRlRUUyZlVYY3F0UGNVVW1zcFlnZklfSDB5aGRMWEMwUFYyOWpkaTRh?oc=5",
+   "linha": "Decano do STF não analisou o mérito da ADPF 1305, em que o PL acusava a União de manter um orçamento paralelo. Leia no Blog do Esmael.",
+   "trecho": [
+    "O ministro Gilmar Mendes, decano do Supremo Tribunal Federal (STF), rejeitou sem examinar o mérito a ação em que o Partido Liberal (PL) acusava a União de manter um “orçamento paralelo” na gestão fiscal. A decisão na Arguição de Descumprimento de Preceito Fundamental (ADPF) 1305 foi divulgada pelo tribunal em 24 de dezembro de 2026."
+   ]
   },
   {
    "titulo": "Controle externo brasileiro e auditoria estatal chinesa: centralidade da Golden Audit",
@@ -1127,6 +1173,22 @@
    ]
   },
   {
+   "titulo": "TCE-MG condena prefeito de Brasília de Minas por falhas e falta de transparência em emendas impositivas",
+   "link": "https://geraisnews.com.br/2026/12/15/tce-mg-condena-prefeito-de-brasilia-de-minas-por-falhas-e-falta-de-transparencia-em-emendas-impositivas/",
+   "fonte": "Gerais News",
+   "fonteId": "imprensa",
+   "data": "2026-12-15T08:00:00.000Z",
+   "resumo": "A Primeira Câmara do Tribunal de Contas do Estado de Minas Gerais (TCEMG) condenou o prefeito de Brasília de Minas Marcus Vinícius Ferreira Carvalho ao pagamento de multa de R$ 5 mil. A punição…",
+   "imagem": "https://geraisnews.com.br/wp-content/uploads/sites/3/2026/12/IMG_3950.jpeg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaFNUenY1ZFpIT0hxcVZ6R1d2S2ZPRC10ZjFwbXNJZWhBWEVTQUJ1Qm03dFNONDMtaDJfR2F2U2hXOFRXcEsxT3RSQ3VTMWhWTVFDMnZtQ1gwc0tJQWpaM2xaSnBVRWluQVlDSUxrT2pGVC1WSlI1RENFanVSOHFpb0tlMXJjSkh5ZUVsTU1NX1lkWjlkbjJ3RUlualJrSW5kQTNwMVE1RDhwYk9ocWJabHRic0gwbjNxaU83dnVPYWZLRDVkcXpjRnd3ZFl6Tnc4ZHpnaXgtRGY?oc=5",
+   "linha": "A Primeira Câmara do Tribunal de Contas do Estado de Minas Gerais (TCEMG) condenou o prefeito de Brasília de Minas Marcus Vinícius Ferreira Carvalho ao pagamento de multa de R$ 5 mil. A punição decorre de irregularidades na execução de emendas parlamentares individuais impositivas referentes aos orçamentos de 2022 e…",
+   "trecho": [
+    "A decisão unânime, relatada pelo conselheiro Agostinho Patrus, escancarou falhas de controle e falta de transparência. Segundo o voto, não houve comprovação individualizada sobre o destino do dinheiro público naquele período.",
+    "A denúncia partiu dos vereadores Álvaro de Lelis Neto, Jhonatas Moreira Neri e Luiz Roberto Mendes Rodrigues. Eles apontaram o descumprimento de verbas obrigatórias previstas na Lei Orgânica Municipal e nas leis orçamentárias, após o caso passar também por uma CPI na Câmara."
+   ]
+  },
+  {
    "titulo": "IPVA 2027: Governo de Minas divulga valores e datas de vencimento do imposto",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/ipva-2027-governo-de-minas-divulga-valores-e-datas-de-vencimento-do-imposto",
    "fonte": "Agência Minas",
@@ -1189,39 +1251,6 @@
    ]
   },
   {
-   "titulo": "CTICC: CGU e sociedade civil fazem balanço das agendas de transparência, integridade e combate à corrupção",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-11T21:17:00.000Z",
-   "resumo": "Última reunião do ciclo 2023–2026 do CTICC destacou resultados, contribuições para políticas públicas e perspectivas para o fortalecimento da participação social",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao/@@images/fc6065d1-68d1-4338-8dc0-378319f09a77.jpeg",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWXFxYTcyUVB5ZDZNbG5qZXotaDdlMmRLZHNOMjI2T3M5aG5zVzFuZE0tTE1VWXNmekNMeHJGenlySnlpeHJfNWVJU2ZIZHF3cC1CelBmZ2xHY19wY2x2QUNMRzRzeFdtNmMtWGZoZ0Z1X1k5LTlOV3NDdWZZcV9yelBSOUNEQjMzTUFxaDROUkxUeXBFdmo1NnhPRy1hUk03S1ZWNHZuNnlzVFhfRG5xdkRLOVpxbUthd0ZmZnA1X0ZjUG5oTXo5amFJUUJkZTUtWXZEWGRDLXV3c1NnTF8wTmlrTmp5bWloSWdBaFpMWnk?oc=5",
-   "linha": "Última reunião do ciclo 2023–2026 do CTICC destacou resultados, contribuições para políticas públicas e perspectivas para o fortalecimento da participação social",
-   "trecho": [
-    "A Controladoria-Geral da União (CGU) realizou, nesta quinta-feira (10/12), a 2ª Reunião Ordinária de 2026 do Conselho de Transparência, Integridade e Combate à Corrupção (CTICC). O encontro marcou o encerramento do ciclo de gestão 2023–2026, com a apresentação de um balanço das principais conquistas do colegiado, a avaliação dos resultados alcançados e a discussão de perspectivas para a continuidade dos trabalhos.",
-    "A mesa de abertura contou com a participação do ministro da CGU, Vinícius Marques de Carvalho, da secretária-executiva, Eveline Martins Brito, e dos titulares das secretarias finalísticas do órgão, que apresentaram os principais avanços institucionais dos últimos quatro anos.",
-    "Em sua fala, o ministro destacou a importância da institucionalização do diálogo entre governo e sociedade civil para o fortalecimento da democracia e o aprimoramento da atuação governamental."
-   ]
-  },
-  {
-   "titulo": "Convênio com a Sefa-PR ampliará fiscalização da gestão fiscal e da receita pública",
-   "link": "https://www.tce.pr.gov.br/noticias/convenio-com-a-sefa-pr-ampliara-fiscalizacao-da-gestao-fiscal-e-da-receita-publica.htm",
-   "fonte": "TCE-PR",
-   "fonteId": "contabilidade",
-   "data": "2026-12-11T21:08:58.000Z",
-   "resumo": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
-   "imagem": "https://www.tce.pr.gov.br/data/files/89/67/98/8B/BB4AF91064191FE9026B6394/Sefa-PR%201.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFF4ZHdsb2ZKNVVhbW5NVW9EajNBWFp1eFFnTjZsajhqaW5fdFFjYXJmU3Y0cldCS254WS05V2lGYlYwSFBsZDBpTnhxbzVvNEc1UGlRcDBJYk43R3RBdzFYQS1BWlRNU3FLYmFvdmxWbDhJRXJXVHplOXZBVVRIVW54bXpDbG12djVFbDBaSk5uSjhtNEV3VnJ4eDBWZkxQYnFpQnJLd3gtNjVpdHZmMGhsSm83V25ZYXd3RHVR?oc=5",
-   "linha": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
-   "trecho": [
-    "O Tribunal de Contas e a Secretaria de Estado da Fazenda do Paraná (Sefa-PR) firmaram o Termo de Cooperação Técnica nº 17/2026. Entre os objetivos do convênio estão o desenvolvimento de estudos e a apresentação de soluções para a melhoria da convergência de normas contábeis entre o Tribunal de Contas do Estado do Paraná (TCE-PR) e a Secretaria do Tesouro Nacional (STN), de forma que fortaleça a avaliação da gestão fiscal e a fiscalização da arrecadação da receita pública.",
-    "Outro objetivo é desenvolver soluções tecnológicas que permitam a compatibilização de dados entre sistemas normativos distintos e a melhoria na previsibilidade da arrecadação tributária municipal. Ao articular esforços, conhecimentos e bases de dados que, isoladamente, não produziriam o mesmo impacto, a parceria vai fortalecer e aprimorar a gestão pública."
-   ]
-  },
-  {
    "titulo": "Tribunal lança gibi que aproxima o controle externo do dia a dia dos cidadãos",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tribunal-lanca-gibi-que-aproxima-o-controle-externo-do-dia-a-dia-dos-cidadaos",
    "fonte": "TCU",
@@ -1235,6 +1264,23 @@
     "Já imaginou conhecer o trabalho do Tribunal de Contas da União (TCU) por meio de histórias em quadrinhos? Essa é a proposta do gibi \"Na rota com Levi - O que o TCU tem a ver com a sua vida?\", que foi lançado no dia 9 de dezembro, no Centro Cultural TCU (CCTCU), em evento com a participação de estudantes do ensino fundamental.",
     "O gibi apresenta três auditorias realizadas pelo Tribunal nas áreas de educação, saúde e meio ambiente. Os assuntos técnicos foram transformados em histórias em quadrinhos, com linguagem simples e acessível.",
     "Para a secretária Vanessa Lopes de Lima, o gibi traduz a complexidade do trabalho do TCU em uma linguagem que faça sentido para quem está fora do Tribunal. \"Isso não significa diminuir a profundidade ou a importância do que fazemos. Ao contrário, significa ampliar o alcance do nosso trabalho, democratizar o acesso à informação e fortalecer a conexão entre o Tribunal e a sociedade\", afirmou."
+   ]
+  },
+  {
+   "titulo": "CTICC: CGU e sociedade civil fazem balanço das agendas de transparência, integridade e combate à corrupção",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-11T08:00:00.000Z",
+   "resumo": "Última reunião do ciclo 2023–2026 do CTICC destacou resultados, contribuições para políticas públicas e perspectivas para o fortalecimento da participação social",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao/@@images/fc6065d1-68d1-4338-8dc0-378319f09a77.jpeg",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWXFxYTcyUVB5ZDZNbG5qZXotaDdlMmRLZHNOMjI2T3M5aG5zVzFuZE0tTE1VWXNmekNMeHJGenlySnlpeHJfNWVJU2ZIZHF3cC1CelBmZ2xHY19wY2x2QUNMRzRzeFdtNmMtWGZoZ0Z1X1k5LTlOV3NDdWZZcV9yelBSOUNEQjMzTUFxaDROUkxUeXBFdmo1NnhPRy1hUk03S1ZWNHZuNnlzVFhfRG5xdkRLOVpxbUthd0ZmZnA1X0ZjUG5oTXo5amFJUUJkZTUtWXZEWGRDLXV3c1NnTF8wTmlrTmp5bWloSWdBaFpMWnk?oc=5",
+   "linha": "Última reunião do ciclo 2023–2026 do CTICC destacou resultados, contribuições para políticas públicas e perspectivas para o fortalecimento da participação social",
+   "trecho": [
+    "A Controladoria-Geral da União (CGU) realizou, nesta quinta-feira (10/12), a 2ª Reunião Ordinária de 2026 do Conselho de Transparência, Integridade e Combate à Corrupção (CTICC). O encontro marcou o encerramento do ciclo de gestão 2023–2026, com a apresentação de um balanço das principais conquistas do colegiado, a avaliação dos resultados alcançados e a discussão de perspectivas para a continuidade dos trabalhos.",
+    "A mesa de abertura contou com a participação do ministro da CGU, Vinícius Marques de Carvalho, da secretária-executiva, Eveline Martins Brito, e dos titulares das secretarias finalísticas do órgão, que apresentaram os principais avanços institucionais dos últimos quatro anos.",
+    "Em sua fala, o ministro destacou a importância da institucionalização do diálogo entre governo e sociedade civil para o fortalecimento da democracia e o aprimoramento da atuação governamental."
    ]
   },
   {
@@ -1269,19 +1315,6 @@
    ]
   },
   {
-   "titulo": "Goianos podem escolher o que o TCE-GO vai fiscalizar em 2027",
-   "link": "https://atricon.org.br/blog/goianos-podem-escolher-o-que-o-tce-go-vai-fiscalizar-em-2027/",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-12-10T19:41:44.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTFBYzZJbVBTVHR6V2pTaTN1YTRRVHlJeGFyckZvRTBlWkU5TFpabGhvTWRnZGR4Yi1qZTRwZ0F2cERGYXpHV3pTMzFudjZmOFJMX19lb3NTV1ZfVUp0S182Z3phbGdOM3c1MlExX1lMQzFZa3YyVzVvbWhOcENkU3RjcnhXcTFsNkJ0X0dnSTRZa3M?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Municípios mineiros recebem R$1,35bi do repasse de 1% do FPM hoje (10)",
    "link": "https://portalamm.org.br/noticias/municipios-mineiros-recebem-r135bi-do-repasse-de-1-do-fpm-hoje-10",
    "fonte": "AMM",
@@ -1306,19 +1339,6 @@
    "imagem": "",
    "tema": "Controle externo",
    "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0l6T3FjcWJDbXpGVDBGU3FPVWdtOWRKdTJpbWVla2lzMFZuOU10aW9zeEhtNXM3TGFOM0d1RGZ5ckdDQUMwa1dyY0xtdllSQ1FPbmU3R0tZb1pHcXRmc0h4MlhtU1ZXcmtoNHoxTEQ4NHNoUzhaXzZmNzlUUU96b2x1YmtzazMwU01sc29xRjBmak4tYzdUMWVFOUVKWE5janFFdUVPWFBGMnJoVXUxblZZZ3dtMndSZEhCZlpUeW5NMWc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
-   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
-   "fonte": "IT Forum",
-   "fonteId": "contabilidade",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -1398,21 +1418,6 @@
    "trecho": [
     "Um artigo do Mestrado Profissional do Tribunal de Contas da União (TCU) foi premiado na área de Contabilidade e Setor Público do XX Congresso ANPCONT, realizado de 25 a 27 de novembro de 2026, em Natal (RN). O trabalho da mestranda do programa de pós-graduação do ISC/TCU, Luiza Soares Bullock, e do professor doutor Lucas Oliveira Gomes Ferreira trata da transparência das contas públicas de Goiás. Ele foi um dos três indicados na área e saiu premiado.",
     "Ao todo, o mestrado, oferecido pelo Instituto Serzedello Corrêa (ISC), a Escola Superior do TCU, teve quatro trabalhos aprovados no congresso, promovido pela Associação Nacional dos Programas de Pós-Graduação em Ciências Contábeis (ANPCONT). Todos os estudos foram escritos em coautoria com o professor Lucas, que coordena o programa, e tratam de desafios atuais da gestão e do controle públicos. As pesquisas foram apresentadas nas sessões do evento por Luiza Bullock, pelo professor Lucas e por Renato Lima Cavalcante, mestre pelo programa e autor de um dos trabalhos aprovados."
-   ]
-  },
-  {
-   "titulo": "Prefeitura realiza V Fórum Municipal de Governança Pública e entrega 1º Prêmio de Integridade ‘Mandou Bem’",
-   "link": "https://www.uberlandia.mg.gov.br/2026/12/09/prefeitura-realiza-v-forum-municipal-de-governanca-publica-e-entrega-1o-premio-de-integridade-mandou-bem/",
-   "fonte": "Portal da Prefeitura de Uberlândia",
-   "fonteId": "imprensa",
-   "data": "2026-12-09T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Transparência",
-   "g": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNG9ieFU1c1IyZ09sbUQzZVJhdnFBOTBLZHJTdU9nUmd0VW1Cc3JxX19qWjRGT0tQN3l5aFZ4VkUxVE0yYURsTFgwSVBDRC1ZOF9odDJmdUcyY1pUcFBMVmpnNVFEc0ZENHc3ZVB4bWNLWnNQd2J6aWYzZ2lOVHVLbHpMenZoeXlIREJvV0ZUSkg0MjZBZjQxZVlJNmowVktyVE5ZMTkzVWZ4Q2ZUdVZkcDcxYVd1V1dQbkMyMHFzVndfVUZCYlRYNm5BMk9zWVpIcUUwbDFUUTVScTMtRVFablpfUQ?oc=5",
-   "linha": "",
-   "trecho": [
-    "A Prefeitura de Uberlândia, por meio da Controladoria-Geral do Município (CGM) e da Subcontroladoria de Integridade, realiza, nesta quarta-feira (9), até as 18h, o V Fórum Municipal de Governança Pública, com o tema “Inteligência e Integridade: inovar com ética, governar com cuidado”. O evento ocorre no Espaço Clementina, no Hotel Mercure Uberlândia Plaza Shopping, foi aberto nesta manhã e incluiu a entrega do 1º Prêmio de Integridade e inovação “Mandou Bem”, que reconhece iniciativas desenvolvidas por órgãos e entidades da Prefeitura. A participação foi gratuita, com vagas limitadas."
    ]
   },
   {
@@ -1579,23 +1584,6 @@
     "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
     "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
     "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
-   ]
-  },
-  {
-   "titulo": "TCEMG restabelece acesso externo a portais institucionais",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629351",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-23T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629351.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTdlRlhaYXhWYTFPN2lmNmZ4MnFMRWVLUnNSNEgxYV9nVjJBSDVscHJmTzlZUDl5WXFvTkVlTUQ0bXp4Vy1HQWd0blcyUEM1VmctcTMxYWhkYTBWb2FJdm9EN051SGVVRGIwZDYzWGFvZm1jUkM1Y2VpMFBINFNWZW9PZnJ2RWhOdlFZSk53TFBKLXZYM2VOWUl4TGVDUldpUGpqekhtdUs2bEk?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) comunica o restabelecimento do acesso externo a importantes portais institucionais após a adoção de medidas preventivas e corretivas visando diminuir vulnerabilidades críticas de segurança identificadas na tecnologia PHP, amplamente utilizada em sistemas e aplicações web.",
-    "Em outubro de 2026, diante da divulgação de falhas críticas de segurança classificadas com elevado grau de severidade, a Diretoria de Tecnologia da Informação (DTI) recomendou a suspensão temporária do acesso externo ao Sistema Eletrônico de Informações (SEI) e, ainda, a diversos portais institucionais, como forma de proteger sistemas, informações e serviços prestados pela Corte de Contas.",
-    "Depois de implantar as correções necessárias, a realização de testes e verificações de segurança, foram restabelecidos os acessos externos aos portais Moodle, Primeira Infância, FISCAP, SICOM, Corregedoria, Ouvidoria e Ministério Público de Contas, que já se encontram disponíveis para utilização pelo público externo."
    ]
   },
   {
