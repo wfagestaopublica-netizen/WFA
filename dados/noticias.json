@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T11:56:01.990Z",
+ "atualizadoEm": "2026-12-30T19:37:01.812Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,20 +89,235 @@
  ],
  "itens": [
   {
-   "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-30T10:27:00.000Z",
-   "resumo": "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT).",
-   "imagem": "https://imagens.ebc.com.br/4jOPwOd9EYTy4csAQBg294lvmos=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/30/_mg_7630.jpg?itok=rOM35hnl",
+   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUDBZSzh5SkZ6ZHlQSV9EZjdHNUZnek9TZ0tja0JmcXA4N2h4OUl5Y0owQUgwNmM5eTg1dDBYSndYQVhuQk45Z3A5TGFLRXk0eG5UdXRBamxZWU9RWS1sNDZUeHB1WUJCbV9hZ1U5UzM4NjFTc2RlYWJiWElfTE9YQmJZZ3gxRXFqdlZEN2dnNFdUVW9OdXEwd0p3ZDdyOVZORUhhM3ZnQi1iVk5uT3FJLUlrR0ozYjFnTWcwTjNUdVl0azNDaDdyb210RmsxU2ItWTQ4Z1hHSXlRc2lVbjZDVlkwTmU4eDZpYkkwUlZiN3Z5T0RibWwtRWQtRXhzdmhFbllGVng0OTZJZjR2N0hIUktnNkFidENxU2pFY3lWdVZOTnZhakE?oc=5",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-30T18:34:03.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos"
+  },
+  {
+   "titulo": "Tudo Sobre Guarda de documentos fiscais | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/guarda-de-documentos-fiscais",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T18:21:02.000Z",
+   "resumo": "",
+   "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWklrR0ptUVZWRXNzX1B4cVI5UjZSTm0zcTg4UjBKMWYwcUpnSE4wdW5zRkFvU1Z6dWlkZGFpWEl3UjNBZkpjU280d2lwVHl3VGpoRkx0YWc1dmpsSGdOcnZIeDh5OUFpU1hTVTNJVzFucjZtZDRweHRjRW1CRHZiMkx4ZnhacVJnSjloODJzWmozcG4xQmJnX3ZqQTRUZzdWNW84TGQtTDgxMlNmUTI5VGdLMFdwUk0?oc=5",
-   "linha": "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT).",
-   "trecho": [
-    "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal, ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários.",
-    "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT). Por isso, quem ainda não recebeu o dinheiro deve consultar a disponibilidade do pagamento e verificar as formas de…"
-   ]
+   "g": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wdHcyeUpUN1BpVlBwWHA0c1hQRWk1c0E0TGJxeXhwYkFxOTRxQUxGekYzWTdnaTlQZ0JfcF9RV01XNGhrV1dlaENDMW1RQWsydVBfcmZ4V1RGbksyeW9FSHVKb3hnaG1QM1BqWkFZc05ISmgwWUJV?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
+   "link": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T17:00:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamZvbnp3MWp3WDdTRVplY3pPOTNzQmhIZkRzeGdJck1LQWd3aGJlYlR4YmVVVThPc3VzejhRU0phWDlrT0Nub19RNi1TT1FNRmdCWGl1ZGRvdnNYTUkzUU5idWEzYlMxZnpWU2E5YjBiSTdWaFNmNjh2YWpJWjhZV1FRWmRiSW9xRXp5dkpCWHNPcHRSTkZ2ck5nQm5uVVJ0?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Rendimentos de LCI e LCA terão cobrança de 5% de Imposto de Renda a partir desta sexta-feira",
+   "link": "https://www.otempo.com.br/economia/2026/12/30/rendimentos-de-lci-e-lca-terao-cobranca-de-5-de-imposto-de-renda-a-partir-desta-sexta-feira",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-30T15:23:46.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONDBhS2h0OWNWcXV1ZGVsSkxpV2c2RlpyVld5OHc2NThod1NKRjgyVnlwdlZnZm1ON3laWEUwMmp6MjMxb2RnU1V2U0dPS3hLNjlQMjktM0RKN09ReXN4TzMxNlFISWdLZU5OYTlQdUJTa01MMlNGdXFncGpiSU5iTnd4VXRXYlhaTEFPN1hDc0g2RE1oOFo2SXJRTjlhZGwxTWpjTkRncnMwRTVrMW9xNzV5MkRUSEdsa3lXTXlCOGJSUXpLRXNMbWxEZmc0UWdCT25N?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Janeiro em BH e MG: veja o calendário de novo salário, tarifas, ônibus, IPVA e IPTU",
+   "link": "https://www.otempo.com.br/cidades/2026/12/30/janeiro-em-bh-e-mg-veja-o-calendario-de-novo-salario-tarifas-onibus-ipva-e-iptu",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-30T14:54:42.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkFIX0FoYlZ0MEpocU0yN0o0MjVmR3Fyc2NpZ21JSUtwd1dObTl1VzRuTS1oaU9VUF92Ni1YeFp1SkMzU19qT0FobTRfdHZhdFptQVNIUTJycHFXSk1lZXRIUkNkZ2pqVTgtUnVXTG5veUo2OVZrRE14TXNNNGNFbS1IWWZubUJIbm95alBIcTY4UFE0RUwxQjZ6QmZUUm5fMDlmZjhVUjRpSnQzOS14Z3VqUGtrTE9iem1Kc2hxMWE2Zw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Tudo sobre iptu-2027 -",
+   "link": "https://www.em.com.br/tudo-sobre/iptu-2027/page/1/",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-30T14:36:27.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qZmRJSHgyUl9DbjFYS05JbjBJV21rdzR1cFhLcndZclBMVFFqTkdJV2ZrTlJaME5GR29ab0xiQVNVV0RITWR5OGlQUXg5aXBZQmlXcFF0Z0VSX3E5SF9j?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Cartilha orienta gestores sobre nova regra de disponibilidade de caixa da Lei de Responsabilidade Fiscal",
+   "link": "https://cnm.org.br/comunicacao/noticias/cartilha-orienta-gestores-sobre-nova-regra-de-disponibilidade-de-caixa-da-lei-de-responsabilidade-fiscal",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-30T14:36:18.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3R5X3dSWmlJWUp6a2RBVVJRcnhSakhjLWxmOWtSM2stUUIwSHVRZ0tJYko3bzk5WEVBSU85QVVua2VzZnRtOGk1T2s0YmpxZGcxM0d6b2UyQVlmLVBoMXhjVXdwdG91bWRleUlTd3B3SkRzSEw1by1WWnhCY2dnbXFleER4dTdVWGV3UG84VVJ0VzFtX0RKaHJpcmxOd05EUG5JMEhRckhpMWtCak5WcG10em1memNLTWV0OWk2elpHMVUwY2tJY1F1Q0pndW5UeEladjJNYUtWc3FC?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "IPTU de BH terá desconto de 6% para pagamento antecipado em 2027",
+   "link": "https://www.em.com.br/gerais/2026/12/7561237-iptu-de-bh-tera-desconto-de-6-para-pagamento-antecipado-em-2027.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-30T14:32:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzVmaTBubmVHSjk2dWVhYUwySjF4NlNMVDZHTHhKVDBMZ2JzN3ZRLUtINmlKMi1PYkUxMExLcFVKX1JRRW1lQS1XTWZNQktOMzhKR0NoSnBuMnZ0MkJPenpycnExbHZYc2JDYU5ObU5ySi1mUXhwenJ1VGZqU2tKVXdPTDFzR1ZWQWhYMVQ5M0xsR1hxOVFhTURDdFByZG1Xal9xRmU3N0ZDN3N4RlI5dHc2b9IBuAFBVV95cUxObHN6dDB1SDJpYUNfdV9PRmhiSmNOelo2Y29RalBiOUtja0V1U0p6R1VGUDRyNXBDWnRnYy1faTZFMXQ5Y24tSnd1RVFxSWRtVmJaS21fRTl4eVNmOXpLWC1kWVM2MUhyeGEtdC1aMTJpQVEzZnIydUNBNm9NaldhV3hydUVNd0RJai1IMG5OQ0puVE44TURicHlkZGgwQTFJdXQ0VGRCTDc4R0ROdUItQTNIMVdoRDFi?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Nota fiscal: veja o que muda para empresas em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T14:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1AyQlFZbGJOVlhYNmRjX1JrR0VMWTVoWUFFam1KRzVHX2VEQUVJcjFvUDNkUTJPV1ZHaXJ6ckxPMjhBQlBzNFdvdUpVT1lvZk45eEtaRjNfc1kweE5VT3FwalhqZTNkdEp3dGZNek0zdTJZNWx5dTBMODdqX1Q2UnZ2V2xWeHdobHFDbHh1Xzh5d3I2UDZNSUFB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Tudo Sobre Exame de retorno ao trabalho | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/exame-de-retorno-ao-trabalho",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T13:36:17.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNGFZSUxXb0VDaDNWZS1jc01YTDNoS0toZWdhenJMUlBRa19mN092c2hwVmlPNWhYMmIxM1A5RHNNOTZRU2pzTEQzdGFJWHdieUR4ZlBXR3U4dFlJbTNRUGl3c3lOa2NuZXNsc18xRl8yY25rOWhv?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
+   "link": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T13:00:03.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGJwd2I5bmFSMzd1aEFPTmlKRUpabzlVTm5rOW91M2VacTRLQW1rSTFiUVNib2g0ZjVDek1tSWNGZ1hydWtDUUZsOEFMVUVzV1FZU3YxZEQ1VFNwZXRlZmZ5UWd0ZlNzbUg3Q093dGdNN0ltaElGNzBJMXZ0Z09LZzktUnJkakNNOUVCOThDSnE5ckFkUWVsQXNpamY1NzlMQUE?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Conectividade Social está fora do ar? - Tecnologia Contábil",
+   "link": "https://www.contabeis.com.br/forum/Tecnologia%20Cont%C3%A1bil/416478/conectividade-social-esta-fora-do-ar/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T12:15:08.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWM5QmtVV0hkaTU0NVZjdUMzYW5URlpmNGVfMkdvbzhxOVlaeVB5VTZXa3lENEQ0MmY5SmtqUjNkTUNWcldtYnpkX0RzX21iR3BvUTJURmhBTkQ1Q3hMRlhudjhRZlpTNzFDNzh3MDB4ZFg1UVl4d0FKVFlXVlp2U2lMbHVCeTNfOEJfYzdSb1lrT053QURmRDFGX2xsZHg4X0gtN1VLa3JuUQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Tudo Sobre salarios-de-contadores | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/salarios-de-contadores",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T12:11:57.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUGVrYVF1ZV83NjUxcmFKcnVGMlpGWHJhTXNWamtGMmlxSGhvaGJzVi1KU3hYQlVCeFJDWXBOTUJydE94WlpKZkpkcWZGOXBFMV9YWEpycFBGYWZHbWxxaUVSSno4MjBpOW9GY2FxVQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Prazo para sacar abono salarial termina nesta quarta-feira; saiba se você tem direito",
+   "link": "https://www.otempo.com.br/economia/2026/12/30/prazo-para-sacar-abono-salarial-termina-nesta-quarta-feira-saiba-se-voce-tem-direito",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-30T12:06:03.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORnJtRFBJMGdBX2JmSTBmZVd4cUhZcmpha0c1cUE2V0pOUnNlcHAzc0JxZkNFdnNsaWJ2T0o5MU5zR0xjdWlnM0dBc1YtZWFnRHR4SlY1UHh4RUFPc2FPaHc4LTZKZVIycExPbnhYYW1PSEREemdYU3h3WFRsMi0xMzZZTEJhSjUxckNOb3FNXzg4QWdEeEFNVl90Zy1qd2loOGNzYTJBNlo5UFdBV2FGSXVmVFJ3NGJfdWxIV3pwdTR0QzVFSkpualJB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Negócio em dia, empreendedor tranquilo: por que a regularização deve fazer parte da gestão",
+   "link": "https://ma.agenciasebrae.com.br/cultura-empreendedora/negocio-em-dia-empreendedor-tranquilo-por-que-a-regularizacao-deve-fazer-parte-da-gestao/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-30T12:05:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpla3FzTGdPSmlFXzNEdFVIWng5clRDM3RkekhsS2ZhR24zbE5Md2VubE9vOE0zeEdHcHoydlBTb1BUMjBiUi1jMlpzQUhRNlEwTlpXR0g0NWp6N2czejRCeFVhSlJoNGE4NWxSVWdkT3dUalZaU1BwWHpseW5FY2pjZ2JXNlEwejRjQWtnSVE5VzZQd21KNEJkX0tXbDA3S21Fd1B4X2RMRVAwaWx3TFRLVUpBTnFYbG5ldXhWSnpaY3gtVDc4a204ay0wdnlnUDhubG56ZFlGaUU?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Contabilidade ganha destaque e oferece oportunidades em 2027",
+   "link": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T12:00:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkhrekItWmRHU2dyaWpOSWFEUzhLNk5rUnA3dlRBaXhkRlFuUVoxU1c4Z1pkeTk0US12T0pxZWpRT3NTZE1Qd0trN2I1dHhXX0ZqekpvZzFuWEFoS2N1MjA2S3BMVlI3NVJBOUNBMnFGRFU0LWN3ZTA2YTd2UW83cVRSaXlwRnB1ODhNb2FxMmx6MUVrbkdBMGZiNTgwbTcyd0pKU2phemw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Reforma tributária muda o que pesa no valuation das empresas, diz CEO da RZ3",
+   "link": "https://www.em.com.br/networking-e-negocios/2026/12/7561214-reforma-tributaria-muda-o-que-pesa-no-valuation-das-empresas-diz-ceo-da-rz3.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-30T11:59:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQek9UbHdGTVZYTVpqbndlUHUwV2lzSXF2WjRaMW9HYzlFMnFtNTBnbkpXQkhlejJnSXdRN3I2QzdLM1kzVEhuczZQcENvam41ODFWTExxYVVKRWpkZ0dJcUJ6cHFDVGlKamhyRXczUHFQNklJMUJXX1RqU3ZSOXdDMVlwTUNxYkJhSUV0YVBod2RBV3dQaDlKQ2R3NlpGbE5lM3QwemhoYnNScWEwYmZpT0F0ZW1zWEtLQmV1SS1BLURsQ1NNRmlOb09PMHJPVmlSblJkZjlURdIB3AFBVV95cUxPTUpVM3REQ3R5QzB1cXNQd2U2ZjhkQ2MzbGE3cEkzSUJLVjZoN1NfSjNMMEhMSGo5cDdUNUJBaVVyd005ZG4wMU5Sdk1LZlVtazFVS2FrdnctTk5fNGc0Y3JISHlCTWN2ZFlfMk52SjhlbEJIN0pIVjJfcmx6VlBhbUFCQUwyNS1aZlF6YlliN2Z6bE92TjNhdGtiOWhXU1ZydlNjNHFsbTM5TFlEVjh4ZUQ4elpKa1dFdElSYTFGb3kzd01UdDBUNjRaSVRJZGxacGpHODlsZjhHRng4?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta (30/12)",
+   "link": "https://www.em.com.br/economia/2026/12/7561167-receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta-30-12.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-30T10:27:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYnlrWDlXd19vS2dwRnpwSXBVcVYwNjNqaVozMXlDLTNCaWRrR25fR0U2ZW1sZkZZcy00SjVoSmgzR19oNF9wQVk1a2JBTUpfRWpnX2RySFJZVnVSWXVNbjRhQS1pa2taXy0xTFpmQWI4RUNLcWJJZzJYV3hSZFZMSkV0bm9pZWZRNDFLMVZxSU5GaE5QU0ZSWEZWYzR6Si04a25kNGhSdUk2YmUxbXI4Sm9QR1NoUFJvVTJua2l4ONIBxAFBVV95cUxNeVlRaWNQWS1xZFRFU3dyRXJpdjlGYlF2TUpNb25TYlNOb1JIaHRvMjBpN19sWEkxTWJkWTk3Y294QVpNeEFxLVF1eV9ITzF5RUdLa0JCblYyTHBZZlp6Y3VsaHZtRWZsVndjcURRTFdCMFJrblNQRVJ6UEZoQml3cDM3bUR1blFkanA5WHJNS2ZOVWRpYkliTjZwMmxPV3lJaHh2Ml93WWFGMmxad0xEOTUyaUtGWVNJdEZRa3dOdDA2UzYt?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Atenção, MEI: novo teto de faturamento começa sexta-feira",
@@ -114,35 +329,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZFJWLWVDTzg0WVNRT0ZrSmliTGpVbHI0VHZDVUd6VEVhWFNMV3hiLVpnYW11My1WOXE1U3djZFd3UjRsTEVmcFdCY1M1UG9JRmVQMUtER1ZSaHlJRFRRMUxKWUtLLTY5YzNzdWR4VFVtSlBWTXBwZDhWb3F1dFJ0X2tKbnhiTXRlYlc4eG03eEx4YzJydktlR2tXOW9FS1NId0tVdWdrY0E?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-30T10:14:00.000Z",
-   "resumo": "",
-   "imagem": "https://imagens.ebc.com.br/Cd0Lt2OOjMnw-SPgMmH75to6CfM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/24/_mg_6811.jpg?itok=VyatooZv",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlFjYVl6UndHMDgySndpVTVZLUJaSTIyenFqMUxMUnBmMmExeElMRnc1SHM4QzhqMW1ja0txRTZENEU1M0NaYnpkR2ZxSTQ1dmRNVGpaZk9pVy1JYTBIdUVRNDdUUUpKX2NZdVplck1XRkZieEc3UnRKS1JJVktMbUpsa0FLSFh6OG12b1daRTg3TDl2NlR1ZkJIQjFxQnpNN3Fhd1hSTkV2MDlFcG5rcXI1dDV6MVVyTkpVbllJNA?oc=5",
-   "linha": "",
-   "trecho": [
-    "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. O lote também contempla restituições residuais de anos anteriores.",
-    "O pagamento será feito ao longo do dia. Ao todo, 141.594 contribuintes recebem R$ 498,5 milhões. Desse total, R$ 332,27 milhões vão para contribuintes com prioridade legal no reembolso."
-   ]
-  },
-  {
-   "titulo": "PBH define desconto menor para pagamento à vista do IPTU 2027",
-   "link": "https://www.otempo.com.br/cidades/2026/12/30/pbh-define-desconto-menor-para-pagamento-a-vista-do-iptu-2027",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-30T09:12:45.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2ZwNmVDNVQ5eHQ0SVJJRnlocmVhSHJmWmZVYy0wR191MHZQQlNoeHV0c3pvTTNGNkFrVkZyWEl6bENjV1ZiRnZodnRxUEF6Z2FZT01SOFVYcGhpS0lJMlhSUkV5UklKdVJ4Z3NzNHkzM181czcyQ1hsNkd5T19RWEhwajM0SWNnYm0ydzFjekFHOFU4RENCaFJZQWl3ZW8yZUFKTnVFN2tZQQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -202,19 +388,6 @@
    "trecho": []
   },
   {
-   "titulo": "Imposto de Renda: LCI e LCA emitida ou adquirida neste ano garante isenção, que será extinta em 2027",
-   "link": "https://www.otempo.com.br/economia/2026/12/29/imposto-de-renda-lci-e-lca-emitida-ou-adquirida-neste-ano-garante-isencao-que-sera-extinta-em-2027",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T18:06:09.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcEM3bHE1MEY0T3ZJaTR0VzR5WHIxXzJYcU1qbm9MdU44X1dlTmFZRU1TZTk2TkdQeVM4S2NoV0wzU0RDaTFtUW5XOXdIcTk4eXJkaHJRbldBb2cxd3N6Q25DVHBlbXhWT1Y0cnk2azlVNFJOekE1Qjc0SmhSZHo5c1A5aWc4Y3RTQkU5V1BIRmFqM0xxazc1Rk94QzlfNFhJQ1ZVNVNYLXF0S3dhMGwzcDBOMmxUYnhIYm9VZXlVQ2pDRU5LT242U3plNWVsMGxrVmpPYkRuaHlnOUNk?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Regime tributário: quem pode optar por cada modelo?",
    "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
    "fonte": "Portal Contábeis",
@@ -226,23 +399,6 @@
    "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZIaFQzc1JNa2ltdW9QQWdlSW1OeXpKeUhCbkZRZWpJQlM3eks5SkFRWi0tWlFIU0tmY1Rab3NuLV9xbFUtdTJLMW1YcVB6LVE5OGhoV1lmQ2kzRDFOMlRQWjltS2QzZF9tU1ZhZlM3YldOQkRuUjhKME1GV0JqTFNMNE96d2I4NFliSXpkT0NTTXlqSTJ5bFRn?oc=5",
    "linha": "",
    "trecho": []
-  },
-  {
-   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-29T17:45:40.000Z",
-   "resumo": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
-   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs/reforma-tributaria-site-nova.jpg/@@images/6f979a08-f6de-4e63-b986-82d64f636c60.jpeg",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTS1GSFVCUzVBbEt5N0UxeTZOek15LWNqQV9IbzdudjliMmFuMmw1UkZBR0I5bTQ3YUdmRFI0RVkxYkxoVkNLekdTQlN6NVVDU2VDRWZZZTdubzRPbW9pRTFMNkpPbDQ3d2VIR1dQX2RXSzJ6VG5NQ0ZQZW1jalF1VjJKbkhROXY0Unk1YzNnOXBUeXhxVDg2aW1idWEtT0MwRVA2QURxWFRPMzJfQmdFTi1ObkYxSTdNNDllaG1nOG5fclZRZnQ5Q1NmX25DZGpsYTFaU1hVTExUcC1FQUJqU2l1Wk9Jdi1HZHdXWFpuZ09LLUlKMkxjX3FR?oc=5",
-   "linha": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
-   "trecho": [
-    "A Receita Federal do Brasil (RFB) informa os procedimentos de habilitação para usufruir da suspensão do pagamento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) nas operações de aquisição de bens materiais com fim específico de exportação por empresas comerciais exportadoras e de aquisição de produtos agropecuários in natura por empresas contribuintes do regime regular que promovam industrialização destinada à exportação, conforme previsto no art. 82 da Lei Complementar nº 214/2025 e no Ato Conjunto RFB/CGIBS nº 24/2026.",
-    "A habilitação será formalizada por ato conjunto da RFB e do Comitê Gestor do IBS (CGIBS), observados os requisitos legais.",
-    "As empresas comerciais exportadoras certificadas até 31/12/2026 no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA), com patrimônio líquido igual ou superior a R$ 1 milhão e que atendam aos demais requisitos aplicáveis, estarão habilitadas de 1º de janeiro a 31 de março de 2027, sem necessidade de requerimento prévio."
-   ]
   },
   {
    "titulo": "Repasses de ICMS e Fundeb serão efetuados nesta terça (29/12)",
@@ -277,45 +433,6 @@
    ]
   },
   {
-   "titulo": "Tudo Sobre substituido-tributario | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/substituido-tributario",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-29T17:10:59.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16WjllTVB1b1BTbTBjRXlhSmRxd3NQbXhNcktZQ0JmNkdOTVdzdi01aGF6bmhRSGRGY19nT1U4UnJZLWZIMks2ZDBpemlFUUthWl8xcDhsWmd0eUZ5dUpZWXB4aHIyZXdiSFI0U1d2MA?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Substituição tributária do ICMS: entenda como funciona e quando se aplica",
-   "link": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-29T17:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkdQS2RzQXUtR0VCZVZGbWsyZW8yc1pmLWhqUURjcTBScXp3VkE3bnBNREFiSGlrdzBoT192Tm1DM3lhS1FoT29HSG9OdVk3dk1kQlVxVDg1eTFTRTc0bmNWSzkxYk9MSm9nUmhId3JtRE1zTzVxNmNXNVU3U09QaUtPang5eTFjZ2VJVVZaRzhnb2duTUZ1ZXZQQ0FIV3pTV1Y3bWtHV1BFSW1XaDZfTlQyekRURGZG?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Reforma Tributária: mudanças para contadores em 2027",
-   "link": "https://www.contabeis.com.br/artigos/81615/reforma-tributaria-mudancas-para-contadores-em-2027/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-29T16:30:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd2JwVmJETlNLdTBjeERsaG1ucTN5TWtqd3BfR253ZThXeXVKdGZoRGhOUnFINENLNlZBTWVmdTFodVBTV0piNU9iUERMU3ZhTWZnOW9NbG5kaXBrR01fcU1XVEFDX1JyOVZZTERpdTJwNURoUEo1SWZjQWlZRURYRHZyWlJKSUR5X1FyeEJBTF91SGR6ZWNwZzA2Zw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
    "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
    "fonte": "Agência Sebrae",
@@ -325,45 +442,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYzNNZHYtUEhSOU93cTZ4eGVqTjI4QUNScDFSZmVUa1FxNFVYSWR0QUdCenNYb3BERUJISUEweFNCQkF1LWxHeHVITTdkaFNhbXNvQ0ZhS196VV9BbVIxZkxyb2s0RjAxWTFoTFNuUnJxRVpWSGdoQTFBZnA4U0hSWm11cFJ6c3VmalhFSl81cHJxclN2UWFfNUxnZjFZYS1QTk13MlB2bG1aMkxQS2VkejN6YmNlNVNiTTI4b0JBTUtmb2pVbXh6alRuV0Q5eE5FeFRyM0ZaR1RRc2dOZjNneFRVSEs?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "IPVA 2027: calendário de pagamento em SP começa em 11 de janeiro; veja prazos e descontos",
-   "link": "https://www.otempo.com.br/sao-paulo/2026/12/29/ipva-2027-calendario-de-pagamento-em-sp-comeca-em-11-de-janeiro-veja-prazos-e-descontos",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T15:38:22.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQmlFZGtFYUJucU5vWEVBWDl3aXZVZ0xON3FXM3lMRFBWay1ZT210YXlWcWo3NlphbkRNWHlyWXhEWTc0LWc2ZVlkM29SN29FQVhMa3dVME9kd25XQThQbkowb2ZBb2F3VUVtdE1tZEY4LW02aURlRjJMOGk2WjM4S2lYSnZoMmlpR1lGbDhXOGVJeEhWSlRDOXo0bW1DWnR1ZEhBQlloa1d6N2JxTDliem0tcUVMRGJRUmxwVFZKSWpUa1JmQXktbXRWbEx1R0E?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Lei nº 15.601 entra em vigor e fixa FGTS de 2% a 6% no contrato de primeiro emprego",
-   "link": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-29T15:30:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVW1NcDR2MHdnMkR1MWUtTXNtWUlHWEk2dDY2NnVFZGJ4SVR4dDdVRzVJT2tJS21vQy00RlliZXVBdUN6RGRMZU44VDN3NFBUY2F3aTNJMzYtNjd0eEp1UDdCa05YdUtUeHhmYkVTRXBxeG5SMXl5SGQxa21hOGdxUmpPZy1jZ3YyTHZnbXUxVHlFNVJ6dEpKenh2WUM5dHdtQVNWVlRSa2hDeHprTmlSTUZyTnBLdkk1bXR2Z25HNERfMEhV?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "IBS-CBS-Alíquotas - Tributos Federais",
-   "link": "https://www.contabeis.com.br/forum/Tributos%20Federais/416475/ibs-cbs-aliquotas/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-29T15:01:33.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSl96NTFoc19xRTRTZk1fRkdlbXVjYzcwUXpSY3pnaVZSVDd1UFRPcEEwTmZqam5KZWp6VGlRVmlWcVZHUWs0VDRTX1pPSTJOQ0V5X1VwQnBHWFIteS00ZGhHOERsNWNDY2RTdkdYVzRzeFY0cW0zUUc4cEt4N0NtUzhfQlNzeDQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -437,19 +515,6 @@
    ]
   },
   {
-   "titulo": "JEPP fortalece empreendedorismo na educação de Estrela do Norte e destaca protagonismo estudantil",
-   "link": "https://go.agenciasebrae.com.br/cultura-empreendedora/jepp-fortalece-empreendedorismo-na-educacao-de-estrela-do-norte-e-destaca-protagonismo-estudantil/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-29T10:49:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWHhjTGNQYV9BX0FwTm4zRFFiajRNNXJPTmJaWW9GTG5tMERtZm9sTHdTeG9FXzdqaF82T0ljaG45T29qNnlOdjRwZHFLNmoyZkRfX1VrSzJMUmRfLWJBR1A3TkFGS2YtYnctY0VxWnY2MmJyUURUdVdUTTZ6Vjk5VnR1NkJtTjcwYVZtNC1PNW1pc0VNT1pkU2FwZDZQUFYyZXFsMUQ5UDBIM2tEQU9IbnMwVmVDNmhNbnc0SXZnZkI4MVluY1dVRGRaTDdJWWlERGYyTHVEQVp4bFBoVWhPTFUtcXR3bkE?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Jerônimo Rodrigues nomeia Adolfo Menezes como conselheiro do Tribunal de Contas dos Municípios da Bahia",
    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/29/jeronimo-rodrigues-nomeia-adolfo-menezes-como-conselheiro-do-tribunal-de-contas-dos-municipios-da-bahia.ghtml",
    "fonte": "G1",
@@ -467,19 +532,6 @@
    ]
   },
   {
-   "titulo": "O que é melhor pagar com 13º salário: IPTU, IPVA ou material escolar?",
-   "link": "https://www.otempo.com.br/economia/2026/12/29/o-que-e-melhor-pagar-com-13-salario-iptu-ipva-ou-material-escolar",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T09:00:04.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmhQWFlZV1ctX09nWVNtSk94aXBnbUpQLVp4QUh3aVN0SUo3RVZxTzdVUm1wVDUxYzY5cGt1N1RjcVhIdS0xU0x1UFNsWDJRNXltUUxTb2hGSV9KUkY4RU9OQURJYTZlWkQwa28xSDdkME9adHlHWUZhTUEzbGtmTzVHSFdCUTRpb1BhaTU4OU43aVpwdHdpR1lRSDZvcHljYnRGUG5TX2FHUmlkMVlwZw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Municípios recebem FPM nesta quarta-feira, 30 de dezembro; confira os valores",
    "link": "https://cnm.org.br/comunicacao/noticias/municipios-recebem-fpm-nesta-quarta-feira-30-de-dezembro-confira-os-valores",
    "fonte": "CNM",
@@ -489,19 +541,6 @@
    "imagem": "",
    "tema": "Municípios",
    "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVd6dlNBTUh3a0twZDhjNWFka1NIaklHOGtiSzRWZE5BQ3AtLWhxLWJjWDkwMTlibzN3TDRtc05Lc0toTXhucUNyVFc2VG5SWXZPN2U3NHZ0aEFJMlpTd1hubG9rUVItNU5scE5XTXNJM0hPbkZSdXRKcUtndnphdWRsdmg3Y1VDRTZscnNLVWVfNUM5aGV6YzRLQzBzM3U5b1c0dFR3TXh6TVhqcDZUdzc5S0hqUQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "A última cota do Imposto de Renda não espera o dia 31, e quem recebe aluguel pode ter outra conta no mesmo prazo",
-   "link": "https://www.otempo.com.br/economia/2026/12/28/a-ultima-cota-do-imposto-de-renda-nao-espera-o-dia-31-e-quem-recebe-aluguel-pode-ter",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-28T21:17:05.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSWl6UUNwWHhkNzIxMzU1TkpJYXZxdEUtODU4a0RNaGdNdHR2STk5elF0cmpROTc0TjdERE1zdmlVcDdTWGNseUhodHFZc01LVUJoWVVpV2RYc25Ibi1IUmZiS0duZmZ6N0txWF9BRzVSY0pxcnFOeFZZYUZDbEpCV1Brd0NsRkpmd3Zzby04UDB4Unk3anRMTUJvN0VoYWpKUlVpdDJKWmYyTUdiSTA0bm55TmU3UlBRbmkxN2VRc3RaNHBCRHZMdXpR?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -712,19 +751,6 @@
    "imagem": "",
    "tema": "Controle externo",
    "g": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeDVZUkIzZzNIUHlOV2RkYkVONXlDa0U3cXZzdVl2X2NTUTF3cnpIUTIwM3VwUDZnS3ZyQVM1T054aEg3dmJpVkt3d3AxX3U2ZTJTcEMtMEt6ZEFPUDBkNy0zLW1kUm9hc1VNaEtSdDRzbDNxZHJYYzdvM0pTMFJWTzlTbHA0V2tDRDJBNVZELWgyMWt4ZVNEem1md0ZUeXhQUnF3dFNPWTlWU0VhMm0yM21n?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-24T10:30:20.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRnEtb2NWdjlxeDJMYUNCTDdhWld5RWsteWJ5bkd4OEtac1FSOW1RTHZqaHJVWC0yTzUzRW4ybVZPc1V1UTBOQ01nWFVWUUlkb2JYOEhpYlNjQ0VqSXFtZ0FIVTFZaDFJenZXOWRjMVJuamV2a1BSWVJpWk1ZenVSRVdXNzBOc1MxTi1CWkZvWVhIWXhsa3h3S3ZhU0ozbVN6Tm9ub1hYbG40N2cyc0wwdHRnMzdBNWlGRlNyNUFtWjlOaFJEaVNBU2NmZGhkbUZ3cHpXV3lybnFhcm5BbWxxT2NGVnpJajlBbk9Tb2xMU0lxUQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -979,21 +1005,6 @@
    ]
   },
   {
-   "titulo": "CGE-MG consulta população sobre prioridades de auditoria para 2027",
-   "link": "https://portalamm.org.br/noticias/cge-mg-consulta-populacao-sobre-prioridades-de-auditoria-para-2027",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-17T16:23:32.000Z",
-   "resumo": "Pesquisa Cidadã está aberta até 20 de dezembro e aborda temas como saúde, educação, segurança pública e prevenção de desastres",
-   "imagem": "https://api.portalamm.org.br/uploads/news/whatsapp-image-2026-12-17-at-13-1797524539064-709318316.webp",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWl4YV84QTNpZm9BSjhQS1dTVnh2bTZ5dGtWZkE4MGlyakZpbWhaMEhjdVhZeXpsNzZyN0hTTG1vQmRLM211Q2Ixb2ZldlRwcFIzcFNSSWlGODJhTXJ5cXU5OUFXWVJSRTRrUWtzdlJEekhIYUJGY0JQb3p0cE00ODZGLVlMX2RQRUtITk9RaVVZVFo0QVRjNV83Tm9tdHAzMnc?oc=5",
-   "linha": "Pesquisa Cidadã está aberta até 20 de dezembro e aborda temas como saúde, educação, segurança pública e prevenção de desastres",
-   "trecho": [
-    "A Controladoria-Geral do Estado de Minas Gerais (CGE-MG), por meio da Auditoria-Geral (AUGE), está realizando a Pesquisa Cidadã para definir as prioridades de auditoria governamental para 2027. A iniciativa busca ouvir a população mineira e identificar temas considerados relevantes para orientar o planejamento das ações de fiscalização do próximo ano."
-   ]
-  },
-  {
    "titulo": "Ministério da Igualdade Racial apresenta novo Plano de Integridade e promove diálogo sobre equidade no setor público",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ministerio-da-igualdade-racial-apresenta-novo-plano-de-integridade-e-promove-dialogo-sobre-equidade-no-setor-publico",
    "fonte": "CGU",
@@ -1040,6 +1051,35 @@
    "trecho": [
     "O Tribunal de Contas do Estado de São Paulo (TCE-SP) emitiu, em 5 de dezembro de 2026, uma notificação contendo três alertas sobre a gestão fiscal da Prefeitura de Andradina. O documento, referente a outubro deste ano, integra o processo TC 3677/989/26, sob relatoria do conselheiro Maxwell Vieira, e identifica como responsável o prefeito Mario Celso Lopes.",
     "Os apontamentos foram elaborados a partir de informações declaradas pela própria administração municipal ao órgão fiscalizador."
+   ]
+  },
+  {
+   "titulo": "Ajuste fiscal demanda atenção especial dos Municípios no orçamento de 2027 da Assistência Social",
+   "link": "https://cnm.org.br/comunicacao/noticias/ajuste-fiscal-demanda-atencao-especial-dos-municipios-no-orcamento-de-2027-da-assistencia-social",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-17T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Orçamento",
+   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelBnMWtOdFFZUERERldpTG9RaGUyZENNaUdBQ3NpaHZibkxtRV9TT3VMMkNVSVVfcy1qUy1CTWNPM29rWjljLTVQNmpFdXpUcnExWmFNWmdSRzhLSGJSbHQ2ZkY2WVFpb3o0U2IzalhQVWlBS0NITThrSmNxT1hxdXktWXN4V2RKeGJjcGdHQW1FcmJLc3E5am9xZU01aWpDel9sY2YwZDQ4X2w5Qmo1Q1VicVV2SlppZmZUcDZnZmRRVXVPR25LcmREV2E0TkRaQXc?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "As operadoras de saúde devem destacar IBS e CBS nas notas fiscais? — Receita Federal",
+   "link": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/dere/dere/6-perguntas-sobre-setores-especificos/as-operadoras-de",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-17T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaFFWOFI3eDlKdEFmLVFVUms2bk9iSFY4VlZPLTZETFN2eDZtcTJseDV5ZzZjaVZxdTVfWEJJR0Vya1NrY0xoMnk0NGxNTUxUQll6MWVtRWZqUGZXaVV1cFJtVEVnS3NoejZlZ0ZfWDZvZDhrY1R4eHdsNDJJLW13Rmg2UU1YNGROb2JPb0gwcmI0RTU0NWZYZ2NZWVNCQThVNjN2WDcxbHplVVNTNnd1bnBWMTJnWUc5dk44emRnLVl2b2hTa0VyUHlNckg4cXlGNzduVUV4bGN4Y0RjSC1tNm5ZcEI?oc=5",
+   "linha": "",
+   "trecho": [
+    "Não. Para as receitas sujeitas ao regime específico, a apuração é consolidada na DeRE. O destaque em nota fiscal é indevido e proibido.",
+    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
    ]
   },
   {
@@ -1287,6 +1327,22 @@
    ]
   },
   {
+   "titulo": "Convênio com a Sefa-PR ampliará fiscalização da gestão fiscal e da receita pública",
+   "link": "https://www.tce.pr.gov.br/noticias/convenio-com-a-sefa-pr-ampliara-fiscalizacao-da-gestao-fiscal-e-da-receita-publica.htm",
+   "fonte": "TCE-PR",
+   "fonteId": "contabilidade",
+   "data": "2026-12-11T21:08:58.000Z",
+   "resumo": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
+   "imagem": "https://www.tce.pr.gov.br/data/files/89/67/98/8B/BB4AF91064191FE9026B6394/Sefa-PR%201.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFF4ZHdsb2ZKNVVhbW5NVW9EajNBWFp1eFFnTjZsajhqaW5fdFFjYXJmU3Y0cldCS254WS05V2lGYlYwSFBsZDBpTnhxbzVvNEc1UGlRcDBJYk43R3RBdzFYQS1BWlRNU3FLYmFvdmxWbDhJRXJXVHplOXZBVVRIVW54bXpDbG12djVFbDBaSk5uSjhtNEV3VnJ4eDBWZkxQYnFpQnJLd3gtNjVpdHZmMGhsSm83V25ZYXd3RHVR?oc=5",
+   "linha": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
+   "trecho": [
+    "O Tribunal de Contas e a Secretaria de Estado da Fazenda do Paraná (Sefa-PR) firmaram o Termo de Cooperação Técnica nº 17/2026. Entre os objetivos do convênio estão o desenvolvimento de estudos e a apresentação de soluções para a melhoria da convergência de normas contábeis entre o Tribunal de Contas do Estado do Paraná (TCE-PR) e a Secretaria do Tesouro Nacional (STN), de forma que fortaleça a avaliação da gestão fiscal e a fiscalização da arrecadação da receita pública.",
+    "Outro objetivo é desenvolver soluções tecnológicas que permitam a compatibilização de dados entre sistemas normativos distintos e a melhoria na previsibilidade da arrecadação tributária municipal. Ao articular esforços, conhecimentos e bases de dados que, isoladamente, não produziriam o mesmo impacto, a parceria vai fortalecer e aprimorar a gestão pública."
+   ]
+  },
+  {
    "titulo": "Tribunal lança gibi que aproxima o controle externo do dia a dia dos cidadãos",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tribunal-lanca-gibi-que-aproxima-o-controle-externo-do-dia-a-dia-dos-cidadaos",
    "fonte": "TCU",
@@ -1364,19 +1420,6 @@
    "trecho": [
     "Os 853 municípios de Minas Gerais recebem nesta quinta-feira (10) o crédito referente ao repasse extra de 1% do Fundo de Participação dos Municípios (FPM) de dezembro. De acordo com dados da Secretaria do Tesouro Nacional (STN), o montante total destinado ao estado atinge R$1.366.358.897,14 em valores brutos, resultando em R$ 1.352.695.308,17 em valores líquidos, para os cofres municipais após o desconto de 1% referente ao Pasep (R$ 13.663.588,97)."
    ]
-  },
-  {
-   "titulo": "CNM divulga estudo sobre impactos de decisão do TCU nos coeficientes do FPM para 2027",
-   "link": "https://cnm.org.br/comunicacao/noticias/cnm-divulga-estudo-sobre-impactos-de-decisao-do-tcu-nos-coeficientes-do-fpm-para-2027",
-   "fonte": "CNM",
-   "fonteId": "cnm",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0l6T3FjcWJDbXpGVDBGU3FPVWdtOWRKdTJpbWVla2lzMFZuOU10aW9zeEhtNXM3TGFOM0d1RGZ5ckdDQUMwa1dyY0xtdllSQ1FPbmU3R0tZb1pHcXRmc0h4MlhtU1ZXcmtoNHoxTEQ4NHNoUzhaXzZmNzlUUU96b2x1YmtzazMwU01sc29xRjBmak4tYzdUMWVFOUVKWE5janFFdUVPWFBGMnJoVXUxblZZZ3dtMndSZEhCZlpUeW5NMWc?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Prefeitura realiza capacitação “Comunicação em Auditoria Interna”",
@@ -1486,6 +1529,19 @@
    ]
   },
   {
+   "titulo": "Governo do Estado avalia a proposta de reforma tributária da União",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-do-estado-avalia-a-proposta-de-reforma-tributaria-da-uniao-47725",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-12-05T04:46:24.000Z",
+   "resumo": "BELO HORIZONTE (28/02/08) – Ao fazer nesta quinta-feira (28) uma análise prévia da proposta de reforma tributária encaminhada ao Senado e à Câmara pelo governo...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlFhRXBnb29MSGRheVQ2WWxhN1ExZExuUVJqU1cxcFRoVUFtYXFNLXpaLWNuR1hPbllGMUM5TkNCMDdIQ2JfUlJ6TkFtREh1U1ZlclcwY2JTc1gyV1dQeElJaml4Z0E5NTNYckxkR3pkWUdGWUZWOXJ1MVZnd051bVpLVER3TWs5c3JNZmFfOWJTQ2dOcU50aDQ0X3pjWlVWeTFXTVVBaU4wWmlYYXEyemlYcFNPdw?oc=5",
+   "linha": "BELO HORIZONTE (28/02/08) – Ao fazer nesta quinta-feira (28) uma análise prévia da proposta de reforma tributária encaminhada ao Senado e à Câmara pelo governo...",
+   "trecho": []
+  },
+  {
    "titulo": "Fiscalizações do TCU são destaque no 2º Fórum Nacional de Auditoria de TI",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/fiscalizacoes-do-tcu-sao-destaque-no-2%C2%BA-forum-nacional-de-auditoria-de-ti",
    "fonte": "TCU",
@@ -1575,17 +1631,32 @@
    "trecho": []
   },
   {
-   "titulo": "União e fortalecimento do controle externo marcam encerramento do X Encontro Nacional dos Tribunais de Contas",
-   "link": "https://atricon.org.br/blog/uniao-e-fortalecimento-do-controle-externo-marcam-encerramento-do-x-encontro-nacional-dos-tribunais-de-contas/",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-11-30T16:58:25.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb1I1U3pzS0x6UGp1YUh4elZyTkJpNTduZmV3ZzBzYVdIMzBxR0hMNVllZUpnT05CVTFvNmRJMktmSnEzZU9UOGdPREdXQ1drQTltVmFOaV9BbFVyM3pJSk5QYUw1T3d2NENUeE5NQzQtRVpyb2RaSnBvLWtOYmFzS1M0VUtYa3JnRzR1WWRadEs3cmhaRkNiNEtLTkRHX21ucHF5UkMteU5tSzVPZXBjUGtDYlFvaU1SZFA1Nzl2cDNXOS10VG1nOVpMZXItNWkteWVjRQ?oc=5",
-   "linha": "",
+   "titulo": "Mais produtos recolherão o ICMS por regime de substituição tributária",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/mais-produtos-recolherao-o-icms-por-regime-de-substituicao-tributaria-40845",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "BELO HORIZONTE (17/11/05) – A partir de 1º de dezembro, produtos de papelaria, colchoaria, ópticos, ferramentas, material de limpeza doméstica, cosméticos, perf...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjEyM094UE9SaUMzNFVWLWJQXzNYRVFTa0J2T3VsbWV1R1RzVHhFcUVnMUN0TTBNLTNqZzlJZlk0NkZzdDQ1RVhFWXluQjVLaS1FMlh6RXM4WU84MDFUNXVBOC1CVUQtbHUySllkQ1hGcGtILXZWRFN1LWZmSUZQaTdjLU13OURlTU9rdlhxUE40amtkVVR6SE9ROHp2aGY0Mk9fenBZVkR6aUhiVlItcDNsVko3dzJSYVE?oc=5",
+   "linha": "BELO HORIZONTE (17/11/05) – A partir de 1º de dezembro, produtos de papelaria, colchoaria, ópticos, ferramentas, material de limpeza doméstica, cosméticos, perf...",
    "trecho": []
+  },
+  {
+   "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/13-salario-dos-servidores-governo-de-minas-vai-pagar-beneficio-no-dia-1812",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Pagamento do 13º vai contemplar mais de 636 mil servidores e 53 mil pensionistas. Veja os detalhes.",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/news_588c762b5b8520a5471fc9304be5f266-whatsapp-image-2026-12-01-at-083511.jpeg",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemhXalcwWDVQbTFINUNOakJCZWVPUU5MUXRxbGgzaHhGMG1pVDVyMHM1U0pMUnYyTWFlejl6YnRRRHJMOU1tWHFmU3FnM1NhMG5nZXFLc09GR3NrNlNoOWhLbi1JeUhfcWU3d0FkUjlraTVfVEhQbHpZRWVrZUZjc192MXQyV1I3WGVwM0VpTVB2Rl9qOEZPWE1vTlRSNldTRmN2V0U4bk0zdkVSaE1RekZJbVFuNjlQ?oc=5",
+   "linha": "Pagamento do 13º vai contemplar mais de 636 mil servidores e 53 mil pensionistas. Veja os detalhes.",
+   "trecho": [
+    "O Governo de Minas anunciou, nesta terça-feira (1/12), que vai pagar o 13º salário dos servidores do Estado – ativos, aposentados e pensionistas – no dia 18/12, em parcela única. A confirmação foi feita pelo governador Mateus Simões, por meio de suas redes sociais. “Esse é um direito do servidor, mas que foi descumprido durante anos e só voltou a ocorrer porque, desde o primeiro mandato do ex-governador Zema, trabalhamos muito para colocar as contas em ordem. Sempre vai haver quem reclame sem ter feito nada, mas essa conquista ninguém tira: salário em dia e 13º pago em dezembro, como tem de ser!\", afirmou Mateus Simões em sua conta no X."
+   ]
   },
   {
    "titulo": "Combate ao racismo: TCEMG e UFOP lançam curso de letramento racial",
@@ -1607,23 +1678,6 @@
    ]
   },
   {
-   "titulo": "Diagnóstico do TCEMG mapeia aplicação de ações afirmativas em 60 municípios",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629350",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-19T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629350.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNTlsVThnWWVDdEZPQWdVRUk3ZjQ3cUk5eEl0SDdkdmplem1SQ29JVmdOdjFtbmY0dnZYZk02aEpXbkVhV0p4VHlBUlk3SWR0dFl4Qm9PVm11NklNVjNFVEJfM01mZjJ5bW1iYzM0M2RzY29hdW1PX2RXa2RZSnFvbHJ2T2RJeVhlbnZKbWNJYkpadDNITnZMWnFva2o0QzdEc2lvOVVSU21YR3FsTE1KeHRmaWF6UVhXYjNUNDZZX205UEk?oc=5",
-   "linha": "",
-   "trecho": [
-    "Estudo aponta predomínio do percentual de 20% para cotas e adoção de bancas de heteroidentificação, mas assinala ausência de dados unificados sobre o perfil dos servidores em exercício",
-    "Estudo do IBGE, divulgado nesta semana, mostram que pretos e pardos lideram as estatísticas de desemprego e subutilização da força de trabalho no país. Esse grupo também sofre com menores salários por hora, maior exposição à pobreza e segue como o principal alvo da violência letal no Brasil.",
-    "A remuneração média geral da população negra ocupada é aproximadamente 40% inferior a de pessoas brancas no Brasil. Boletim especial do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) aponta que as assimetrias na inserção profissional, a prevalência em postos informais e as barreiras na progressão de carreira mantêm a disparidade salarial entre os grupos étnicos, mesmo quando são comparados profissionais com níveis de escolaridade equivalentes. O estudo estatístico é de 2025."
-   ]
-  },
-  {
    "titulo": "Cemig orienta sobre ajuda a instituições beneficentes com imposto de renda",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/cemig-orienta-sobre-ajuda-a-instituicoes-beneficentes-com-imposto-de-renda-113053",
    "fonte": "Agência Minas",
@@ -1641,6 +1695,21 @@
   }
  ],
  "agenda": [
+  {
+   "titulo": "42º Congresso Mineiro de Municípios já tem 40% dos estandes vendidos",
+   "link": "https://portalamm.org.br/noticias/42-congresso-mineiro-de-municipios-ja-tem-40-dos-estandes-vendidos",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-15T17:08:24.000Z",
+   "resumo": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
+   "imagem": "https://api.portalamm.org.br/uploads/news/42%C3%A2%C2%BA-congresso-mineiro_-estandes-dispon%C3%A3%C2%ADveis-1797354227455-2773434.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1NBQzFoV3RLQ2FhRzlIdExZRjgzZHc5VzEyT0p3SjhwbmhUNko2VXRGS0dfRHVfYTg2eG42cVkyZWlLaVo4U3NpS2tEUTZmUjYweWRvcEFnYkt6UFBlWkd5NnNERk93M1FVM21VMmhaSlFsX21aYkFMckxaU1BfdTNtU1lpTUx4US1oOF80b3UtUk9pUS1jZXMySFpWQnExLUE?oc=5",
+   "linha": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
+   "trecho": [
+    "A comercialização dos estandes para o 42º Congresso Mineiro de Municípios já começou e 40% dos espaços disponíveis já foram vendidos. Promovido pela Associação Mineira de Municípios (AMM), o evento será realizado nos dias 4 e 5 de maio de 2027 e deve reunir gestores públicos, lideranças políticas, instituições e empresas interessadas em apresentar soluções para a administração municipal."
+   ]
+  },
   {
    "titulo": "Direito Administrativo Sancionador é tema de palestra de Flávio Dino no TCEMG",
    "link": "https://servidor.adv.br/flavio-dino-direito-administrativo-sancionador-tcemg/",
@@ -1694,19 +1763,6 @@
    ]
   },
   {
-   "titulo": "Pronunciamento em seminário nacional sobre gestão pública",
-   "link": "https://atricon.org.br/blog/pronunciamento-em-seminario-nacional-sobre-gestao-publica/",
-   "fonte": "Atricon",
-   "fonteId": "agenda",
-   "data": "2026-12-04T17:05:10.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWg0Q0tqWEgwSzhjV2ZZWGQ4T2U5THcwclJ5a2dKVW82d2dnWW9PbXdWd01UNmtkWjQ1OTVCaVFOazJrVlJtVk13Z2lQaVZJS1RVVzBxWjZRSHZWZERWbjN1d3FTZF90N283d29jVW1tejVBX0tCT01wYm8yTEZiTDY2a0Z1cU8xNUxGRkVpbw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Servidor de Córrego Fundo é destaque acadêmico em curso de Finanças Públicas do TCE-MG",
    "link": "https://www.portalarcos.com.br/noticia/36744/servidor-de-corrego-fundo-e-destaque-academico-em-curso-de-financas-publicas-do-tce-mg",
    "fonte": "Portal Arcos",
@@ -1722,24 +1778,51 @@
    ]
   },
   {
-   "titulo": "TCEMG recebe prêmio em Fórum de Inteligência Artificial em Nova York",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629370",
-   "fonte": "TCE-MG",
+   "titulo": "Abertas inscrições para o Imóveis Públicos Summit",
+   "link": "https://portalamm.org.br/noticias/abertas-inscricoes-para-o-imoveis-publicos-summit",
+   "fonte": "AMM",
    "fonteId": "agenda",
-   "data": "2026-12-02T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629370.png",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Painelistas convidados falam sobre alienação, habitação, fundos imobiliários, consórcios públicos, turismo e a Carta de Brasília para Imóveis Públicos",
+   "imagem": "https://api.portalamm.org.br/uploads/news/im%C3%A3%C2%B3veis-summit-2026-1796151699181-216030670.webp",
    "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3ZNYV9LRnpjdVhRTy1xakJBVENBUUlHcGQwSXZQZlk3b0J0WDBjMmdrb0ZsdVN1TlB2aUJQTlB3dDlXUVdheFZaWWZ1ck9paDlvaFM0N3dUVmczamZ1TTdjUkFaeGJ4UDhzM25NLUU1eGVVcW9IRHBKYzZQMmZaSWE0WFA0b1hPNVdrZG9tYldvTkNOQXRXdkUxTzVuR1h2LTZWQmNmXzR0cWVxb1dpX2NNZjZIMDNDSUE?oc=5",
-   "linha": "",
+   "g": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREFhd0hpYlBMS1Z0QUk4bUJGNmxlRVVleXI4cnBEWmVCdFUzSTZDdGF6RXYyRVIyVXg3WWVEOVdJeEIxN1paWlg0QkhweEJOeEV5ZG15Vno1VjVsakxuZ3M5VUFrNmFodDc2dmJrUS1QU0tCamdReVF4YVZOekRETXNRdTlZb08tMEFz?oc=5",
+   "linha": "Painelistas convidados falam sobre alienação, habitação, fundos imobiliários, consórcios públicos, turismo e a Carta de Brasília para Imóveis Públicos",
    "trecho": [
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
-    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
-    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
+    "Especialistas, gestores e autoridades reunidos para debater e encaminhar soluções concretas para a gestão, a destinação e a geração de valor dos imóveis públicos no “Imóveis Públicos Summit”, no dia 10 de dezembro de 2026, a partir das 13h30, no Auditório Nereu Ramos, Anexo II, na Câmara dos Deputados, em Brasília.",
+    "No evento, serão debatidos temas fundamentais para a gestão pública:",
+    "Mais informações e inscrições aqui: https://imoveispublicossummit.indip.org.br/"
+   ]
+  },
+  {
+   "titulo": "Inscrições abertas:15º Prêmio AMM de Boas Práticas na Gestão Municipal",
+   "link": "https://portalamm.org.br/noticias/inscricoes-abertas15-premio-amm-de-boas-praticas-na-gestao-municipal",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Educação, Desenvolvimento Econômico, Meio Ambiente e Turismo são os quatro eixos da premiação, que recebe inscrições até 19 de fevereiro de 2027",
+   "imagem": "https://api.portalamm.org.br/uploads/news/banner-15-premio-1796129468115-777795131.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEVhOFBlR203d2lxUlRSOTFEVnBBcGxvMi1VQ2htTmVlTzNuQS1IbjZ5OEFzNkpXSXYtUXpPWVVqaFlWaEFJZ3phMl9pZkR4SFhHb1Vpb0JXOXk2VW9TS0w2WjdSZXg2TExjcVM0clBTYXRBLVhoSTJKekh2ZmRUdEZlWFJyMjQ4VDNFLUpYaVNvZkxGcmk4T095b1NEaXNwRjQ3OQ?oc=5",
+   "linha": "Educação, Desenvolvimento Econômico, Meio Ambiente e Turismo são os quatro eixos da premiação, que recebe inscrições até 19 de fevereiro de 2027",
+   "trecho": [
+    "A partir desta terça-feira, 1º de dezembro, as prefeituras mineiras podem se inscrever no 15º Prêmio AMM de Boas Práticas na Gestão Municipal – Ciclo 2027. A premiação reconhece projetos que fazem a diferença na administração pública e na vida da população, incentivando soluções inovadoras, a melhoria dos serviços municipais e o compartilhamento de experiências que podem inspirar outras cidades."
+   ]
+  },
+  {
+   "titulo": "CNM Qualifica promove capacitação para gestores municipais em BH",
+   "link": "https://portalamm.org.br/noticias/cnm-qualifica-promove-capacitacao-para-gestores-municipais-em-bh",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-01T08:00:00.000Z",
+   "resumo": "Evento, com apoio da AMM, será realizado no dia 8 de dezembro e contará com quatro cursos voltados a diferentes áreas da administração pública",
+   "imagem": "https://api.portalamm.org.br/uploads/news/minas-gerais-1796142918881-452989708.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2l5eFROcGlVaTRud3Rzd3VxaWRzWXROZkFIaFIxaUhkaXoyNmExNXRfa1FneWotZmYtcFhMSDBuVV95aVQtOEdBUUxqUjBGUm9SM2QwTTY4TWFVOG53bmdRa2F6a2hsLXhJTGRvd2VmQ05pU29rZDNmMlZXYkNWZWY0V21KXy1lelUzMVEwMURNMWFTdnhvMEhBcmwzOFk?oc=5",
+   "linha": "Evento, com apoio da AMM, será realizado no dia 8 de dezembro e contará com quatro cursos voltados a diferentes áreas da administração pública",
+   "trecho": [
+    "A Confederação Nacional de Municípios (CNM) realiza, no dia 8 de dezembro, em Belo Horizonte, mais uma edição do Conexão CNM – Qualifica, iniciativa voltada à capacitação de gestores, técnicos e servidores públicos municipais. O encontro será no Royal Center Hotel Lourdes, com quatro cursos presenciais sobre temas estratégicos para a administração pública.",
+    "A iniciativa busca ampliar o acesso dos municípios à formação técnica, aproximando conteúdos especializados dos profissionais que atuam nas prefeituras e contribuindo para o aprimoramento das…"
    ]
   },
   {
@@ -1783,22 +1866,6 @@
    ]
   },
   {
-   "titulo": "Webinário da AMM apresenta ações para o encerramento do exercício 2026",
-   "link": "https://portalamm.org.br/noticias/webinario-da-amm-apresenta-acoes-para-o-encerramento-do-exercicio-2026",
-   "fonte": "AMM",
-   "fonteId": "agenda",
-   "data": "2026-11-26T08:00:00.000Z",
-   "resumo": "O encontro virtual será no dia 27 de novembro, gratuito, e transmitido pelo canal da AMM no YouTube",
-   "imagem": "https://api.portalamm.org.br/uploads/news/webin%C3%A3%C2%A1rio-27-11-2026-1795719130878-950793900.webp",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDRSYllkU2tvYnBMb1V0a0lIb0FhaGczamp0TklZMVJ3NEdyd08xclRScllvWVhJWDJ0SjVxUTRLbTZXbEZPU203NXpyZDFSV1pWYldZR2c4V29ldXNrWTl0SWF4MTMxbVMybXc0Zml0Y3ZodXBfODhiZmVTVXJfQ3NMQVpQRG1tMDV0ZDRrM1dGOHp1SGlyWEtZTmhFQmhFYkpWd21fNA?oc=5",
-   "linha": "O encontro virtual será no dia 27 de novembro, gratuito, e transmitido pelo canal da AMM no YouTube",
-   "trecho": [
-    "Um fechamento de ano bem documentado contribui para a confiabilidade das demonstrações contábeis e fornece uma base mais consistente para o planejamento financeiro e tributário do próximo exercício. O tema será pauta do próximo Webinário Áreas Técnicas da AMM, no dia 27 de novembro, às 10h, pelo canal da AMM no Youtube (assista aqui).",
-    "Na palestra “Ações para o encerramento do Exercício Contábil 2026”, a contadora e presidente da Associação Mineira de Contadores Públicos (AMCP), Glória Aparecida Rodrigues dos Santos, esclarecerá as dúvidas dos…"
-   ]
-  },
-  {
    "titulo": "Próximos Eventos Seminário de Contabilidade Aplicada ao Terceiro Setor",
    "link": "https://cfc.org.br/eventoscfc/seminario-de-contabilidade-aplicada-ao-terceiro-setor/",
    "fonte": "CFC",
@@ -1815,6 +1882,23 @@
     "Estabelecer controle de idioma e segurança ao tempo da sessão.",
     "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análises e melhorar as funções do site.",
     "Coletam informações sobre como você usa o site, como as páginas que você visitou e os links em que clicou. Nenhuma dessas informações pode ser usada para identificá-lo. Seu único objetivo é possibilitar análise e melhorar as funções do site."
+   ]
+  },
+  {
+   "titulo": "3º Encontro Nacional da Rede de Mulheres Negras Líderes valoriza trajetórias de lideranças femininas negras no setor público",
+   "link": "https://www.enap.gov.br/acontece/noticias/3%C2%BA-encontro-nacional-da-rede-de-mulheres-negras-l%C3%ADderes-valoriza-trajet%C3%B3rias-de-lideran%C3%A7as-femininas-negras-no-setor-p%C3%BAblico/",
+   "fonte": "Enap",
+   "fonteId": "agenda",
+   "data": "2026-11-24T08:00:00.000Z",
+   "resumo": "Em evento realizado na Enap, participantes compartilham experiências e abordam a construção de iniciativas para 2027",
+   "imagem": "https://www.enap.gov.br/media/images/site_home.2e16d0ba.fill-1200x630.png",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdWlqTzQ2blZZdmN2UnRYQzRMR2pUemhWdmhBYnlVemU5RWtUYXBPQi1wU3FOYU5VV0IxRFRQZUZDVlZXLXdKWmUtdWlRNTVmRDdJRWF3Ym5iQi04R1ZKNVVjaVNNblgzSk1lT2wzdTl0NFlsTlkwUlE0akFUNEpiNXVOS0t6QU1XV2s5SDVZOV9OS1VkRFFSQ25jNFUyempIMDZoNVBRODNGOTR5LXpMZW8zZTMwX2s1a2VLcmdCNElVczA2ODVSdmxOMnRIMHMwWERCYVNwdFNmZXFjN3NDbHl3eWVaTUZKb0pMX2FBLWxMVFQwNDMzUlozdFdfelRZRUFYMnpUMkRpc0dzbmU3UkdwNjVaNXE4VElqUw?oc=5",
+   "linha": "Em evento realizado na Enap, participantes compartilham experiências e abordam a construção de iniciativas para 2027",
+   "trecho": [
+    "A Escola Nacional de Administração Pública (Enap) promoveu, na última segunda-feira (23/11), o 3º Encontro Nacional da Rede de Mulheres Negras Líderes no Setor Público. O evento contou com a secretária-executiva do Ministério da Igualdade Racial (MIR) Bárbara Souza e a pesquisadora e doutora em Comunicação Nina Santos.",
+    "O objetivo da reunião é fortalecer a identidade coletiva e a capacidade de atuação estratégica das integrantes da Rede por meio da valorização de trajetórias e da troca de experiências entre as lideranças. Na ocasião, as palestrantes compartilharam resultados alcançados pela Rede e abordaram a construção colaborativa das prioridades e iniciativas para 2027.",
+    "A diretora de Educação Executiva da Enap, Iara Alves, destacou o crescimento do público da Rede em relação às duas primeiras edições. \"Eram cerca de 80 integrantes até pouco tempo, então fizemos uma chamada para que outras pessoas pudessem aderir. Agora, são 129 mulheres, o que representa mais de 50% de novas adesões. Um sucesso."
    ]
   },
   {
