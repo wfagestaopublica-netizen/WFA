@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T17:57:13.924Z",
+ "atualizadoEm": "2026-12-31T23:39:40.740Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,45 @@
  ],
  "itens": [
   {
+   "titulo": "Estimativa do Fundeb para 2027 é de R$ 397,8 bilhões e deve orientar o planejamento municipal",
+   "link": "https://cnm.org.br/comunicacao/noticias/estimativa-do-fundeb-para-2027-e-de-r-397-8-bilhoes-e-deve-orientar-o-planejamento-municipal",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-31T18:46:47.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT2xmQ3dNdE84VjB0TGlTNjJncERoSkxQNlZPdTJjMm41VTBvSWE3eWlZaS0tU01xOXBLNzVVYkduU3JSQWQzdzBEZi1rR0xiVmR5Tk1odUVQelVqckE1eldXZXVkd0JPSlF4WmNJRi1EMXNFaWdqbWJBdlRISHNwUzVxQ21MaWZ4T1Y4VEE2ajU1U2RkSjZuaE5IS3Y2VnRtOS1jX3hLbXJ1RTlhZ21STGF4dUdiSU5PYkViN2RfbE9qMUJ3cVo4ZWFiWnY?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Simples Nacional: regra antecipa imposto sobre recebíveis",
+   "link": "https://www.contabeis.com.br/artigos/81532/simples-nacional-regra-antecipa-imposto-sobre-recebiveis/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-31T18:15:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0VZT2Q1dXdxNkp3SGRlbmtvWVJzSG9hNW5OMkNpay1fRm5kYVRTY2tkbWgzX2szZG9CazdrUFZ5RU9QSmpycXpsXzJlR3BERGJzMFY2aFNpS1BpNHd4MTlQd0pCTWlfVXRCdVU4VG5wb1VjdFJBVDVMdUNLYzVoY0lPNjZyblB6NnF4dE5zQnlOeGpabmlOT2ljUU5fckZGWkE?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Tudo Sobre feriado-de-1o-de-janeiro | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/feriado-de-1o-de-janeiro",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-31T17:08:56.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vMEhUV2hKQjZ3Q1R4ZGFRSmJkMXVBVkFXNEw1a2t0cEozMTNXZFdCVGpsQ0JBOU42SE5hal8xTGstOUI3NmZHSm1ZQkRUWURKa3ZYRGI1LVdKZ19IOVM5MkxyajMzcnRyczg4RGhCRGppZw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
    "fonte": "Agência Brasil",
@@ -143,19 +182,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOam1rdE8wZ0NrM2hIMHdKZU9IUWtjTlc3ci03T2FxbHp1Szh3aDdHVUFXS3M2OHdoRy1WZnFaODEwTlhmYXZZTDBQNDdBcUVpczE1YUJaMkxaVkNQVlNnLTdvd2xLOGF3dncxb3lsTlpPc2trNXI2RGxEWHBaZ05MbUlxMV92MGpFRkdZTk05WXBOWGh4cE45ZFJCYmJkVHNpdldyS0xNcTlwNVFDaWlIMFZpSkZZWDNaMVpjcmF4eFFoN2M1cVFmU1JGN0pUT0N5TnF2N21n?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Tudo Sobre feriado-de-ano-novo | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/feriado-de-ano-novo",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-31T13:30:15.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vY244alpaWmdZN0loNFJnTElhY2RZc1dZQm4xUlV4bGE2RXd6YUlObXZ5SjJ0clhpbFkzbUdheGVabC15c3I0RGVERzM0SEYyaFNGNGR3MTlVeGk1aEVjYXZwbS1Pam9LNW9n?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -292,6 +318,19 @@
    "trecho": []
   },
   {
+   "titulo": "Tudo sobre IPTU-2027 -",
+   "link": "https://www.em.com.br/tudo-sobre/IPTU-2027/page/1/",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-30T17:27:33.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11bjhKeWxFWE1nQW5RMm9Wcm9OWU9xQUxRMm5SNmFvdWZ1Xzc1enFlNmJ0eS1WY01XWlAtMURuZzdXMl9QeHNxZlR4bnNGRDJfSEJsWE5hUTZaOG5nSUtB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
    "link": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
    "fonte": "Portal Contábeis",
@@ -331,19 +370,6 @@
    "trecho": []
   },
   {
-   "titulo": "Tudo sobre iptu-2027 -",
-   "link": "https://www.em.com.br/tudo-sobre/iptu-2027/page/1/",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-30T14:36:27.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qZmRJSHgyUl9DbjFYS05JbjBJV21rdzR1cFhLcndZclBMVFFqTkdJV2ZrTlJaME5GR29ab0xiQVNVV0RITWR5OGlQUXg5aXBZQmlXcFF0Z0VSX3E5SF9j?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "IPTU de BH terá desconto de 6% para pagamento antecipado em 2027",
    "link": "https://www.em.com.br/gerais/2026/12/7561237-iptu-de-bh-tera-desconto-de-6-para-pagamento-antecipado-em-2027.html",
    "fonte": "Estado de Minas",
@@ -353,45 +379,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzVmaTBubmVHSjk2dWVhYUwySjF4NlNMVDZHTHhKVDBMZ2JzN3ZRLUtINmlKMi1PYkUxMExLcFVKX1JRRW1lQS1XTWZNQktOMzhKR0NoSnBuMnZ0MkJPenpycnExbHZYc2JDYU5ObU5ySi1mUXhwenJ1VGZqU2tKVXdPTDFzR1ZWQWhYMVQ5M0xsR1hxOVFhTURDdFByZG1Xal9xRmU3N0ZDN3N4RlI5dHc2b9IBuAFBVV95cUxObHN6dDB1SDJpYUNfdV9PRmhiSmNOelo2Y29RalBiOUtja0V1U0p6R1VGUDRyNXBDWnRnYy1faTZFMXQ5Y24tSnd1RVFxSWRtVmJaS21fRTl4eVNmOXpLWC1kWVM2MUhyeGEtdC1aMTJpQVEzZnIydUNBNm9NaldhV3hydUVNd0RJai1IMG5OQ0puVE44TURicHlkZGgwQTFJdXQ0VGRCTDc4R0ROdUItQTNIMVdoRDFi?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Tudo Sobre Exame de retorno ao trabalho | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/exame-de-retorno-ao-trabalho",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-30T13:36:17.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNGFZSUxXb0VDaDNWZS1jc01YTDNoS0toZWdhenJMUlBRa19mN092c2hwVmlPNWhYMmIxM1A5RHNNOTZRU2pzTEQzdGFJWHdieUR4ZlBXR3U4dFlJbTNRUGl3c3lOa2NuZXNsc18xRl8yY25rOWhv?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
-   "link": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-30T13:00:03.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGJwd2I5bmFSMzd1aEFPTmlKRUpabzlVTm5rOW91M2VacTRLQW1rSTFiUVNib2g0ZjVDek1tSWNGZ1hydWtDUUZsOEFMVUVzV1FZU3YxZEQ1VFNwZXRlZmZ5UWd0ZlNzbUg3Q093dGdNN0ltaElGNzBJMXZ0Z09LZzktUnJkakNNOUVCOThDSnE5ckFkUWVsQXNpamY1NzlMQUE?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Negócio em dia, empreendedor tranquilo: por que a regularização deve fazer parte da gestão",
-   "link": "https://ma.agenciasebrae.com.br/cultura-empreendedora/negocio-em-dia-empreendedor-tranquilo-por-que-a-regularizacao-deve-fazer-parte-da-gestao/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-30T12:09:09.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpla3FzTGdPSmlFXzNEdFVIWng5clRDM3RkekhsS2ZhR24zbE5Md2VubE9vOE0zeEdHcHoydlBTb1BUMjBiUi1jMlpzQUhRNlEwTlpXR0g0NWp6N2czejRCeFVhSlJoNGE4NWxSVWdkT3dUalZaU1BwWHpseW5FY2pjZ2JXNlEwejRjQWtnSVE5VzZQd21KNEJkX0tXbDA3S21Fd1B4X2RMRVAwaWx3TFRLVUpBTnFYbG5ldXhWSnpaY3gtVDc4a204ay0wdnlnUDhubG56ZFlGaUU?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -436,19 +423,6 @@
     "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal, ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários.",
     "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT). Por isso, quem ainda não recebeu o dinheiro deve consultar a disponibilidade do pagamento e verificar as formas de…"
    ]
-  },
-  {
-   "titulo": "TCU orienta estados e municípios sobre regularização das contas do Fundeb",
-   "link": "https://www.rcwtv.com.br/noticia/tcu-orienta-estados-e-municipios-sobre-regularizacao-das-contas-do-fundeb",
-   "fonte": "RCWTV",
-   "fonteId": "imprensa",
-   "data": "2026-12-30T00:34:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRndSZGJMOW1MRjRGMjEyWmVEUGZSc3o0ejFzdGkxMVNRZW9KME94S2ladGFRd0paVTZTRXM3SkxnOGx3emtrc184dlA2V2YzWmI0cmVwNFBlNTlzVU9KR3RpNDl6VXB4REFjY2s5WHVERk1HQTNUSTcxWUlFN3RPQWRtak83c0JvNmQ2X29kREdXWUNMendkZldFZV9UN2M0d09IRkY3QmtVdw?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Prefeitura de São Sebastião fortalece gestão fiscal, transparência e fiscalização em 2026",
@@ -569,23 +543,6 @@
     "A Controladoria-Geral da União (CGU) atuou na investigação que resultou na Operação Alicerce, realizada pela Polícia Federal (PF), nesta terça-feira (29/12). A ação tem como objetivo apurar a possível contratação de uma empresa de fachada para simular a prestação de serviços e viabilizar o desvio de recursos públicos em Aquidabã (SE).",
     "A contratação feita pelo município que está sob análise alcança o montante de R$ 4,8 milhões. Os pagamentos efetuados envolvem recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e de repasses federais ao Fundo Municipal de Saúde.",
     "As apurações iniciais realizadas pela CGU encaminhadas à PF apontam uma possível fraude em licitação, com desclassificação indevida do licitante detentor da melhor proposta. Além de direcionamento do certame, por meio da habilitação da empresa favorecida, a despeito de indicativos de irregularidades na documentação por ela apresentada. Também foram identificados elementos característicos de superfaturamento."
-   ]
-  },
-  {
-   "titulo": "Jerônimo Rodrigues nomeia Adolfo Menezes como conselheiro do Tribunal de Contas dos Municípios da Bahia",
-   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/29/jeronimo-rodrigues-nomeia-adolfo-menezes-como-conselheiro-do-tribunal-de-contas-dos-municipios-da-bahia.ghtml",
-   "fonte": "G1",
-   "fonteId": "imprensa",
-   "data": "2026-12-29T10:29:23.000Z",
-   "resumo": "Adolfo Menezes assume vaga no TCM-BA após nomeação de Jerônimo Rodrigues. Ex-presidente da Alba deixa a vida partidária após duas décadas de atuação no Legislativo.",
-   "imagem": "https://s2-g1.glbimg.com/YlwuPxPGUuifAsCu-IrWS4ciAhg=/1280x0/filters:format(jpeg)/https://s04.video.glbimg.com/x720/992055.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbURoVE5xR0hCSGUzVmd6bWtCaXRtM0I4VkM2X1gzaXk1dnhmdkhSQlVGaEFMNlZfaTIxR2dOZG5JWGVyY3Fha0dBRVpPeUtVVFh1dVhFamo2V1Nvckd2djVMaXRBZ3YtOVM5bUdRXzFWcXg1bE5HWW5aZGtWMU5jZUphVUQ2ejVzWEYtQUhabzdaWHJjb3NiSUtURlRJUWR1Ynh1cXB3VkQxVFQ3aDBEQ0Y4REtaRHhVTV81ZjR2dGhBTnJpRnhxS2xpeGFXYkJKT3N2U1NUX3dJRS1FSU9yX3RUcVN1RjAwNVdhRjIyc9IB_gFBVV95cUxPQ3ItUExWY0FhNzBsN0dyTHNrdUlDZFR5dlVUb0lCWmVBdWZkcFBNWU5iRUdJWXpjcVZFalY2bFVuQ2ZwRXpyamdhT0ZCQnJMamN3aWN5NXVKbFp1SjhESE1RNUowUVZGMWdnY1V6dGMtQ2J3dG1ab0lNcGNXQW5aU045SDNtcTVHazBNb05fb0tJSDcxc1N0RExPMFJUQW9kUm5kWkZ3Wnk4TGkyTVFOQWp5UEdpc2VIeExxTF9pcWxZZkItN09Vd2JsTUlTRTdjY2k5aEJfaVREcDJZQ2lGS0ZseEw5TG4yUmhnSGIwVk5pdGk2QUhjcU1BMlo3QQ?oc=5",
-   "linha": "Adolfo Menezes assume vaga no TCM-BA após nomeação de Jerônimo Rodrigues. Ex-presidente da Alba deixa a vida partidária após duas décadas de atuação no Legislativo.",
-   "trecho": [
-    "O governador Jerônimo Rodrigues nomeou o deputado Adolfo Menezes como conselheiro do TCM-BA. A nomeação foi publicada no Diário Oficial desta terça-feira (29).",
-    "O ato foi assinado na segunda-feira (28), oficializando a indicação da Alba. Adolfo se despediu da Assembleia em 15 de dezembro, após 2 décadas de atuação.",
-    "No TCM, ele ficará impedido de participar de atividades político-partidárias. Ele iniciou na política como vereador e prefeito de Campo Formoso."
    ]
   },
   {
@@ -1082,6 +1039,21 @@
    ]
   },
   {
+   "titulo": "Senado autoriza crédito para programa de gestão fiscal do Ministério da Fazenda — Rádio Senado",
+   "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-autoriza-credito-para-programa-de-gestao-fiscal-do-ministerio-da-fazenda",
+   "fonte": "Senado",
+   "fonteId": "contabilidade",
+   "data": "2026-12-16T17:57:00.000Z",
+   "resumo": "",
+   "imagem": "https://www12.senado.leg.br/radio/1/noticia/2026/12/16/senado-autoriza-credito-para-programa-de-gestao-fiscal-do-ministerio-da-fazenda/@@images/b4fc3576-1903-4c12-b05e-b119005699b3.jpeg",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdWtlMmxHT0pteFdpaG1WQVBiZkVXQi1EbjZabFU0ejBHRUY0WHg2UDBJeDhFOEJ6bkZxWkVDY0FqUkVKVnloc05aVzBVZHk0Zlk1ekw4SnV1dFJqbHN1cTU0bGY0d1M0RXYwY1V0clFuMkVBMnYzWkZwMWpWTWMxbWRsWld1NUhpcWtrb21TX0RxLS0wU2FkUmx0SUlTZERkU1F6WlhfQVdKLU11MXcwMm5ablpPd25SYVRkclI1bW5BSmhJenlxUGhRTGFNRWM?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Senado aprovou um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID) (PRS 80/2026). Os recursos serão usados para financiar o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda. O texto vai à promulgação."
+   ]
+  },
+  {
    "titulo": "TCU avalia gestão de resultados e riscos comerciais da Pré-Sal Petróleo S/A",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-avalia-gestao-de-resultados-e-riscos-comerciais-da-pre-sal-petroleo-s-a",
    "fonte": "TCU",
@@ -1496,19 +1468,6 @@
    ]
   },
   {
-   "titulo": "Farol Fazendário: plataforma reúne projetos, soluções e boas práticas dos estados e do DF na área de gestão fiscal",
-   "link": "https://comsefaz.org.br/novo/farol-fazendario-plataforma-reune-projetos-solucoes-e-boas-praticas-dos-estados-e-do-df-na-area-de-gestao-fiscal/",
-   "fonte": "- Comsefaz",
-   "fonteId": "contabilidade",
-   "data": "2026-12-08T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0d4Wi1jUHFkc2o1ZGNUV2N3cVpSeDQyMFFVend3WTNKeWpGcGhYaWEweGdtblNpbkVkTDIwWUF3Tmg4cWdXN05kVzVLRWhqQk5tM1QzUlBoSU9IM0had0NDek01MkgxcC15ajVrWHJFQ0RZamc1UjBLVzRybllwcWc3eFVwSjdBLUdNaFhSb1hzRFhZTUhTSmY0UFk3N3ZkaUkwcG5sUlFhbHN0ak1tdkl4RXBhTkJNNGxEZTRPSnpGVGlqZmRWdjNDZkdKU0N4VTBkeERFY1NPdw?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Auditoria aponta R$ 3 bilhões de fundo da segurança sem uso nos estados e no DF",
    "link": "https://atricon.org.br/blog/auditoria-aponta-r-3-bilhoes-de-fundo-da-seguranca-sem-uso-nos-estados-e-no-df/",
    "fonte": "Atricon e IRB",
@@ -1614,32 +1573,6 @@
    ]
   },
   {
-   "titulo": "NOTA RECOMENDATÓRIA ATRICON-IRB-CNPTC Nº 02/2026 - Guia de Custos para o Setor Público (GCSP)",
-   "link": "https://cdn.atricon.org.br/2026/12/NOTA-RECOMENDATORIA-ATRICON-IRB-CNPTC-No-02_2026-Guia-de-Custos-para-o-Setor-Publico-GCSP.pdf",
-   "fonte": "Atricon e IRB",
-   "fonteId": "atricon",
-   "data": "2026-12-01T22:31:41.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFNIdXRORHZZM1BQaXlWaFBhU3lnR01hWXBDaUR4dENnOHpmMm9PeE5LMWZFQUhPRzhnLTRXbk5ZYmVrOURtR0t0ZFBwRlNrYU8tRDJxclhoWThQU2NVc1Utd0FKWDcwMGIyejJmUlRzQ2RYSnJSR0ZOb2NObjY1aDRuRVMzM281SzF1d3dNR3JJTWtGa3hYaFJyQmVuaHNWdFFDWmhTdEVDWGdadHQtckZ6cGJPMFU5QXBrRy01MVNUdGRjT2I4?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "AMM publica Nota Técnica Orientativa sobre artigo 41-A da LRF",
-   "link": "https://portalamm.org.br/noticias/amm-publica-nota-tecnica-orientativa-sobre-artigo-41-a-da-lrf",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-01T20:10:47.000Z",
-   "resumo": "Portal de notícias e serviços da Associação Mineira de Municípios.",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1lEckJIcG9uUlFLTkRNWEY4VGwyV1JFNHFoZUc2emFRclVxdU5Sa0NUMTlEbjFjdDN4akpkV1d6VXYyVzNUT3B4UWhJMWdqT1JUTGpjMHdaZnhMOVJHMURpbVl3dlB3SnpfTUoxcC1VQmpSQzZtQnNNa3FvNUhDUS1OX2pDN0dsejRRelNoM3p1Y004WlFLa3lWSQ?oc=5",
-   "linha": "Portal de notícias e serviços da Associação Mineira de Municípios.",
-   "trecho": []
-  },
-  {
    "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/13-salario-dos-servidores-governo-de-minas-vai-pagar-beneficio-no-dia-1812",
    "fonte": "Agência Minas",
@@ -1674,6 +1607,26 @@
    ]
   },
   {
+   "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629362",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-27T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629362.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUpsTGxSdi1tSVpkMWprb2NYTl93dmtubXhrd0FobEZ3Mkx1cEtxblJVTE5uNWl6QXNOMUtqckhIZGhjMmZjVXpHeVd0UkNQaXJQX3dOaUZiUzR2V1Q2aXVoTDNzcno3LVJvTmVBOHlYanFOOXdxTU9tSW93ejdlaXpyU2ZtSkhFT2dWVDVoc3pqYVF6eUptMkVWdzJKZXZhcEpNb3czX09ZbHdnWGZQZlAwMGp4NkpCZ2RwSzhPcHZSWjZFUnJEcnNCNlI?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) participou, durante o X Encontro Nacional dos Tribunais de Contas (ENTC), realizado em Belém (PA), de um debate sobre o papel da mineração no desenvolvimento social.",
+    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
+    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
+    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
+    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
+    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
+   ]
+  },
+  {
    "titulo": "Diagnóstico do TCEMG mapeia aplicação de ações afirmativas em 60 municípios",
    "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629350",
    "fonte": "TCE-MG",
@@ -1705,6 +1658,22 @@
     "Com o início do período anual disponibilizado pela Receita Federal para a entrega da declaração do Imposto de Renda Pessoa Física (IRPF) 2022, milhões de cidadãos no País deverão cumprir com essa obrigação e ficar em dia com o órgão fiscal. O prazo este ano é um pouco menor que nos dois últimos anos, e se encerra às 23h59 do dia 29 de abril.",
     "A declaração é obrigatória para quem teve rendimentos tributáveis iguais ou superiores a R$ 28.559,70 em 2021. E muitos contribuintes desconhecem uma informação sobre a declaração do IRPF que pode ajudar muita gente: é possível destinar, no momento da declaração, até 3% do seu imposto devido em benefício dos Fundos da Infância e do Adolescente (FIAs) cadastrados de todo o Brasil. As leis federais de incentivo também permitem que pessoas jurídicas destinem até 1% do seu tributo devido aos FIAs."
    ]
+  },
+  {
+   "titulo": "Pagar IPVA à vista traz vantagens para o contribuinte mineiro",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/pagar-ipva-a-vista-traz-vantagens-para-o-contribuinte-mineiro-93538",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-10-28T06:39:52.000Z",
+   "resumo": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ21NWGdkbjhRNEhxVmdFT1RfQm9yYVp2Y29rcnhDSDQyUUdFSG1uMUtCZGlKd1BYNFhzcDBpVjVvZ3hyb2ZUX01GNjdzWnRFUF9EVjdzemk0WGh4WEFtWVhEdzAzZXJLbi1QS2V0bERmM0ktUUQ5cmJrRF9US2dCMU91VmpqMFVPejBJamtfbnR0eUc4dVVJX3ZIakc4cHpqQndJa3FhLV9EbldXbGJn?oc=5",
+   "linha": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
+   "trecho": [
+    "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento em três vezes, com vencimentos nos meses de janeiro, fevereiro e março. Uma conta simples mostra que vale a pena o proprietário do veículo aproveitar o abatimento oferecido pelo Estado, de 3%, mediante o pagamento da cota única até a data indicada, de acordo com o final da placa.",
+    "Para tirar a prova, basta o contribuinte calcular quanto renderia uma aplicação financeira no valor total do IPVA nos meses em que o tributo seria parcelado. Geralmente, o rendimento da aplicação será menor que o desconto oferecido pelo Estado, o que justifica o pagamento à vista."
+   ]
   }
  ],
  "agenda": [
@@ -1726,18 +1695,19 @@
    ]
   },
   {
-   "titulo": "42º Congresso Mineiro de Municípios já tem 40% dos estandes vendidos",
-   "link": "https://portalamm.org.br/noticias/42-congresso-mineiro-de-municipios-ja-tem-40-dos-estandes-vendidos",
+   "titulo": "EGM divulga grade de cursos para janeiro de 2027",
+   "link": "https://portalamm.org.br/noticias/egm-divulga-grade-de-cursos-para-janeiro-de-2027",
    "fonte": "AMM",
    "fonteId": "agenda",
-   "data": "2026-12-15T17:08:24.000Z",
-   "resumo": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
-   "imagem": "https://api.portalamm.org.br/uploads/news/42%C3%A2%C2%BA-congresso-mineiro_-estandes-dispon%C3%A3%C2%ADveis-1797354227455-2773434.webp",
+   "data": "2026-12-16T08:00:00.000Z",
+   "resumo": "As capacitações da AMM também podem chegar à sua região, por meio das microrregionais e das prefeituras",
+   "imagem": "https://api.portalamm.org.br/uploads/news/cursos-da-egm-arte-geral-1797449070346-721515750.webp",
    "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1NBQzFoV3RLQ2FhRzlIdExZRjgzZHc5VzEyT0p3SjhwbmhUNko2VXRGS0dfRHVfYTg2eG42cVkyZWlLaVo4U3NpS2tEUTZmUjYweWRvcEFnYkt6UFBlWkd5NnNERk93M1FVM21VMmhaSlFsX21aYkFMckxaU1BfdTNtU1lpTUx4US1oOF80b3UtUk9pUS1jZXMySFpWQnExLUE?oc=5",
-   "linha": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
+   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWhsckswc05PWXdWeTI3aHF1TWttUk1uOVRNaHFhUkZBaDV4OW5PbWZnZjNhTVo0LWlfNFp1SkstYm90ZDVzUWlMMHhDdXFmREtsS3ZCaGlVR0tEcjQ2M05FbDRGQWVLMGJXcHF5dTdXYmdHVmRObHp3M0dKRS1HQjRseFpDVGQwRGc?oc=5",
+   "linha": "As capacitações da AMM também podem chegar à sua região, por meio das microrregionais e das prefeituras",
    "trecho": [
-    "A comercialização dos estandes para o 42º Congresso Mineiro de Municípios já começou e 40% dos espaços disponíveis já foram vendidos. Promovido pela Associação Mineira de Municípios (AMM), o evento será realizado nos dias 4 e 5 de maio de 2027 e deve reunir gestores públicos, lideranças políticas, instituições e empresas interessadas em apresentar soluções para a administração municipal."
+    "O ano está terminando, e o balanço da Escola de Gestão Municipalista (EGM) da AMM é altamente positivo, com 141 cursos concluídos com muito sucesso. Para 2027, a Associação preparou uma programação que promete inovações e muita capacitação de qualidade. Confira a agenda e faça a sua inscrição.",
+    "Por meio da Escola de Gestão Municipalista (EGM), a AMM promove capacitações e atividades de formação para prefeitos, servidores e equipes técnicas."
    ]
   },
   {
@@ -1754,6 +1724,21 @@
    "trecho": [
     "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) recebeu, na sexta-feira, 11 de dezembro de 2026, o ministro do Supremo Tribunal Federal (STF) Flávio Dino para a palestra “Os Novos Desafios do Direito Administrativo Sancionador”.",
     "Realizado no Auditório Vivaldi Moreira, em Belo Horizonte, o evento foi promovido pela Escola de Contas e Capacitação Professor Pedro Aleixo, em parceria com a Editora Fórum, e reuniu autoridades, gestores públicos, servidores e representantes de instituições jurídicas."
+   ]
+  },
+  {
+   "titulo": "42º Congresso Mineiro de Municípios já tem 40% dos estandes vendidos",
+   "link": "https://portalamm.org.br/noticias/42-congresso-mineiro-de-municipios-ja-tem-40-dos-estandes-vendidos",
+   "fonte": "AMM",
+   "fonteId": "agenda",
+   "data": "2026-12-15T08:00:00.000Z",
+   "resumo": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
+   "imagem": "https://api.portalamm.org.br/uploads/news/42%C3%A2%C2%BA-congresso-mineiro_-estandes-dispon%C3%A3%C2%ADveis-1797354227455-2773434.webp",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1NBQzFoV3RLQ2FhRzlIdExZRjgzZHc5VzEyT0p3SjhwbmhUNko2VXRGS0dfRHVfYTg2eG42cVkyZWlLaVo4U3NpS2tEUTZmUjYweWRvcEFnYkt6UFBlWkd5NnNERk93M1FVM21VMmhaSlFsX21aYkFMckxaU1BfdTNtU1lpTUx4US1oOF80b3UtUk9pUS1jZXMySFpWQnExLUE?oc=5",
+   "linha": "Empresas interessadas já podem reservar espaços para apresentar produtos e serviços a milhares de gestores e representantes dos municípios mineiros.",
+   "trecho": [
+    "A comercialização dos estandes para o 42º Congresso Mineiro de Municípios já começou e 40% dos espaços disponíveis já foram vendidos. Promovido pela Associação Mineira de Municípios (AMM), o evento será realizado nos dias 4 e 5 de maio de 2027 e deve reunir gestores públicos, lideranças políticas, instituições e empresas interessadas em apresentar soluções para a administração municipal."
    ]
   },
   {
@@ -1821,6 +1806,27 @@
    ]
   },
   {
+   "titulo": "TCEMG recebe prêmio em Fórum de Inteligência Artificial em Nova York",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629370",
+   "fonte": "TCE-MG",
+   "fonteId": "agenda",
+   "data": "2026-12-02T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629370.png",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3ZNYV9LRnpjdVhRTy1xakJBVENBUUlHcGQwSXZQZlk3b0J0WDBjMmdrb0ZsdVN1TlB2aUJQTlB3dDlXUVdheFZaWWZ1ck9paDlvaFM0N3dUVmczamZ1TTdjUkFaeGJ4UDhzM25NLUU1eGVVcW9IRHBKYzZQMmZaSWE0WFA0b1hPNVdrZG9tYldvTkNOQXRXdkUxTzVuR1h2LTZWQmNmXzR0cWVxb1dpX2NNZjZIMDNDSUE?oc=5",
+   "linha": "",
+   "trecho": [
+    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
+    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
+    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
+    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
+    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
+    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
+    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
+   ]
+  },
+  {
    "titulo": "Abertas inscrições para o Imóveis Públicos Summit",
    "link": "https://portalamm.org.br/noticias/abertas-inscricoes-para-o-imoveis-publicos-summit",
    "fonte": "AMM",
@@ -1850,22 +1856,6 @@
    "linha": "Educação, Desenvolvimento Econômico, Meio Ambiente e Turismo são os quatro eixos da premiação, que recebe inscrições até 19 de fevereiro de 2027",
    "trecho": [
     "A partir desta terça-feira, 1º de dezembro, as prefeituras mineiras podem se inscrever no 15º Prêmio AMM de Boas Práticas na Gestão Municipal – Ciclo 2027. A premiação reconhece projetos que fazem a diferença na administração pública e na vida da população, incentivando soluções inovadoras, a melhoria dos serviços municipais e o compartilhamento de experiências que podem inspirar outras cidades."
-   ]
-  },
-  {
-   "titulo": "CNM Qualifica promove capacitação para gestores municipais em BH",
-   "link": "https://portalamm.org.br/noticias/cnm-qualifica-promove-capacitacao-para-gestores-municipais-em-bh",
-   "fonte": "AMM",
-   "fonteId": "agenda",
-   "data": "2026-12-01T08:00:00.000Z",
-   "resumo": "Evento, com apoio da AMM, será realizado no dia 8 de dezembro e contará com quatro cursos voltados a diferentes áreas da administração pública",
-   "imagem": "https://api.portalamm.org.br/uploads/news/minas-gerais-1796142918881-452989708.webp",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2l5eFROcGlVaTRud3Rzd3VxaWRzWXROZkFIaFIxaUhkaXoyNmExNXRfa1FneWotZmYtcFhMSDBuVV95aVQtOEdBUUxqUjBGUm9SM2QwTTY4TWFVOG53bmdRa2F6a2hsLXhJTGRvd2VmQ05pU29rZDNmMlZXYkNWZWY0V21KXy1lelUzMVEwMURNMWFTdnhvMEhBcmwzOFk?oc=5",
-   "linha": "Evento, com apoio da AMM, será realizado no dia 8 de dezembro e contará com quatro cursos voltados a diferentes áreas da administração pública",
-   "trecho": [
-    "A Confederação Nacional de Municípios (CNM) realiza, no dia 8 de dezembro, em Belo Horizonte, mais uma edição do Conexão CNM – Qualifica, iniciativa voltada à capacitação de gestores, técnicos e servidores públicos municipais. O encontro será no Royal Center Hotel Lourdes, com quatro cursos presenciais sobre temas estratégicos para a administração pública.",
-    "A iniciativa busca ampliar o acesso dos municípios à formação técnica, aproximando conteúdos especializados dos profissionais que atuam nas prefeituras e contribuindo para o aprimoramento das…"
    ]
   },
   {
