@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T09:30:09.351Z",
+ "atualizadoEm": "2026-12-31T17:57:13.924Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,107 @@
  ],
  "itens": [
   {
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-31T17:06:00.000Z",
+   "resumo": "Nesta sexta, entra em vigor a elevação de R$ 81 mil para R$ 110 mil do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual.",
+   "imagem": "https://imagens.ebc.com.br/QjJ5MYYVuJTPLipSmtaPCl5xdiw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8176.jpg?itok=bOAc0_Da",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2hDdFBOQVdSODBaSkdPb1lFZVRXVVNib3ZjMzBKOGR4UHFVQlE0TmxOR2Nlb2ZpYW5aT01FYWVvbWIzWVJrbS12R2xaa016Vm9ZM3cxSmJNRGtsX0ZJb09FdXV5QngwTDhMeTRpaXhuRk8zWGlwZTBVVWsyN3JNaGp6ampiejg0aTRjSXg1cUJITmdmZFlPSkI3V1d4a0RUY3lIMnA3Ml8wU0xXUHM0RnNONU1neTdpaW0wXzNmMS0?oc=5",
+   "linha": "Nesta sexta, entra em vigor a elevação de R$ 81 mil para R$ 110 mil do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual.",
+   "trecho": [
+    "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro do ano passado, a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício.",
+    "Nesta sexta, também entra em vigor a elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual."
+   ]
+  },
+  {
+   "titulo": "Reforma Tributária exige gestão dos escritórios contábeis",
+   "link": "https://www.contabeis.com.br/artigos/81568/reforma-tributaria-exige-gestao-dos-escritorios-contabeis/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-31T14:30:02.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGgwQUpLd0xZZFljd1RUM3dITmlKTzJXeExkY3BoX3otOTVndG9RZ0ZCV3FkQTJxMVdCeDVyV1VoX3BjNDBfNUtBRGZfMDBaWEdfOExhS011ZUxRdXdwYkJ4QmpmREc4LTN4MGNQUklQN3pra05lcmNwUWNmRm5fLWxYZ2VzTmFKQVU0SGcwVjVXUTJvNlhpNGRCNGpzQWU3WlQw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-31T14:22:00.000Z",
+   "resumo": "Taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do FGTS e de 7,66% para 7% ao ano para cotistas.",
+   "imagem": "https://imagens.ebc.com.br/VFvL9icgkv7DKTyULzhH6XeWjL8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/54060147205_bea99da232_o.jpg?itok=MLT4CJvU",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0ZmV0VBSExJcVluY1ZLdzFnczY5MlVmc05tYWRLUTBoRGFJUGJlMTNvNzJndUtIZV9hbjl0SUhOaEF4Ml94Y0Z0RmVJUUREM1hzdjBGQlZaSUdBYmJJZXJTOGd1b29kRmRoemtlRkxWNTlNdjJPdEF0Nng2R2dFYmhhcW51Qk5zdkRrcGFOWDFRQmVHZW9qVl9rZ093Y2ROZ2Rmb3E1eUo3c0dyN1FkUlppR1RxT0VrMlpNcHd3?oc=5",
+   "linha": "Taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do FGTS e de 7,66% para 7% ao ano para cotistas.",
+   "trecho": [
+    "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600.",
+    "De acordo com a alteração, definida em reunião extraordinária nessa quarta-feira (30), a taxa nominal passa de 8,16% para 7,50% ao ano para não cotistas do Fundo de Garantia do Tempo de Serviço (FGTS) e de 7,66% para 7% ao ano para cotistas. Para renda de R$ 7.600,01 a R$ 9.600, as taxas não mudam."
+   ]
+  },
+  {
+   "titulo": "Veja tudo o que você precisa saber sobre as novas regras do MEI, válidas a partir de sexta (1°/1)",
+   "link": "https://www.otempo.com.br/economia/2026/12/31/veja-tudo-o-que-voce-precisa-saber-sobre-as-novas-regras-do-mei-validas-a-partir-de-sexta-1-1",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-31T13:57:15.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOam1rdE8wZ0NrM2hIMHdKZU9IUWtjTlc3ci03T2FxbHp1Szh3aDdHVUFXS3M2OHdoRy1WZnFaODEwTlhmYXZZTDBQNDdBcUVpczE1YUJaMkxaVkNQVlNnLTdvd2xLOGF3dncxb3lsTlpPc2trNXI2RGxEWHBaZ05MbUlxMV92MGpFRkdZTk05WXBOWGh4cE45ZFJCYmJkVHNpdldyS0xNcTlwNVFDaWlIMFZpSkZZWDNaMVpjcmF4eFFoN2M1cVFmU1JGN0pUT0N5TnF2N21n?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Tudo Sobre feriado-de-ano-novo | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/feriado-de-ano-novo",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-31T13:30:15.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vY244alpaWmdZN0loNFJnTElhY2RZc1dZQm4xUlV4bGE2RXd6YUlObXZ5SjJ0clhpbFkzbUdheGVabC15c3I0RGVERzM0SEYyaFNGNGR3MTlVeGk1aEVjYXZwbS1Pam9LNW9n?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "ICMS-ST: SP retira produtos do regime a partir de abril de 2027",
+   "link": "https://www.contabeis.com.br/noticias/81319/icms-st-sp-retira-produtos-do-regime-a-partir-de-abril-de-2027/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-31T13:30:13.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2pTeXVtQS1rSkhmbmZydk1ZOFlGakotSE5VTlJ0UkRoOWhxRWlfdi1WMzZwUTNFYzNsOXQzczN2dWJZRXk1alE1bWJSTHNwb2k2XzBuQmJhSHRwZXFFVDNZdkVxZXJSYU80UDc4RDdSdzdsX1piOGdVUEhtNHo0UGNXWW5yTHJ0RE5WalpDcXZRU0JxR0lkVGFGX19GYWlMU0lPdFFRb2JpSFk?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-31T12:07:00.000Z",
+   "resumo": "Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos…",
+   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais/rtv-banner-site.png/@@images/64b3322f-d9a5-437a-83ca-3edc2fccab22.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTmloVmRWLW9NVFEzdWR6UzgyUThzR2lXN0IyOEMyQkJPcE5Lb05YNzZ5NmQ4ZGs3SWFuYlFYU01ZeHVtR1ZDTGxkSFFuNEJXbVN4aUwyakttLWZMSlROSF9XQTlmNTd0NzdXa3kzaDVQZVNuSnEyejZ6N3hRS3ZRUFlTN2l0UGNZSzZMWlRWaFRFTnVaNDBMd3BYcGhTQmZLeE1KeWZKZDlzWTZfM2RWbncwYlQ2R3JHajNzaUdYbk8tYjlDSWJjZjhHWHlCUDBHVFlDWlJZRlktWUtMR1NpU2Z3SjgwRGJ6TmpRRHlJQ2dlN2xVM2k0VDhMMG9lRnA4M2hBWmN3TUF5dDA?oc=5",
+   "linha": "Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários",
+   "trecho": [
+    "A Reforma Tributária do Consumo deu mais um passo importante nesta segunda-feira (28/12), com a instalação do Comitê de Harmonização das Administrações Tributárias (CHAT). O novo Comitê reúne representantes da Receita Federal e do CGIBS para assegurar que as regras comuns dos novos tributos sobre o consumo sejam interpretadas e aplicadas de maneira uniforme em todo o Brasil.",
+    "A criação do CHAT representa uma mudança significativa na relação entre o poder público e os contribuintes. Pela primeira vez, a estrutura de administração dos novos tributos contará com uma instância nacional especificamente responsável por harmonizar entendimentos entre os diferentes fiscos, evitando interpretações divergentes sobre uma mesma regra tributária.",
+    "Na prática, isso significa mais previsibilidade para quem paga impostos e maior segurança para quem precisa cumprir a legislação. Uma empresa que realiza operações em diferentes regiões do país, por exemplo, terá maior segurança de que as regras comuns do novo sistema tributário serão interpretadas de maneira harmonizada pelas administrações tributárias."
+   ]
+  },
+  {
    "titulo": "Feira do Empreendedor 2027 abre pré-inscrições para mais de mil reuniões de negócios",
    "link": "https://agenciasebrae.com.br/economia-e-politica/feira-do-empreendedor-2027-abre-pre-inscricoes-para-mais-de-mil-reunioes-de-negocios/",
    "fonte": "Agência Sebrae",
@@ -133,6 +234,19 @@
    ]
   },
   {
+   "titulo": "Pequenos negócios apostam em planejamento para aproveitar as festas de fim de ano e a alta temporada",
+   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/pequenos-negocios-apostam-em-planejamento-para-aproveitar-as-festas-de-fim-de-ano-e-a-alta-temporada/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-30T20:10:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVVRUX2VFanpnbDNnREZKVmhKUnpPYnBIU0ljR1Rfc0VtWkVoVUNrV3JQYmcyTDVrWHpyeE00eVp1bVFyVzl3V29YYnUwYm53X2YwRnRHa3JwRUJMYUx2eFFEQ3gzcmt1Y3JXNjNFTEgyaDJLY1RiakZJQXZndXpWeUpiei1yeVhiSHVnV1d3aVZNOVdqdWNPMGtRLUtPQzlHN2YwOGxZdTlGaWlsX2E4Q1ViaHJ0c0xlNnJWdnNnMGcxdWdmYWJ0TlZRVkZHcWtOMWJ4WEFvVm5UZkJhd1J4RFNnREFBSEQwbmdz?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Simples ganha prazo até março, mas há empresa que vai pagar em janeiro imposto sobre dinheiro que nem recebeu",
    "link": "https://www.otempo.com.br/economia/2026/12/30/simples-ganha-prazo-ate-marco-mas-ha-empresa-que-vai-pagar-em-janeiro-imposto-sobre",
    "fonte": "O Tempo",
@@ -165,15 +279,28 @@
    ]
   },
   {
-   "titulo": "Tudo Sobre fechamento-do-ano | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/fechamento-do-ano",
+   "titulo": "Tudo Sobre Guarda de documentos fiscais | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/guarda-de-documentos-fiscais",
    "fonte": "Portal Contábeis",
    "fonteId": "contabeis",
    "data": "2026-12-30T18:21:02.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYNUY0YnZmYzlwdVBDcUYxQUJXeWdzTDQtc1laeU5KV2JaMGpxRWh3Tko1Y05yNEZNZ2V3NTNRWlBIeVRiMXdiV0tkUXJ0NnVZcVplNnhaSnZVMHVDVDV5SjhtWER4ekVN?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wdHcyeUpUN1BpVlBwWHA0c1hQRWk1c0E0TGJxeXhwYkFxOTRxQUxGekYzWTdnaTlQZ0JfcF9RV01XNGhrV1dlaENDMW1RQWsydVBfcmZ4V1RGbksyeW9FSHVKb3hnaG1QM1BqWkFZc05ISmgwWUJV?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
+   "link": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2026-12-30T17:00:01.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamZvbnp3MWp3WDdTRVplY3pPOTNzQmhIZkRzeGdJck1LQWd3aGJlYlR4YmVVVThPc3VzejhRU0phWDlrT0Nub19RNi1TT1FNRmdCWGl1ZGRvdnNYTUkzUU5idWEzYlMxZnpWU2E5YjBiSTdWaFNmNjh2YWpJWjhZV1FRWmRiSW9xRXp5dkpCWHNPcHRSTkZ2ck5nQm5uVVJ0?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -230,15 +357,15 @@
    "trecho": []
   },
   {
-   "titulo": "Nota fiscal: veja o que muda para empresas em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+   "titulo": "Tudo Sobre Exame de retorno ao trabalho | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/exame-de-retorno-ao-trabalho",
    "fonte": "Portal Contábeis",
    "fonteId": "contabeis",
-   "data": "2026-12-30T14:00:00.000Z",
+   "data": "2026-12-30T13:36:17.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1AyQlFZbGJOVlhYNmRjX1JrR0VMWTVoWUFFam1KRzVHX2VEQUVJcjFvUDNkUTJPV1ZHaXJ6ckxPMjhBQlBzNFdvdUpVT1lvZk45eEtaRjNfc1kweE5VT3FwalhqZTNkdEp3dGZNek0zdTJZNWx5dTBMODdqX1Q2UnZ2V2xWeHdobHFDbHh1Xzh5d3I2UDZNSUFB?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNGFZSUxXb0VDaDNWZS1jc01YTDNoS0toZWdhenJMUlBRa19mN092c2hwVmlPNWhYMmIxM1A5RHNNOTZRU2pzTEQzdGFJWHdieUR4ZlBXR3U4dFlJbTNRUGl3c3lOa2NuZXNsc18xRl8yY25rOWhv?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -256,19 +383,6 @@
    "trecho": []
   },
   {
-   "titulo": "Conectividade Social está fora do ar? - Tecnologia Contábil",
-   "link": "https://www.contabeis.com.br/forum/Tecnologia%20Cont%C3%A1bil/416478/conectividade-social-esta-fora-do-ar/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-30T12:15:08.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWM5QmtVV0hkaTU0NVZjdUMzYW5URlpmNGVfMkdvbzhxOVlaeVB5VTZXa3lENEQ0MmY5SmtqUjNkTUNWcldtYnpkX0RzX21iR3BvUTJURmhBTkQ1Q3hMRlhudjhRZlpTNzFDNzh3MDB4ZFg1UVl4d0FKVFlXVlp2U2lMbHVCeTNfOEJfYzdSb1lrT053QURmRDFGX2xsZHg4X0gtN1VLa3JuUQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Negócio em dia, empreendedor tranquilo: por que a regularização deve fazer parte da gestão",
    "link": "https://ma.agenciasebrae.com.br/cultura-empreendedora/negocio-em-dia-empreendedor-tranquilo-por-que-a-regularizacao-deve-fazer-parte-da-gestao/",
    "fonte": "Agência Sebrae",
@@ -278,19 +392,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpla3FzTGdPSmlFXzNEdFVIWng5clRDM3RkekhsS2ZhR24zbE5Md2VubE9vOE0zeEdHcHoydlBTb1BUMjBiUi1jMlpzQUhRNlEwTlpXR0g0NWp6N2czejRCeFVhSlJoNGE4NWxSVWdkT3dUalZaU1BwWHpseW5FY2pjZ2JXNlEwejRjQWtnSVE5VzZQd21KNEJkX0tXbDA3S21Fd1B4X2RMRVAwaWx3TFRLVUpBTnFYbG5ldXhWSnpaY3gtVDc4a204ay0wdnlnUDhubG56ZFlGaUU?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Contabilidade ganha destaque e oferece oportunidades em 2027",
-   "link": "https://www.contabeis.com.br/noticias/81434/contabilidade-ganha-destaque-e-oferece-oportunidades-em-2027/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-30T12:00:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkhrekItWmRHU2dyaWpOSWFEUzhLNk5rUnA3dlRBaXhkRlFuUVoxU1c4Z1pkeTk0US12T0pxZWpRT3NTZE1Qd0trN2I1dHhXX0ZqekpvZzFuWEFoS2N1MjA2S3BMVlI3NVJBOUNBMnFGRFU0LWN3ZTA2YTd2UW83cVRSaXlwRnB1ODhNb2FxMmx6MUVrbkdBMGZiNTgwbTcyd0pKU2phemw?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -337,15 +438,28 @@
    ]
   },
   {
-   "titulo": "Atenção, MEI: novo teto de faturamento começa sexta-feira",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-30T10:23:53.000Z",
+   "titulo": "TCU orienta estados e municípios sobre regularização das contas do Fundeb",
+   "link": "https://www.rcwtv.com.br/noticia/tcu-orienta-estados-e-municipios-sobre-regularizacao-das-contas-do-fundeb",
+   "fonte": "RCWTV",
+   "fonteId": "imprensa",
+   "data": "2026-12-30T00:34:00.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZFJWLWVDTzg0WVNRT0ZrSmliTGpVbHI0VHZDVUd6VEVhWFNMV3hiLVpnYW11My1WOXE1U3djZFd3UjRsTEVmcFdCY1M1UG9JRmVQMUtER1ZSaHlJRFRRMUxKWUtLLTY5YzNzdWR4VFVtSlBWTXBwZDhWb3F1dFJ0X2tKbnhiTXRlYlc4eG03eEx4YzJydktlR2tXOW9FS1NId0tVdWdrY0E?oc=5",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRndSZGJMOW1MRjRGMjEyWmVEUGZSc3o0ejFzdGkxMVNRZW9KME94S2ladGFRd0paVTZTRXM3SkxnOGx3emtrc184dlA2V2YzWmI0cmVwNFBlNTlzVU9KR3RpNDl6VXB4REFjY2s5WHVERk1HQTNUSTcxWUlFN3RPQWRtak83c0JvNmQ2X29kREdXWUNMendkZldFZV9UN2M0d09IRkY3QmtVdw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Prefeitura de São Sebastião fortalece gestão fiscal, transparência e fiscalização em 2026",
+   "link": "https://bomdiaguarulhos.com.br/noticia/88062/prefeitura-de-sao-sebastiao-fortalece-gestao-fiscal-transparencia-e-fiscalizacao-em-2026",
+   "fonte": "BOM DIA GUARULHOS",
+   "fonteId": "contabilidade",
+   "data": "2026-12-29T23:27:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSV9ZeVBEYXh5TzNLZWRsX05zaEdkVm5uN0VLT1RlcFlkSTdsdExIemd3Rk12Y0V6dFdSeklJZmZaWDhHVG56RExKNkJMWDhpeGtIMGlacGpGVEJhU3pOYko4T28tMVpTUk5kTkJMNV9kRkJnR3djblVIUlUyTlVEVFgtSEY3cWFJR0tIM0N3YnMySmtnNkY3MV9rT1pSWERlakZPOV84cWVaMDhBdmFOQUt6cnhxR1VJdzk0MG1jZWxaRDdJOE55Smw0UFRoUQ?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -364,19 +478,6 @@
     "Adicione nosso site às suas fontes preferidas para acompanhar nossas notícias. 📰",
     "A prefeita de Juiz de Fora, Margarida Salomão, defendeu a política fiscal da administração municipal em entrevista concedida nesta terça-feira (29). O objetivo central do governo é equilibrar as contas públicas e zerar o déficit de R$ 169 milhões projetado no orçamento para o ano de 2027."
    ]
-  },
-  {
-   "titulo": "Prefeitura de São Sebastião fortalece gestão fiscal, transparência e fiscalização em 2026",
-   "link": "https://rbtv.com.br/noticia/46871/prefeitura-de-sao-sebastiao-fortalece-gestao-fiscal-transparencia-e-fiscalizacao-em-2026",
-   "fonte": "REDE BRASIL DE TELEVISÃO",
-   "fonteId": "contabilidade",
-   "data": "2026-12-29T21:23:15.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdVlqa2ZxTkIwQk43X3kxdU5WZE14YTlDcnR2aG1qemVqUDNQMXpBcmhjQzR3cEFlWWhGcUw5Wm9JWkJKVldaMTNoODM0aWd1S2Rqa1JTazdhMWNfZXdYVmxnN0ZPQU9HS0ZpM3pEY2RJRmlmdHh0V1JWN1RtNEoxdWRyTnJkU1VpaTVCV3dYUG1wdFUteXZmOXBLZndBVHZnVkp4STFSTVB2Qk0xMWNwb21xSmJlX1pCMm1xdllibw?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "Gestão fiscal em Vitória vai mirar na inovação e equilíbrio",
@@ -401,19 +502,6 @@
    "imagem": "",
    "tema": "Orçamento",
    "g": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUlZJTFc4a09KcC1VOU15UW05b0ZhUlVDT0tlc1RIMkpQemZlN19CNFdzdVA0a2RIUV9LbEJBd0FUeWRqdGZqRUtyX1dCSGlzMXNqUFhJMlFKZ1VJcDZuWnU2N1ZUa1VYaUpJZ0pnYkpVcjFlWGdWdU5vWThEVElidmw1cWN0UUtCcGRrdWZ4T2EzUE5fWVJPX0dBLU9ZcW1PcHFSQTd4c2VnQWpWYkVKR1BPNzRTTHJHbzhtQ0hTSkM2UVdqV0E1dTFB?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Regime tributário: quem pode optar por cada modelo?",
-   "link": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-29T18:00:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZIaFQzc1JNa2ltdW9QQWdlSW1OeXpKeUhCbkZRZWpJQlM3eks5SkFRWi0tWlFIU0tmY1Rab3NuLV9xbFUtdTJLMW1YcVB6LVE5OGhoV1lmQ2kzRDFOMlRQWjltS2QzZF9tU1ZhZlM3YldOQkRuUjhKME1GV0JqTFNMNE96d2I4NFliSXpkT0NTTXlqSTJ5bFRn?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -465,45 +553,6 @@
    "trecho": [
     "O Ministério da Educação (MEC) publicou, no Diário Oficial da União (DOU), a Portaria MEC nº 875, que oficializa os resultados finais do Censo Escolar da Educação Básica de 2026. O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) disponibilizou, pela primeira vez, os dados finais em formato de painel interativo. O objetivo da plataforma é facilitar a consulta dessas informações por gestores estaduais, municipais e pela sociedade."
    ]
-  },
-  {
-   "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-29T16:24:06.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYzNNZHYtUEhSOU93cTZ4eGVqTjI4QUNScDFSZmVUa1FxNFVYSWR0QUdCenNYb3BERUJISUEweFNCQkF1LWxHeHVITTdkaFNhbXNvQ0ZhS196VV9BbVIxZkxyb2s0RjAxWTFoTFNuUnJxRVpWSGdoQTFBZnA4U0hSWm11cFJ6c3VmalhFSl81cHJxclN2UWFfNUxnZjFZYS1QTk13MlB2bG1aMkxQS2VkejN6YmNlNVNiTTI4b0JBTUtmb2pVbXh6alRuV0Q5eE5FeFRyM0ZaR1RRc2dOZjNneFRVSEs?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Reforma Tributária tem 37 pendências em aberto, apontam entidades",
-   "link": "https://www.otempo.com.br/economia/2026/12/29/reforma-tributaria-tem-37-pendencias-em-aberto-apontam-entidades",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T11:58:27.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXFCcXNYbW9rY09ka2I3VEJTNTNsWF9CMkt5SkNrUUhnWHRSd3dYYWJtMExkVFNUZmwteWlrdWhVWjlaRnNDNEpwX2xsODE1eTNid0ZLYXNDRS1GcmprblRjRnp5V21WZG5iTEFnVE1HbEpHQ09adm5tYldCbUpKZzNfVlRDM3VUSnFLUnFxaVdfZkpheFVQbFJNa1FPNnhzNEp1aFZEcEl1SDlxMlJZ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-29T11:49:03.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdThsZXpmRnhHWnBNMFVCZjhWTjFmUHFyUVpWTDltYXJWdWpmSGlVaXFEQzBaYVMwOFZjZktiSjFrelpiZFZiYVVMN3ZIQlB6QThqUDJoQ1preVZsZmhVOV9KMXVzbTI2a1lic0V5dDI5ZlVWaFVJb2w5T2FlRksyaUstTUtiUkVYSFkzeUR4ZV8zb0pqY1hWM2pqNmw3NVNkdTF5MmFJMVNISjBzRm9XZg?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "CGU e PF apuram suspeitas de irregularidades em licitação de município sergipano",
@@ -582,22 +631,6 @@
    "trecho": []
   },
   {
-   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-28T15:27:00.000Z",
-   "resumo": "Total de notas fiscais dentro das novas regras sobe para 80,3%, segundo dados da Receita Federal.",
-   "imagem": "https://imagens.ebc.com.br/wmbXKWzlT8lNt5mxDlD-XtzsHoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/23875500810_b503179d56_4k.jpg?itok=X7roMpXk",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSW9PTjdzYUpibzVWMFRXVnU4UkdpT0ZPU0FESTB4Q0d2ZTR2cENxOVBVR2dSangtSUpIbXpsSVd2dVZrNjFHSWw1UlJINEVoOUdSUy1pZ0tOXzZsVDR1bFJrbGVmZ3ZESVR1ZmN6c1Y1aWh4MDBiSExiQWNSWmVzQnU5Tmw4N3ZHT0RybWFsZzVtLVdJbTcxR3FhaFdKT2hVQnkyWHFEeEZjdW9oYlhKSnBXWXFtV1A1R1UtSHZnNlQ?oc=5",
-   "linha": "Total de notas fiscais dentro das novas regras sobe para 80,3%, segundo dados da Receita Federal.",
-   "trecho": [
-    "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes do Painel da Reforma Tributária, da Receita Federal, 80,3% de um total de 6,03 bilhões de documentos especificavam o novo tributo.",
-    "O painel registra o período de 30 dias corridos até a madrugada deste domingo (27). Em 4 de dezembro, o percentual de documentos fiscais com a CBS destacada em 30 dias acumulados estava em 75,2%."
-   ]
-  },
-  {
    "titulo": "TCU e instituições parceiras orientam sobre regularização das contas do Fundeb",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tcu-e-instituicoes-parceiras-orientam-sobre-regularizacao-das-contas-do-fundeb",
    "fonte": "TCU",
@@ -640,21 +673,6 @@
    "trecho": [
     "A Prefeitura de Jundiaí encerra 2026 com resultados importantes na gestão das contas públicas. Com receita projetada em aproximadamente R$ 4,6 bilhões, o município manteve o compromisso com o equilíbrio fiscal, o controle das despesas e a aplicação responsável dos recursos públicos. O desempenho também foi reconhecido nacionalmente, com a conquista da nota ‘A’ em capacidade de pagamento e gestão.",
     "Em um cenário de desafios econômicos, o controle das contas permitiu manter o atendimento às áreas essenciais e contribuir para resultados em diferentes setores da administração. Na Educação, por exemplo, o município alcançou 76% de índice de alfabetização ao final do 2º ano do Ensino Fundamental, número que colocou Jundiaí em 1º lugar entre os 40 maiores municípios do Estado de São Paulo, resultado que, segundo o secretário de Finanças (SMFIN), Lucas Lusvarghi, também está associado à eficiência na aplicação dos recursos."
-   ]
-  },
-  {
-   "titulo": "Prefeituras terão de observar novas orientações de contabilidade pública a partir de 2027, estabelece Tesouro Nacional",
-   "link": "https://portalacre.com.br/2026/12/prefeituras-terao-de-observar-novas-orientacoes-de-contabilidade-publica-a-partir-de-2027-estabelece-tesouro-nacional/",
-   "fonte": "Portal Acre",
-   "fonteId": "contabilidade",
-   "data": "2026-12-28T12:40:00.000Z",
-   "resumo": "As administrações municipais terão de observar novas orientações para o registro e a apresentação das contas públicas a partir de 1º de janeiro de 2027. A",
-   "imagem": "https://portalacre.com.br/wp-content/uploads/2026/12/tesouro-nacional-dez28.jpeg",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWnRXbl92QkUwdHhjM1BxaF9JSjFMUkcyRkhwSGpZRFdpSkdwemhyM1JUZWF6Nk1IOHE0MXlkLVlrb2M1TE9aS3JNWmphRmJ3VUlZU2poVVBpZkNzLU8yN2pfV0VoSGRjT1NWRTlFaFF0YmFhUkt6akRwd2lsTmxQSGptN1hPeWdKd1RfLUNKQ052Ymo0anV4REcyQ25kQTdRMUJzNFRLZ3M0a2NoU08tM1ZObk5xa29JY0pnejRyeXQ3MTVYZ1Uwd3lBank1S1lQeEJvR3ZaZFNqa0lMZ3JtdEJFMDVlYnM?oc=5",
-   "linha": "As administrações municipais terão de observar novas orientações para o registro e a apresentação das contas públicas a partir de 1º de janeiro de 2027. A",
-   "trecho": [
-    "As administrações municipais terão de observar novas orientações para o registro e a apresentação das contas públicas a partir de 1º de janeiro de 2027. A mudança está prevista na 12ª edição do Manual de Contabilidade Aplicada ao Setor Público (MCASP), publicado pela Secretaria do Tesouro Nacional (STN), que estabelece procedimentos para padronizar os registros contábeis e aprimorar a transparência das informações financeiras dos governos."
    ]
   },
   {
@@ -728,18 +746,20 @@
    "trecho": []
   },
   {
-   "titulo": "capa-guia-ibrac-auditoria-integridade-2026.png",
-   "link": "https://www.gov.br/cgu/pt-br/assuntos/integridade-privada/materiaisdeorientacao/thumb/capa-guia-ibrac-auditoria-integridade-2026.png/view",
-   "fonte": "CGU",
-   "fonteId": "cgu",
-   "data": "2026-12-24T20:21:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/integridade-privada/materiaisdeorientacao/thumb/capa-guia-ibrac-auditoria-integridade-2026.png/@@images/3324f05f-c73e-40e6-86bd-122f5ea88109.png",
-   "tema": "Auditoria",
-   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTF2Mi1YeUJOTGk3ckEwS2EzcTRwWVFmZTVoS25RQmJaZlJBa0EtUkRHUmFaOFVCUjlCWE93ZnBQeHZoMXN0a2Jya0VwUlJFTmdOSF9vT18tcGVHbFBOU2tTLTQ2bi14N3ZfaDhUaUdfa0c5QUZtb0tnQkZUcVNrYkgzVTM1QUZTQ0xnaWF2MUw2Z1J6SEZBTUZKMGYxZGpVeTF3anlESTRiaUE1VnJUejA2alVSV1VNNi1DVHNoaXVlRWxKUmw5WW13Y0psVjFOVFZZ?oc=5",
-   "linha": "",
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-24T15:06:00.000Z",
+   "resumo": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
+   "imagem": "https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
+   "linha": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
    "trecho": [
-    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
+    "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
+    "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
+    "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30."
    ]
   },
   {
@@ -758,23 +778,6 @@
     "O valor é o que foi previsto no orçamento, aumento de 7,53%, o que dá R$ 122 a mais do que é hoje.",
     "A hora trabalhada ficará em R$ 8,30, já levando em consideração a jornada semanal de 42 horas com a 5x2.",
     "No fim do ano que vem, a partir do dia 16 de dezembro, essa hora trabalhada será de R$ 8,72, porque vai ser calculada com base na redução definitiva da jornada semanal, que será de 40 horas."
-   ]
-  },
-  {
-   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-24T15:06:00.000Z",
-   "resumo": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
-   "imagem": "https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
-   "linha": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
-   "trecho": [
-    "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
-    "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
-    "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30."
    ]
   },
   {
@@ -836,23 +839,6 @@
    ]
   },
   {
-   "titulo": "IBGE: prévia da inflação fica em 0,67% em dezembro",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ibge-previa-da-inflacao-fica-em-067-em-dezembro",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-23T14:43:00.000Z",
-   "resumo": "",
-   "imagem": "https://imagens.ebc.com.br/MiwCXKe3onh83GFYfido4E-4psk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/economia_ilustracao-2.jpg?itok=6PhQkWkC",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOEJnNFliWGtqZy1HRnRBdVJJRmQwWjh6T0pLLUxDRi1qdnRCYU9RQWZaMU90Mm1MUGlvd3NBNzJ5aHY4NjUwVlJxR1N3ank4MFZzT1VvZWJ5Z3FUN09CSmczTE4tWXI3ck52Q2QtSUs2bFkyS05yVXpJSFVZaXEyVGk0VE91RkdDbDNZVGFERkU3cDFVZ3Z2Ukt6cDE5WEcyVW85QzA2TFV4RmN3QlBaZnhSdUtUM0U4a1hsQ0RkYlBfOWM?oc=5",
-   "linha": "",
-   "trecho": [
-    "A prévia da inflação de dezembro ficou em 0,67%, bem acima da taxa de novembro, de 0,22% e daquela verificada em igual mês do ano passado, de 0,25%.",
-    "Com esse resultado o IPCA-15, o Índice de Preços ao Consumidor-15, fechou 2026 com alta de 5,08%, também acima de 2025, que foi de 4,41%.",
-    "Os dados divulgados nesta quarta-feira (23) pelo IBGE, o Instituto Brasileiro de Geografia e Estatística, mostram que, dentre os produtos e serviços pesquisados para o cálculo do índice, os preços ou tarifas que mais subiram foram das passagens aéreas, tomate…"
-   ]
-  },
-  {
    "titulo": "Atuação municipalista garante prorrogação dos prazos de prestação de contas até 2027 em Assistência Social",
    "link": "https://cnm.org.br/comunicacao/noticias/atuacao-municipalista-garante-prorrogacao-dos-prazos-de-prestacao-de-contas-ate-2027-em-assistencia-social",
    "fonte": "CNM",
@@ -862,19 +848,6 @@
    "imagem": "",
    "tema": "Municípios",
    "g": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZEJRalRUOVd1WmJBVzZkcUdJTUZabHh2QjBHQXVUX1VLSDFsdmg2eHA1LUp3QXdtSHJ4dnk2WHNSNmxCbFIxMXduSjNfYXpmalQxNE5jWXkwQVJBbnVGMkhCcHhCdV9kLVBRanhLdlFmN3ZXZWkxU1IyMlZPcUNpTVpIaTROREtKb3QyTUk1YmtPeGs3elVyRXhvbTJsanFfZW5QbjF5T2c1UTB2UW1JQUp2RzQ1SWVKTXF0T3VLVUhVbEtxWVBZcTFHWHhSMkFHQ1l1NlJRd1FfdnNfcGZ3?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Saiu o índice que reajusta o IPTU de BH em 2027, mas o valor à vista depende de outra decisão",
-   "link": "https://www.otempo.com.br/economia/2026/12/23/saiu-o-indice-que-reajusta-o-iptu-de-bh-em-2027-mas-o-valor-a-vista-depende-de-outra",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-23T12:16:39.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHVIVno4Y18tY3hNeFA5MzFmNjJlNHYwMGVMTjFXY190RW04eXpLWE5GNXVOS0xRUlViYXlLRHd3Y0ZyU2ZJY2dHME9EUTNyZVdsMUoyVExBczVCRFhNcWtUd28wQXAtd1BpM3lGM25sMjZELTY4Y1R6UDU4STJURlF2TkU2V0ZCZ0w0QUJUa2tmRUVjMm1jTkFCdERmTEhJSmpEZEhIV0FEOXhnT3JubHBSWXpuUHJRWkFtZkNlRzVlQ29wMEZtSmZ3?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -943,19 +916,6 @@
    ]
   },
   {
-   "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/21/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico.html",
-   "fonte": "Contadores.cnt.br",
-   "fonteId": "contabilidade",
-   "data": "2026-12-21T13:15:27.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa3dncFpDZFJCLTJXbkR1czFrZkVlUWNXcU1WS2ItV1VOcTJ1M2JqanVJb0VGUnhFeF9YUjlkNm5KcHRtODB4ek9SWFJBV0hkbEhlLUpqWTNkSXV2eWJqNnJkaWJwbXFqWWQ4d3hYWG1RZC1icEdzNF9WUktsQTFYWVRuNVB0bXNzWXZ0RXJFaEszQ2dkaFdGOC1QRC16VW9PZHJ2c2FNTkUxU0hMSlp6cDdycFc1cG9CT3UzTFNXUzJ3OU1ncHkxbU4wUnUyWFE0YWlEWDZRYTZiZXM5aE5MenVjRWlpeVJwRXc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Diálogos com TCU discute formas de combater assédio e discriminação em universidades",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-formas-de-combater-assedio-e-discriminacao-em-universidades",
    "fonte": "TCU",
@@ -987,6 +947,32 @@
    ]
   },
   {
+   "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/21/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico.html",
+   "fonte": "Contadores.cnt.br",
+   "fonteId": "contabilidade",
+   "data": "2026-12-21T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa3dncFpDZFJCLTJXbkR1czFrZkVlUWNXcU1WS2ItV1VOcTJ1M2JqanVJb0VGUnhFeF9YUjlkNm5KcHRtODB4ek9SWFJBV0hkbEhlLUpqWTNkSXV2eWJqNnJkaWJwbXFqWWQ4d3hYWG1RZC1icEdzNF9WUktsQTFYWVRuNVB0bXNzWXZ0RXJFaEszQ2dkaFdGOC1QRC16VW9PZHJ2c2FNTkUxU0hMSlp6cDdycFc1cG9CT3UzTFNXUzJ3OU1ncHkxbU4wUnUyWFE0YWlEWDZRYTZiZXM5aE5MenVjRWlpeVJwRXc?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Carta Nacional das Mulheres estabelece agenda de compromissos pela equidade no controle externo",
+   "link": "https://atricon.org.br/blog/carta-nacional-das-mulheres-estabelece-agenda-de-compromissos-pela-equidade-no-controle-externo/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-18T19:53:06.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU08tMXBjcC16Q2xaRDVhMEZpaHlDU2JjMEhNd3o2RzQxNVdoV1c4VHFiVG9uZnB5bXBPN0JMZmdUUlU3ZmFBdGhtZVBBSU5ZN2EzdjU0b0ZlUWhLZ2ZYV0VuTGE3NWRMQTcxLXBGLU1HbWdacG5KLWRlTHlCZklqazZRMWZtejNtcnBQeU9zaDhmejlrVHNrOFdaa0MxaHpxemNCandfcnhsV05Ia0dhYV9TWUNEYkV5ZG44YjVrY1FJUQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
    "fonte": "TCU",
@@ -1016,25 +1002,6 @@
     "O Tribunal de Contas da União (TCU) estabeleceu novas regras para criar, contratar, testar, usar e desativar soluções de tecnologia, incluindo as que usam inteligência artificial (IA). O novo modelo de governança está previsto na Portaria-TCU 180, de 9 de dezembro de 2026, publicada em 10 de dezembro e já em vigor. A norma substitui a regulamentação vigente desde 2017.",
     "A medida busca conciliar a autonomia das unidades do Tribunal no desenvolvimento de soluções digitais com a necessidade de garantir a segurança da informação, a proteção de dados pessoais e o uso eficiente dos recursos institucionais.",
     "Criar tecnologia ficou muito mais fácil. Hoje existem ferramentas que permitem montar sistemas e automações quase sem programar, chamadas de plataformas de baixo código ou sem código. Há programas usados pela internet mediante assinatura, sem instalação. Existem ainda ferramentas de inteligência artificial capazes de gerar textos, analisar documentos e executar tarefas."
-   ]
-  },
-  {
-   "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-18T08:00:00.000Z",
-   "resumo": "O lote contempla 141.594 restituições, que somam R$ 498,5 milhões, com pagamento previsto para 30 de dezembro.",
-   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22/restituicao-lote.jpeg/@@images/b74c0bb6-2c79-4d3a-9778-761f11313ca9.jpeg",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTmZuVm5yenZ5VnpEV1ZiMkFDUllkOFVTUjZNVkxoeFZJbVlLVHd1eGNfcXN3a0RRZDNQVWpwZlpIRnF2aUhKdFFJYjk5RVFoaDRObU5VMWNFNEVTWEdYNnN1b3VGN2JPaXZDRlc3Y21qbFhDaFB4Yk80VFVTV01sUzVUZDQ5VkU0cDg3d29TM3c0ZUlUS3FkR29Kd1Y5dEhQQm9FY3BMcjFtUWxrV0ZFdkhJclQxMDdsdDR2QkszWHZqaU5xUHFmNlJOZ2VQbXEwUWhSemV4Zk82QkxXd051TERhdUJadkRzRlFpdjJfTnhyN2RDQm9HUjg5MA?oc=5",
-   "linha": "O lote contempla 141.594 restituições, que somam R$ 498,5 milhões, com pagamento previsto para 30 de dezembro.",
-   "trecho": [
-    "A Receita Federal libera, a partir das 09h desta terça-feira (22), a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a dezembro de 2026. Esse lote contempla restituições de declarações 2026 transmitidas fora do prazo e com pendências solucionadas pelos contribuintes, além de restituições residuais de exercícios anteriores.",
-    "Este lote é composto por 141.594 restituições, destinadas a contribuintes prioritários e não prioritários, com valor total de R$ 498.500.863,31.",
-    "O crédito bancário será realizado ao longo do dia 30 de dezembro.",
-    "Do total, R$ 332.272.588,50 serão destinados a contribuintes com prioridade legal, distribuídos da seguinte forma:",
-    "• Idosos acima de 80 anos: 5.195 restituições • Idosos entre 60 e 79 anos: 24.690 restituições • Pessoas com deficiência física, mental ou moléstia grave: 3.661 restituições • Contribuintes cuja maior fonte de renda seja o magistério: 5.678 restituições"
    ]
   },
   {
@@ -1298,21 +1265,6 @@
    ]
   },
   {
-   "titulo": "Estudante do curso de Ciências Econômicas conquista prêmio do Tesouro Estadual de Finanças Públicas 2026",
-   "link": "https://operobal.uel.br/comunidade/2026/12/14/estudante-curso-ciencias-economicas-conquista-premio-tesouro-estadual-financas-publicas-2026/",
-   "fonte": "UEL",
-   "fonteId": "contabilidade",
-   "data": "2026-12-14T13:01:00.000Z",
-   "resumo": "Tem como objetivo incentivar a pesquisa acadêmica e o debate técnico sobre a gestão fiscal, o orçamento e as contas públicas no estado",
-   "imagem": "https://operobal.uel.br/wp-content/uploads/2026/12/premio-estadual.jpg",
-   "tema": "",
-   "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX3FfZ1VFdHJOMEQ2Qlc4RG91SjRVU3plUFVpV2VSNnI1dHAtS2VDbzRURHV6eF9SOWFHV1FKbUN2aE04a3lGTk00VEJGVWtQbWswZnZWc2t5ckhrQWlCcWl5eFlZQlhobUFjWUJxdk85bHlweWZfcXlUM2FHd0xRX2RseUtOckJIUU9sTHFXZU5Ea2k3X2ZRWTRMcWVBTnZUd0pvQ3lnZUU1LUVOa29UYTVKMEtvbXBPQUJwaHlrazZfOUxaN0JVS19iMXhUYS1zQjYyNHFB?oc=5",
-   "linha": "Tem como objetivo incentivar a pesquisa acadêmica e o debate técnico sobre a gestão fiscal, o orçamento e as contas públicas no estado",
-   "trecho": [
-    "O estudante do curso de Ciências Econômicas, do Centro de Estudos Sociais Aplicados (CESA), Gabriel de Souza Ribeiro conquistou o primeiro lugar na Categoria A (Trabalho de Conclusão de Curso e/ou Monografia) do 1º Prêmio Tesouro Estadual de Finanças Públicas 2026. O resultado foi divulgado no último dia 30 por meio do Edital nº 3/2026, assinado conjuntamente pelo Sindicato dos Auditores Fiscais da Receita Estadual do Paraná (Sindafep) e pela Secretaria de Estado da Fazenda (Sefa), por meio da Diretoria do Tesouro Estadual (DTE)."
-   ]
-  },
-  {
    "titulo": "Soften alerta PMEs sobre revisão de ERP e gestão fiscal para a Reforma Tributária em 2027",
    "link": "https://brasilinovador.com.br/soften-alerta-pmes-sobre-revisao-de-erp-e-gestao-fiscal-para-a-reforma-tributaria-em-2027/",
    "fonte": "Brasil Inovador",
@@ -1357,6 +1309,23 @@
     "Já imaginou conhecer o trabalho do Tribunal de Contas da União (TCU) por meio de histórias em quadrinhos? Essa é a proposta do gibi \"Na rota com Levi - O que o TCU tem a ver com a sua vida?\", que foi lançado no dia 9 de dezembro, no Centro Cultural TCU (CCTCU), em evento com a participação de estudantes do ensino fundamental.",
     "O gibi apresenta três auditorias realizadas pelo Tribunal nas áreas de educação, saúde e meio ambiente. Os assuntos técnicos foram transformados em histórias em quadrinhos, com linguagem simples e acessível.",
     "Para a secretária Vanessa Lopes de Lima, o gibi traduz a complexidade do trabalho do TCU em uma linguagem que faça sentido para quem está fora do Tribunal. \"Isso não significa diminuir a profundidade ou a importância do que fazemos. Ao contrário, significa ampliar o alcance do nosso trabalho, democratizar o acesso à informação e fortalecer a conexão entre o Tribunal e a sociedade\", afirmou."
+   ]
+  },
+  {
+   "titulo": "CTICC: CGU e sociedade civil fazem balanço das agendas de transparência, integridade e combate à corrupção",
+   "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao",
+   "fonte": "CGU",
+   "fonteId": "cgu",
+   "data": "2026-12-11T08:00:00.000Z",
+   "resumo": "Última reunião do ciclo 2023–2026 do CTICC destacou resultados, contribuições para políticas públicas e perspectivas para o fortalecimento da participação social",
+   "imagem": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao/cticc-cgu-e-sociedade-civil-fazem-balanco-das-agendas-de-transparencia-integridade-e-combate-a-corrupcao/@@images/fc6065d1-68d1-4338-8dc0-378319f09a77.jpeg",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWXFxYTcyUVB5ZDZNbG5qZXotaDdlMmRLZHNOMjI2T3M5aG5zVzFuZE0tTE1VWXNmekNMeHJGenlySnlpeHJfNWVJU2ZIZHF3cC1CelBmZ2xHY19wY2x2QUNMRzRzeFdtNmMtWGZoZ0Z1X1k5LTlOV3NDdWZZcV9yelBSOUNEQjMzTUFxaDROUkxUeXBFdmo1NnhPRy1hUk03S1ZWNHZuNnlzVFhfRG5xdkRLOVpxbUthd0ZmZnA1X0ZjUG5oTXo5amFJUUJkZTUtWXZEWGRDLXV3c1NnTF8wTmlrTmp5bWloSWdBaFpMWnk?oc=5",
+   "linha": "Última reunião do ciclo 2023–2026 do CTICC destacou resultados, contribuições para políticas públicas e perspectivas para o fortalecimento da participação social",
+   "trecho": [
+    "A Controladoria-Geral da União (CGU) realizou, nesta quinta-feira (10/12), a 2ª Reunião Ordinária de 2026 do Conselho de Transparência, Integridade e Combate à Corrupção (CTICC). O encontro marcou o encerramento do ciclo de gestão 2023–2026, com a apresentação de um balanço das principais conquistas do colegiado, a avaliação dos resultados alcançados e a discussão de perspectivas para a continuidade dos trabalhos.",
+    "A mesa de abertura contou com a participação do ministro da CGU, Vinícius Marques de Carvalho, da secretária-executiva, Eveline Martins Brito, e dos titulares das secretarias finalísticas do órgão, que apresentaram os principais avanços institucionais dos últimos quatro anos.",
+    "Em sua fala, o ministro destacou a importância da institucionalização do diálogo entre governo e sociedade civil para o fortalecimento da democracia e o aprimoramento da atuação governamental."
    ]
   },
   {
@@ -1527,6 +1496,19 @@
    ]
   },
   {
+   "titulo": "Farol Fazendário: plataforma reúne projetos, soluções e boas práticas dos estados e do DF na área de gestão fiscal",
+   "link": "https://comsefaz.org.br/novo/farol-fazendario-plataforma-reune-projetos-solucoes-e-boas-praticas-dos-estados-e-do-df-na-area-de-gestao-fiscal/",
+   "fonte": "- Comsefaz",
+   "fonteId": "contabilidade",
+   "data": "2026-12-08T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0d4Wi1jUHFkc2o1ZGNUV2N3cVpSeDQyMFFVend3WTNKeWpGcGhYaWEweGdtblNpbkVkTDIwWUF3Tmg4cWdXN05kVzVLRWhqQk5tM1QzUlBoSU9IM0had0NDek01MkgxcC15ajVrWHJFQ0RZamc1UjBLVzRybllwcWc3eFVwSjdBLUdNaFhSb1hzRFhZTUhTSmY0UFk3N3ZkaUkwcG5sUlFhbHN0ak1tdkl4RXBhTkJNNGxEZTRPSnpGVGlqZmRWdjNDZkdKU0N4VTBkeERFY1NPdw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Auditoria aponta R$ 3 bilhões de fundo da segurança sem uso nos estados e no DF",
    "link": "https://atricon.org.br/blog/auditoria-aponta-r-3-bilhoes-de-fundo-da-seguranca-sem-uso-nos-estados-e-no-df/",
    "fonte": "Atricon e IRB",
@@ -1658,19 +1640,6 @@
    "trecho": []
   },
   {
-   "titulo": "Mais produtos recolherão o ICMS por regime de substituição tributária",
-   "link": "https://www.agenciaminas.mg.gov.br/noticia/mais-produtos-recolherao-o-icms-por-regime-de-substituicao-tributaria-40845",
-   "fonte": "Agência Minas",
-   "fonteId": "agencia-minas",
-   "data": "2026-12-01T08:00:00.000Z",
-   "resumo": "BELO HORIZONTE (17/11/05) – A partir de 1º de dezembro, produtos de papelaria, colchoaria, ópticos, ferramentas, material de limpeza doméstica, cosméticos, perf...",
-   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjEyM094UE9SaUMzNFVWLWJQXzNYRVFTa0J2T3VsbWV1R1RzVHhFcUVnMUN0TTBNLTNqZzlJZlk0NkZzdDQ1RVhFWXluQjVLaS1FMlh6RXM4WU84MDFUNXVBOC1CVUQtbHUySllkQ1hGcGtILXZWRFN1LWZmSUZQaTdjLU13OURlTU9rdlhxUE40amtkVVR6SE9ROHp2aGY0Mk9fenBZVkR6aUhiVlItcDNsVko3dzJSYVE?oc=5",
-   "linha": "BELO HORIZONTE (17/11/05) – A partir de 1º de dezembro, produtos de papelaria, colchoaria, ópticos, ferramentas, material de limpeza doméstica, cosméticos, perf...",
-   "trecho": []
-  },
-  {
    "titulo": "13º salário dos servidores: Governo de Minas vai pagar benefício no dia 18/12",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/13-salario-dos-servidores-governo-de-minas-vai-pagar-beneficio-no-dia-1812",
    "fonte": "Agência Minas",
@@ -1702,26 +1671,6 @@
     "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
     "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
     "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais."
-   ]
-  },
-  {
-   "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629362",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-27T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629362.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUpsTGxSdi1tSVpkMWprb2NYTl93dmtubXhrd0FobEZ3Mkx1cEtxblJVTE5uNWl6QXNOMUtqckhIZGhjMmZjVXpHeVd0UkNQaXJQX3dOaUZiUzR2V1Q2aXVoTDNzcno3LVJvTmVBOHlYanFOOXdxTU9tSW93ejdlaXpyU2ZtSkhFT2dWVDVoc3pqYVF6eUptMkVWdzJKZXZhcEpNb3czX09ZbHdnWGZQZlAwMGp4NkpCZ2RwSzhPcHZSWjZFUnJEcnNCNlI?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) participou, durante o X Encontro Nacional dos Tribunais de Contas (ENTC), realizado em Belém (PA), de um debate sobre o papel da mineração no desenvolvimento social.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
    ]
   },
   {
@@ -1759,6 +1708,23 @@
   }
  ],
  "agenda": [
+  {
+   "titulo": "Programação de Verão do Centro Cultural TCU oferece oficinas gratuitas",
+   "link": "https://portal.tcu.gov.br/imprensa/noticias/programacao-de-verao-do-centro-cultural-tcu-oferece-oficinas-gratuitas",
+   "fonte": "TCU",
+   "fonteId": "agenda",
+   "data": "2026-12-21T08:00:00.000Z",
+   "resumo": "Durante as férias escolares, programação gratuita reúne oficinas de artes visuais, práticas têxteis e jogos teatrais para toda a família",
+   "imagem": "https://portal.tcu.gov.br/uploads/noticias/capas/2026/12/21/Mosaico-Artesanato-1920x1080.png",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRFN2ZTNoaThySWdXU3AtWEF2RWdiMFloTTk4cHBWbk8yTzViNDhkdjlHZU9QeVpJSHdsUnlTWGhwcVpPZnZDSW1hM0p1a3M0em1uTTlHLXhjMWJFOXhYbXZxRzF2LUJuWklSbllsQ2VpTmhvRW9CUWZFVmhjQ2pSQ2w3ZXRiSmtqd1plT0w5VFZnUHhsRkZocVl4TnRXVGllMXdyYkpiUWF5akJVOXZKdlR0RlQ?oc=5",
+   "linha": "Durante as férias escolares, programação gratuita reúne oficinas de artes visuais, práticas têxteis e jogos teatrais para toda a família",
+   "trecho": [
+    "Durante as férias de fim de ano, o Programa Educativo do Centro Cultural TCU promove uma programação especial de verão, com atividades voltadas para toda a família. Ao longo de três semanas, o público pode participar de oficinas que exploram diferentes linguagens artísticas, como as artes visuais, têxteis, teatrais e escultóricas.",
+    "As atividades serão realizadas nos dias 22 e 23 de dezembro, 29 e 30 de dezembro de 2026 e de 12 a 15 de janeiro de 2027, em quatro horários: das 10h às 11h, das 11h20 às 12h20, das 15h às 16h e das 16h20 às 17h20. A participação é gratuita e não é necessário realizar inscrição prévia. Ao todo, serão disponibilizadas 30 vagas por sessão. Por isso, recomenda-se chegar com antecedência.",
+    "A Programação de Verão é destinada a pessoas de diferentes idades. No caso das crianças, a participação nas atividades requer o acompanhamento de responsável. Promovida pelo Programa Educativo, a iniciativa convida o público a vivenciar experiências de criação, convivência e aprendizado."
+   ]
+  },
   {
    "titulo": "42º Congresso Mineiro de Municípios já tem 40% dos estandes vendidos",
    "link": "https://portalamm.org.br/noticias/42-congresso-mineiro-de-municipios-ja-tem-40-dos-estandes-vendidos",
@@ -1852,27 +1818,6 @@
    "linha": "O servidor público municipal Jair Câmara Rodrigues, de Córrego Fundo, foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de Contas do Estado de Minas Gerais (TCEMG).",
    "trecho": [
     "O servidor público municipal de Córrego Fundo Jair Câmara Rodrigues defendeu, no dia 2 de dezembro, o Trabalho de Conclusão de Curso (TCC) da pós-graduação em Finanças Públicas e foi agraciado como destaque acadêmico da VII Turma de Especialização em Finanças Públicas da Escola de Contas do Tribunal de Contas do Estado de Minas Gerais (TCEMG)."
-   ]
-  },
-  {
-   "titulo": "TCEMG recebe prêmio em Fórum de Inteligência Artificial em Nova York",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629370",
-   "fonte": "TCE-MG",
-   "fonteId": "agenda",
-   "data": "2026-12-02T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629370.png",
-   "tema": "Cursos e eventos",
-   "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3ZNYV9LRnpjdVhRTy1xakJBVENBUUlHcGQwSXZQZlk3b0J0WDBjMmdrb0ZsdVN1TlB2aUJQTlB3dDlXUVdheFZaWWZ1ck9paDlvaFM0N3dUVmczamZ1TTdjUkFaeGJ4UDhzM25NLUU1eGVVcW9IRHBKYzZQMmZaSWE0WFA0b1hPNVdrZG9tYldvTkNOQXRXdkUxTzVuR1h2LTZWQmNmXzR0cWVxb1dpX2NNZjZIMDNDSUE?oc=5",
-   "linha": "",
-   "trecho": [
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade.",
-    "Disponibiliza diversas informações orçamentárias e financeiras dos municípios mineiros e do Estado de Minas Gerais.",
-    "Índice de Efetividade da Gestão Municipal que reflete as principais responsabilidades da gestão e fornece dados para a sociedade, governos municipais, TCs e pesquisadores."
    ]
   },
   {
