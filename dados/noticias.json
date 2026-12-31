@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T19:37:01.812Z",
+ "atualizadoEm": "2026-12-31T01:05:59.937Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,51 +89,91 @@
  ],
  "itens": [
   {
-   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUDBZSzh5SkZ6ZHlQSV9EZjdHNUZnek9TZ0tja0JmcXA4N2h4OUl5Y0owQUgwNmM5eTg1dDBYSndYQVhuQk45Z3A5TGFLRXk0eG5UdXRBamxZWU9RWS1sNDZUeHB1WUJCbV9hZ1U5UzM4NjFTc2RlYWJiWElfTE9YQmJZZ3gxRXFqdlZEN2dnNFdUVW9OdXEwd0p3ZDdyOVZORUhhM3ZnQi1iVk5uT3FJLUlrR0ozYjFnTWcwTjNUdVl0azNDaDdyb210RmsxU2ItWTQ4Z1hHSXlRc2lVbjZDVlkwTmU4eDZpYkkwUlZiN3Z5T0RibWwtRWQtRXhzdmhFbllGVng0OTZJZjR2N0hIUktnNkFidENxU2pFY3lWdVZOTnZhakE?oc=5",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-30T18:34:03.000Z",
+   "titulo": "Feira do Empreendedor 2027 abre pré-inscrições para mais de mil reuniões de negócios",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/feira-do-empreendedor-2027-abre-pre-inscricoes-para-mais-de-mil-reunioes-de-negocios/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-30T22:43:00.000Z",
    "resumo": "",
    "imagem": "",
-   "tema": "Economia e impostos"
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3lFZ1QyOGRXdzFkcEZhdmd5RXdNVzhqaDJNYWV2XzFrS2pSVUJ4dHJuSDV1SVdGVGFSY0hwdDNJcGZNTnZxOFIyZXNWQlplcnZ6Q21oMU55VTJvMmtKWWp1Y3YyX1BDRXpYajlra2paaUtRLWhWRnlVODdRNlhUQ0NzUWo5YzREazVoZE8xMlROQXlYUjJucGpNcTM3SG80OWY4akNtYk1XNW1rMUI1bFlEdjB2TnU5YXNOSUFZSUpjd1FpUTdfSEhPNnhTS28?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
-   "titulo": "Tudo Sobre Guarda de documentos fiscais | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/guarda-de-documentos-fiscais",
+   "titulo": "Sebrae e Sala do Empreendedor de Ibititá fortalecem pequenos negócios e ampliam oportunidades no município",
+   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-e-sala-do-empreendedor-de-ibitita-fortalecem-pequenos-negocios-e-ampliam-oportunidades-no-municipio/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-30T21:44:02.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSjFyd0YyaUFfZlZUc3IyVWRTSnNoVWJxNy1lRlk3LWJ6T3hPdE9BNGktaUN4VExuMmtyQVNkR1JfblJUUFk2UTl0YXFPS1A3R3Y2OVpsbjNjUW82cjBaYWNoWE5DR3ZFa3IwMGFwem5DOHNnQy1tRWIyRFFjNnVlMFJEMTB2R21JRjNzWFk4aUY2RGkwb2NDa2F3YW9PMUhQSEg3Q2tBYnV5UGdGbm9wcnN6cVpzb283V2hNMEQ3d3Q2X0xDdW84eG9ySnhIVkVacUZWR2lmdHppOWtWZ0RJNXZhVnNGYWVFd1hmc1RxRnlzeEk?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-30T20:55:50.000Z",
+   "resumo": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias.",
+   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/rtv-banner-site.png/@@images/b5e66c0b-f997-4eba-bde0-2eca87953758.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVDEzbnBTa09FUk1EcC1id2dlOWhZUC05dHhLdzdJNGlKVmhYQTVWT2kwZU44YjVhMWpGZUQtN2hpSVN0WVdCNW5qVkpnMVNKTlNFdmVuUUhRalhzRWdqT0E2NmlHY2FxNDZuWEVqaTZpWFd0Q0owQWFSNWJ1dTZlQ1pYaFNqcmFXMFZhTFBpaVl5SVd4UUxzNjJTWFNDZmFNWGgtazNYNFZWWnJGT3F1SDdoUjl0UExUbEJ5aVJPaV8tZy1TZUZ6ZG1qdlVaLTNLT19EYXVXRVVtaF8tUVY5SjBlaG1MZjlYaUNka1ZlTXNyTVg4empFQjNhd3NZLW9lNDNpSGZGRGM3Tldx?oc=5",
+   "linha": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias.",
+   "trecho": [
+    "A Receita Federal e o Conselho Federal de Contabilidade (CFC), em parceria com a Fenacon e o Sebrae, avançam nas ações de orientação sobre a Reforma Tributária do Consumo com a disponibilização de uma nova plataforma de Perguntas e Respostas.",
+    "A iniciativa integra o portal Conexão RTC, desenvolvido pelo CFC, e utiliza recursos de inteligência artificial para organizar e responder às principais dúvidas encaminhadas pelos profissionais da contabilidade. As respostas são produzidas com apoio da tecnologia e submetidas à curadoria técnica de especialistas do CFC e da Receita Federal.",
+    "O trabalho busca ampliar o acesso a informações, facilitar a compreensão das novas regras e identificar questões que exigem esclarecimentos adicionais durante a implementação da Reforma Tributária.",
+    "A ferramenta utiliza uma base de conhecimento estruturada a partir da legislação e dos documentos técnicos relacionados à Reforma Tributária. A quinta versão dessa base reúne 152 normas e documentos, organizados para facilitar a consulta e o acompanhamento das mudanças."
+   ]
+  },
+  {
+   "titulo": "Simples ganha prazo até março, mas há empresa que vai pagar em janeiro imposto sobre dinheiro que nem recebeu",
+   "link": "https://www.otempo.com.br/economia/2026/12/30/simples-ganha-prazo-ate-marco-mas-ha-empresa-que-vai-pagar-em-janeiro-imposto-sobre",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-30T19:47:53.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV2gzYl9IaENhd3dlYUUxTHcxUFQ1X2M2RGU4M3l1U21pUWVOcWdiQTNaY1NNLXRwYXZ4aFZPSFU2amdmb1d2XzF4aE12aWVVenZ0ZHVmWDFQeTZoRlFONVhkcjVBQVBfcW5oREtxWjBvNkM1azVNTEdCZjJyNFZoMVdTdlJidWVNOWlmcDN1NXJnRjJhX2Y4QVdPbjI1T0VwWEU0UTdDcEN6MEZVSk5Rekg1TXhvcF9vaTIwenNWMllaR2VDTHRPRg?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-30T19:19:00.000Z",
+   "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
+   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027/simples-site.png/@@images/0346b50c-8e74-4faa-b391-fb48f567bad1.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPb3pKT0xtSjBuNlVZUjI3R2ZHMjlPOFAyMWdTdFpaR2hUSklvUTRka3NhT1ZqcHVGNlJ4aW81ZGNBTDI4SUFrdjg0bm1rV2V5TWVENGViUjRxdzh4WnJiNXhoV3BlZXZLdFR4SHlKUm5jVlBlc18wTzlpX0J1dG9udzZJYmZ4dVFaRHN3bjFCNDJYUVFJaGVnNzQwWWJPRW5GN1hlQzNJdW5MVGZXWGYxajAwNGozVGJiMnNtaVNLTHluZXB1RjRKc1FOSDZlUnpza09yc1NwMEFfMGNheTBWOERfd2RzQXFLaHBjWDRORzlfWEx3bXFwcmo0UjhOSjA?oc=5",
+   "linha": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
+   "trecho": [
+    "O Comitê Gestor do Simples Nacional (CGSN) aprovou, nesta segunda-feira (28/12), por unanimidade, a Resolução CGSN nº 200/2026, em cumprimento à decisão do Supremo Tribunal Federal (STF) que homologou acordo postergando para 1º de março de 2027 o início da cobrança dos novos tributos da Reforma Tributária do Consumo.",
+    "A medida busca oferecer segurança jurídica e tranquilidade aos pequenos empresários e profissionais de contabilidade neste momento de transição. O que muda na prática?",
+    "Durante os meses de janeiro e fevereiro de 2027, as empresas optantes pelo Simples Nacional continuarão a calcular e recolher seus tributos com base nas tabelas de tributação utilizadas em 2026.",
+    "Entre as mudanças que ficam adiadas para março de 2027, destacam-se:",
+    "É importante que os empresários e profissionais de contabilidade estejam atentos, pois nem todas as mudanças previstas para janeiro de 2027 foram suspensas. Permanecem mantidos:"
+   ]
+  },
+  {
+   "titulo": "Tudo Sobre fechamento-do-ano | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/fechamento-do-ano",
    "fonte": "Portal Contábeis",
    "fonteId": "contabeis",
    "data": "2026-12-30T18:21:02.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wdHcyeUpUN1BpVlBwWHA0c1hQRWk1c0E0TGJxeXhwYkFxOTRxQUxGekYzWTdnaTlQZ0JfcF9RV01XNGhrV1dlaENDMW1RQWsydVBfcmZ4V1RGbksyeW9FSHVKb3hnaG1QM1BqWkFZc05ISmgwWUJV?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
-   "link": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-30T17:00:01.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamZvbnp3MWp3WDdTRVplY3pPOTNzQmhIZkRzeGdJck1LQWd3aGJlYlR4YmVVVThPc3VzejhRU0phWDlrT0Nub19RNi1TT1FNRmdCWGl1ZGRvdnNYTUkzUU5idWEzYlMxZnpWU2E5YjBiSTdWaFNmNjh2YWpJWjhZV1FRWmRiSW9xRXp5dkpCWHNPcHRSTkZ2ck5nQm5uVVJ0?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Rendimentos de LCI e LCA terão cobrança de 5% de Imposto de Renda a partir desta sexta-feira",
-   "link": "https://www.otempo.com.br/economia/2026/12/30/rendimentos-de-lci-e-lca-terao-cobranca-de-5-de-imposto-de-renda-a-partir-desta-sexta-feira",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-30T15:23:46.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONDBhS2h0OWNWcXV1ZGVsSkxpV2c2RlpyVld5OHc2NThod1NKRjgyVnlwdlZnZm1ON3laWEUwMmp6MjMxb2RnU1V2U0dPS3hLNjlQMjktM0RKN09ReXN4TzMxNlFISWdLZU5OYTlQdUJTa01MMlNGdXFncGpiSU5iTnd4VXRXYlhaTEFPN1hDc0g2RE1oOFo2SXJRTjlhZGwxTWpjTkRncnMwRTVrMW9xNzV5MkRUSEdsa3lXTXlCOGJSUXpLRXNMbWxEZmc0UWdCT25N?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYNUY0YnZmYzlwdVBDcUYxQUJXeWdzTDQtc1laeU5KV2JaMGpxRWh3Tko1Y05yNEZNZ2V3NTNRWlBIeVRiMXdiV0tkUXJ0NnVZcVplNnhaSnZVMHVDVDV5SjhtWER4ekVN?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -151,6 +191,19 @@
    "trecho": []
   },
   {
+   "titulo": "Cartilha orienta gestores sobre nova regra de disponibilidade de caixa da Lei de Responsabilidade Fiscal",
+   "link": "https://cnm.org.br/comunicacao/noticias/cartilha-orienta-gestores-sobre-nova-regra-de-disponibilidade-de-caixa-da-lei-de-responsabilidade-fiscal",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-30T14:50:59.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3R5X3dSWmlJWUp6a2RBVVJRcnhSakhjLWxmOWtSM2stUUIwSHVRZ0tJYko3bzk5WEVBSU85QVVua2VzZnRtOGk1T2s0YmpxZGcxM0d6b2UyQVlmLVBoMXhjVXdwdG91bWRleUlTd3B3SkRzSEw1by1WWnhCY2dnbXFleER4dTdVWGV3UG84VVJ0VzFtX0RKaHJpcmxOd05EUG5JMEhRckhpMWtCak5WcG10em1memNLTWV0OWk2elpHMVUwY2tJY1F1Q0pndW5UeEladjJNYUtWc3FC?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Tudo sobre iptu-2027 -",
    "link": "https://www.em.com.br/tudo-sobre/iptu-2027/page/1/",
    "fonte": "Estado de Minas",
@@ -160,19 +213,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qZmRJSHgyUl9DbjFYS05JbjBJV21rdzR1cFhLcndZclBMVFFqTkdJV2ZrTlJaME5GR29ab0xiQVNVV0RITWR5OGlQUXg5aXBZQmlXcFF0Z0VSX3E5SF9j?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Cartilha orienta gestores sobre nova regra de disponibilidade de caixa da Lei de Responsabilidade Fiscal",
-   "link": "https://cnm.org.br/comunicacao/noticias/cartilha-orienta-gestores-sobre-nova-regra-de-disponibilidade-de-caixa-da-lei-de-responsabilidade-fiscal",
-   "fonte": "CNM",
-   "fonteId": "cnm",
-   "data": "2026-12-30T14:36:18.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3R5X3dSWmlJWUp6a2RBVVJRcnhSakhjLWxmOWtSM2stUUIwSHVRZ0tJYko3bzk5WEVBSU85QVVua2VzZnRtOGk1T2s0YmpxZGcxM0d6b2UyQVlmLVBoMXhjVXdwdG91bWRleUlTd3B3SkRzSEw1by1WWnhCY2dnbXFleER4dTdVWGV3UG84VVJ0VzFtX0RKaHJpcmxOd05EUG5JMEhRckhpMWtCak5WcG10em1memNLTWV0OWk2elpHMVUwY2tJY1F1Q0pndW5UeEladjJNYUtWc3FC?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -203,19 +243,6 @@
    "trecho": []
   },
   {
-   "titulo": "Tudo Sobre Exame de retorno ao trabalho | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/exame-de-retorno-ao-trabalho",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-30T13:36:17.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNGFZSUxXb0VDaDNWZS1jc01YTDNoS0toZWdhenJMUlBRa19mN092c2hwVmlPNWhYMmIxM1A5RHNNOTZRU2pzTEQzdGFJWHdieUR4ZlBXR3U4dFlJbTNRUGl3c3lOa2NuZXNsc18xRl8yY25rOWhv?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
    "link": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
    "fonte": "Portal Contábeis",
@@ -225,6 +252,19 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGJwd2I5bmFSMzd1aEFPTmlKRUpabzlVTm5rOW91M2VacTRLQW1rSTFiUVNib2g0ZjVDek1tSWNGZ1hydWtDUUZsOEFMVUVzV1FZU3YxZEQ1VFNwZXRlZmZ5UWd0ZlNzbUg3Q093dGdNN0ltaElGNzBJMXZ0Z09LZzktUnJkakNNOUVCOThDSnE5ckFkUWVsQXNpamY1NzlMQUE?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Receita paga quase R$ 500 milhões de restituição do imposto de renda nesta quarta-feira",
+   "link": "https://www.otempo.com.br/economia/2026/12/30/receita-paga-quase-r-500-milhoes-de-restituicao-do-imposto-de-renda-nesta-quarta",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-30T12:26:53.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWN0QXlQYzUtZjJwSDJHanRocUZpcUI4S29QNUphVXpnZlNaaXVyQUdONE9zSnVxM1VNVDNCRndyV01EVWd5YjVJWmNIU3dzVVBuOXRfY3BFX212bnRPRHR0VllZbUpPalF2WGY5ZDBuYTdlRW10b0F4MDhpM1NzQzVOMEpjYWppTFg1dVFWNEplaTQ4dU5GYmpfWHB0eko2Nk9BVG15bXY5N00tSFAzck5OWWlpOVU5aUdRUG5kd0wtVzFU?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -242,37 +282,11 @@
    "trecho": []
   },
   {
-   "titulo": "Tudo Sobre salarios-de-contadores | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/salarios-de-contadores",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-30T12:11:57.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUGVrYVF1ZV83NjUxcmFKcnVGMlpGWHJhTXNWamtGMmlxSGhvaGJzVi1KU3hYQlVCeFJDWXBOTUJydE94WlpKZkpkcWZGOXBFMV9YWEpycFBGYWZHbWxxaUVSSno4MjBpOW9GY2FxVQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Prazo para sacar abono salarial termina nesta quarta-feira; saiba se você tem direito",
-   "link": "https://www.otempo.com.br/economia/2026/12/30/prazo-para-sacar-abono-salarial-termina-nesta-quarta-feira-saiba-se-voce-tem-direito",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-30T12:06:03.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORnJtRFBJMGdBX2JmSTBmZVd4cUhZcmpha0c1cUE2V0pOUnNlcHAzc0JxZkNFdnNsaWJ2T0o5MU5zR0xjdWlnM0dBc1YtZWFnRHR4SlY1UHh4RUFPc2FPaHc4LTZKZVIycExPbnhYYW1PSEREemdYU3h3WFRsMi0xMzZZTEJhSjUxckNOb3FNXzg4QWdEeEFNVl90Zy1qd2loOGNzYTJBNlo5UFdBV2FGSXVmVFJ3NGJfdWxIV3pwdTR0QzVFSkpualJB?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Negócio em dia, empreendedor tranquilo: por que a regularização deve fazer parte da gestão",
    "link": "https://ma.agenciasebrae.com.br/cultura-empreendedora/negocio-em-dia-empreendedor-tranquilo-por-que-a-regularizacao-deve-fazer-parte-da-gestao/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-30T12:05:00.000Z",
+   "data": "2026-12-30T12:09:09.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
@@ -307,24 +321,27 @@
    "trecho": []
   },
   {
-   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta (30/12)",
-   "link": "https://www.em.com.br/economia/2026/12/7561167-receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta-30-12.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
+   "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
    "data": "2026-12-30T10:27:00.000Z",
-   "resumo": "",
-   "imagem": "",
+   "resumo": "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT).",
+   "imagem": "https://imagens.ebc.com.br/4jOPwOd9EYTy4csAQBg294lvmos=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/30/_mg_7630.jpg?itok=rOM35hnl",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYnlrWDlXd19vS2dwRnpwSXBVcVYwNjNqaVozMXlDLTNCaWRrR25fR0U2ZW1sZkZZcy00SjVoSmgzR19oNF9wQVk1a2JBTUpfRWpnX2RySFJZVnVSWXVNbjRhQS1pa2taXy0xTFpmQWI4RUNLcWJJZzJYV3hSZFZMSkV0bm9pZWZRNDFLMVZxSU5GaE5QU0ZSWEZWYzR6Si04a25kNGhSdUk2YmUxbXI4Sm9QR1NoUFJvVTJua2l4ONIBxAFBVV95cUxNeVlRaWNQWS1xZFRFU3dyRXJpdjlGYlF2TUpNb25TYlNOb1JIaHRvMjBpN19sWEkxTWJkWTk3Y294QVpNeEFxLVF1eV9ITzF5RUdLa0JCblYyTHBZZlp6Y3VsaHZtRWZsVndjcURRTFdCMFJrblNQRVJ6UEZoQml3cDM3bUR1blFkanA5WHJNS2ZOVWRpYkliTjZwMmxPV3lJaHh2Ml93WWFGMmxad0xEOTUyaUtGWVNJdEZRa3dOdDA2UzYt?oc=5",
-   "linha": "",
-   "trecho": []
+   "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWklrR0ptUVZWRXNzX1B4cVI5UjZSTm0zcTg4UjBKMWYwcUpnSE4wdW5zRkFvU1Z6dWlkZGFpWEl3UjNBZkpjU280d2lwVHl3VGpoRkx0YWc1dmpsSGdOcnZIeDh5OUFpU1hTVTNJVzFucjZtZDRweHRjRW1CRHZiMkx4ZnhacVJnSjloODJzWmozcG4xQmJnX3ZqQTRUZzdWNW84TGQtTDgxMlNmUTI5VGdLMFdwUk0?oc=5",
+   "linha": "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT).",
+   "trecho": [
+    "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal, ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários.",
+    "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT). Por isso, quem ainda não recebeu o dinheiro deve consultar a disponibilidade do pagamento e verificar as formas de…"
+   ]
   },
   {
    "titulo": "Atenção, MEI: novo teto de faturamento começa sexta-feira",
    "link": "https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-30T10:21:00.000Z",
+   "data": "2026-12-30T10:23:53.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
@@ -401,6 +418,23 @@
    "trecho": []
   },
   {
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-29T17:45:40.000Z",
+   "resumo": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
+   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs/reforma-tributaria-site-nova.jpg/@@images/6f979a08-f6de-4e63-b986-82d64f636c60.jpeg",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTS1GSFVCUzVBbEt5N0UxeTZOek15LWNqQV9IbzdudjliMmFuMmw1UkZBR0I5bTQ3YUdmRFI0RVkxYkxoVkNLekdTQlN6NVVDU2VDRWZZZTdubzRPbW9pRTFMNkpPbDQ3d2VIR1dQX2RXSzJ6VG5NQ0ZQZW1jalF1VjJKbkhROXY0Unk1YzNnOXBUeXhxVDg2aW1idWEtT0MwRVA2QURxWFRPMzJfQmdFTi1ObkYxSTdNNDllaG1nOG5fclZRZnQ5Q1NmX25DZGpsYTFaU1hVTExUcC1FQUJqU2l1Wk9Jdi1HZHdXWFpuZ09LLUlKMkxjX3FR?oc=5",
+   "linha": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
+   "trecho": [
+    "A Receita Federal do Brasil (RFB) informa os procedimentos de habilitação para usufruir da suspensão do pagamento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) nas operações de aquisição de bens materiais com fim específico de exportação por empresas comerciais exportadoras e de aquisição de produtos agropecuários in natura por empresas contribuintes do regime regular que promovam industrialização destinada à exportação, conforme previsto no art. 82 da Lei Complementar nº 214/2025 e no Ato Conjunto RFB/CGIBS nº 24/2026.",
+    "A habilitação será formalizada por ato conjunto da RFB e do Comitê Gestor do IBS (CGIBS), observados os requisitos legais.",
+    "As empresas comerciais exportadoras certificadas até 31/12/2026 no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA), com patrimônio líquido igual ou superior a R$ 1 milhão e que atendam aos demais requisitos aplicáveis, estarão habilitadas de 1º de janeiro a 31 de março de 2027, sem necessidade de requerimento prévio."
+   ]
+  },
+  {
    "titulo": "Repasses de ICMS e Fundeb serão efetuados nesta terça (29/12)",
    "link": "https://portalamm.org.br/noticias/repasses-de-icms-e-fundeb-serao-efetuados-nesta-terca-2912",
    "fonte": "AMM",
@@ -442,32 +476,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYzNNZHYtUEhSOU93cTZ4eGVqTjI4QUNScDFSZmVUa1FxNFVYSWR0QUdCenNYb3BERUJISUEweFNCQkF1LWxHeHVITTdkaFNhbXNvQ0ZhS196VV9BbVIxZkxyb2s0RjAxWTFoTFNuUnJxRVpWSGdoQTFBZnA4U0hSWm11cFJ6c3VmalhFSl81cHJxclN2UWFfNUxnZjFZYS1QTk13MlB2bG1aMkxQS2VkejN6YmNlNVNiTTI4b0JBTUtmb2pVbXh6alRuV0Q5eE5FeFRyM0ZaR1RRc2dOZjNneFRVSEs?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "BPC vai crescer 75% acima da inflação em dez anos e tem data para passar o Bolsa Família",
-   "link": "https://www.otempo.com.br/economia/2026/12/29/bpc-vai-crescer-75-acima-da-inflacao-em-dez-anos-e-tem-data-para-passar-o-bolsa-familia",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T14:16:37.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejJfWEdfUW5iZ0gxUS1oejBTMmRrOVJSM0tYal9MR01hYWpiRWFjenF0SGhHWG1UNUgxem5aYzFEdVFtSE4xRjZfck05UG1tb3ZGQUZVaW1maDVkTUd0SXVnbG5RdDVHaWxNb3pPd2NiN2hkWktWdHdNb3JvRDhfY2R1VHNkQVp3YVJZell6a2NCUzR6T0g2c21TaXVhRGxxWjg2YjVmZ2hubUxEckdyMUJGSEd0R2x2cld5X0ZMZXdjNXQxWFdFalNkanNKUQ?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Desemprego nunca foi tão baixo no Brasil, mas um grupo de 4 milhões tem renda média menor que o salário mínimo",
-   "link": "https://www.otempo.com.br/economia/2026/12/29/desemprego-nunca-foi-tao-baixo-no-brasil-mas-um-grupo-de-4-milhoes-tem-renda-media-menor",
-   "fonte": "O Tempo",
-   "fonteId": "otempo",
-   "data": "2026-12-29T12:19:18.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXNTeXhiVEJ1VFZwcW1WT3FKQktUUkxnTTFaZlRPZzlxYUlZU3d2aXZtdTR6M3prZlMwcElSLTVHV0NwTEhIUUNMblU4clZkcXZ5ZVdQbGtBNDYwcHRJY0pxd3UyaHZrLWc1QWJkWXY1aElVenNTSjFod0FXaGgzejBaYzBhR19ZUTVkamFybE9tNFVMNmhnQ2FsTU44R0tZVTlRNlJmN2EyMnFlekt3SE9SYV9sbEJKZnBwWjd0XzFadjRqNkhaZVFIMWE4b00?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -561,28 +569,15 @@
    ]
   },
   {
-   "titulo": "Sebrae em Barreiras realiza mais de 17 mil atendimentos em 2026 e impulsiona empreendedorismo no Oeste baiano",
-   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-em-barreiras-realiza-mais-de-17-mil-atendimentos-em-2026-e-impulsiona-empreendedorismo-no-oeste-baiano/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-28T17:49:11.000Z",
+   "titulo": "Cinco estados têm salário mínimo acima do piso nacional; o valor também aumentará em 2027?",
+   "link": "https://www.otempo.com.br/economia/2026/12/28/cinco-estados-tem-salario-minimo-acima-do-piso-nacional-o-valor-tambem-aumentara-em-2027",
+   "fonte": "O Tempo",
+   "fonteId": "otempo",
+   "data": "2026-12-28T17:29:52.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVFVWTEhoUUxXOHhpX3NCYWE5LUk3Z3BKS3Z5c3cyVnBiazNTNjJ1aS1DeG8wdzA1UlVfUE1oaUo0UUx1dVZlTkRQU194OU94d2trQV9VYWhWcjhzWU5KSVNqc0xfZmZVbk5ibEdJVE5LaF9XM3RxRTFjSll5NVNISlJvMUVUb1dGTEdNaFlWa2xnLXo2ZmEycURLNWdaNE0yYzJtME9rS0lmLXVhTENBSmFHYUxDeEdWRUtUQ0piSnNnTHNUejRaUk1IcFJqX2FlMDl0ZGwtNDJJSXBaWmtwV2VHZWFFSEZ3M2I2ZlBFbF9WZkE0VmVB?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Sebrae em Ilhéus encerra 2026 com quase 20 mil pequenos negócios atendidos",
-   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-em-ilheus-encerra-2026-com-quase-20-mil-pequenos-negocios-atendidos/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-28T17:39:19.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1N3RGd2S28tTjFnc2RoRGFzeTVaVmdISFJvYVNrTUtHQjZQR1BQZDgtODJKM25CSFBqeGhUbnk4QzZVM2ZQWHliNGxSaDEwQU43aklOd0s5TzVNLThuSFJMbWQ4bjU5dmFGdFRZNWFkQkVESmpmc21xOGdMbHJNR29BTGJ4NHBZWU42LWVoQnpqOVNkX1ZyTzNPWjR0My1XS0JQLUZId0IydnBzSlpWLWY0QnVWZF8zLXl1bFdxSy16OXNPemQzag?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQzJ0RzBMc1lQX3hnVlVIRmRCVjk1VUUyRDNhTnRvWWt3bjNIblBKMi15cTFZMGNFSnFYQUNsaWVpbmQ5S2dIeWsybWYyRC1LRVJPWVI0SUl4RWxLZVZ0UlhFcEpBd2J6QU1tOGZUYmtzYkd3eWJBdUhrQ0UycGN4WXZFMUp1aVJVWmNuOUJVZWJ1SThhVGhqX0tHNmhXbkZwWFZueFJJZDM1M2g1WFBUUlFObzd6Y19Cb1U5emwwV1NlakFIYUdVYk5oSVNzM2s?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -677,6 +672,32 @@
     "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro.",
     "O adiamento foi anunciado na última quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), em razão da prorrogação do período de testes da reforma."
    ]
+  },
+  {
+   "titulo": "Tribunal de Contas e Convencionalidade: controle observando direitos humanos",
+   "link": "https://atricon.org.br/blog/tribunal-de-contas-e-convencionalidade-controle-observando-direitos-humanos/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-27T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeFRqdDRwakFod19SR0ZkdW1JNVBFOXJjVGhxWVhvN2plTloxNXlUNGVtdE1rT0g3QmItY05MV0o5MGFMZ1N5Q0JCbFE4dlprUFlRTkpQTEQxSzBHY0dUTlFyam5GcDRja0lzMjduR0ZQQ1VQbmNjLVJ1Q056ckpVOUFVS3B1WkhsRktoX2xoaFZvam8wR1VwdVBNcEtrWkVyTXZteF9pNA?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Novo salário mínimo de 2027 sobe para R$ 1.743; veja o que muda na renda",
+   "link": "https://www.em.com.br/economia/2026/12/7559822-novo-salario-minimo-de-2027-sobe-para-rs-1-743-veja-o-que-muda-na-renda.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-26T17:37:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNURadG1Dby1nYXQxNktLT3I3ZEdBZjNXSlAxbUpjcko0bDVFb2JNNmlKRzg4V0xYZ1M5QkRSckw2OGJ2dzhIQ2dBcG1hSXdwMTBKeEk2STBnc1pUaS1pdDR4YzFaVUh5bTZ6S3pnckVlalRWUFk5T2U3Vld1dmhMX3g4dUxaVVROemlLWFB4Q2pTb1lwX1hZOUlWUEZCMmNkbzFJbFBmeGQtbThQNzdOWkRpdFYxSzlqODlXd29WcmTSAcYBQVVfeXFMTllYS1QzTC1mZzltelY0RXBCUlVwcnRHcU9ORl9fTlJKYmphcUlYVUdPbllISWJsQ2ZORHdNYlN2aWwtLTNENDRFblFZZjFfLWdRcnlCRzJjNUNiMGk0S1JGTWpCcFNhMnVDUWptSjNheWFORHlNa2tCakVQODNRdG82UU9fZTBOX0tiYmUxSGU4Y1RmV0VLenpkYlRIZUlSdHJqZnA4UVZDbHJ6N2JNeTRMYWY2WUxvZDNFMVBlRUJwbjM0LUpB?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Gilmar Mendes rejeita ação do PL contra gestão fiscal da União",
@@ -817,22 +838,6 @@
    ]
   },
   {
-   "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
-   "fonte": "Agência Brasil",
-   "fonteId": "agencia-brasil",
-   "data": "2026-12-23T14:40:00.000Z",
-   "resumo": "Saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil.",
-   "imagem": "https://imagens.ebc.com.br/4jOPwOd9EYTy4csAQBg294lvmos=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/30/_mg_7630.jpg?itok=rOM35hnl",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkxna0tFTjQ2QlVDMHp3ODVCYUJiZDRURklUZUFOUlVjUFFnRl9WckpmMzQzNUpyM2J6alVocmExWEYyVWlGZy1CX0NQa2s5a1BadV9saWZ6VnFPcnprdTVCNW9ON2tMQklyZmk4Rjk3azVKaGhVdDZLRkNFNWpaVG1EWk1qMm5MRnQyVWNGRzVBZ2IycG5iZjA1QnRtSEpwYklReFRZSUNTanRlLTd3MXVKT19ZZ0xEOHJyVA?oc=5",
-   "linha": "Saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil.",
-   "trecho": [
-    "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$ 263,3 milhões.",
-    "Os trabalhadores têm até o dia 30 de dezembro de 2026 para retirar os valores. Os saques podem ser feitos nas agências da Caixa Econômica Federal e do Banco do Brasil."
-   ]
-  },
-  {
    "titulo": "CGU lança Referencial Técnico para consolidar atuação das Assessorias Especiais de Controle Interno nos ministérios",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/cgu-lanca-referencial-tecnico-para-consolidar-atuacao-das-assessorias-especiais-de-controle-interno-nos-ministerios",
    "fonte": "CGU",
@@ -926,19 +931,6 @@
    ]
   },
   {
-   "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/21/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico.html",
-   "fonte": "Contadores.cnt.br",
-   "fonteId": "contabilidade",
-   "data": "2026-12-21T13:15:27.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Contabilidade",
-   "g": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa3dncFpDZFJCLTJXbkR1czFrZkVlUWNXcU1WS2ItV1VOcTJ1M2JqanVJb0VGUnhFeF9YUjlkNm5KcHRtODB4ek9SWFJBV0hkbEhlLUpqWTNkSXV2eWJqNnJkaWJwbXFqWWQ4d3hYWG1RZC1icEdzNF9WUktsQTFYWVRuNVB0bXNzWXZ0RXJFaEszQ2dkaFdGOC1QRC16VW9PZHJ2c2FNTkUxU0hMSlp6cDdycFc1cG9CT3UzTFNXUzJ3OU1ncHkxbU4wUnUyWFE0YWlEWDZRYTZiZXM5aE5MenVjRWlpeVJwRXc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Diálogos com TCU discute formas de combater assédio e discriminação em universidades",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/dialogos-com-tcu-discute-formas-de-combater-assedio-e-discriminacao-em-universidades",
    "fonte": "TCU",
@@ -952,6 +944,19 @@
     "O novo episódio do Diálogos com TCU aborda o combate ao assédio moral, sexual e à discriminação nas universidades federais. A conversa reúne a reitora da Universidade de Brasília (UnB), Rozana Reigota Naves, e o auditor do Tribunal de Contas da União (TCU) Paulo Malheiros, que discutem os desafios para prevenir essas práticas, acolher vítimas e promover ambientes seguros para estudantes, professores, servidores e trabalhadores terceirizados.",
     "Durante o programa, os convidados analisam as particularidades do ambiente universitário, marcado por relações hierárquicas entre professores e estudantes, atividades de pesquisa e estruturas administrativas descentralizadas. Essas características podem dificultar a identificação de situações de assédio e a busca por ajuda, especialmente quando há receio de represálias ou prejuízos à trajetória acadêmica."
    ]
+  },
+  {
+   "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/21/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico.html",
+   "fonte": "Contadores.cnt.br",
+   "fonteId": "contabilidade",
+   "data": "2026-12-21T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Contabilidade",
+   "g": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa3dncFpDZFJCLTJXbkR1czFrZkVlUWNXcU1WS2ItV1VOcTJ1M2JqanVJb0VGUnhFeF9YUjlkNm5KcHRtODB4ek9SWFJBV0hkbEhlLUpqWTNkSXV2eWJqNnJkaWJwbXFqWWQ4d3hYWG1RZC1icEdzNF9WUktsQTFYWVRuNVB0bXNzWXZ0RXJFaEszQ2dkaFdGOC1QRC16VW9PZHJ2c2FNTkUxU0hMSlp6cDdycFc1cG9CT3UzTFNXUzJ3OU1ncHkxbU4wUnUyWFE0YWlEWDZRYTZiZXM5aE5MenVjRWlpeVJwRXc?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
@@ -986,25 +991,6 @@
    ]
   },
   {
-   "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-18T08:00:00.000Z",
-   "resumo": "O lote contempla 141.594 restituições, que somam R$ 498,5 milhões, com pagamento previsto para 30 de dezembro.",
-   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22/restituicao-lote.jpeg/@@images/b74c0bb6-2c79-4d3a-9778-761f11313ca9.jpeg",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTmZuVm5yenZ5VnpEV1ZiMkFDUllkOFVTUjZNVkxoeFZJbVlLVHd1eGNfcXN3a0RRZDNQVWpwZlpIRnF2aUhKdFFJYjk5RVFoaDRObU5VMWNFNEVTWEdYNnN1b3VGN2JPaXZDRlc3Y21qbFhDaFB4Yk80VFVTV01sUzVUZDQ5VkU0cDg3d29TM3c0ZUlUS3FkR29Kd1Y5dEhQQm9FY3BMcjFtUWxrV0ZFdkhJclQxMDdsdDR2QkszWHZqaU5xUHFmNlJOZ2VQbXEwUWhSemV4Zk82QkxXd051TERhdUJadkRzRlFpdjJfTnhyN2RDQm9HUjg5MA?oc=5",
-   "linha": "O lote contempla 141.594 restituições, que somam R$ 498,5 milhões, com pagamento previsto para 30 de dezembro.",
-   "trecho": [
-    "A Receita Federal libera, a partir das 09h desta terça-feira (22), a consulta ao lote residual de restituição do Imposto de Renda Pessoa Física (IRPF) referente a dezembro de 2026. Esse lote contempla restituições de declarações 2026 transmitidas fora do prazo e com pendências solucionadas pelos contribuintes, além de restituições residuais de exercícios anteriores.",
-    "Este lote é composto por 141.594 restituições, destinadas a contribuintes prioritários e não prioritários, com valor total de R$ 498.500.863,31.",
-    "O crédito bancário será realizado ao longo do dia 30 de dezembro.",
-    "Do total, R$ 332.272.588,50 serão destinados a contribuintes com prioridade legal, distribuídos da seguinte forma:",
-    "• Idosos acima de 80 anos: 5.195 restituições • Idosos entre 60 e 79 anos: 24.690 restituições • Pessoas com deficiência física, mental ou moléstia grave: 3.661 restituições • Contribuintes cuja maior fonte de renda seja o magistério: 5.678 restituições"
-   ]
-  },
-  {
    "titulo": "Ministério da Igualdade Racial apresenta novo Plano de Integridade e promove diálogo sobre equidade no setor público",
    "link": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/ministerio-da-igualdade-racial-apresenta-novo-plano-de-integridade-e-promove-dialogo-sobre-equidade-no-setor-publico",
    "fonte": "CGU",
@@ -1035,51 +1021,6 @@
     "Tornar as decisões e os resultados das fiscalizações dos tribunais de contas mais acessíveis à sociedade é um dos objetivos da adoção da linguagem simples no controle externo. A medida contribui para fortalecer a transparência, ampliar a participação cidadã e facilitar o cumprimento das deliberações pelos gestores públicos.",
     "Para incentivar a adoção dessas práticas, a Associação dos Membros dos Tribunais de Contas do Brasil (Atricon) publicou o Manual de Linguagem Simples nos Tribunais de Contas. O documento reúne orientações para a elaboração de textos mais claros, objetivos e acessíveis, sem comprometer a precisão técnica e jurídica das informações.",
     "O manual apresenta conceitos, técnicas e exemplos de aplicação da linguagem simples em decisões, documentos processuais e relatórios de fiscalização. Também aborda aspectos relacionados à acessibilidade visual e digital e disponibiliza modelos e ferramentas para auxiliar na produção e na revisão de textos."
-   ]
-  },
-  {
-   "titulo": "Tribunal de Contas emite três alertas sobre a gestão fiscal de Andradina",
-   "link": "https://www.hojemais.com.br/andradina/noticia/politica/tribunal-de-contas-emite-tres-alertas-sobre-a-gestao-fiscal-de-andradina",
-   "fonte": "Hojemais.com.br",
-   "fonteId": "contabilidade",
-   "data": "2026-12-17T11:18:00.000Z",
-   "resumo": "Despesas correntes atingem 93,92% das receitas arrecadadas; órgão fiscalizador também aponta incompatibilidade entre metas orçamentárias e insuficiência na redução dos restos a pagar.",
-   "imagem": "https://www.hojemais.com.br/imagem/noticia/750/461/1797506778_79114.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVJnYzRHTEpvZTB5a21ka2JwMzZfdFdpRm9pMS1nWEZ2SlRwd091bHNaT0tTVDdjOFpoMEZzZ0pMX2RTdUZkQ1BoWVFlR0tNdm9Id1IwUlhEM3dpWUo3SG1MTXlnckpQRXJzd0xOSE5uRzQzQWpOeUdfWlBPVTNJTk9Pckh1QkZnZ2RrclRYQWlNV3QxMkFJd3VQWDF5QURvSlFvemJfRnZ0MHZUV1VoeWNpc0Z0SkVKSjlURUJvUUxYUGZ0eUE?oc=5",
-   "linha": "Despesas correntes atingem 93,92% das receitas arrecadadas; órgão fiscalizador também aponta incompatibilidade entre metas orçamentárias e insuficiência na redução dos restos a pagar.",
-   "trecho": [
-    "O Tribunal de Contas do Estado de São Paulo (TCE-SP) emitiu, em 5 de dezembro de 2026, uma notificação contendo três alertas sobre a gestão fiscal da Prefeitura de Andradina. O documento, referente a outubro deste ano, integra o processo TC 3677/989/26, sob relatoria do conselheiro Maxwell Vieira, e identifica como responsável o prefeito Mario Celso Lopes.",
-    "Os apontamentos foram elaborados a partir de informações declaradas pela própria administração municipal ao órgão fiscalizador."
-   ]
-  },
-  {
-   "titulo": "Ajuste fiscal demanda atenção especial dos Municípios no orçamento de 2027 da Assistência Social",
-   "link": "https://cnm.org.br/comunicacao/noticias/ajuste-fiscal-demanda-atencao-especial-dos-municipios-no-orcamento-de-2027-da-assistencia-social",
-   "fonte": "CNM",
-   "fonteId": "cnm",
-   "data": "2026-12-17T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Orçamento",
-   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelBnMWtOdFFZUERERldpTG9RaGUyZENNaUdBQ3NpaHZibkxtRV9TT3VMMkNVSVVfcy1qUy1CTWNPM29rWjljLTVQNmpFdXpUcnExWmFNWmdSRzhLSGJSbHQ2ZkY2WVFpb3o0U2IzalhQVWlBS0NITThrSmNxT1hxdXktWXN4V2RKeGJjcGdHQW1FcmJLc3E5am9xZU01aWpDel9sY2YwZDQ4X2w5Qmo1Q1VicVV2SlppZmZUcDZnZmRRVXVPR25LcmREV2E0TkRaQXc?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "As operadoras de saúde devem destacar IBS e CBS nas notas fiscais? — Receita Federal",
-   "link": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/sped/dere/dere/6-perguntas-sobre-setores-especificos/as-operadoras-de",
-   "fonte": "Receita Federal",
-   "fonteId": "receita",
-   "data": "2026-12-17T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaFFWOFI3eDlKdEFmLVFVUms2bk9iSFY4VlZPLTZETFN2eDZtcTJseDV5ZzZjaVZxdTVfWEJJR0Vya1NrY0xoMnk0NGxNTUxUQll6MWVtRWZqUGZXaVV1cFJtVEVnS3NoejZlZ0ZfWDZvZDhrY1R4eHdsNDJJLW13Rmg2UU1YNGROb2JPb0gwcmI0RTU0NWZYZ2NZWVNCQThVNjN2WDcxbHplVVNTNnd1bnBWMTJnWUc5dk44emRnLVl2b2hTa0VyUHlNckg4cXlGNzduVUV4bGN4Y0RjSC1tNm5ZcEI?oc=5",
-   "linha": "",
-   "trecho": [
-    "Não. Para as receitas sujeitas ao regime específico, a apuração é consolidada na DeRE. O destaque em nota fiscal é indevido e proibido.",
-    "Ao compartilhar sua opinião, você nos ajuda a identificar problemas e a melhorar a navegação para você."
    ]
   },
   {
@@ -1422,6 +1363,19 @@
    ]
   },
   {
+   "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
+   "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
+   "fonte": "IT Forum",
+   "fonteId": "contabilidade",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFMVkZuNWhmVGp3Nnh2eHQ4NjZNS29aVGVETDMyaW12czlHY1p0MW1VVnhzTERtbmhveUFSUlRGYW0yU2ZHem5CNzIxdEQydFdId01QcWY5djdCMElVU093S0E2V1Y4ZFdWaVdINXl1WVE2SVEtWVdQOWlxQVdIN0NGMEZ2Q0hBeGfSAY8BQVVfeXFMUEp1VzJZMVlvZ01NNUJUMUduaTB6bGpFUEpabVNoYzV4VTh6Zm14dnZpWW1tSF93WTFRYTVzUFhOVExoUW9XeEh3clZxX3p5cXNjeXJUT0xxRFRvMWZjaXlNYWVQZUFWakx0bGVvVURiTTdvQnV2T2FtNGlPSW1tS09DamxOWEc3Z2t4b1pJc2M?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Prefeitura realiza capacitação “Comunicação em Auditoria Interna”",
    "link": "https://www.uberlandia.mg.gov.br/2026/12/10/prefeitura-realiza-capacitacao-comunicacao-em-auditoria-interna/",
    "fonte": "Portal da Prefeitura de Uberlândia",
@@ -1450,6 +1404,22 @@
    "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
    "trecho": [
     "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
+   ]
+  },
+  {
+   "titulo": "Senado aprova empréstimos para mobilidade e gestão fiscal",
+   "link": "https://www.tribunadoagreste.com.br/politica/2026/12/09/1041106-senado-aprova-emprestimos-para-mobilidade-e-gestao-fiscal",
+   "fonte": "Tribuna do Agreste",
+   "fonteId": "contabilidade",
+   "data": "2026-12-09T21:47:00.000Z",
+   "resumo": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
+   "imagem": "https://img.dhost.cloud/ls9HpWIc_oceUKxgY2EbgNcNY-c=/1200x630/smart/https://tdan.nyc3.digitaloceanspaces.com/images/607cb/f1a0065901b59c58c5719aaa1d3c39d7423.jfif?name=plenario-do-senado.jfif",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzYtZFhlQnlmR2E2UDNDZ203R0d5bzBSMnZ1NnFCZXFFcWZ1by14TlYtMW8ySTVvZzA1Tzc2dWpWZkpwaTdJa0poQUtqeWFKUUNjTEtXc0NUdnU4UklwYmFSbFd3V2F4bXpwcTNVbUFEb1JZdUNBckdZdjVSZnJpdmlGZVJjQW9FS1ctRDNJT0twSFdyYjRkYUJCRkNzMEVKdEwxUGxWek5JcFdNdXNvT2JueE4tVFpkYklwVG9R?oc=5",
+   "linha": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
+   "trecho": [
+    "O Senado aprovou nesta quarta-feira (9) projetos de resolução que autorizam operações de crédito externo com garantia da União. Também foi autorizada a renegociação de uma dívida de Gana com o Brasil.",
+    "As propostas abrangem investimentos em mobilidade urbana sustentável, modernização da administração fiscal de Goiás e Maranhão e reescalonamento de compromissos financeiros do país africano com o governo brasileiro."
    ]
   },
   {
@@ -1527,19 +1497,6 @@
     "O programa recebe Cristiane Foja, presidente-executiva da Associação Brasileira de Bebidas (Abrabe), e Cézar Batalha, auditor do Tribunal de Contas da União (TCU). Os convidados debatem as formas de atuação do mercado ilegal e as iniciativas do poder público e do setor produtivo para enfrentar o problema.",
     "A crise de intoxicações por metanol, registrada em 2025, evidenciou os riscos da adulteração de bebidas alcoólicas. Segundo o Ministério da Saúde, foram confirmados mais de 70 casos e 22 mortes. O episódio também avalia como bebidas irregulares chegam ao consumidor e as dificuldades para identificar substâncias nocivas, como o metanol, que não pode ser detectado de forma confiável pelo cheiro, sabor ou aparência."
    ]
-  },
-  {
-   "titulo": "Governo do Estado avalia a proposta de reforma tributária da União",
-   "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-do-estado-avalia-a-proposta-de-reforma-tributaria-da-uniao-47725",
-   "fonte": "Agência Minas",
-   "fonteId": "agencia-minas",
-   "data": "2026-12-05T04:46:24.000Z",
-   "resumo": "BELO HORIZONTE (28/02/08) – Ao fazer nesta quinta-feira (28) uma análise prévia da proposta de reforma tributária encaminhada ao Senado e à Câmara pelo governo...",
-   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlFhRXBnb29MSGRheVQ2WWxhN1ExZExuUVJqU1cxcFRoVUFtYXFNLXpaLWNuR1hPbllGMUM5TkNCMDdIQ2JfUlJ6TkFtREh1U1ZlclcwY2JTc1gyV1dQeElJaml4Z0E5NTNYckxkR3pkWUdGWUZWOXJ1MVZnd051bVpLVER3TWs5c3JNZmFfOWJTQ2dOcU50aDQ0X3pjWlVWeTFXTVVBaU4wWmlYYXEyemlYcFNPdw?oc=5",
-   "linha": "BELO HORIZONTE (28/02/08) – Ao fazer nesta quinta-feira (28) uma análise prévia da proposta de reforma tributária encaminhada ao Senado e à Câmara pelo governo...",
-   "trecho": []
   },
   {
    "titulo": "Fiscalizações do TCU são destaque no 2º Fórum Nacional de Auditoria de TI",
@@ -1692,6 +1649,22 @@
     "Com o início do período anual disponibilizado pela Receita Federal para a entrega da declaração do Imposto de Renda Pessoa Física (IRPF) 2022, milhões de cidadãos no País deverão cumprir com essa obrigação e ficar em dia com o órgão fiscal. O prazo este ano é um pouco menor que nos dois últimos anos, e se encerra às 23h59 do dia 29 de abril.",
     "A declaração é obrigatória para quem teve rendimentos tributáveis iguais ou superiores a R$ 28.559,70 em 2021. E muitos contribuintes desconhecem uma informação sobre a declaração do IRPF que pode ajudar muita gente: é possível destinar, no momento da declaração, até 3% do seu imposto devido em benefício dos Fundos da Infância e do Adolescente (FIAs) cadastrados de todo o Brasil. As leis federais de incentivo também permitem que pessoas jurídicas destinem até 1% do seu tributo devido aos FIAs."
    ]
+  },
+  {
+   "titulo": "Pagar IPVA à vista traz vantagens para o contribuinte mineiro",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/pagar-ipva-a-vista-traz-vantagens-para-o-contribuinte-mineiro-93538",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-10-28T06:39:52.000Z",
+   "resumo": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ21NWGdkbjhRNEhxVmdFT1RfQm9yYVp2Y29rcnhDSDQyUUdFSG1uMUtCZGlKd1BYNFhzcDBpVjVvZ3hyb2ZUX01GNjdzWnRFUF9EVjdzemk0WGh4WEFtWVhEdzAzZXJLbi1QS2V0bERmM0ktUUQ5cmJrRF9US2dCMU91VmpqMFVPejBJamtfbnR0eUc4dVVJX3ZIakc4cHpqQndJa3FhLV9EbldXbGJn?oc=5",
+   "linha": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
+   "trecho": [
+    "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento em três vezes, com vencimentos nos meses de janeiro, fevereiro e março. Uma conta simples mostra que vale a pena o proprietário do veículo aproveitar o abatimento oferecido pelo Estado, de 3%, mediante o pagamento da cota única até a data indicada, de acordo com o final da placa.",
+    "Para tirar a prova, basta o contribuinte calcular quanto renderia uma aplicação financeira no valor total do IPVA nos meses em que o tributo seria parcelado. Geralmente, o rendimento da aplicação será menor que o desconto oferecido pelo Estado, o que justifica o pagamento à vista."
+   ]
   }
  ],
  "agenda": [
@@ -1761,6 +1734,19 @@
    "trecho": [
     "O curso “Reporta+: mecanismos de controle e transparência”, elaborado pela Associação Brasileira de Jornalismo Investigativo (Abraji) e pela Associação do Tribunal de Contas (Atricon), receberá o Prêmio Transparência e Fiscalização Pública 2026 na próxima terça-feira (8) no Plenário Ulysses Guimarães, na Câmara dos Deputados, em Brasília. O evento contará com transmissão e acompanhamento pela página do Evento Legislativo na Câmara dos Deputados."
    ]
+  },
+  {
+   "titulo": "Pronunciamento em seminário nacional sobre gestão pública",
+   "link": "https://atricon.org.br/blog/pronunciamento-em-seminario-nacional-sobre-gestao-publica/",
+   "fonte": "Atricon",
+   "fonteId": "agenda",
+   "data": "2026-12-04T17:05:10.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Cursos e eventos",
+   "g": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWg0Q0tqWEgwSzhjV2ZZWGQ4T2U5THcwclJ5a2dKVW82d2dnWW9PbXdWd01UNmtkWjQ1OTVCaVFOazJrVlJtVk13Z2lQaVZJS1RVVzBxWjZRSHZWZERWbjN1d3FTZF90N283d29jVW1tejVBX0tCT01wYm8yTEZiTDY2a0Z1cU8xNUxGRkVpbw?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Servidor de Córrego Fundo é destaque acadêmico em curso de Finanças Públicas do TCE-MG",
