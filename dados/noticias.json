@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T16:44:51.196Z",
+ "atualizadoEm": "2027-01-01T23:42:23.420Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,32 @@
  ],
  "itens": [
   {
+   "titulo": "Sincronismo Receita e SEFAZ-SP - Tributos Estaduais/Municipais",
+   "link": "https://www.contabeis.com.br/forum/tributos-estaduais-municipais/416485/sincronismo-receita-e-sefaz-sp/",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2027-01-01T21:05:03.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkZLMjdXaEs4MmJTYVJxSElvN2NwWUlMYUJHcU5PMmpDRk96R1BUNllyMGFrV0NWXzgxN0pmXzNMMnZiaS02UUp0dkR6bW5wTnlhNU44WjQ3M2JpUVZPb2FncWRaOXcwZGR4alBKRkJwenFrQS1FWWcweFAzS2h4VEpRanMxWVhCakFqUVZ0SWlESk5SQVU0RFlva3FqTjVlRTFxU1F3?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Tudo Sobre Juros nos estados unidos | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/juros-nos-estados-unidos",
+   "fonte": "Portal Contábeis",
+   "fonteId": "contabeis",
+   "data": "2027-01-01T16:58:28.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE15b3hoU2RNMGhBWmpLUnNFTHV3OFJmd1JIeXcyR0FrMm4wRUNvTGFOMng3WmRfTnhJekpPQmZCRDhPemRCc1Y3VDNXQmMwNVdlTkc1a2hrcnMtNFBtOGtuYVZTWWExYW1Ma2JxTXN5a0dsZw?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
    "fonte": "Agência Brasil",
@@ -145,15 +171,15 @@
    "trecho": []
   },
   {
-   "titulo": "Tudo Sobre empregados-do-mei | Contábeis",
-   "link": "https://www.contabeis.com.br/tudo-sobre/empregados-do-mei",
+   "titulo": "Tudo Sobre apuracao-de-dezembro | Contábeis",
+   "link": "https://www.contabeis.com.br/tudo-sobre/apuracao-de-dezembro",
    "fonte": "Portal Contábeis",
    "fonteId": "contabeis",
    "data": "2026-12-31T18:31:02.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMURPQWNTWWxLcGpUT3U4dHYxVEwxa1VOS2xHT0U3ME5UNE1NM1VYS3drYWEzM0I0RUpNd1NFNlJaeDZtVnZiSmhibURsa29reG1SLUMtSUtLM3duSzRSVGhua1VpMlB6?oc=5",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WVlfLWFtenhtMnh1SHFsSWs4NHhKS2ZHVzlPa1pQdXZpTWNOMlVkRjNveE5JQWhhRnl6MFZYRWdRUVdRTVNVVVRrMG02d3hZVE9LOUFXejFvd0duOExDRTFqd2RzUEZEQ0xuaA?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -211,19 +237,6 @@
     "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro do ano passado, a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício.",
     "Nesta sexta, também entra em vigor a elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual."
    ]
-  },
-  {
-   "titulo": "Reforma Tributária exige gestão dos escritórios contábeis",
-   "link": "https://www.contabeis.com.br/artigos/81568/reforma-tributaria-exige-gestao-dos-escritorios-contabeis/",
-   "fonte": "Portal Contábeis",
-   "fonteId": "contabeis",
-   "data": "2026-12-31T14:30:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGgwQUpLd0xZZFljd1RUM3dITmlKTzJXeExkY3BoX3otOTVndG9RZ0ZCV3FkQTJxMVdCeDVyV1VoX3BjNDBfNUtBRGZfMDBaWEdfOExhS011ZUxRdXdwYkJ4QmpmREc4LTN4MGNQUklQN3pra05lcmNwUWNmRm5fLWxYZ2VzTmFKQVU0SGcwVjVXUTJvNlhpNGRCNGpzQWU3WlQw?oc=5",
-   "linha": "",
-   "trecho": []
   },
   {
    "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
@@ -285,6 +298,19 @@
    "trecho": []
   },
   {
+   "titulo": "Sebrae e Sala do Empreendedor de Ibititá fortalecem pequenos negócios e ampliam oportunidades no município",
+   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-e-sala-do-empreendedor-de-ibitita-fortalecem-pequenos-negocios-e-ampliam-oportunidades-no-municipio/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2026-12-30T21:44:02.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSjFyd0YyaUFfZlZUc3IyVWRTSnNoVWJxNy1lRlk3LWJ6T3hPdE9BNGktaUN4VExuMmtyQVNkR1JfblJUUFk2UTl0YXFPS1A3R3Y2OVpsbjNjUW82cjBaYWNoWE5DR3ZFa3IwMGFwem5DOHNnQy1tRWIyRFFjNnVlMFJEMTB2R21JRjNzWFk4aUY2RGkwb2NDa2F3YW9PMUhQSEg3Q2tBYnV5UGdGbm9wcnN6cVpzb283V2hNMEQ3d3Q2X0xDdW84eG9ySnhIVkVacUZWR2lmdHppOWtWZ0RJNXZhVnNGYWVFd1hmc1RxRnlzeEk?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
    "fonte": "Receita Federal",
@@ -338,19 +364,6 @@
    "imagem": "",
    "tema": "Responsabilidade fiscal",
    "g": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3R5X3dSWmlJWUp6a2RBVVJRcnhSakhjLWxmOWtSM2stUUIwSHVRZ0tJYko3bzk5WEVBSU85QVVua2VzZnRtOGk1T2s0YmpxZGcxM0d6b2UyQVlmLVBoMXhjVXdwdG91bWRleUlTd3B3SkRzSEw1by1WWnhCY2dnbXFleER4dTdVWGV3UG84VVJ0VzFtX0RKaHJpcmxOd05EUG5JMEhRckhpMWtCak5WcG10em1memNLTWV0OWk2elpHMVUwY2tJY1F1Q0pndW5UeEladjJNYUtWc3FC?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Tudo sobre iptu-2027 -",
-   "link": "https://www.em.com.br/tudo-sobre/iptu-2027/page/1/",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-30T14:36:27.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qZmRJSHgyUl9DbjFYS05JbjBJV21rdzR1cFhLcndZclBMVFFqTkdJV2ZrTlJaME5GR29ab0xiQVNVV0RITWR5OGlQUXg5aXBZQmlXcFF0Z0VSX3E5SF9j?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -465,6 +478,23 @@
    "trecho": []
   },
   {
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "fonte": "Receita Federal",
+   "fonteId": "receita",
+   "data": "2026-12-29T17:45:40.000Z",
+   "resumo": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
+   "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs/reforma-tributaria-site-nova.jpg/@@images/6f979a08-f6de-4e63-b986-82d64f636c60.jpeg",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTS1GSFVCUzVBbEt5N0UxeTZOek15LWNqQV9IbzdudjliMmFuMmw1UkZBR0I5bTQ3YUdmRFI0RVkxYkxoVkNLekdTQlN6NVVDU2VDRWZZZTdubzRPbW9pRTFMNkpPbDQ3d2VIR1dQX2RXSzJ6VG5NQ0ZQZW1jalF1VjJKbkhROXY0Unk1YzNnOXBUeXhxVDg2aW1idWEtT0MwRVA2QURxWFRPMzJfQmdFTi1ObkYxSTdNNDllaG1nOG5fclZRZnQ5Q1NmX25DZGpsYTFaU1hVTExUcC1FQUJqU2l1Wk9Jdi1HZHdXWFpuZ09LLUlKMkxjX3FR?oc=5",
+   "linha": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
+   "trecho": [
+    "A Receita Federal do Brasil (RFB) informa os procedimentos de habilitação para usufruir da suspensão do pagamento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) nas operações de aquisição de bens materiais com fim específico de exportação por empresas comerciais exportadoras e de aquisição de produtos agropecuários in natura por empresas contribuintes do regime regular que promovam industrialização destinada à exportação, conforme previsto no art. 82 da Lei Complementar nº 214/2025 e no Ato Conjunto RFB/CGIBS nº 24/2026.",
+    "A habilitação será formalizada por ato conjunto da RFB e do Comitê Gestor do IBS (CGIBS), observados os requisitos legais.",
+    "As empresas comerciais exportadoras certificadas até 31/12/2026 no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA), com patrimônio líquido igual ou superior a R$ 1 milhão e que atendam aos demais requisitos aplicáveis, estarão habilitadas de 1º de janeiro a 31 de março de 2027, sem necessidade de requerimento prévio."
+   ]
+  },
+  {
    "titulo": "Repasses de ICMS e Fundeb serão efetuados nesta terça (29/12)",
    "link": "https://portalamm.org.br/noticias/repasses-de-icms-e-fundeb-serao-efetuados-nesta-terca-2912",
    "fonte": "AMM",
@@ -511,6 +541,23 @@
     "A Controladoria-Geral da União (CGU) atuou na investigação que resultou na Operação Alicerce, realizada pela Polícia Federal (PF), nesta terça-feira (29/12). A ação tem como objetivo apurar a possível contratação de uma empresa de fachada para simular a prestação de serviços e viabilizar o desvio de recursos públicos em Aquidabã (SE).",
     "A contratação feita pelo município que está sob análise alcança o montante de R$ 4,8 milhões. Os pagamentos efetuados envolvem recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) e de repasses federais ao Fundo Municipal de Saúde.",
     "As apurações iniciais realizadas pela CGU encaminhadas à PF apontam uma possível fraude em licitação, com desclassificação indevida do licitante detentor da melhor proposta. Além de direcionamento do certame, por meio da habilitação da empresa favorecida, a despeito de indicativos de irregularidades na documentação por ela apresentada. Também foram identificados elementos característicos de superfaturamento."
+   ]
+  },
+  {
+   "titulo": "Jerônimo Rodrigues nomeia Adolfo Menezes como conselheiro do Tribunal de Contas dos Municípios da Bahia",
+   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/29/jeronimo-rodrigues-nomeia-adolfo-menezes-como-conselheiro-do-tribunal-de-contas-dos-municipios-da-bahia.ghtml",
+   "fonte": "G1",
+   "fonteId": "imprensa",
+   "data": "2026-12-29T10:29:23.000Z",
+   "resumo": "Adolfo Menezes assume vaga no TCM-BA após nomeação de Jerônimo Rodrigues. Ex-presidente da Alba deixa a vida partidária após duas décadas de atuação no Legislativo.",
+   "imagem": "https://s2-g1.glbimg.com/YlwuPxPGUuifAsCu-IrWS4ciAhg=/1280x0/filters:format(jpeg)/https://s04.video.glbimg.com/x720/992055.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbURoVE5xR0hCSGUzVmd6bWtCaXRtM0I4VkM2X1gzaXk1dnhmdkhSQlVGaEFMNlZfaTIxR2dOZG5JWGVyY3Fha0dBRVpPeUtVVFh1dVhFamo2V1Nvckd2djVMaXRBZ3YtOVM5bUdRXzFWcXg1bE5HWW5aZGtWMU5jZUphVUQ2ejVzWEYtQUhabzdaWHJjb3NiSUtURlRJUWR1Ynh1cXB3VkQxVFQ3aDBEQ0Y4REtaRHhVTV81ZjR2dGhBTnJpRnhxS2xpeGFXYkJKT3N2U1NUX3dJRS1FSU9yX3RUcVN1RjAwNVdhRjIyc9IB_gFBVV95cUxPQ3ItUExWY0FhNzBsN0dyTHNrdUlDZFR5dlVUb0lCWmVBdWZkcFBNWU5iRUdJWXpjcVZFalY2bFVuQ2ZwRXpyamdhT0ZCQnJMamN3aWN5NXVKbFp1SjhESE1RNUowUVZGMWdnY1V6dGMtQ2J3dG1ab0lNcGNXQW5aU045SDNtcTVHazBNb05fb0tJSDcxc1N0RExPMFJUQW9kUm5kWkZ3Wnk4TGkyTVFOQWp5UEdpc2VIeExxTF9pcWxZZkItN09Vd2JsTUlTRTdjY2k5aEJfaVREcDJZQ2lGS0ZseEw5TG4yUmhnSGIwVk5pdGk2QUhjcU1BMlo3QQ?oc=5",
+   "linha": "Adolfo Menezes assume vaga no TCM-BA após nomeação de Jerônimo Rodrigues. Ex-presidente da Alba deixa a vida partidária após duas décadas de atuação no Legislativo.",
+   "trecho": [
+    "O governador Jerônimo Rodrigues nomeou o deputado Adolfo Menezes como conselheiro do TCM-BA. A nomeação foi publicada no Diário Oficial desta terça-feira (29).",
+    "O ato foi assinado na segunda-feira (28), oficializando a indicação da Alba. Adolfo se despediu da Assembleia em 15 de dezembro, após 2 décadas de atuação.",
+    "No TCM, ele ficará impedido de participar de atividades político-partidárias. Ele iniciou na política como vereador e prefeito de Campo Formoso."
    ]
   },
   {
@@ -617,6 +664,19 @@
    "trecho": []
   },
   {
+   "titulo": "Novo salário mínimo de 2027 sobe para R$ 1.743; veja o que muda na renda",
+   "link": "https://www.em.com.br/economia/2026/12/7559822-novo-salario-minimo-de-2027-sobe-para-rs-1-743-veja-o-que-muda-na-renda.html",
+   "fonte": "Estado de Minas",
+   "fonteId": "em",
+   "data": "2026-12-26T17:37:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNURadG1Dby1nYXQxNktLT3I3ZEdBZjNXSlAxbUpjcko0bDVFb2JNNmlKRzg4V0xYZ1M5QkRSckw2OGJ2dzhIQ2dBcG1hSXdwMTBKeEk2STBnc1pUaS1pdDR4YzFaVUh5bTZ6S3pnckVlalRWUFk5T2U3Vld1dmhMX3g4dUxaVVROemlLWFB4Q2pTb1lwX1hZOUlWUEZCMmNkbzFJbFBmeGQtbThQNzdOWkRpdFYxSzlqODlXd29WcmTSAcYBQVVfeXFMTllYS1QzTC1mZzltelY0RXBCUlVwcnRHcU9ORl9fTlJKYmphcUlYVUdPbllISWJsQ2ZORHdNYlN2aWwtLTNENDRFblFZZjFfLWdRcnlCRzJjNUNiMGk0S1JGTWpCcFNhMnVDUWptSjNheWFORHlNa2tCakVQODNRdG82UU9fZTBOX0tiYmUxSGU4Y1RmV0VLenpkYlRIZUlSdHJqZnA4UVZDbHJ6N2JNeTRMYWY2WUxvZDNFMVBlRUJwbjM0LUpB?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Gilmar Mendes rejeita ação do PL contra gestão fiscal da União",
    "link": "https://www.esmaelmorais.com.br/gilmar-mendes-rejeita-adpf-1305-pl-gestao-fiscal/",
    "fonte": "Blog do Esmael",
@@ -658,20 +718,21 @@
    "trecho": []
   },
   {
-   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "titulo": "Salário mínimo de 2027 será de R$ 1.743, com reajuste de 7,53%",
+   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/salario-minimo-de-2027-sera-de-r-1743-com-reajuste-de-753",
    "fonte": "Agência Brasil",
    "fonteId": "agencia-brasil",
    "data": "2026-12-24T08:00:00.000Z",
-   "resumo": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
-   "imagem": "https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424",
+   "resumo": "Decreto publicado no Diário Oficial fixa salário mínimo de R$ 1.743 em 2027, alta de 7,53%, com mudanças graduais na jornada semanal.",
+   "imagem": "https://imagens.ebc.com.br/SsEaxKB6JesLZ9lJzaH-Lv_glP0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0979_1.jpg?itok=MNE0Gj8a",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
-   "linha": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
+   "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRklxZzBHNDNFQm1mcW9oT0dDSE1vWEVHLS1maXI0NzlOWFNTbmt0M1NLWjlEWElmYVA2M29NRjh2MzY1X25kY1dzS3NZM3BwdzR1bF9JTm14R2xfUnhVQk82TVQ4UG5PSlQwRVBUVlB6Nl9FX0Z2N1U1Tk9RMkFiRHhqSHJnZnRBYVBhZFdwOFFocUViU1lLUFdHZzNPbnpOZE4tVFlYN2NUX0hjNi1aLU1nRG9Xbk13VHJzcVNmSlZqR3JCOXZrYzBoVzFEZDVf?oc=5",
+   "linha": "Decreto publicado no Diário Oficial fixa salário mínimo de R$ 1.743 em 2027, alta de 7,53%, com mudanças graduais na jornada semanal.",
    "trecho": [
-    "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
-    "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
-    "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30."
+    "O salário mínimo para 2027 será de R$ 1.743, decreto já assinado pelo presidente Lula e publicado no Diário Oficial.",
+    "O valor é o que foi previsto no orçamento, aumento de 7,53%, o que dá R$ 122 a mais do que é hoje.",
+    "A hora trabalhada ficará em R$ 8,30, já levando em consideração a jornada semanal de 42 horas com a 5x2.",
+    "No fim do ano que vem, a partir do dia 16 de dezembro, essa hora trabalhada será de R$ 8,72, porque vai ser calculada com base na redução definitiva da jornada semanal, que será de 40 horas."
    ]
   },
   {
@@ -714,6 +775,19 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmZ6dWtSclBDeER0T05vRXhYWURHU3VHbjVVNHhNWjZMaFZZRzIyS2FCS1Mwb0xNdTdlMTJ2WGFSakppOTRuc0JHdXFJLTFVUUk4SXFPbnh3OWpNZDJJdlNqc0t3ellZZFg3M3hmMzNHMEE3UjRMTW9YWVVBUzFnV0V6SGphNVc2ZVNuNk15Smp2VlMxWWY1dWo1WGRPTW9TdDRiUHdaTXBXTUZQb2NKa2xrRzZhWUZr?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Atuação municipalista garante prorrogação dos prazos de prestação de contas até 2027 em Assistência Social",
+   "link": "https://cnm.org.br/comunicacao/noticias/atuacao-municipalista-garante-prorrogacao-dos-prazos-de-prestacao-de-contas-ate-2027-em-assistencia-social",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-23T13:30:05.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZEJRalRUOVd1WmJBVzZkcUdJTUZabHh2QjBHQXVUX1VLSDFsdmg2eHA1LUp3QXdtSHJ4dnk2WHNSNmxCbFIxMXduSjNfYXpmalQxNE5jWXkwQVJBbnVGMkhCcHhCdV9kLVBRanhLdlFmN3ZXZWkxU1IyMlZPcUNpTVpIaTROREtKb3QyTUk1YmtPeGs3elVyRXhvbTJsanFfZW5QbjF5T2c1UTB2UW1JQUp2RzQ1SWVKTXF0T3VLVUhVbEtxWVBZcTFHWHhSMkFHQ1l1NlJRd1FfdnNfcGZ3?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -881,6 +955,22 @@
     "O Tribunal de Contas da União (TCU) estabeleceu novas regras para criar, contratar, testar, usar e desativar soluções de tecnologia, incluindo as que usam inteligência artificial (IA). O novo modelo de governança está previsto na Portaria-TCU 180, de 9 de dezembro de 2026, publicada em 10 de dezembro e já em vigor. A norma substitui a regulamentação vigente desde 2017.",
     "A medida busca conciliar a autonomia das unidades do Tribunal no desenvolvimento de soluções digitais com a necessidade de garantir a segurança da informação, a proteção de dados pessoais e o uso eficiente dos recursos institucionais.",
     "Criar tecnologia ficou muito mais fácil. Hoje existem ferramentas que permitem montar sistemas e automações quase sem programar, chamadas de plataformas de baixo código ou sem código. Há programas usados pela internet mediante assinatura, sem instalação. Existem ainda ferramentas de inteligência artificial capazes de gerar textos, analisar documentos e executar tarefas."
+   ]
+  },
+  {
+   "titulo": "TCEMG adequa regras do Sicom à nova sistemática de remessas",
+   "link": "https://portalamm.org.br/noticias/tcemg-adequa-regras-do-sicom-a-nova-sistematica-de-remessas",
+   "fonte": "AMM",
+   "fonteId": "imprensa",
+   "data": "2026-12-18T08:00:00.000Z",
+   "resumo": "Os setores de contabilidade e de controle interno dos municípios devem manter os procedimentos atuais para o fechamento de 2026 e acompanhar as orientações",
+   "imagem": "https://api.portalamm.org.br/uploads/news/sicom-tcemg-1797615314992-505111600.webp",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXBNMFk2SVhSWDRjVkZfUE9Ibzd1ZWZaQjJoVEl0cjVjZTBjTUZQczd1YzZodW1yeTZKYktyd0x1RExoZlhwa25RVTQ0VDZnMUo0X3N5U1NKWkdiN2ItR0ZwZWRxNy1LMl9hbGFMQVdzQnNwSUQyMkp2VEhVWXA3eWhlX3hBLWhWbWpRUkJ5UGxjRGpGMDZJbA?oc=5",
+   "linha": "Os setores de contabilidade e de controle interno dos municípios devem manter os procedimentos atuais para o fechamento de 2026 e acompanhar as orientações",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) publicou no Diário Oficial de Contas de 15 de dezembro de 2026 a Instrução Normativa nº 05/2026, aprovada pelo Tribunal Pleno em 10 de dezembro, que altera a Instrução Normativa nº 3/2015.",
+    "A instrução disciplina a remessa, pelos municípios, dos instrumentos de planejamento e das informações orçamentárias, financeiras, contábeis, operacionais e patrimoniais por meio do Sistema Informatizado de Contas dos Municípios (Sicom)."
    ]
   },
   {
@@ -1187,22 +1277,6 @@
    ]
   },
   {
-   "titulo": "Convênio com a Sefa-PR ampliará fiscalização da gestão fiscal e da receita pública",
-   "link": "https://www.tce.pr.gov.br/noticias/convenio-com-a-sefa-pr-ampliara-fiscalizacao-da-gestao-fiscal-e-da-receita-publica.htm",
-   "fonte": "TCE-PR",
-   "fonteId": "contabilidade",
-   "data": "2026-12-11T21:08:58.000Z",
-   "resumo": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
-   "imagem": "https://www.tce.pr.gov.br/data/files/89/67/98/8B/BB4AF91064191FE9026B6394/Sefa-PR%201.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFF4ZHdsb2ZKNVVhbW5NVW9EajNBWFp1eFFnTjZsajhqaW5fdFFjYXJmU3Y0cldCS254WS05V2lGYlYwSFBsZDBpTnhxbzVvNEc1UGlRcDBJYk43R3RBdzFYQS1BWlRNU3FLYmFvdmxWbDhJRXJXVHplOXZBVVRIVW54bXpDbG12djVFbDBaSk5uSjhtNEV3VnJ4eDBWZkxQYnFpQnJLd3gtNjVpdHZmMGhsSm83V25ZYXd3RHVR?oc=5",
-   "linha": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
-   "trecho": [
-    "O Tribunal de Contas e a Secretaria de Estado da Fazenda do Paraná (Sefa-PR) firmaram o Termo de Cooperação Técnica nº 17/2026. Entre os objetivos do convênio estão o desenvolvimento de estudos e a apresentação de soluções para a melhoria da convergência de normas contábeis entre o Tribunal de Contas do Estado do Paraná (TCE-PR) e a Secretaria do Tesouro Nacional (STN), de forma que fortaleça a avaliação da gestão fiscal e a fiscalização da arrecadação da receita pública.",
-    "Outro objetivo é desenvolver soluções tecnológicas que permitam a compatibilização de dados entre sistemas normativos distintos e a melhoria na previsibilidade da arrecadação tributária municipal. Ao articular esforços, conhecimentos e bases de dados que, isoladamente, não produziriam o mesmo impacto, a parceria vai fortalecer e aprimorar a gestão pública."
-   ]
-  },
-  {
    "titulo": "Tribunal lança gibi que aproxima o controle externo do dia a dia dos cidadãos",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/tribunal-lanca-gibi-que-aproxima-o-controle-externo-do-dia-a-dia-dos-cidadaos",
    "fonte": "TCU",
@@ -1216,6 +1290,22 @@
     "Já imaginou conhecer o trabalho do Tribunal de Contas da União (TCU) por meio de histórias em quadrinhos? Essa é a proposta do gibi \"Na rota com Levi - O que o TCU tem a ver com a sua vida?\", que foi lançado no dia 9 de dezembro, no Centro Cultural TCU (CCTCU), em evento com a participação de estudantes do ensino fundamental.",
     "O gibi apresenta três auditorias realizadas pelo Tribunal nas áreas de educação, saúde e meio ambiente. Os assuntos técnicos foram transformados em histórias em quadrinhos, com linguagem simples e acessível.",
     "Para a secretária Vanessa Lopes de Lima, o gibi traduz a complexidade do trabalho do TCU em uma linguagem que faça sentido para quem está fora do Tribunal. \"Isso não significa diminuir a profundidade ou a importância do que fazemos. Ao contrário, significa ampliar o alcance do nosso trabalho, democratizar o acesso à informação e fortalecer a conexão entre o Tribunal e a sociedade\", afirmou."
+   ]
+  },
+  {
+   "titulo": "Convênio com a Sefa-PR ampliará fiscalização da gestão fiscal e da receita pública",
+   "link": "https://www.tce.pr.gov.br/noticias/convenio-com-a-sefa-pr-ampliara-fiscalizacao-da-gestao-fiscal-e-da-receita-publica.htm",
+   "fonte": "TCE-PR",
+   "fonteId": "contabilidade",
+   "data": "2026-12-11T08:00:00.000Z",
+   "resumo": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
+   "imagem": "https://www.tce.pr.gov.br/data/files/89/67/98/8B/BB4AF91064191FE9026B6394/Sefa-PR%201.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFF4ZHdsb2ZKNVVhbW5NVW9EajNBWFp1eFFnTjZsajhqaW5fdFFjYXJmU3Y0cldCS254WS05V2lGYlYwSFBsZDBpTnhxbzVvNEc1UGlRcDBJYk43R3RBdzFYQS1BWlRNU3FLYmFvdmxWbDhJRXJXVHplOXZBVVRIVW54bXpDbG12djVFbDBaSk5uSjhtNEV3VnJ4eDBWZkxQYnFpQnJLd3gtNjVpdHZmMGhsSm83V25ZYXd3RHVR?oc=5",
+   "linha": "Cooperação Técnica fortalece as ações do Tribunal de Contas na área, por meio do compartilhamento de bases de dados, realização de estudos, soluções tecnológicas e capacitações",
+   "trecho": [
+    "O Tribunal de Contas e a Secretaria de Estado da Fazenda do Paraná (Sefa-PR) firmaram o Termo de Cooperação Técnica nº 17/2026. Entre os objetivos do convênio estão o desenvolvimento de estudos e a apresentação de soluções para a melhoria da convergência de normas contábeis entre o Tribunal de Contas do Estado do Paraná (TCE-PR) e a Secretaria do Tesouro Nacional (STN), de forma que fortaleça a avaliação da gestão fiscal e a fiscalização da arrecadação da receita pública.",
+    "Outro objetivo é desenvolver soluções tecnológicas que permitam a compatibilização de dados entre sistemas normativos distintos e a melhoria na previsibilidade da arrecadação tributária municipal. Ao articular esforços, conhecimentos e bases de dados que, isoladamente, não produziriam o mesmo impacto, a parceria vai fortalecer e aprimorar a gestão pública."
    ]
   },
   {
@@ -1295,21 +1385,6 @@
    "trecho": []
   },
   {
-   "titulo": "TCEMG suspende municipalização da Casa de Saúde Padre Damião e determina manutenção do apoio financeiro do Estado",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629388",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-12-10T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629388.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTDN2VXFMZTJ4MVlnTnFiSEtBSDFfb3FRbTkxNk16TkhULUhNV3BWUzJFdnhXR2tSZmdnUmxXOElEb0NsQWNWcEhHNGV1T2JId25xWF8wTUFsYU93UGZQbk51dXhrakRIS2V1Rk1RNHdtT0tpNy04aHdrZTdaZnpUSVdtUE5fWGtQaURXTkFRUXU3S0tpLVYtdG9NN0MzVkJRZFQ5Qlh5cmhxME1sWC1seTNVTHRZLThTMlRSelpadndxT0VhZVg1NTZvcWNCbnZ5VTU3S0NTaVlHMVVVdWZIVDAyd2ZaQ1JaRTllTE1IUzFfbzNHeGc?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) suspendeu a conclusão do processo de municipalização da Casa de Saúde Padre Damião, em Ubá, na Zona da Mata, e determinou que o Governo de Minas, por meio da Secretaria de Estado de Saúde (SES-MG) e da Fundação Hospitalar do Estado de Minas Gerais (Fhemig), mantenha o suporte financeiro, administrativo, operacional e assistencial à unidade. A decisão preventiva, referendada pelo Tribunal Pleno em sessão desta quinta-feira (10/12), busca evitar a interrupção dos serviços de saúde prestados à população enquanto são esclarecidas as condições necessárias para a transferência definitiva da gestão ao município. O processo, de número 1.221.333, tem como relator o conselheiro em exercício Hamilton Coelho e reúne duas representações: uma apresentada pelo deputado estadual Lucas Lasmar e outra pelo prefeito de Ubá, José Damato Neto."
-   ]
-  },
-  {
    "titulo": "Municípios de Minas recebem R$957,16 milhões no 1º FPM de dezembro",
    "link": "https://portalamm.org.br/noticias/municipios-de-minas-recebem-r95716-milhoes-no-1-fpm-de-dezembro",
    "fonte": "AMM",
@@ -1322,22 +1397,6 @@
    "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
    "trecho": [
     "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
-   ]
-  },
-  {
-   "titulo": "Senado aprova empréstimos para mobilidade e gestão fiscal",
-   "link": "https://www.tribunadoagreste.com.br/politica/2026/12/09/1041106-senado-aprova-emprestimos-para-mobilidade-e-gestao-fiscal",
-   "fonte": "Tribuna do Agreste",
-   "fonteId": "contabilidade",
-   "data": "2026-12-09T21:47:00.000Z",
-   "resumo": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
-   "imagem": "https://img.dhost.cloud/ls9HpWIc_oceUKxgY2EbgNcNY-c=/1200x630/smart/https://tdan.nyc3.digitaloceanspaces.com/images/607cb/f1a0065901b59c58c5719aaa1d3c39d7423.jfif?name=plenario-do-senado.jfif",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzYtZFhlQnlmR2E2UDNDZ203R0d5bzBSMnZ1NnFCZXFFcWZ1by14TlYtMW8ySTVvZzA1Tzc2dWpWZkpwaTdJa0poQUtqeWFKUUNjTEtXc0NUdnU4UklwYmFSbFd3V2F4bXpwcTNVbUFEb1JZdUNBckdZdjVSZnJpdmlGZVJjQW9FS1ctRDNJT0twSFdyYjRkYUJCRkNzMEVKdEwxUGxWek5JcFdNdXNvT2JueE4tVFpkYklwVG9R?oc=5",
-   "linha": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
-   "trecho": [
-    "O Senado aprovou nesta quarta-feira (9) projetos de resolução que autorizam operações de crédito externo com garantia da União. Também foi autorizada a renegociação de uma dívida de Gana com o Brasil.",
-    "As propostas abrangem investimentos em mobilidade urbana sustentável, modernização da administração fiscal de Goiás e Maranhão e reescalonamento de compromissos financeiros do país africano com o governo brasileiro."
    ]
   },
   {
@@ -1385,21 +1444,6 @@
    "trecho": [
     "Um artigo do Mestrado Profissional do Tribunal de Contas da União (TCU) foi premiado na área de Contabilidade e Setor Público do XX Congresso ANPCONT, realizado de 25 a 27 de novembro de 2026, em Natal (RN). O trabalho da mestranda do programa de pós-graduação do ISC/TCU, Luiza Soares Bullock, e do professor doutor Lucas Oliveira Gomes Ferreira trata da transparência das contas públicas de Goiás. Ele foi um dos três indicados na área e saiu premiado.",
     "Ao todo, o mestrado, oferecido pelo Instituto Serzedello Corrêa (ISC), a Escola Superior do TCU, teve quatro trabalhos aprovados no congresso, promovido pela Associação Nacional dos Programas de Pós-Graduação em Ciências Contábeis (ANPCONT). Todos os estudos foram escritos em coautoria com o professor Lucas, que coordena o programa, e tratam de desafios atuais da gestão e do controle públicos. As pesquisas foram apresentadas nas sessões do evento por Luiza Bullock, pelo professor Lucas e por Renato Lima Cavalcante, mestre pelo programa e autor de um dos trabalhos aprovados."
-   ]
-  },
-  {
-   "titulo": "Senado aprova empréstimo de R$ 301 milhões para modernizar gestão fiscal do Piauí",
-   "link": "https://piauihoje.com/noticias/politica/senado-aprova-emprestimo-de-r-301-milhoes-para-modernizar-gestao-fiscal-do-piaui-473740.html",
-   "fonte": "Portal Piauí Hoje",
-   "fonteId": "contabilidade",
-   "data": "2026-12-09T08:00:00.000Z",
-   "resumo": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
-   "imagem": "https://piauihoje.com/social-image/post/473740?v=1796876220",
-   "tema": "Responsabilidade fiscal",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlY1Y1VxWW1meldLTTJsZUFRSzl1YUhVS0d2R2w5T1pLUDlySjRJNm1fczlmMFJOQ1AxQXczMEpSVnl1QWcyS3FVUkdxODd5ek5ZT19mWnRjbHB3Q2FXN0Z6X1JUWlY0LU1rT21majJLQ1c4aklTb2pjaEFCS09vSVV2SkNZTTBpWldPSmFIYlhmSzNNZzBLVm14OE1tNFNxVl9sTnJGMnROdDVTQ001TTVha0JDajk0amFyU1BKUUUtVjlXcW9xX0ZCTWrSAdIBQVVfeXFMTVVSamk5Y3dmSTdEWmg1eXBldHltYWNzV0luMWxjY0FSd1MzTjJqUHJoMEx0TFp5ZERhdy1oNFRaNTk5UXhuRUozMTlHaWVobVZ6cnRBMmZ6RTZRNWRMYzNSRDYtdUtXV0VmMXV2c01JM3FnTEo5QnNsR0o4MmlZMFlpU2JaMFJCM2pNaE1mZW5FYkxFazJPVkQzaHA2MW9jS09BYmpKWHVia2wzeW1nV1F4SlJSbXBGUTcyc2VRWEcwdnZRbWw4Z2hBRTN3TTVCSjZn?oc=5",
-   "linha": "Governo do Estado também deverá investir cerca de R$ 30 milhões como contrapartida",
-   "trecho": [
-    "O Piauí recebeu autorização do Senado Federal para contratar um empréstimo de aproximadamente R$ 301,3 milhões junto ao Banco Interamericano de Desenvolvimento (BID), com garantia da União. O financiamento será utilizado na modernização da gestão fiscal do estado, incluindo investimentos em tecnologia, digitalização de procedimentos administrativos e aperfeiçoamento dos mecanismos de arrecadação e fiscalização."
    ]
   },
   {
@@ -1561,6 +1605,43 @@
    ]
   },
   {
+   "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629362",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-27T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629362.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUpsTGxSdi1tSVpkMWprb2NYTl93dmtubXhrd0FobEZ3Mkx1cEtxblJVTE5uNWl6QXNOMUtqckhIZGhjMmZjVXpHeVd0UkNQaXJQX3dOaUZiUzR2V1Q2aXVoTDNzcno3LVJvTmVBOHlYanFOOXdxTU9tSW93ejdlaXpyU2ZtSkhFT2dWVDVoc3pqYVF6eUptMkVWdzJKZXZhcEpNb3czX09ZbHdnWGZQZlAwMGp4NkpCZ2RwSzhPcHZSWjZFUnJEcnNCNlI?oc=5",
+   "linha": "",
+   "trecho": [
+    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) participou, durante o X Encontro Nacional dos Tribunais de Contas (ENTC), realizado em Belém (PA), de um debate sobre o papel da mineração no desenvolvimento social.",
+    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
+    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
+    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
+    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
+    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
+   ]
+  },
+  {
+   "titulo": "Diagnóstico do TCEMG mapeia aplicação de ações afirmativas em 60 municípios",
+   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629350",
+   "fonte": "TCE-MG",
+   "fonteId": "tce-mg",
+   "data": "2026-11-19T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629350.jpg",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNTlsVThnWWVDdEZPQWdVRUk3ZjQ3cUk5eEl0SDdkdmplem1SQ29JVmdOdjFtbmY0dnZYZk02aEpXbkVhV0p4VHlBUlk3SWR0dFl4Qm9PVm11NklNVjNFVEJfM01mZjJ5bW1iYzM0M2RzY29hdW1PX2RXa2RZSnFvbHJ2T2RJeVhlbnZKbWNJYkpadDNITnZMWnFva2o0QzdEc2lvOVVSU21YR3FsTE1KeHRmaWF6UVhXYjNUNDZZX205UEk?oc=5",
+   "linha": "",
+   "trecho": [
+    "Estudo aponta predomínio do percentual de 20% para cotas e adoção de bancas de heteroidentificação, mas assinala ausência de dados unificados sobre o perfil dos servidores em exercício",
+    "Estudo do IBGE, divulgado nesta semana, mostram que pretos e pardos lideram as estatísticas de desemprego e subutilização da força de trabalho no país. Esse grupo também sofre com menores salários por hora, maior exposição à pobreza e segue como o principal alvo da violência letal no Brasil.",
+    "A remuneração média geral da população negra ocupada é aproximadamente 40% inferior a de pessoas brancas no Brasil. Boletim especial do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) aponta que as assimetrias na inserção profissional, a prevalência em postos informais e as barreiras na progressão de carreira mantêm a disparidade salarial entre os grupos étnicos, mesmo quando são comparados profissionais com níveis de escolaridade equivalentes. O estudo estatístico é de 2025."
+   ]
+  },
+  {
    "titulo": "Cemig orienta sobre ajuda a instituições beneficentes com imposto de renda",
    "link": "https://www.agenciaminas.mg.gov.br/noticia/cemig-orienta-sobre-ajuda-a-instituicoes-beneficentes-com-imposto-de-renda-113053",
    "fonte": "Agência Minas",
@@ -1574,6 +1655,22 @@
    "trecho": [
     "Com o início do período anual disponibilizado pela Receita Federal para a entrega da declaração do Imposto de Renda Pessoa Física (IRPF) 2022, milhões de cidadãos no País deverão cumprir com essa obrigação e ficar em dia com o órgão fiscal. O prazo este ano é um pouco menor que nos dois últimos anos, e se encerra às 23h59 do dia 29 de abril.",
     "A declaração é obrigatória para quem teve rendimentos tributáveis iguais ou superiores a R$ 28.559,70 em 2021. E muitos contribuintes desconhecem uma informação sobre a declaração do IRPF que pode ajudar muita gente: é possível destinar, no momento da declaração, até 3% do seu imposto devido em benefício dos Fundos da Infância e do Adolescente (FIAs) cadastrados de todo o Brasil. As leis federais de incentivo também permitem que pessoas jurídicas destinem até 1% do seu tributo devido aos FIAs."
+   ]
+  },
+  {
+   "titulo": "Pagar IPVA à vista traz vantagens para o contribuinte mineiro",
+   "link": "https://www.agenciaminas.mg.gov.br/noticia/pagar-ipva-a-vista-traz-vantagens-para-o-contribuinte-mineiro-93538",
+   "fonte": "Agência Minas",
+   "fonteId": "agencia-minas",
+   "data": "2026-10-28T06:39:52.000Z",
+   "resumo": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
+   "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ21NWGdkbjhRNEhxVmdFT1RfQm9yYVp2Y29rcnhDSDQyUUdFSG1uMUtCZGlKd1BYNFhzcDBpVjVvZ3hyb2ZUX01GNjdzWnRFUF9EVjdzemk0WGh4WEFtWVhEdzAzZXJLbi1QS2V0bERmM0ktUUQ5cmJrRF9US2dCMU91VmpqMFVPejBJamtfbnR0eUc4dVVJX3ZIakc4cHpqQndJa3FhLV9EbldXbGJn?oc=5",
+   "linha": "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento...",
+   "trecho": [
+    "Em Minas Gerais é mais vantajoso para o contribuinte quitar a cota única do Imposto sobre Propriedade de Veículos Automotores (IPVA) do que parcelar o pagamento em três vezes, com vencimentos nos meses de janeiro, fevereiro e março. Uma conta simples mostra que vale a pena o proprietário do veículo aproveitar o abatimento oferecido pelo Estado, de 3%, mediante o pagamento da cota única até a data indicada, de acordo com o final da placa.",
+    "Para tirar a prova, basta o contribuinte calcular quanto renderia uma aplicação financeira no valor total do IPVA nos meses em que o tributo seria parcelado. Geralmente, o rendimento da aplicação será menor que o desconto oferecido pelo Estado, o que justifica o pagamento à vista."
    ]
   }
  ],
