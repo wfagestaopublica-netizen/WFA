@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T23:42:23.420Z",
+ "atualizadoEm": "2027-01-02T06:24:04.692Z",
  "fontes": [
   {
    "id": "tcu",
@@ -89,6 +89,32 @@
  ],
  "itens": [
   {
+   "titulo": "Gil do Vigor, Juliette e Carlinhos Brown são destaques da Feira do Empreendedor 2027",
+   "link": "https://pa.agenciasebrae.com.br/economia-e-politica/gil-do-vigor-juliette-e-carlinhos-brown-sao-destaques-da-feira-do-empreendedor-2027/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2027-01-02T05:34:12.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZzhqajN2R1UwZlRUSFU3VkRNVlNmMi05MTVqdEt5YmRaLVNxYWRIWHJZU2JRTzUwYUJmdjZzNFBkUmU3Z2Y5VTFqQjVRa21oRTRZcG55bmNMYl9nNmtYZjkzYmJHZnliTUFtUjhNaHk1dHdQVHpEQ2lIWlprbzh3V2R6R2cyeWFnenhmQmNhdUhuMVFBcGNqVHVVNGtkUVY0M1lTTFpITlBYdlhXQnEtNV9pUWs0M2Qyall3ZDZvS1RPM21vajIwT0hqV3RETmJvM1E?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
+   "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
+   "fonte": "Agência Sebrae",
+   "fonteId": "sebrae",
+   "data": "2027-01-01T21:06:21.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWGlxTXVwM05kRndoT2FFOElCWTk5WS0zRnRIZEdMblJPQUl1RUVXRmE3OERScDhUb19FWFcyVmc1a1FBcDJtaWJtdVZvYy1ET0lVejd2bDl5SWxFUEpFWkdQZWpNY05aSmV2ZGc4SHVWRGs4N19CV2NXXzFfUWlETDdBU05RTUxpcVZHbWwzNEtYTVMzT0p5UUFTLTBvZDRoM21Ua09za3BDZl9lNl8yNnVwMTRGMm44UndjdlItYjNjUm8?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Sincronismo Receita e SEFAZ-SP - Tributos Estaduais/Municipais",
    "link": "https://www.contabeis.com.br/forum/tributos-estaduais-municipais/416485/sincronismo-receita-e-sefaz-sp/",
    "fonte": "Portal Contábeis",
@@ -141,19 +167,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVGNuTGhKNDhXN2hsR1RvM21YakRaUE1jWkdUR29WX3dFVU5VQi1uT0MtMXNJejVyRDNTd0k0VThIU0NJcnZEdWpmVjhaVXM1R0xRUEREd2MtOXFmdjVIMmZRVGJzcENWLWxmbDFnSWl0YmI5QzFNcHRhY2Z1X1A1UHViWGVRUGZXVjVDNUI5ZHltNlhjdTdQMm5SclJDZ0lpNkdGc05PWjBmcVlSQXl2T2RYN1VxeFQ0?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Reforma Tributária: entenda a atualização das regras para o Simples Nacional",
-   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-entenda-a-atualizacao-das-regras-para-o-simples-nacional/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2027-01-01T05:22:06.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWGlxTXVwM05kRndoT2FFOElCWTk5WS0zRnRIZEdMblJPQUl1RUVXRmE3OERScDhUb19FWFcyVmc1a1FBcDJtaWJtdVZvYy1ET0lVejd2bDl5SWxFUEpFWkdQZWpNY05aSmV2ZGc4SHVWRGs4N19CV2NXXzFfUWlETDdBU05RTUxpcVZHbWwzNEtYTVMzT0p5UUFTLTBvZDRoM21Ua09za3BDZl9lNl8yNnVwMTRGMm44UndjdlItYjNjUm8?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -289,24 +302,11 @@
    "link": "https://agenciasebrae.com.br/economia-e-politica/feira-do-empreendedor-2027-abre-pre-inscricoes-para-mais-de-mil-reunioes-de-negocios/",
    "fonte": "Agência Sebrae",
    "fonteId": "sebrae",
-   "data": "2026-12-30T22:44:27.000Z",
+   "data": "2026-12-30T22:43:00.000Z",
    "resumo": "",
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3lFZ1QyOGRXdzFkcEZhdmd5RXdNVzhqaDJNYWV2XzFrS2pSVUJ4dHJuSDV1SVdGVGFSY0hwdDNJcGZNTnZxOFIyZXNWQlplcnZ6Q21oMU55VTJvMmtKWWp1Y3YyX1BDRXpYajlra2paaUtRLWhWRnlVODdRNlhUQ0NzUWo5YzREazVoZE8xMlROQXlYUjJucGpNcTM3SG80OWY4akNtYk1XNW1rMUI1bFlEdjB2TnU5YXNOSUFZSUpjd1FpUTdfSEhPNnhTS28?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Sebrae e Sala do Empreendedor de Ibititá fortalecem pequenos negócios e ampliam oportunidades no município",
-   "link": "https://ba.agenciasebrae.com.br/cultura-empreendedora/sebrae-e-sala-do-empreendedor-de-ibitita-fortalecem-pequenos-negocios-e-ampliam-oportunidades-no-municipio/",
-   "fonte": "Agência Sebrae",
-   "fonteId": "sebrae",
-   "data": "2026-12-30T21:44:02.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSjFyd0YyaUFfZlZUc3IyVWRTSnNoVWJxNy1lRlk3LWJ6T3hPdE9BNGktaUN4VExuMmtyQVNkR1JfblJUUFk2UTl0YXFPS1A3R3Y2OVpsbjNjUW82cjBaYWNoWE5DR3ZFa3IwMGFwem5DOHNnQy1tRWIyRFFjNnVlMFJEMTB2R21JRjNzWFk4aUY2RGkwb2NDa2F3YW9PMUhQSEg3Q2tBYnV5UGdGbm9wcnN6cVpzb283V2hNMEQ3d3Q2X0xDdW84eG9ySnhIVkVacUZWR2lmdHppOWtWZ0RJNXZhVnNGYWVFd1hmc1RxRnlzeEk?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -394,19 +394,6 @@
    "trecho": []
   },
   {
-   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta (30/12)",
-   "link": "https://www.em.com.br/economia/2026/12/7561167-receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta-30-12.html",
-   "fonte": "Estado de Minas",
-   "fonteId": "em",
-   "data": "2026-12-30T10:27:00.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYnlrWDlXd19vS2dwRnpwSXBVcVYwNjNqaVozMXlDLTNCaWRrR25fR0U2ZW1sZkZZcy00SjVoSmgzR19oNF9wQVk1a2JBTUpfRWpnX2RySFJZVnVSWXVNbjRhQS1pa2taXy0xTFpmQWI4RUNLcWJJZzJYV3hSZFZMSkV0bm9pZWZRNDFLMVZxSU5GaE5QU0ZSWEZWYzR6Si04a25kNGhSdUk2YmUxbXI4Sm9QR1NoUFJvVTJua2l4ONIBxAFBVV95cUxNeVlRaWNQWS1xZFRFU3dyRXJpdjlGYlF2TUpNb25TYlNOb1JIaHRvMjBpN19sWEkxTWJkWTk3Y294QVpNeEFxLVF1eV9ITzF5RUdLa0JCblYyTHBZZlp6Y3VsaHZtRWZsVndjcURRTFdCMFJrblNQRVJ6UEZoQml3cDM3bUR1blFkanA5WHJNS2ZOVWRpYkliTjZwMmxPV3lJaHh2Ml93WWFGMmxad0xEOTUyaUtGWVNJdEZRa3dOdDA2UzYt?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
    "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
    "fonte": "Agência Brasil",
@@ -421,6 +408,19 @@
     "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal, ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários.",
     "Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT). Por isso, quem ainda não recebeu o dinheiro deve consultar a disponibilidade do pagamento e verificar as formas de…"
    ]
+  },
+  {
+   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+   "fonte": "Agência Brasil",
+   "fonteId": "agencia-brasil",
+   "data": "2026-12-30T10:14:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Economia e impostos",
+   "g": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlFjYVl6UndHMDgySndpVTVZLUJaSTIyenFqMUxMUnBmMmExeElMRnc1SHM4QzhqMW1ja0txRTZENEU1M0NaYnpkR2ZxSTQ1dmRNVGpaZk9pVy1JYTBIdUVRNDdUUUpKX2NZdVplck1XRkZieEc3UnRKS1JJVktMbUpsa0FLSFh6OG12b1daRTg3TDl2NlR1ZkJIQjFxQnpNN3Fhd1hSTkV2MDlFcG5rcXI1dDV6MVVyTkpVbllJNA?oc=5",
+   "linha": "",
+   "trecho": []
   },
   {
    "titulo": "Margarida Salomão defende gestão fiscal e projeta entregas para 2027",
@@ -495,6 +495,21 @@
    ]
   },
   {
+   "titulo": "Publicados resultados do Censo Escolar 2026 para repasses do Fundeb",
+   "link": "https://portalamm.org.br/noticias/publicados-resultados-do-censo-escolar-2026-para-repasses-do-fundeb",
+   "fonte": "AMM",
+   "fonteId": "amm",
+   "data": "2026-12-29T17:24:29.000Z",
+   "resumo": "Dados divulgados no Diário Oficial da União referem-se ao quantitativo bruto de matrículas usado no cálculo do fundo",
+   "imagem": "https://api.portalamm.org.br/uploads/news/alunos-foto-mec-1798563911376-895076771.webp",
+   "tema": "Municípios",
+   "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeF8tbEpYc0pRSlA4OXRHd3cxRGFDeFVTS21RN0VIUTBGSS1tU0kwRHFONV9GTGJGNGc2QWFBTDJQdUhueFFUN0hzLXp6R0dUck01bExKd0tmUk10SklGYThUU0lGN2JTN2UyNEpqQ2htX0Etd2V4UnAwZG5LVlFCRFFnLWtLS2o4eWNxM3VIa19EMm9MTC1FT0ZXZDZDaE9mckFR?oc=5",
+   "linha": "Dados divulgados no Diário Oficial da União referem-se ao quantitativo bruto de matrículas usado no cálculo do fundo",
+   "trecho": [
+    "O Ministério da Educação (MEC) publicou, no Diário Oficial da União (DOU), a Portaria MEC nº 875, que oficializa os resultados finais do Censo Escolar da Educação Básica de 2026. O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) disponibilizou, pela primeira vez, os dados finais em formato de painel interativo. O objetivo da plataforma é facilitar a consulta dessas informações por gestores estaduais, municipais e pela sociedade."
+   ]
+  },
+  {
    "titulo": "Repasses de ICMS e Fundeb serão efetuados nesta terça (29/12)",
    "link": "https://portalamm.org.br/noticias/repasses-de-icms-e-fundeb-serao-efetuados-nesta-terca-2912",
    "fonte": "AMM",
@@ -509,21 +524,6 @@
     "As prefeituras de Minas Gerais recebem o quarto repasse da cota-parte do Imposto Sobre Circulação de Mercadorias e Serviços (ICMS), de dezembro de 2026, nesta terça (29/12).",
     "Conforme dados da Superintendência Central de Administração Financeira da Secretaria de Estado da Fazenda, o montante bruto é de R$ 330.776.784,68.",
     "As prefeituras também recebem o montante destinado à cota-parte do Estado para o Fundeb. Confira os valores repassados:"
-   ]
-  },
-  {
-   "titulo": "Publicados resultados do Censo Escolar 2026 para repasses do Fundeb",
-   "link": "https://portalamm.org.br/noticias/publicados-resultados-do-censo-escolar-2026-para-repasses-do-fundeb",
-   "fonte": "AMM",
-   "fonteId": "amm",
-   "data": "2026-12-29T17:24:29.000Z",
-   "resumo": "Dados divulgados no Diário Oficial da União referem-se ao quantitativo bruto de matrículas usado no cálculo do fundo",
-   "imagem": "https://api.portalamm.org.br/uploads/news/alunos-foto-mec-1798563911376-895076771.webp",
-   "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeF8tbEpYc0pRSlA4OXRHd3cxRGFDeFVTS21RN0VIUTBGSS1tU0kwRHFONV9GTGJGNGc2QWFBTDJQdUhueFFUN0hzLXp6R0dUck01bExKd0tmUk10SklGYThUU0lGN2JTN2UyNEpqQ2htX0Etd2V4UnAwZG5LVlFCRFFnLWtLS2o4eWNxM3VIa19EMm9MTC1FT0ZXZDZDaE9mckFR?oc=5",
-   "linha": "Dados divulgados no Diário Oficial da União referem-se ao quantitativo bruto de matrículas usado no cálculo do fundo",
-   "trecho": [
-    "O Ministério da Educação (MEC) publicou, no Diário Oficial da União (DOU), a Portaria MEC nº 875, que oficializa os resultados finais do Censo Escolar da Educação Básica de 2026. O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) disponibilizou, pela primeira vez, os dados finais em formato de painel interativo. O objetivo da plataforma é facilitar a consulta dessas informações por gestores estaduais, municipais e pela sociedade."
    ]
   },
   {
@@ -718,21 +718,20 @@
    "trecho": []
   },
   {
-   "titulo": "Salário mínimo de 2027 será de R$ 1.743, com reajuste de 7,53%",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/salario-minimo-de-2027-sera-de-r-1743-com-reajuste-de-753",
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
    "fonte": "Agência Brasil",
    "fonteId": "agencia-brasil",
    "data": "2026-12-24T08:00:00.000Z",
-   "resumo": "Decreto publicado no Diário Oficial fixa salário mínimo de R$ 1.743 em 2027, alta de 7,53%, com mudanças graduais na jornada semanal.",
-   "imagem": "https://imagens.ebc.com.br/SsEaxKB6JesLZ9lJzaH-Lv_glP0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0979_1.jpg?itok=MNE0Gj8a",
+   "resumo": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
+   "imagem": "https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424",
    "tema": "Economia e impostos",
-   "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRklxZzBHNDNFQm1mcW9oT0dDSE1vWEVHLS1maXI0NzlOWFNTbmt0M1NLWjlEWElmYVA2M29NRjh2MzY1X25kY1dzS3NZM3BwdzR1bF9JTm14R2xfUnhVQk82TVQ4UG5PSlQwRVBUVlB6Nl9FX0Z2N1U1Tk9RMkFiRHhqSHJnZnRBYVBhZFdwOFFocUViU1lLUFdHZzNPbnpOZE4tVFlYN2NUX0hjNi1aLU1nRG9Xbk13VHJzcVNmSlZqR3JCOXZrYzBoVzFEZDVf?oc=5",
-   "linha": "Decreto publicado no Diário Oficial fixa salário mínimo de R$ 1.743 em 2027, alta de 7,53%, com mudanças graduais na jornada semanal.",
+   "g": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
+   "linha": "Aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Decreto foi publicado no Diário Oficial.",
    "trecho": [
-    "O salário mínimo para 2027 será de R$ 1.743, decreto já assinado pelo presidente Lula e publicado no Diário Oficial.",
-    "O valor é o que foi previsto no orçamento, aumento de 7,53%, o que dá R$ 122 a mais do que é hoje.",
-    "A hora trabalhada ficará em R$ 8,30, já levando em consideração a jornada semanal de 42 horas com a 5x2.",
-    "No fim do ano que vem, a partir do dia 16 de dezembro, essa hora trabalhada será de R$ 8,72, porque vai ser calculada com base na redução definitiva da jornada semanal, que será de 40 horas."
+    "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
+    "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
+    "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30."
    ]
   },
   {
@@ -775,19 +774,6 @@
    "imagem": "",
    "tema": "Economia e impostos",
    "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmZ6dWtSclBDeER0T05vRXhYWURHU3VHbjVVNHhNWjZMaFZZRzIyS2FCS1Mwb0xNdTdlMTJ2WGFSakppOTRuc0JHdXFJLTFVUUk4SXFPbnh3OWpNZDJJdlNqc0t3ellZZFg3M3hmMzNHMEE3UjRMTW9YWVVBUzFnV0V6SGphNVc2ZVNuNk15Smp2VlMxWWY1dWo1WGRPTW9TdDRiUHdaTXBXTUZQb2NKa2xrRzZhWUZr?oc=5",
-   "linha": "",
-   "trecho": []
-  },
-  {
-   "titulo": "Atuação municipalista garante prorrogação dos prazos de prestação de contas até 2027 em Assistência Social",
-   "link": "https://cnm.org.br/comunicacao/noticias/atuacao-municipalista-garante-prorrogacao-dos-prazos-de-prestacao-de-contas-ate-2027-em-assistencia-social",
-   "fonte": "CNM",
-   "fonteId": "cnm",
-   "data": "2026-12-23T13:30:05.000Z",
-   "resumo": "",
-   "imagem": "",
-   "tema": "Municípios",
-   "g": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZEJRalRUOVd1WmJBVzZkcUdJTUZabHh2QjBHQXVUX1VLSDFsdmg2eHA1LUp3QXdtSHJ4dnk2WHNSNmxCbFIxMXduSjNfYXpmalQxNE5jWXkwQVJBbnVGMkhCcHhCdV9kLVBRanhLdlFmN3ZXZWkxU1IyMlZPcUNpTVpIaTROREtKb3QyTUk1YmtPeGs3elVyRXhvbTJsanFfZW5QbjF5T2c1UTB2UW1JQUp2RzQ1SWVKTXF0T3VLVUhVbEtxWVBZcTFHWHhSMkFHQ1l1NlJRd1FfdnNfcGZ3?oc=5",
    "linha": "",
    "trecho": []
   },
@@ -926,6 +912,19 @@
    "trecho": []
   },
   {
+   "titulo": "Carta Nacional das Mulheres estabelece agenda de compromissos pela equidade no controle externo",
+   "link": "https://atricon.org.br/blog/carta-nacional-das-mulheres-estabelece-agenda-de-compromissos-pela-equidade-no-controle-externo/",
+   "fonte": "Atricon e IRB",
+   "fonteId": "atricon",
+   "data": "2026-12-18T19:53:06.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU08tMXBjcC16Q2xaRDVhMEZpaHlDU2JjMEhNd3o2RzQxNVdoV1c4VHFiVG9uZnB5bXBPN0JMZmdUUlU3ZmFBdGhtZVBBSU5ZN2EzdjU0b0ZlUWhLZ2ZYV0VuTGE3NWRMQTcxLXBGLU1HbWdacG5KLWRlTHlCZklqazZRMWZtejNtcnBQeU9zaDhmejlrVHNrOFdaa0MxaHpxemNCandfcnhsV05Ia0dhYV9TWUNEYkV5ZG44YjVrY1FJUQ?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Revista do TCU publica artigo sobre proporcionalidade no controle externo",
    "link": "https://portal.tcu.gov.br/imprensa/noticias/revista-do-tcu-publica-artigo-sobre-proporcionalidade-no-controle-externo",
    "fonte": "TCU",
@@ -961,7 +960,7 @@
    "titulo": "TCEMG adequa regras do Sicom à nova sistemática de remessas",
    "link": "https://portalamm.org.br/noticias/tcemg-adequa-regras-do-sicom-a-nova-sistematica-de-remessas",
    "fonte": "AMM",
-   "fonteId": "imprensa",
+   "fonteId": "amm",
    "data": "2026-12-18T08:00:00.000Z",
    "resumo": "Os setores de contabilidade e de controle interno dos municípios devem manter os procedimentos atuais para o fechamento de 2026 e acompanhar as orientações",
    "imagem": "https://api.portalamm.org.br/uploads/news/sicom-tcemg-1797615314992-505111600.webp",
@@ -1372,6 +1371,19 @@
    ]
   },
   {
+   "titulo": "CNM divulga estudo sobre impactos de decisão do TCU nos coeficientes do FPM para 2027",
+   "link": "https://cnm.org.br/comunicacao/noticias/cnm-divulga-estudo-sobre-impactos-de-decisao-do-tcu-nos-coeficientes-do-fpm-para-2027",
+   "fonte": "CNM",
+   "fonteId": "cnm",
+   "data": "2026-12-10T08:00:00.000Z",
+   "resumo": "",
+   "imagem": "",
+   "tema": "Controle externo",
+   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0l6T3FjcWJDbXpGVDBGU3FPVWdtOWRKdTJpbWVla2lzMFZuOU10aW9zeEhtNXM3TGFOM0d1RGZ5ckdDQUMwa1dyY0xtdllSQ1FPbmU3R0tZb1pHcXRmc0h4MlhtU1ZXcmtoNHoxTEQ4NHNoUzhaXzZmNzlUUU96b2x1YmtzazMwU01sc29xRjBmak4tYzdUMWVFOUVKWE5janFFdUVPWFBGMnJoVXUxblZZZ3dtMndSZEhCZlpUeW5NMWc?oc=5",
+   "linha": "",
+   "trecho": []
+  },
+  {
    "titulo": "Reforma Tributária: o desafio de integrar operações e gestão fiscal para evitar perdas financeiras",
    "link": "https://itforum.com.br/artigos/reforma-tributaria-o-desafio-de-integrar-operacoes/",
    "fonte": "IT Forum",
@@ -1397,6 +1409,22 @@
    "linha": "Levantamento da AMM detalha o repasse creditado nesta quinta aos 853 municípios do estado; valores individuais já podem ser consultados no Observatório AMM",
    "trecho": [
     "De acordo com os dados da Secretaria do Tesouro Nacional (STN) compilados no levantamento, o repasse deste 1º decêndio de dezembro apresenta um crescimento nominal de 16,21% em comparação com o mesmo período de 2025 e uma alta de 26,72% frente ao primeiro decêndio de dezembro de 2024. Descontada a inflação, o ganho real é de 11,63% na comparação anual e de 16,75% em relação a 2024, resultado impulsionado principalmente pelo incremento de R$ 6,48 bilhões na arrecadação do Imposto de Renda Pessoa Jurídica (IRPJ) na base de cálculo do fundo."
+   ]
+  },
+  {
+   "titulo": "Senado aprova empréstimos para mobilidade e gestão fiscal",
+   "link": "https://www.tribunadoagreste.com.br/politica/2026/12/09/1041106-senado-aprova-emprestimos-para-mobilidade-e-gestao-fiscal",
+   "fonte": "Tribuna do Agreste",
+   "fonteId": "contabilidade",
+   "data": "2026-12-09T21:47:00.000Z",
+   "resumo": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
+   "imagem": "https://img.dhost.cloud/ls9HpWIc_oceUKxgY2EbgNcNY-c=/1200x630/smart/https://tdan.nyc3.digitaloceanspaces.com/images/607cb/f1a0065901b59c58c5719aaa1d3c39d7423.jfif?name=plenario-do-senado.jfif",
+   "tema": "Responsabilidade fiscal",
+   "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzYtZFhlQnlmR2E2UDNDZ203R0d5bzBSMnZ1NnFCZXFFcWZ1by14TlYtMW8ySTVvZzA1Tzc2dWpWZkpwaTdJa0poQUtqeWFKUUNjTEtXc0NUdnU4UklwYmFSbFd3V2F4bXpwcTNVbUFEb1JZdUNBckdZdjVSZnJpdmlGZVJjQW9FS1ctRDNJT0twSFdyYjRkYUJCRkNzMEVKdEwxUGxWek5JcFdNdXNvT2JueE4tVFpkYklwVG9R?oc=5",
+   "linha": "Projetos autorizam operação de crédito com garantia da União e renegociação da dívida de Gana.",
+   "trecho": [
+    "O Senado aprovou nesta quarta-feira (9) projetos de resolução que autorizam operações de crédito externo com garantia da União. Também foi autorizada a renegociação de uma dívida de Gana com o Brasil.",
+    "As propostas abrangem investimentos em mobilidade urbana sustentável, modernização da administração fiscal de Goiás e Maranhão e reescalonamento de compromissos financeiros do país africano com o governo brasileiro."
    ]
   },
   {
@@ -1602,43 +1630,6 @@
     "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
     "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
     "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais."
-   ]
-  },
-  {
-   "titulo": "TCEMG lança trilha de aprendizagem sobre a fiscalização dos royalties da mineração",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629362",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-27T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629362.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUpsTGxSdi1tSVpkMWprb2NYTl93dmtubXhrd0FobEZ3Mkx1cEtxblJVTE5uNWl6QXNOMUtqckhIZGhjMmZjVXpHeVd0UkNQaXJQX3dOaUZiUzR2V1Q2aXVoTDNzcno3LVJvTmVBOHlYanFOOXdxTU9tSW93ejdlaXpyU2ZtSkhFT2dWVDVoc3pqYVF6eUptMkVWdzJKZXZhcEpNb3czX09ZbHdnWGZQZlAwMGp4NkpCZ2RwSzhPcHZSWjZFUnJEcnNCNlI?oc=5",
-   "linha": "",
-   "trecho": [
-    "O Tribunal de Contas do Estado de Minas Gerais (TCEMG) participou, durante o X Encontro Nacional dos Tribunais de Contas (ENTC), realizado em Belém (PA), de um debate sobre o papel da mineração no desenvolvimento social.",
-    "Aplicativo que disponibiliza os dados enviados ao TCEMG e permite ao cidadão mineiro o acompanhamento das contas públicas dos 853 municípios do Estado.",
-    "Aplicativo de apoio aos gestores dos recursos públicos destinados à Educação e que permite o acompanhamento pelo TCE e pela sociedade.",
-    "Ferramenta que disponibiliza dados acerca dos preços praticados nas aquisições realizadas pelos órgãos e entidades públicas municipais e estaduais.",
-    "Ferramenta de consulta às informações da folha de pagamento dos agentes públicos do Estado e dos Municípios de Minas Gerais.",
-    "Disponibiliza dados e informações, de forma a possibilitar a reutilização em aplicativos desenvolvidos pela sociedade."
-   ]
-  },
-  {
-   "titulo": "Diagnóstico do TCEMG mapeia aplicação de ações afirmativas em 60 municípios",
-   "link": "https://www.tce.mg.gov.br/noticia/Detalhe/1111629350",
-   "fonte": "TCE-MG",
-   "fonteId": "tce-mg",
-   "data": "2026-11-19T08:00:00.000Z",
-   "resumo": "",
-   "imagem": "https://www.tce.mg.gov.br/ImagemDestaque/1111629350.jpg",
-   "tema": "Controle externo",
-   "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNTlsVThnWWVDdEZPQWdVRUk3ZjQ3cUk5eEl0SDdkdmplem1SQ29JVmdOdjFtbmY0dnZYZk02aEpXbkVhV0p4VHlBUlk3SWR0dFl4Qm9PVm11NklNVjNFVEJfM01mZjJ5bW1iYzM0M2RzY29hdW1PX2RXa2RZSnFvbHJ2T2RJeVhlbnZKbWNJYkpadDNITnZMWnFva2o0QzdEc2lvOVVSU21YR3FsTE1KeHRmaWF6UVhXYjNUNDZZX205UEk?oc=5",
-   "linha": "",
-   "trecho": [
-    "Estudo aponta predomínio do percentual de 20% para cotas e adoção de bancas de heteroidentificação, mas assinala ausência de dados unificados sobre o perfil dos servidores em exercício",
-    "Estudo do IBGE, divulgado nesta semana, mostram que pretos e pardos lideram as estatísticas de desemprego e subutilização da força de trabalho no país. Esse grupo também sofre com menores salários por hora, maior exposição à pobreza e segue como o principal alvo da violência letal no Brasil.",
-    "A remuneração média geral da população negra ocupada é aproximadamente 40% inferior a de pessoas brancas no Brasil. Boletim especial do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) aponta que as assimetrias na inserção profissional, a prevalência em postos informais e as barreiras na progressão de carreira mantêm a disparidade salarial entre os grupos étnicos, mesmo quando são comparados profissionais com níveis de escolaridade equivalentes. O estudo estatístico é de 2025."
    ]
   },
   {
