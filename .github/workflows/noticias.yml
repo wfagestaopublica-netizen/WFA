@@ -18,19 +18,12 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      # só para o resumo com IA; sem a chave nos segredos, o robô roda sem ele
-      - name: Preparar o resumo com IA
-        if: env.ANTHROPIC_API_KEY != ''
-        continue-on-error: true
-        run: npm install --no-save --no-package-lock --ignore-scripts @anthropic-ai/sdk@1.25.0
       - name: Buscar notícias
         run: node scripts/noticias.mjs
       - name: Gravar se mudou

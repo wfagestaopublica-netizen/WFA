@@ -117,16 +117,10 @@
       (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') +
       '<span class="pr-ler" aria-hidden="true">' + (temLeitura(n) ? 'Ler a notícia <span>→</span>' : 'Ler na fonte <span>↗</span>') + '</span></div></article>';
   }
-  // a notícia que não abre aqui avisa para onde leva
-  function abreFora(n) {
-    if (temLeitura(n)) return '';
-    var host = hostDe(n.link);
-    return '<span class="pr-fora" aria-hidden="true">Abre ' + (host && !/(^|\.)google\./.test(host) ? 'em ' + esc(host) : 'no site da fonte') + ' <span>↗</span></span>';
-  }
   function itemHtml(n) {
     var foto = imagemOk(n.imagem);
     return '<article class="pr-item' + (foto ? ' com-imagem' : '') + '"><div class="pr-item-txt">' + meta(n) + titulo(n, 'h3') +
-      (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') + abreFora(n) + '</div>' +
+      (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') + '</div>' +
       (foto ? '<span class="pr-thumb">' + img(foto) + '</span>' : '') + '</article>';
   }
 
@@ -180,8 +174,6 @@
     // a descrição só aparece quando não repete o começo de um parágrafo
     var chave = semAcento(linha).replace(/(\.\.\.|…)$/, '').slice(0, 60);
     if (linha && trecho.some(function (p) { return semAcento(p).indexOf(chave) === 0; })) linha = '';
-    var soResumo = !trecho.length && Boolean(linha);
-    if (soResumo) { trecho = [linha]; linha = ''; }
     var d = new Date(n.data), host = hostDe(n.link);
     var ir = linkOk(n.link);
     artigo.innerHTML =
@@ -193,7 +185,7 @@
       (trecho.length ? '<div class="pr-artigo-texto">' + trecho.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' : '') +
       '<div class="pr-artigo-fim">' +
         (ir ? '<a class="pr-artigo-ir" href="' + esc(ir) + '" target="_blank" rel="noopener noreferrer">Continuar lendo em ' + esc(n.fonte) + ' <span aria-hidden="true">↗</span></a>' : '') +
-        '<p class="pr-artigo-credito">' + (n.ia === 'ok' ? 'Resumo feito com inteligência artificial a partir da matéria de ' : soResumo ? 'Resumo publicado por ' : trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
+        '<p class="pr-artigo-credito">' + (trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
       '</div>';
     // anterior e próxima seguem a ordem da lista (a mais recente primeiro)
     var lidas = (daAgenda ? agenda : itens).filter(temLeitura), k = lidas.indexOf(n);
@@ -425,11 +417,12 @@
       liberarPagina();
       dados = noticias && Array.isArray(noticias.itens) ? noticias : { itens:[], fontes:[] };
       fontes = (Array.isArray(dados.fontes) ? dados.fontes : []).filter(function (f) { return f && typeof f.id === 'string' && fontesOcultas.indexOf(f.id) === -1; });
+      // só o que abre dentro do site: nada de lista de links para outros portais
       itens = dados.itens.filter(function (n) {
-        return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link) && fontesOcultas.indexOf(n.fonteId) === -1;
+        return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link) && temLeitura(n) && fontesOcultas.indexOf(n.fonteId) === -1;
       }).sort(function (a, b) { return String(b.data).localeCompare(String(a.data)); });
       agenda = (Array.isArray(dados.agenda) ? dados.agenda : []).filter(function (n) {
-        return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link);
+        return n && typeof n.titulo === 'string' && n.titulo && linkOk(n.link) && temLeitura(n);
       }).sort(function (a, b) { return String(b.data).localeCompare(String(a.data)); });
       if ($('prArtigo')) { desenharLeitura(); return; }
       var q = quando(dados.atualizadoEm);

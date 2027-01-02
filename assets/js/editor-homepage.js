@@ -5087,9 +5087,7 @@
       }
       function metaNoticia(n, comTema) {
         var data = new Date(n.data);
-        // na faixa, a seta ao lado da fonte avisa que a notícia abre no site dela
-        var fora = !comTema && !temLeituraNoticia(n);
-        return '<div class="news-meta"><span class="news-fonte">' + escapeAttr(n.fonte || '') + (fora ? ' <span title="Abre no site da fonte">↗</span>' : '') + '</span>' +
+        return '<div class="news-meta"><span class="news-fonte">' + escapeAttr(n.fonte || '') + '</span>' +
           (comTema && n.tema ? '<span class="news-tema">' + escapeAttr(n.tema) + '</span>' : '') +
           '<time' + (isNaN(data) ? '' : ' datetime="' + escapeAttr(data.toISOString()) + '"') + '>' + quandoFoi(n.data) + '</time></div>';
       }
@@ -5146,7 +5144,7 @@
           return;
         }
         var sem = cfg.sem || [];
-        var itens = noticiasDados.itens.filter(function (n) { return n && typeof n.titulo === 'string' && n.titulo && linkDeNoticia(n.link) && sem.indexOf(n.fonteId) === -1; });
+        var itens = noticiasDados.itens.filter(function (n) { return n && typeof n.titulo === 'string' && n.titulo && linkDeNoticia(n.link) && temLeituraNoticia(n) && sem.indexOf(n.fonteId) === -1; });   // só o que abre dentro do site
         sec.classList.toggle('news-vazia', !itens.length);
         var porVez = cfg.n || NOTICIAS_N[faixa ? 'faixa' : 'cartoes'];
         var aviso = '<p class="news-aviso">' + (noticiasDados.falhou ? 'As notícias não puderam ser lidas agora. Elas voltam na próxima atualização.' : 'Nenhuma notícia das fontes escolhidas no momento.') + '</p>';
