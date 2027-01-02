@@ -67,6 +67,8 @@ html.pr-aguardando body { visibility: hidden; }
 .pr-item h3 { margin: 12px 0 8px; color: var(--navy-900); font: 700 21px/1.3 var(--fonte-titulos); }
 .pr-item:hover h3 a { color: var(--navy-600); }
 .pr-item p { margin: 0; max-width: 720px; color: var(--slate); font-size: 14px; line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pr-fora { display: block; margin-top: 10px; color: var(--slate); font-size: 12px; }
+.pr-fora span { color: var(--gold-500); font-weight: 800; }
 .pr-thumb { position: relative; width: 176px; aspect-ratio: 16 / 10; align-self: start; overflow: hidden; background: #e9edf0; }
 .pr-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
 .pr-item:hover .pr-thumb img { transform: scale(1.05); }

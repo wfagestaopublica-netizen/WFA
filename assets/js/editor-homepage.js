@@ -5087,7 +5087,9 @@
       }
       function metaNoticia(n, comTema) {
         var data = new Date(n.data);
-        return '<div class="news-meta"><span class="news-fonte">' + escapeAttr(n.fonte || '') + '</span>' +
+        // na faixa, a seta ao lado da fonte avisa que a notícia abre no site dela
+        var fora = !comTema && !temLeituraNoticia(n);
+        return '<div class="news-meta"><span class="news-fonte">' + escapeAttr(n.fonte || '') + (fora ? ' <span title="Abre no site da fonte">↗</span>' : '') + '</span>' +
           (comTema && n.tema ? '<span class="news-tema">' + escapeAttr(n.tema) + '</span>' : '') +
           '<time' + (isNaN(data) ? '' : ' datetime="' + escapeAttr(data.toISOString()) + '"') + '>' + quandoFoi(n.data) + '</time></div>';
       }

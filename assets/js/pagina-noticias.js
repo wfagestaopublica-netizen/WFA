@@ -117,10 +117,16 @@
       (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') +
       '<span class="pr-ler" aria-hidden="true">' + (temLeitura(n) ? 'Ler a notícia <span>→</span>' : 'Ler na fonte <span>↗</span>') + '</span></div></article>';
   }
+  // a notícia que não abre aqui avisa para onde leva
+  function abreFora(n) {
+    if (temLeitura(n)) return '';
+    var host = hostDe(n.link);
+    return '<span class="pr-fora" aria-hidden="true">Abre ' + (host && !/(^|\.)google\./.test(host) ? 'em ' + esc(host) : 'no site da fonte') + ' <span>↗</span></span>';
+  }
   function itemHtml(n) {
     var foto = imagemOk(n.imagem);
     return '<article class="pr-item' + (foto ? ' com-imagem' : '') + '"><div class="pr-item-txt">' + meta(n) + titulo(n, 'h3') +
-      (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') + '</div>' +
+      (n.resumo ? '<p>' + esc(n.resumo) + '</p>' : '') + abreFora(n) + '</div>' +
       (foto ? '<span class="pr-thumb">' + img(foto) + '</span>' : '') + '</article>';
   }
 
@@ -187,7 +193,7 @@
       (trecho.length ? '<div class="pr-artigo-texto">' + trecho.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' : '') +
       '<div class="pr-artigo-fim">' +
         (ir ? '<a class="pr-artigo-ir" href="' + esc(ir) + '" target="_blank" rel="noopener noreferrer">Continuar lendo em ' + esc(n.fonte) + ' <span aria-hidden="true">↗</span></a>' : '') +
-        '<p class="pr-artigo-credito">' + (soResumo ? 'Resumo publicado por ' : trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
+        '<p class="pr-artigo-credito">' + (n.ia === 'ok' ? 'Resumo feito com inteligência artificial a partir da matéria de ' : soResumo ? 'Resumo publicado por ' : trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
       '</div>';
     // anterior e próxima seguem a ordem da lista (a mais recente primeiro)
     var lidas = (daAgenda ? agenda : itens).filter(temLeitura), k = lidas.indexOf(n);
@@ -205,7 +211,7 @@
   }
   function desenharOutras(fora) {
     fora = fora || [];
-    var outras = itens.filter(function (x) { return fora.indexOf(x) === -1; }).slice(0, 6);
+    var outras = itens.filter(function (x) { return temLeitura(x) && fora.indexOf(x) === -1; }).slice(0, 6);
     $('prOutras').innerHTML = outras.map(function (x) {
       return '<li><small>' + esc(x.fonte) + ' · ' + esc(quando(x.data)) + '</small>' + linkDe(x) + '</li>';
     }).join('');
