@@ -232,6 +232,18 @@ html.pr-aguardando body { visibility: hidden; }
 .pr-temas button + button::before { content: ""; position: absolute; left: 0; top: 50%; width: 1px; height: 14px; margin-top: -7px; background: #e2ded3; }
 .pr-temas button::after { left: 12px; right: 12px; }
 
+/* assuntos que não couberam na linha */
+.pr-temas button[hidden], .pr-mais-temas[hidden], .pr-mais-lista[hidden] { display: none; }
+.pr-mais-temas { position: relative; flex: none; margin-left: -12px; }
+.pr-mais-botao { position: relative; height: 58px; padding: 0 12px; display: flex; align-items: center; gap: 7px; border: 0; background: none; color: var(--slate); font-size: 12px; font-weight: 700; letter-spacing: .02em; white-space: nowrap; cursor: pointer; transition: color .18s; }
+.pr-mais-botao::before { content: ""; position: absolute; left: 0; top: 50%; width: 1px; height: 14px; margin-top: -7px; background: #e2ded3; }
+.pr-mais-botao span { width: 6px; height: 6px; margin-top: -3px; border: solid currentColor; border-width: 0 1.6px 1.6px 0; transform: rotate(45deg); transition: transform .18s; }
+.pr-mais-botao:hover, .pr-mais-botao[aria-expanded="true"] { color: var(--navy-900); }
+.pr-mais-botao[aria-expanded="true"] span { margin-top: 3px; transform: rotate(225deg); }
+.pr-mais-lista { position: absolute; z-index: 3; right: 0; top: 100%; min-width: 210px; padding: 6px 0; background: white; border-top: 2px solid var(--gold-500); box-shadow: 0 14px 30px rgba(7, 27, 43, .16); }
+.pr-mais-lista button { display: block; width: 100%; padding: 11px 18px; border: 0; background: none; color: var(--slate); font-size: 13px; font-weight: 700; text-align: left; white-space: nowrap; cursor: pointer; }
+.pr-mais-lista button:hover, .pr-mais-lista button:focus-visible { background: var(--paper); color: var(--navy-900); }
+
 @media (min-width: 1061px) {
   .pagina-noticias .header-inner { height: 64px; gap: 28px; }
   .pagina-noticias .main-nav { margin-right: auto; }
@@ -248,11 +260,10 @@ html.pr-aguardando body { visibility: hidden; }
 
   /* barra de assuntos começa depois do quadro da marca, numa linha só */
   .pr-barra-dentro { flex-wrap: nowrap; gap: 12px; padding-left: 116px; }
-  .pr-temas { flex: 1 1 auto; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .pr-temas::-webkit-scrollbar { display: none; }
+  .pr-temas { flex: 0 1 auto; flex-wrap: nowrap; overflow: hidden; }
   .pr-temas button { flex: none; }
   .pr-temas button::after { bottom: 0; }
-  .pr-ferramentas { position: relative; flex: none; padding: 0; border-top: 0; }
+  .pr-ferramentas { position: relative; flex: none; margin-left: auto; padding: 0; border-top: 0; }
   .pr-fonte { display: none; }
   /* busca vira uma lupa que se abre ao clicar */
   .pr-busca { width: 38px; padding: 0 11px; transition: width .2s ease, background .18s, border-color .18s; }

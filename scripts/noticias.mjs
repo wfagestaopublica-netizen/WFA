@@ -45,22 +45,32 @@ const FONTES = [
 // Público geral: dinheiro, impostos e prazos que interessam a empresas, profissionais
 // e cidadãos, e não só a órgãos públicos. Entram só com assunto de economia e
 // impostos (pontuarGeral), vão para a aba «Economia e impostos» e ocupam no máximo
-// 40% da lista. soLink: jornal ou portal comercial — só título, fonte e link para a
-// matéria original; o robô não copia texto dessas páginas.
+// 40% da lista. soResumo: jornal ou portal comercial — título, fonte, link e só a
+// descrição que o próprio site publica para buscas e compartilhamentos; o robô não
+// copia o texto nem a foto da matéria.
 const ECONOMIA = 'Economia e impostos';
 const ASSUNTO_GERAL = '(imposto OR impostos OR tributária OR IPTU OR IPVA OR "imposto de renda" OR "salário mínimo" OR "13º salário" OR inflação OR juros OR Selic OR MEI OR "Simples Nacional" OR "nota fiscal" OR orçamento OR "contas públicas")';
 const PARTE_GERAL = 0.4;
 FONTES.push(...[
-  { id: 'contabeis', nome: 'Portal Contábeis', descricao: 'Portal de notícias sobre contabilidade, impostos e rotina das empresas', url: google('site:contabeis.com.br when:10d'), min: 2, max: 10, soLink: true },
-  { id: 'sebrae', nome: 'Agência Sebrae', descricao: 'Agência Sebrae de Notícias, para pequenos negócios e empreendedores', url: google('site:agenciasebrae.com.br when:21d'), min: 2, max: 8, soLink: true },
+  { id: 'contabeis', nome: 'Portal Contábeis', descricao: 'Portal de notícias sobre contabilidade, impostos e rotina das empresas', url: google('(site:contabeis.com.br/noticias OR site:contabeis.com.br/artigos) when:10d'), min: 2, max: 10, soResumo: true },
+  { id: 'sebrae', nome: 'Agência Sebrae', descricao: 'Agência Sebrae de Notícias, para pequenos negócios e empreendedores', url: google('site:agenciasebrae.com.br when:21d'), min: 2, max: 8, soResumo: true },
   { id: 'agencia-brasil', nome: 'Agência Brasil', descricao: 'Agência pública de notícias (EBC)', url: google('site:agenciabrasil.ebc.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 10 },
   { id: 'receita', nome: 'Receita Federal', descricao: 'Receita Federal do Brasil', url: google('site:gov.br/receitafederal when:21d'), min: 5, max: 6 },
   { id: 'agencia-minas', nome: 'Agência Minas', descricao: 'Agência de notícias do Governo de Minas Gerais', url: google('site:agenciaminas.mg.gov.br ' + ASSUNTO_GERAL + ' when:14d'), min: 4, max: 6 },
-  { id: 'otempo', nome: 'O Tempo', descricao: 'Jornal O Tempo, de Minas Gerais', url: google('site:otempo.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 8, soLink: true },
-  { id: 'em', nome: 'Estado de Minas', descricao: 'Jornal Estado de Minas', url: google('site:em.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 8, soLink: true },
+  { id: 'otempo', nome: 'O Tempo', descricao: 'Jornal O Tempo, de Minas Gerais', url: google('site:otempo.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 8, soResumo: true },
+  { id: 'em', nome: 'Estado de Minas', descricao: 'Jornal Estado de Minas', url: google('site:em.com.br ' + ASSUNTO_GERAL + ' when:10d'), min: 4, max: 8, soResumo: true },
 ].map((f) => ({ ...f, geral: true, pontuar: (texto) => pontuarGeral(texto), temaFixo: ECONOMIA })));
 const GERAIS = new Set(FONTES.filter((f) => f.geral).map((f) => f.id));
-const SO_LINK = new Set(FONTES.filter((f) => f.soLink).map((f) => f.id));
+const SO_RESUMO = new Set(FONTES.filter((f) => f.soResumo).map((f) => f.id));
+
+// fórum, páginas de assunto, listas, vídeo, áudio e arquivo não são notícia, venham de onde vierem
+const NAO_E_NOTICIA = /\/(foruns?|forum|topicos?|tudo-sobre|tags?|categorias?|category|autor(es)?|author|busca|search|videos?|radio|audios?|podcasts?|galerias?|centrais-de-conteudo)(\/|$)|\/(videos?-|@@)|\.(pdf|docx?|xlsx?|pptx?|zip|mp[34])$/i;
+function ehNoticia(link) {
+  try {
+    const caminho = new URL(link).pathname;
+    return caminho.length > 1 && !NAO_E_NOTICIA.test(caminho);
+  } catch { return false; }
+}
 
 // assunto: termos que contam a favor e contra (sem acento, minúsculas)
 const A_FAVOR = [
@@ -292,8 +302,9 @@ function lerFeed(xml, fonte) {
     const origem = textoPuro(campo(b, 'source'));
     // no Google Notícias o título termina com " - Nome do veículo"
     for (const sep of [' - ', ' — ', ' – ', ' | ']) if (origem && titulo.endsWith(sep + origem)) titulo = titulo.slice(0, -(origem.length + sep.length)).trim();
-    titulo = titulo.replace(/\s+[-–|]\s+Radioag[eê]ncia Nacional$/i, '').replace(/\s+[-–|]\s+Tribunal de Contas d[aoe]s? [^-–|]{3,60}$/i, '').replace(/\s+[—–-]\s+(Controladoria-Geral da União|CGU)$/i, '').trim();   // nome do órgão colado no fim
+    titulo = titulo.replace(/\s+[-–|]\s+Radioag[eê]ncia Nacional$/i, '').replace(/\s+[-–|]\s+Tribunal de Contas d[aoe]s? [^-–|]{3,60}$/i, '').replace(/\s+[—–-]\s+(Controladoria-Geral da União|CGU|Receita Federal)$/i, '').trim();   // nome do órgão colado no fim
     // páginas do Diário Oficial e tabelas que o Google lista como se fossem notícia
+    if (/^tudo sobre /i.test(titulo) || !ehNoticia(link)) continue;
     if (/^TRIBUNAL DE CONTAS DO ESTADO|Classifica[çc][ãa]o Final|Gabinete_do|^Processo:/.test(titulo)) continue;
     let resumo = textoPuro(campo(b, 'description') || campo(b, 'summary'));
     if (resumo.startsWith(titulo.slice(0, 40)) || /^leia mais|^the post /i.test(resumo)) resumo = '';
@@ -325,6 +336,7 @@ const palavras = (t) => new Set(chaveDoTitulo(semAcento(t).replace(/[^a-z0-9 ]/g
 const TRECHO_OFICIAL = 1100;   // órgãos públicos e conselhos: até uns 3 parágrafos
 const TRECHO_OUTROS = 550;     // imprensa e associações: só a abertura
 const OFICIAL = /(^|\.)(gov\.br|leg\.br|jus\.br|mp\.br|cfc\.org\.br|crcmg\.org\.br)$/i;
+const TENTAR_POR = 30;         // dias tentando de novo uma página que falhou
 const LER_POR_VEZ = 60;        // páginas abertas por atualização; as outras ficam para a próxima
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -390,6 +402,18 @@ function metaDe(cabeca, nomes) {
   }
   return '';
 }
+// frase de apresentação do portal, igual em todas as páginas: não é o resumo da matéria
+const DESCRICAO_GERAL = /[uú]ltimas not[ií]cias|fique (sempre )?(bem )?informad|fique por dentro de tudo|(site|portal) de not[ií]cias|not[ií]cias em tempo real/i;
+// algumas páginas só trazem a descrição nos dados estruturados da matéria
+function descricaoDosDados(html) {
+  for (const [, dados] of html.matchAll(/<script\b[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    if (!/"@type"\s*:\s*\[?\s*"(News|Blog|Report|Opinion)?\w*Article/i.test(dados)) continue;
+    const m = dados.match(/"description"\s*:\s*("(?:[^"\\]|\\.)*")/);
+    if (!m) continue;
+    try { return textoDaPagina(JSON.parse(m[1])); } catch { /* segue */ }
+  }
+  return '';
+}
 function fotoDaPagina(cabeca, base) {
   let u = metaDe(cabeca, ['og:image', 'og:image:url', 'twitter:image']);
   if (!u) u = ((cabeca.match(/<link\b[^>]*rel=["']image_src["'][^>]*>/i) || [''])[0].match(/href=["']([^"']+)["']/i) || [])[1] || '';
@@ -450,42 +474,50 @@ function guardarLeitura(n, l) {
   if (!n.resumo && l.linha) n.resumo = resumir(l.linha);
   n.linha = l.linha || '';
   n.trecho = l.trecho || [];
+  if (l.leitura) n.leitura = l.leitura;
 }
 
 async function completarLeitura(itens, antigos) {
+  // leitura: 'ok' (página lida) ou 'recusou' (o site não aceita robôs). Sem isso, a
+  // página falhou: o robô tenta de novo nas próximas atualizações, por um mês
   const lidas = new Map();
   for (const a of antigos) if (a && Array.isArray(a.trecho)) lidas.set(a.g || a.link, a);
   let abertas = 0, comTrecho = 0;
   for (const n of itens) {
     const velha = lidas.get(n.g || n.link);
-    if (velha) { guardarLeitura(n, velha); continue; }
-    if (Array.isArray(n.trecho) || abertas >= LER_POR_VEZ) continue;
+    const pronta = velha && (velha.leitura || velha.linha || velha.trecho.length || Date.now() - new Date(n.data).getTime() > TENTAR_POR * 864e5);
+    if (pronta) { guardarLeitura(n, velha); continue; }
+    if (!velha && Array.isArray(n.trecho)) continue;
+    if (abertas >= LER_POR_VEZ) { if (velha) guardarLeitura(n, velha); continue; }
     abertas += 1;
     let endereco = n.link, g = '';
-    if (/^https:\/\/news\.google\.com\//.test(n.link)) {
+    if (velha) { endereco = velha.link; g = velha.g || ''; }
+    if (/^https:\/\/news\.google\.com\//.test(endereco)) {
       endereco = await enderecoReal(n.link).catch(() => null);
       await espera(1200);
       if (!endereco) continue;       // tenta de novo na próxima atualização
       g = n.link;
     }
-    // jornal ou portal comercial: só o endereço da matéria; nenhum texto é copiado
-    if (SO_LINK.has(n.fonteId)) { guardarLeitura(n, { g, link: endereco, linha: '', trecho: [], imagem: '' }); continue; }
+    if (!ehNoticia(endereco)) { n.link = endereco; continue; }   // sai da lista logo adiante
+    // jornal ou portal comercial: só a descrição que ele mesmo publica
+    const soResumo = SO_RESUMO.has(n.fonteId);
     try {
       const { html, url } = await lerPagina(endereco);
       const fim = html.search(/<\/head>/i);
       const cabeca = html.slice(0, fim > 0 ? fim : 150000);
       let linha = metaDe(cabeca, ['og:description', 'description', 'twitter:description']).replace(/^compa?rtilhe? ?(essa|esta) mat[eé]ria\s*/i, '');
-      if (linha.length < 60 || semAcento(linha).startsWith(semAcento(n.titulo).slice(0, 50))) linha = '';
+      if (linha.length < 60 || DESCRICAO_GERAL.test(linha)) linha = descricaoDosDados(html) || linha;
+      if (linha.length < 60 || DESCRICAO_GERAL.test(linha) || semAcento(linha).startsWith(semAcento(n.titulo).slice(0, 50))) linha = '';
       const host = new URL(url).hostname;
-      const trecho = montarTrecho(paragrafosDa(html, n.titulo), linha, OFICIAL.test(host) ? TRECHO_OFICIAL : TRECHO_OUTROS);
-      guardarLeitura(n, { g, link: g ? (linkSeguro(url) || endereco) : n.link, linha: resumir(linha, 320), trecho, imagem: fotoDaPagina(cabeca, url) });
-      if (trecho.length) comTrecho += 1;
+      const trecho = soResumo ? [] : montarTrecho(paragrafosDa(html, n.titulo), linha, OFICIAL.test(host) ? TRECHO_OFICIAL : TRECHO_OUTROS);
+      guardarLeitura(n, { g, link: g ? (linkSeguro(url) || endereco) : n.link, linha: resumir(linha, 320), trecho, imagem: soResumo ? '' : fotoDaPagina(cabeca, url), leitura: 'ok' });
+      if (trecho.length || linha) comTrecho += 1;
     } catch (erro) {
       console.warn(`leitura: ${endereco} (${erro.message})`);
-      guardarLeitura(n, { g, link: g ? endereco : n.link, linha: '', trecho: [], imagem: '' });
+      guardarLeitura(n, { g, link: g ? endereco : n.link, linha: '', trecho: [], imagem: '', leitura: /^HTTP (401|403|451)$/.test(erro.message) ? 'recusou' : '' });
     }
   }
-  if (abertas) console.log(`leitura rápida: ${abertas} páginas abertas, ${comTrecho} com trecho`);
+  if (abertas) console.log(`leitura rápida: ${abertas} páginas abertas, ${comTrecho} com resumo`);
 }
 function parecidas(a, b) {
   let comum = 0;
@@ -584,9 +616,10 @@ async function principal() {
   const enderecos = new Set();
   // e matéria de política, polícia ou esporte (vista pelo endereço real) sai do público geral
   const foraDoAssunto = (n) => GERAIS.has(n.fonteId) && /\/(politica|policia|esportes?|entretenimento)\//i.test(n.link);
-  const unicas = itens.filter((n) => !foraDoAssunto(n) && !enderecos.has(n.link) && enderecos.add(n.link));
+  const unicas = itens.filter((n) => ehNoticia(n.link) && !foraDoAssunto(n) && !enderecos.has(n.link) && enderecos.add(n.link));
   itens.length = 0;
   itens.push(...unicas);
+  agenda = agenda.filter((n) => ehNoticia(n.link));
 
   if (!itens.length) {
     console.warn('Nenhuma notícia encontrada: o arquivo anterior fica como está.');

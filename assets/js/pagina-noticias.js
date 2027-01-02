@@ -142,7 +142,8 @@
   }
   function hostDe(u) { try { return new URL(u).hostname.replace(/^www\d?\./, ''); } catch (erro) { return ''; } }
   function nomeCompleto(n) {
-    if (n.fonteId === 'imprensa' || n.fonteId === 'contabilidade') return n.fonte;
+    // nestas a descrição explica o que é o veículo, não é o nome dele
+    if (['imprensa', 'contabilidade', 'atricon', 'contabeis', 'sebrae', 'agencia-brasil', 'agencia-minas', 'otempo', 'em'].indexOf(n.fonteId) !== -1) return n.fonte;
     var f = fontes.find(function (x) { return x.id === n.fonteId; });
     return f && f.descricao ? f.descricao : n.fonte;
   }
@@ -170,7 +171,8 @@
     // a descrição só aparece quando não repete o começo de um parágrafo
     var chave = semAcento(linha).replace(/(\.\.\.|…)$/, '').slice(0, 60);
     if (linha && trecho.some(function (p) { return semAcento(p).indexOf(chave) === 0; })) linha = '';
-    if (!trecho.length && linha) { trecho = [linha]; linha = ''; }
+    var soResumo = !trecho.length && Boolean(linha);
+    if (soResumo) { trecho = [linha]; linha = ''; }
     var d = new Date(n.data), host = hostDe(n.link);
     var ir = linkOk(n.link);
     artigo.innerHTML =
@@ -182,7 +184,7 @@
       (trecho.length ? '<div class="pr-artigo-texto">' + trecho.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' : '') +
       '<div class="pr-artigo-fim">' +
         (ir ? '<a class="pr-artigo-ir" href="' + esc(ir) + '" target="_blank" rel="noopener noreferrer">Continuar lendo em ' + esc(n.fonte) + ' <span aria-hidden="true">↗</span></a>' : '') +
-        '<p class="pr-artigo-credito">' + (trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
+        '<p class="pr-artigo-credito">' + (soResumo ? 'Resumo publicado por ' : trecho.length ? 'Trecho publicado por ' : 'Publicado por ') + '<b>' + esc(nomeCompleto(n)) + '</b>' + (host ? ' em ' + esc(host) : '') + '. A matéria completa está no site da fonte.</p>' +
       '</div>';
     // anterior e próxima seguem a ordem da lista (a mais recente primeiro)
     var lidas = (daAgenda ? agenda : itens).filter(temLeitura), k = lidas.indexOf(n);
@@ -206,6 +208,50 @@
     }).join('');
   }
 
+  // no computador a barra tem uma linha só: os assuntos com menos notícias que não
+  // couberem vão para o botão «Mais». No celular a linha corre para o lado
+  function caberTemas() {
+    var lista = $('prTemas');
+    if (!lista) return;
+    var mais = $('prMaisTemas');
+    if (!mais) {
+      mais = document.createElement('div');
+      mais.id = 'prMaisTemas';
+      mais.className = 'pr-mais-temas';
+      mais.innerHTML = '<button type="button" class="pr-mais-botao" aria-haspopup="true" aria-expanded="false" aria-controls="prMaisLista" data-pr-mais>Mais <span aria-hidden="true"></span></button><div class="pr-mais-lista" id="prMaisLista" hidden></div>';
+      lista.parentNode.insertBefore(mais, lista.nextSibling);
+    }
+    var botoes = Array.prototype.slice.call(lista.children);
+    botoes.forEach(function (b) { b.hidden = false; });
+    fecharMais();
+    mais.hidden = true;
+    if (!window.matchMedia('(min-width:1061px)').matches) return;
+    var largura = function (b) { return Math.ceil(b.getBoundingClientRect().width); };
+    var caixa = lista.parentNode, cs = window.getComputedStyle(caixa);
+    var espaco = caixa.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 38 - 2 * (parseFloat(cs.columnGap) || 0);
+    var total = botoes.reduce(function (soma, b) { return soma + largura(b); }, 0);
+    if (total <= espaco) return;
+    mais.hidden = false;
+    espaco -= largura(mais);
+    // «Todos», «Cursos e eventos» e o assunto escolhido ficam sempre à vista
+    var fixo = function (b) { return b === botoes[0] || b.hasAttribute('data-pr-agenda') || b.classList.contains('ativo'); };
+    var usado = botoes.filter(fixo).reduce(function (soma, b) { return soma + largura(b); }, 0), cheio = false;
+    var fora = botoes.filter(function (b) {
+      if (fixo(b)) return false;
+      if (!cheio && usado + largura(b) <= espaco) { usado += largura(b); return false; }
+      cheio = true;
+      return true;
+    });
+    fora.forEach(function (b) { b.hidden = true; });
+    $('prMaisLista').innerHTML = fora.map(function (b) { return '<button type="button" data-pr-tema="' + esc(b.getAttribute('data-pr-tema')) + '">' + esc(b.textContent) + '</button>'; }).join('');
+  }
+  function fecharMais() {
+    var l = $('prMaisLista');
+    if (!l) return;
+    l.hidden = true;
+    l.previousElementSibling.setAttribute('aria-expanded', 'false');
+  }
+
   function desenharFiltros() {
     var conta = {};
     itens.forEach(function (n) { if (n.tema) conta[n.tema] = (conta[n.tema] || 0) + 1; });
@@ -217,6 +263,7 @@
       var nome = t === AGENDA ? 'Cursos e eventos' : t ? t : 'Todos';
       return '<button type="button" data-pr-tema="' + esc(t) + '" aria-pressed="' + ativo + '"' + (ativo ? ' class="ativo"' : '') + (t === AGENDA ? ' data-pr-agenda' : '') + '>' + esc(nome) + '</button>';
     }).join('');
+    caberTemas();
     // a fonte só filtra notícias
     $('prFonte').disabled = estado.tema === AGENDA;
     var porFonte = {};
@@ -287,6 +334,7 @@
   function ligarEventos() {
     ligarComuns();
     if (!$('prBusca')) return;   // página de uma notícia: sem filtros
+    ligarTemas();
     var espera = null;
     $('prBusca').value = estado.busca;
     $('prBusca').addEventListener('input', function () {
@@ -298,6 +346,14 @@
     document.addEventListener('click', function (evento) {
       var t = evento.target.closest ? evento.target : null;
       if (!t) return;
+      var mais = t.closest('[data-pr-mais]');
+      if (mais) {
+        var abrir = $('prMaisLista').hidden;
+        $('prMaisLista').hidden = !abrir;
+        mais.setAttribute('aria-expanded', String(abrir));
+        return;
+      }
+      fecharMais();
       var tema = t.closest('[data-pr-tema]');
       if (tema) {
         estado.tema = tema.getAttribute('data-pr-tema');
@@ -316,6 +372,16 @@
         return;
       }
       if (t.closest('[data-pr-limpar]')) { estado.busca = ''; estado.tema = ''; estado.fonte = ''; $('prBusca').value = ''; mudou(); }
+    });
+  }
+  function ligarTemas() {
+    var esperaTemas = null;
+    window.addEventListener('resize', function () { window.clearTimeout(esperaTemas); esperaTemas = window.setTimeout(function () { if (itens.length) caberTemas(); }, 120); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (itens.length) caberTemas(); });
+    document.addEventListener('keydown', function (evento) {
+      if (evento.key !== 'Escape' || !$('prMaisLista') || $('prMaisLista').hidden) return;
+      fecharMais();
+      $('prMaisTemas').firstElementChild.focus();
     });
   }
   function ligarComuns() {
