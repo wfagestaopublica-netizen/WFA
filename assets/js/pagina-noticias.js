@@ -128,7 +128,10 @@
   // o trecho vem do robô de notícias (scripts/noticias.mjs): a descrição que o
   // próprio site publica e o começo da matéria, sempre com o link para continuar lá
   function trechoDe(n) { return Array.isArray(n.trecho) ? n.trecho.filter(function (p) { return typeof p === 'string' && p.trim(); }) : []; }
-  function temLeitura(n) { return Boolean(n && (trechoDe(n).length || (typeof n.linha === 'string' && n.linha.length > 60))); }
+  // só abre aqui a notícia com texto suficiente para uma página; com título e uma
+  // frase a leitura fica vazia, e é melhor ir direto para a fonte
+  var TEXTO_MINIMO = 350;
+  function temLeitura(n) { return Boolean(n) && trechoDe(n).join(' ').length >= TEXTO_MINIMO; }
   // o endereço de cada notícia sai do título (que já é único na lista)
   function slug(t) {
     var k = semAcento(t).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();

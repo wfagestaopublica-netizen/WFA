@@ -5094,7 +5094,8 @@
       // com o trecho guardado pelo robô de notícias, a notícia abre na página dela, dentro
       // do site (/noticias/ler/); sem trecho, vai direto para o site da fonte.
       // O endereço sai do título, igual ao de assets/js/pagina-noticias.js
-      function temLeituraNoticia(n) { return Boolean((Array.isArray(n.trecho) && n.trecho.length) || (typeof n.linha === 'string' && n.linha.length > 60)); }
+      // a mesma regra de pagina-noticias.js: sem texto suficiente, o link vai para a fonte
+      function temLeituraNoticia(n) { return Array.isArray(n.trecho) && n.trecho.filter(function (p) { return typeof p === 'string' && p.trim(); }).join(' ').length >= 350; }
       function slugNoticia(t) {
         var k = String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
         if (k.length > 70) { k = k.slice(0, 71); k = k.slice(0, k.lastIndexOf(' ') > 40 ? k.lastIndexOf(' ') : 70); }
